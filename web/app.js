@@ -2,113 +2,233 @@ import { recordCompletion, currentStreak, scoreQuiz, load, save } from '../src/p
 import { completeLesson, trackProgress, nextLesson } from '../src/lessons.mjs';
 import { certificateSvg, canIssueCertificate } from '../src/certificate.mjs';
 import { checkCode } from '../src/aura.mjs';
-import { playMemoryGame } from './game.js';
+import { GAMES } from './game.js';
+import { icon } from './icons.js';
+
 const app = document.getElementById('app');
 const STEPS = ['word', 'drill', 'concept', 'business', 'game', 'combined'];
+const STEP_LABEL = { word: 'Word of the day', drill: 'Speaking drill', concept: 'Concept', business: 'Business and AI', game: 'Brain game', combined: 'Challenge' };
 const NUM_DAYS = 5;
-let state = load(localStorage);
-const next = () => Math.min((state.completed || []).length + 1, NUM_DAYS);
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const refreshStreak = () => document.getElementById('streak').textContent = `🔥 ${currentStreak(state)} day streak`;
 const TRACK_IDS = ['space', 'us-history', 'business', 'anatomy', 'finance', 'field-pt', 'field-dentistry', 'field-medicine', 'field-accounting', 'field-business-ops', 'field-gov-defense', 'field-general-office'];
-const getTrack = async id => (await fetch(`../content/tracks/${id}/track.json`)).json();
+const AURA_IDS = ['aura-styling', 'aura-fitness', 'aura-presence'];
+const NAV = [['home', 'Home', 'home'], ['daily', 'Daily', 'daily'], ['tracks', 'Tracks', 'tracks'], ['games', 'Games', 'game'], ['aura', 'Aura', 'aura']];
+const NAV_OF = { track: 'tracks', game: 'games' };
+
+let state = load(localStorage);
+let token = 0; // bumps on every navigation so a slow fetch can never paint over a newer screen
+const next = () => Math.min((state.completed || []).length + 1, NUM_DAYS);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const setState = patch => { state = { ...state, ...patch }; save(localStorage, state); };
-const nav = () => `<nav><button data-go="home">Home</button><button data-go="daily">Daily</button><button data-go="tracks">Tracks</button><button data-go="game">Games</button><button data-go="aura">Aura</button></nav>`;
-function wireNav() { app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go)); }
-async function go(view, arg) {
-  refreshStreak();
-  if (view === 'home') return home();
-  if (view === 'daily') return daily();
-  if (view === 'tracks') return tracks();
-  if (view === 'track') return trackView(arg);
-  if (view === 'game') return playMemoryGame(app, best => { setState({ gameBest: Math.max(state.gameBest || 0, best) }); go('home'); });
-  if (view === 'aura') return aura();
+const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const safe = fn => { try { fn(); } catch { /* animation is optional, never block the app */ } };
+
+async function getJson(path) {
+  const r = await fetch(path);
+  if (!r.ok) throw new Error(`${path}: ${r.status}`);
+  return r.json();
 }
+const getTrack = id => getJson(`../content/tracks/${id}/track.json`);
+
+// ---- chrome: streak chip and nav
+let lastStreak = null;
+function refreshStreak() {
+  const el = document.getElementById('streak'), n = currentStreak(state);
+  el.hidden = false;
+  el.innerHTML = `${icon('flame', 'sm')}<span class="num">${n}</span> day streak`;
+  if (lastStreak !== null && n > lastStreak) safe(() => { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); animateCount(el.querySelector('.num'), lastStreak, n); });
+  lastStreak = n;
+}
+function animateCount(el, from, to) {
+  if (reduced()) return;
+  const t0 = performance.now();
+  const tick = t => { const k = Math.min(1, (t - t0) / 500); el.textContent = Math.round(from + (to - from) * k); if (k < 1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
+function drawNav(view) {
+  const cur = NAV_OF[view] || view;
+  document.getElementById('tabs').innerHTML = NAV.map(([id, label, ic]) =>
+    `<button data-go="${id}" ${id === cur ? 'aria-current="page"' : ''}>${icon(ic)}<span>${label}</span></button>`).join('');
+  document.querySelectorAll('#tabs [data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+}
+const wire = () => app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go, b.dataset.arg));
+
+// ---- render helpers: loading, empty, error states
+const show = html => { app.innerHTML = `<div class="view">${html}</div>`; wire(); window.scrollTo(0, 0); };
+const loading = () => { app.innerHTML = '<div class="card skeleton" role="status" aria-label="Loading"><i></i><i></i><i></i><i></i></div>'; };
+const errorState = (retry, what = 'this screen') => {
+  show(`<div class="card state err" role="alert">${icon('alert')}<h2>Something went wrong</h2><p class="muted">We could not load ${esc(what)}. Check your connection and try again. Your progress is safe on this device.</p><button id="retry">${icon('refresh', 'sm')} Try again</button></div>`);
+  document.getElementById('retry').onclick = retry;
+};
+const empty = (title, msg) => `<div class="card state">${icon('inbox')}<h2>${esc(title)}</h2><p class="muted">${esc(msg)}</p></div>`;
+
+async function go(view, arg) {
+  const my = ++token;
+  refreshStreak(); drawNav(view);
+  const retry = () => go(view, arg);
+  try {
+    if (view === 'home') return home();
+    if (view === 'game') return playGame(arg || 'memory', () => go('games'));
+    loading();
+    let html;
+    if (view === 'daily') return await daily(my);
+    if (view === 'tracks') html = await tracks();
+    else if (view === 'track') return await trackView(arg, my);
+    else if (view === 'games') html = gamesHub();
+    else if (view === 'aura') return await aura(my);
+    if (my === token && html !== undefined) { show(html); afterShow(view); }
+  } catch (e) { if (my === token) errorState(retry); }
+}
+const afterShow = view => {
+  if (view === 'tracks') app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => go('track', b.dataset.t));
+  if (view === 'games') app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => go('game', b.dataset.g));
+};
+
+// ---- screens
 function home() {
-  const mode = state.mode || 'habit';
-  app.innerHTML = `${nav()}<div class="card"><h2>How do you want to learn?</h2><p class="muted">Your call, you can switch any time.</p>
-    <button class="opt ${mode === 'habit' ? 'good' : ''}" data-mode="habit">Daily habit: one short session a day</button>
-    <button class="opt ${mode === 'deep' ? 'good' : ''}" data-mode="deep">Dive in: browse tracks and go deep</button></div>`;
-  wireNav();
+  const mode = state.mode || 'habit', n = currentStreak(state), done = (state.completed || []).length;
+  show(`<div class="card hero"><div class="step">Welcome back</div><h2>How do you want to learn?</h2><p class="muted">Your call, you can switch any time.</p>
+    <button class="opt ${mode === 'habit' ? 'good' : ''}" data-mode="habit">${icon('daily', 'sm')} Daily habit<span class="meta">One short session a day, with a streak.</span></button>
+    <button class="opt ${mode === 'deep' ? 'good' : ''}" data-mode="deep">${icon('tracks', 'sm')} Dive in<span class="meta">Browse tracks and go deep.</span></button></div>
+    <div class="card"><div class="step">Your progress</div><div class="stats"><span>Streak <b>${n}</b></span><span>Sessions <b>${done}</b></span><span>Best game <b>${state.gameBest || 0}</b></span></div></div>`);
   app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { setState({ mode: b.dataset.mode }); go(b.dataset.mode === 'habit' ? 'daily' : 'tracks'); });
 }
-async function daily() {
+
+async function daily(my) {
   const n = next();
-  const day = await (await fetch(`../content/days/day${String(n).padStart(2, '0')}.json`)).json();
+  const day = await getJson(`../content/days/day${String(n).padStart(2, '0')}.json`);
+  if (my !== token) return;
   run(day, 0, []);
 }
+
+const trackCard = (t, p, extra = '') => `<button class="opt ${extra}" data-t="${t.id}"><strong>${esc(t.title)}</strong> <span class="muted">${p.done}/${p.total}${p.complete ? ' · complete' : ''}</span><span class="meta">${esc(t.description)}</span><div class="bar mini" aria-hidden="true"><i style="width:${p.total ? (p.done / p.total) * 100 : 0}%"></i></div></button>`;
+
 async function tracks() {
   const ts = await Promise.all(TRACK_IDS.map(getTrack));
-  const group = seg => ts.filter(t => t.segment === seg).map(t => { const p = trackProgress(state, t); return `<button class="opt" data-t="${t.id}"><strong>${esc(t.title)}</strong> <span class="muted">${p.done}/${p.total}</span><br><span class="muted">${esc(t.description)}</span></button>`; }).join('');
-  app.innerHTML = `${nav()}<div class="step">Knowledge tracks</div>${group('knowledge')}<div class="step">Field tracks (certificate at the end)</div>${group('field')}`;
-  wireNav(); app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => go('track', b.dataset.t));
+  if (!ts.length) return empty('No tracks yet', 'New tracks are on the way.');
+  const group = seg => ts.filter(t => t.segment === seg).map(t => trackCard(t, trackProgress(state, t))).join('');
+  return `<div class="step">Knowledge tracks</div>${group('knowledge')}<div class="step">Field tracks ${icon('award', 'sm')} certificate at the end</div>${group('field')}`;
 }
-async function trackView(id) {
-  const t = await getTrack(id), l = nextLesson(state, t), p = trackProgress(state, t);
+
+function gamesHub() {
+  return `<div class="card hero"><div class="step">Brain games</div><h2>Train your memory and focus</h2><p class="muted">Quick rounds you can play any time.</p>
+    <button class="opt" data-g="memory"><strong>Sequence memory</strong><span class="meta">Watch the tiles light up, then repeat the order. Best so far: ${state.gameBest || 0}</span></button>
+    <button class="opt" data-g="focus"><strong>Focus tap</strong><span class="meta">Tap cyan, ignore amber. Trains attention and self control. Best so far: ${state.focusBest || 0}</span></button></div>`;
+}
+function playGame(name, onDone) {
+  const play = GAMES[name] || GAMES.memory;
+  app.innerHTML = '';
+  play(app, sc => { const key = name === 'focus' ? 'focusBest' : 'gameBest'; setState({ [key]: Math.max(state[key] || 0, sc) }); onDone(); });
+}
+
+// Quiz feedback shared by lessons and daily steps: animated state on buttons plus a feedback line.
+function answer(container, q, picked, onContinue, last) {
+  const right = picked === q.answer;
+  container.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.k === q.answer) x.classList.add('good'); });
+  if (!right) container.querySelector(`.opt[data-k="${picked}"]`).classList.add('bad');
+  const fb = document.createElement('div');
+  fb.className = `feedback ${right ? 'ok' : 'no'}`; fb.setAttribute('role', 'status');
+  fb.innerHTML = `<strong>${right ? 'Correct!' : 'Not quite.'}</strong> ${right ? '' : `The answer is: ${esc(q.options[q.answer])}.`}<div><button id="cont">${last || 'Continue'} ${icon('arrow', 'sm')}</button></div>`;
+  container.appendChild(fb);
+  fb.querySelector('#cont').onclick = onContinue; fb.querySelector('#cont').focus({ preventScroll: true });
+}
+
+async function trackView(id, my, celebrate) {
+  const t = await getTrack(id);
+  if (my !== token) return;
+  const l = nextLesson(state, t), p = trackProgress(state, t);
   if (!l) {
     const cert = canIssueCertificate(t, p);
-    app.innerHTML = `${nav()}<div class="card"><h2>${esc(t.title)} complete</h2>${cert ? '<p>Enter your name for your completion certificate (not an accredited credential).</p><input id="nm" placeholder="Your name"><button id="mk">Make certificate</button><div id="cert"></div>' : '<p>All lessons done.</p>'}</div>`;
-    wireNav();
-    if (cert) document.getElementById('mk').onclick = () => { const name = document.getElementById('nm').value.trim(); if (name) document.getElementById('cert').innerHTML = certificateSvg({ name, trackTitle: t.title, date: new Date().toISOString().slice(0, 10) }) + '<button onclick="print()">Print</button>'; };
+    show(`<div class="card hero"><div class="badge">${icon('check', 'sm')} Complete</div><h2>${esc(t.title)}</h2>${cert ? '<p>Enter your name for your completion certificate (not an accredited credential).</p><div class="row"><input id="nm" placeholder="Your name" aria-label="Your name" autocomplete="name"><button id="mk">Make certificate</button></div><div id="cert"></div>' : '<p class="muted">All lessons done. Nice work.</p>'}<button class="ghost" data-go="tracks">Back to tracks</button></div>`);
+    if (celebrate) safe(() => confetti());
+    if (cert) document.getElementById('mk').onclick = () => {
+      const name = document.getElementById('nm').value.trim();
+      if (!name) { document.getElementById('nm').focus(); return; }
+      document.getElementById('cert').innerHTML = `<div class="cert-wrap reveal">${certificateSvg({ name, trackTitle: t.title, date: new Date().toISOString().slice(0, 10) })}</div><button id="pr">${icon('print', 'sm')} Print</button>`;
+      document.getElementById('pr').onclick = () => print();
+      safe(() => confetti());
+    };
     return;
   }
-  app.innerHTML = `${nav()}<div class="card"><div class="step">${esc(t.title)} � lesson ${p.done + 1} of ${p.total}</div><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${t.disclaimer ? `<p class="muted"><em>${esc(t.disclaimer)}</em></p>` : ''}<p><strong>${esc(l.check.question)}</strong></p>${l.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<p><button data-go="game">Take a quick brain game break</button></p></div>`;
-  wireNav();
-  app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
-    app.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.k === l.check.answer) x.classList.add('good'); });
-    if (+b.dataset.k !== l.check.answer) b.classList.add('bad');
-    setTimeout(() => { setState(completeLesson(state, t.id, l.id)); go('track', t.id); }, 900);
-  });
+  show(`<div class="bar" aria-hidden="true"><i style="width:${(p.done / p.total) * 100}%"></i></div>
+    <div class="card"><div class="step">${esc(t.title)} · lesson ${p.done + 1} of ${p.total}</div><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${t.disclaimer ? `<p class="muted"><em>${esc(t.disclaimer)}</em></p>` : ''}
+    <p><strong>${esc(l.check.question)}</strong></p><div id="opts">${l.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>
+    <button class="ghost" data-go="game" data-arg="memory">${icon('game', 'sm')} Quick brain game break</button></div>`);
+  const box = app.querySelector('.card');
+  box.querySelectorAll('.opt').forEach(b => b.onclick = () => answer(box, l.check, +b.dataset.k, () => {
+    setState(completeLesson(state, t.id, l.id));
+    const done = trackProgress(state, t).complete, my2 = ++token;
+    trackView(id, my2, done).catch(() => errorState(() => go('track', id)));
+  }, 'Next'));
 }
-async function aura() {
+
+async function aura(my, justUnlocked) {
   if (state.aura) {
-    const ts = await Promise.all(['aura-styling', 'aura-fitness', 'aura-presence'].map(getTrack));
-    app.innerHTML = `${nav()}<div class="step">Aura</div>` + ts.map(t => { const p = trackProgress(state, t); return `<button class="opt" data-t="${t.id}"><strong>${esc(t.title)}</strong> <span class="muted">${p.done}/${p.total}</span><br><span class="muted">${esc(t.description)}</span></button>`; }).join('');
-    wireNav(); app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => go('track', b.dataset.t));
+    const ts = await Promise.all(AURA_IDS.map(getTrack));
+    if (my !== token) return;
+    show(`${justUnlocked ? `<div class="card hero aura-hero"><div class="aura-glow reveal"><span>${icon('aura')}</span></div><h2>Welcome to Aura</h2><p class="muted">Styling, fitness and presence, unlocked.</p></div>` : '<div class="step">Aura</div>'}${ts.map(t => trackCard(t, trackProgress(state, t), justUnlocked ? 'unlocked' : '')).join('')}`);
+    app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => go('track', b.dataset.t));
+    if (justUnlocked) safe(() => confetti(18));
     return;
   }
-  app.innerHTML = `${nav()}<div class="card"><h2>Aura (invite only)</h2><input id="code" placeholder="Invite code"><button id="enter">Enter</button><p id="msg" class="muted"></p></div>`;
-  wireNav();
-  document.getElementById('enter').onclick = async () => {
-    const { hashes } = await (await fetch('../content/aura-codes.json')).json();
-    if (await checkCode(document.getElementById('code').value, hashes)) { setState({ aura: true }); aura(); } else document.getElementById('msg').textContent = 'That code did not work.';
+  show(`<div class="card hero aura-hero"><div class="aura-glow"><span>${icon('lock')}</span></div><h2>Aura (invite only)</h2><p class="muted">Enter your invite code to unlock styling, fitness and presence.</p>
+    <div class="row" style="justify-content:center"><input id="code" placeholder="Invite code" aria-label="Invite code" autocomplete="off" autocapitalize="characters"><button id="enter">Enter</button></div><p id="msg" class="muted" role="status"></p></div>`);
+  const submit = async () => {
+    const msg = document.getElementById('msg');
+    try {
+      const { hashes } = await getJson('../content/aura-codes.json');
+      if (await checkCode(document.getElementById('code').value, hashes)) { setState({ aura: true }); aura(++token, true).catch(() => errorState(() => go('aura'))); }
+      else { msg.textContent = 'That code did not work. Check it and try again.'; msg.style.color = 'var(--danger)'; }
+    } catch { msg.textContent = 'Could not check the code right now. Try again in a moment.'; msg.style.color = 'var(--danger)'; }
   };
+  document.getElementById('enter').onclick = submit;
+  document.getElementById('code').onkeydown = e => { if (e.key === 'Enter') submit(); };
 }
-const start = () => go(state.mode ? (state.mode === 'habit' ? 'daily' : 'tracks') : 'home');
+
+// ---- celebration (pure DOM, removed after it finishes; does nothing under reduced motion)
+function confetti(n = 36) {
+  if (reduced()) return;
+  const layer = document.createElement('div'); layer.className = 'confetti'; layer.setAttribute('aria-hidden', 'true');
+  const cols = ['#B9A8FF', '#7C5CFF', '#3FD0F0', '#3FD99A', '#F2C15A', '#9DB4FF'];
+  for (let i = 0; i < n; i++) {
+    const p = document.createElement('i');
+    p.style.cssText = `left:${Math.random() * 100}%;background:${cols[i % cols.length]};--dx:${(Math.random() - .5) * 160}px;--rot:${Math.random() * 720}deg;--dur:${1.6 + Math.random() * 1.4}s;animation-delay:${Math.random() * .4}s`;
+    layer.appendChild(p);
+  }
+  document.body.appendChild(layer); setTimeout(() => layer.remove(), 3600);
+}
+
+// ---- daily session
 function run(day, i, answers) {
   const step = STEPS[i];
+  drawNav('daily');
   if (!step) return done(day, answers);
-  if (step === 'game') return playMemoryGame(app, best => { setState({ gameBest: Math.max(state.gameBest || 0, best) }); run(day, i + 1, answers); });
+  if (step === 'game') return playGame(day.day % 2 ? 'memory' : 'focus', () => run(day, i + 1, answers));
   const pct = (i / STEPS.length) * 100;
   let body = '';
   if (step === 'word') body = `<h2>${esc(day.word.term)} <small class="muted">${esc(day.word.pos)}</small></h2><p>${esc(day.word.definition)}</p><p class="muted">"${esc(day.word.example)}"</p>`;
   if (step === 'drill') body = `<h2>${esc(day.drill.title)}</h2><p>${esc(day.drill.instructions)}</p><p class="muted">${day.drill.seconds} seconds</p><p><strong>Rate yourself (1 low, 3 high)</strong></p>` +
-    ['clarity', 'pace', 'no fillers'].map(k => `<label>${k} <select data-r="${k}"><option>1</option><option>2</option><option selected>3</option></select></label> `).join('');
-  if (step === 'concept' || step === 'business') {
-    const c = day[step];
-    body = `<h2>${esc(c.title)}</h2><p>${esc(c.explanation)}</p><p><strong>${esc(c.check.question)}</strong></p>` +
-      c.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('');
-  }
+    ['clarity', 'pace', 'no fillers'].map(k => `<label>${k} <select data-r="${k}" aria-label="${k}"><option>1</option><option>2</option><option selected>3</option></select></label>`).join('');
+  const quiz = step === 'concept' || step === 'business';
+  if (quiz) { const c = day[step]; body = `<h2>${esc(c.title)}</h2><p>${esc(c.explanation)}</p><p><strong>${esc(c.check.question)}</strong></p><div>${c.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`; }
   if (step === 'combined') body = `<h2>${esc(day.combined.title)}</h2><p>${esc(day.combined.instructions)}</p>`;
-  app.innerHTML = `<div class="bar"><i style="width:${pct}%"></i></div><div class="card"><div class="step">Day ${day.day}: ${esc(day.theme)} · ${step}</div>${body}${step === 'concept' || step === 'business' ? '' : '<button id="go">Done, next</button>'}</div>`;
-  const go = document.getElementById('go');
-  if (go) go.onclick = () => {
+  show(`<div class="bar" aria-hidden="true"><i class="live" style="width:${pct}%"></i></div><div class="card"><div class="step">Day ${day.day}: ${esc(day.theme)} · ${STEP_LABEL[step]}</div>${body}${quiz ? '' : `<button id="step-next">Done, next ${icon('arrow', 'sm')}</button>`}</div>`);
+  const nx = document.getElementById('step-next');
+  if (nx) nx.onclick = () => {
     if (step === 'drill') {
       const r = {}; app.querySelectorAll('[data-r]').forEach(x => r[x.dataset.r] = +x.value);
-      state = { ...state, assessments: [...(state.assessments || []), { day: day.day, ...r }] }; save(localStorage, state);
+      setState({ assessments: [...(state.assessments || []), { day: day.day, ...r }] });
     }
     run(day, i + 1, answers);
   };
-  app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
-    const k = +b.dataset.k, c = day[step].check;
-    app.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.k === c.answer) x.classList.add('good'); });
-    if (k !== c.answer) b.classList.add('bad');
-    setTimeout(() => run(day, i + 1, [...answers, k]), 900);
-  });
+  const box = app.querySelector('.card');
+  box.querySelectorAll('.opt').forEach(b => b.onclick = () => { const k = +b.dataset.k; answer(box, day[step].check, k, () => run(day, i + 1, [...answers, k])); });
 }
+
 function done(day, answers) {
   state = recordCompletion(state); save(localStorage, state); refreshStreak();
   const score = scoreQuiz([day.concept.check, day.business.check], answers);
-  app.innerHTML = `${nav()}<div class="card"><h2>Day ${day.day} complete</h2><p>Quiz: ${score}/2. Streak: ${state.streak}.</p></div>`; wireNav();
+  show(`<div class="card hero"><div class="badge">${icon('check', 'sm')} Day ${day.day} complete</div><h2>Nice work</h2><p>Quiz: <strong>${score}/2</strong> · Streak: <strong>${state.streak}</strong> day${state.streak === 1 ? '' : 's'}.</p><button data-go="tracks">Dive into a track</button><button class="ghost" data-go="games">Play a game</button></div>`);
+  safe(() => confetti(score === 2 ? 30 : 12));
 }
-start();
+
+go(state.mode ? (state.mode === 'habit' ? 'daily' : 'tracks') : 'home');
