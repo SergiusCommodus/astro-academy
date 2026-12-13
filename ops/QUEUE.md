@@ -54,14 +54,14 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
 ## Phase 1: Daily Core
 - [x] Data model for a daily session: theme, vocabulary word, speaking drill,
       math/finance/stock concept, combined task tying pieces together
-- [ ] Mode switch: daily habit view vs dive in / browse view
+- [x] Mode switch: daily habit view vs dive in / browse view
 - [x] Build 5 sample days by hand as the quality bar before bulk AI generation
 - [x] Streak and quiz mechanics, local progress tracking
 - [ ] First mini game prototype (ask George for the game building plugins
       before building this from scratch)
 
 ## Phase 2: Knowledge Tracks
-- [ ] Track structure and progress tracking, separate from the daily loop
+- [x] Track structure and progress tracking, separate from the daily loop
 - [ ] Space track
 - [ ] U.S. history track
 - [ ] Business track
@@ -69,7 +69,7 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
 - [ ] Deeper financial literacy track
 
 ## Phase 3: Field Tracks (all professions for launch)
-- [ ] Shared Field Track template (content structure, AI/prompt writing module,
+- [x] Shared Field Track template (content structure, AI/prompt writing module,
       certificate generation) built once, reused per field
 - [ ] Physical therapy / health
 - [ ] Dentistry
@@ -80,7 +80,7 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
 - [ ] General office / any job
 
 ## Phase 4: Aura (invite only)
-- [ ] Invite code gate mechanism
+- [x] Invite code gate mechanism
 - [ ] Full personal styling system content (color, wardrobe, grooming)
 - [ ] Generic fitness content
 - [ ] Confidence and presence essentials
