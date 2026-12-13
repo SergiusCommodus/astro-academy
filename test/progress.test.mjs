@@ -20,3 +20,4 @@ test('streak expires after a missed day', () => {
   assert.equal(currentStreak(s, d('2026-12-04')), 0);
 });
 test('quiz scoring', () => assert.equal(scoreQuiz([{ answer: 1 }, { answer: 0 }], [1, 2]), 1));
+test('empty state is safe', () => assert.equal(currentStreak({}, d('2026-12-01')), 0));

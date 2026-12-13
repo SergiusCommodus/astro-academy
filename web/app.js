@@ -9,7 +9,7 @@ const refreshStreak = () => document.getElementById('streak').textContent = `ðŸ”
 async function start() {
   refreshStreak();
   const n = next();
-  const day = await (await fetch(`content/days/day${String(n).padStart(2, '0')}.json`)).json();
+  const day = await (await fetch(`../content/days/day${String(n).padStart(2, '0')}.json`)).json();
   run(day, 0, []);
 }
 function run(day, i, answers) {

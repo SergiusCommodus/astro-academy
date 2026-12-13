@@ -10,7 +10,7 @@ export function recordCompletion(state, date = new Date()) {
   return { ...s, completed: [...s.completed, today], streak, best: Math.max(s.best, streak) };
 }
 export const currentStreak = (state, date = new Date()) => {
-  const s = state || { completed: [], streak: 0 };
+  const s = { completed: [], streak: 0, ...state };
   const t = dayKey(date), y = dayKey(new Date(date.getTime() - DAY));
   return s.completed.includes(t) || s.completed.includes(y) ? s.streak : 0;
 };
