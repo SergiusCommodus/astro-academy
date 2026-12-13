@@ -21,8 +21,8 @@
 - [ ] Basic account system (shared Astro sign in vs standalone, ask George)
 
 ## Phase 3: course tracks
-- [ ] Track unlock logic after N days in one theme
-- [ ] Build the speaking and presenting track first as the template for the rest
+- [x] Track unlock logic after N days in one theme
+- [x] Build the speaking and presenting track first as the template for the rest
 
 ## Phase 4: recording and feedback (only if George confirms this is in scope)
 - [ ] Decide scope: text only self assessment for v1, or basic recording with
