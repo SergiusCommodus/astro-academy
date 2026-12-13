@@ -74,6 +74,76 @@
         ],
         "answer": 1
       }
+    },
+    {
+      "id": "swot",
+      "title": "SWOT analysis",
+      "body": "SWOT sorts what a business knows about itself into four boxes. Strengths and weaknesses are internal, such as a skilled team or weak cash. Opportunities and threats are external, such as a growing market or a new competitor.",
+      "check": {
+        "question": "Which is an external factor?",
+        "options": [
+          "A skilled team",
+          "Weak cash reserves",
+          "A new competitor entering the market"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "id": "cac-ltv",
+      "title": "Customer acquisition cost and lifetime value",
+      "body": "Customer acquisition cost (CAC) is marketing and sales spend divided by new customers won. Lifetime value (LTV) is the profit a customer brings over the relationship. A common rule of thumb is to aim for LTV at least 3 times CAC.",
+      "check": {
+        "question": "CAC is $50 and LTV is $150. What is the LTV to CAC ratio?",
+        "options": [
+          "1 to 1",
+          "3 to 1",
+          "5 to 1"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "break-even",
+      "title": "Break-even point",
+      "body": "Break-even units equal fixed costs divided by the contribution margin per unit, which is price minus variable cost. Below that volume you lose money, above it you profit.",
+      "check": {
+        "question": "Fixed costs $1,000, price $20, variable cost $10 per unit. Break-even units?",
+        "options": [
+          "100",
+          "50",
+          "200"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "pricing",
+      "title": "Pricing strategies",
+      "body": "Cost-plus pricing adds a markup to your cost. Value-based pricing sets the price from what the product is worth to the customer. Value-based pricing can earn more when customers gain a lot, but it needs good knowledge of the customer.",
+      "check": {
+        "question": "Value-based pricing starts from...",
+        "options": [
+          "Your cost",
+          "Competitors only",
+          "What the product is worth to the customer"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "id": "moat",
+      "title": "Competitive advantage and moats",
+      "body": "A moat is a lasting advantage that protects profits from competitors. Examples are a trusted brand, high switching costs, cost advantages at scale, and network effects, where a product becomes more valuable as more people use it.",
+      "check": {
+        "question": "A network effect means a product...",
+        "options": [
+          "Gets cheaper to make",
+          "Becomes more valuable as more people use it",
+          "Needs no marketing"
+        ],
+        "answer": 1
+      }
     }
   ]
 }

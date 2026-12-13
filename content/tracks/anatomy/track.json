@@ -74,6 +74,76 @@
         ],
         "answer": 0
       }
+    },
+    {
+      "id": "pectoralis-major",
+      "title": "Pectoralis major",
+      "body": "Origin: clavicular head from the medial half of the clavicle; sternocostal head from the sternum and upper costal cartilages. Insertion: lateral lip of the intertubercular (bicipital) groove of the humerus. Actions: adducts and medially rotates the arm; the clavicular head also flexes it. Nerves: medial and lateral pectoral nerves.",
+      "check": {
+        "question": "Where does the pectoralis major insert?",
+        "options": [
+          "Coracoid process of the scapula",
+          "Lateral lip of the intertubercular groove",
+          "Medial epicondyle of the humerus"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "latissimus-dorsi",
+      "title": "Latissimus dorsi",
+      "body": "Origin: spinous processes of T7 to L5 through the thoracolumbar fascia, the iliac crest, the lower ribs, and often the inferior angle of the scapula. Insertion: floor of the intertubercular groove of the humerus. Actions: extends, adducts and medially rotates the arm. Nerve: thoracodorsal nerve (C6 to C8).",
+      "check": {
+        "question": "Which nerve supplies latissimus dorsi?",
+        "options": [
+          "Long thoracic nerve",
+          "Axillary nerve",
+          "Thoracodorsal nerve"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "id": "hamstrings",
+      "title": "Hamstrings",
+      "body": "The hamstrings are biceps femoris, semitendinosus and semimembranosus. They arise from the ischial tuberosity (the short head of biceps femoris arises from the linea aspera). They extend the hip and flex the knee. The tibial division of the sciatic nerve supplies them; the short head of biceps femoris gets the common fibular division.",
+      "check": {
+        "question": "The hamstrings mostly arise from the...",
+        "options": [
+          "Ischial tuberosity",
+          "Anterior superior iliac spine",
+          "Greater trochanter"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "gastrocnemius",
+      "title": "Gastrocnemius",
+      "body": "Origin: medial and lateral heads from the medial and lateral condyles of the femur. Insertion: posterior calcaneus through the calcaneal (Achilles) tendon. Actions: plantar flexes the ankle and weakly flexes the knee. Nerve: tibial nerve (S1 and S2).",
+      "check": {
+        "question": "What is the main action of gastrocnemius?",
+        "options": [
+          "Dorsiflexion",
+          "Plantar flexion",
+          "Eversion"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "iliopsoas",
+      "title": "Iliopsoas",
+      "body": "Psoas major arises from the lumbar vertebrae (T12 to L5) and iliacus from the iliac fossa. They join and insert on the lesser trochanter of the femur. The main action is hip flexion. Iliacus is supplied by the femoral nerve and psoas major by ventral rami of L1 to L3.",
+      "check": {
+        "question": "Where does the iliopsoas insert?",
+        "options": [
+          "Greater trochanter",
+          "Gluteal tuberosity",
+          "Lesser trochanter"
+        ],
+        "answer": 2
+      }
     }
   ],
   "disclaimer": "Study aid only. Not medical advice and not a substitute for your textbook, instructor or clinical judgment."

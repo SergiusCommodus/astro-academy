@@ -74,6 +74,76 @@
         ],
         "answer": 1
       }
+    },
+    {
+      "id": "moon",
+      "title": "The Moon and its phases",
+      "body": "The Moon orbits Earth about every 27.3 days. We see phases because we view different amounts of its sunlit half as it orbits, not because of Earth's shadow. A full Moon happens when the Moon is on the far side of Earth from the Sun.",
+      "check": {
+        "question": "What causes the Moon's phases?",
+        "options": [
+          "Earth's shadow falling on it",
+          "Our changing view of its sunlit half",
+          "Clouds in our atmosphere"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "galaxies",
+      "title": "Galaxies and the Milky Way",
+      "body": "A galaxy is a huge system of stars, gas, dust and dark matter held together by gravity. Our galaxy, the Milky Way, is a barred spiral with hundreds of billions of stars. The Sun sits in one of its spiral arms, far from the center.",
+      "check": {
+        "question": "Which galaxy do we live in?",
+        "options": [
+          "Milky Way",
+          "Andromeda",
+          "Triangulum"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "star-life",
+      "title": "The life cycle of stars",
+      "body": "Stars shine by fusion until their fuel runs low. Massive stars end in supernova explosions and leave a neutron star or black hole. A star like the Sun will swell into a red giant, shed its outer layers, and leave a white dwarf.",
+      "check": {
+        "question": "What will the Sun become at the end of its life?",
+        "options": [
+          "A black hole",
+          "A neutron star",
+          "A white dwarf"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "id": "exoplanets",
+      "title": "Exoplanets",
+      "body": "An exoplanet is a planet orbiting a star other than the Sun. The first around a Sun-like star, 51 Pegasi b, was found in 1995. In the transit method, astronomers watch for a tiny repeating dip in a star's brightness as a planet crosses in front of it.",
+      "check": {
+        "question": "The transit method looks for...",
+        "options": [
+          "A dip in a star's brightness",
+          "A change in a star's color",
+          "Radio signals from a planet"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "big-bang",
+      "title": "The universe's age and expansion",
+      "body": "The universe is about 13.8 billion years old and is still expanding. The cosmic microwave background is faint radiation left over from when the universe was young and hot, and it is strong evidence for the Big Bang model.",
+      "check": {
+        "question": "About how old is the universe?",
+        "options": [
+          "4.6 billion years",
+          "13.8 billion years",
+          "100 trillion years"
+        ],
+        "answer": 1
+      }
     }
   ]
 }

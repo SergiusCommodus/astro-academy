@@ -74,6 +74,76 @@
         ],
         "answer": 1
       }
+    },
+    {
+      "id": "articles",
+      "title": "Articles of Confederation",
+      "body": "The Articles of Confederation (ratified 1781) were the first national government. They left Congress weak: it could not levy taxes or regulate trade between states. These problems led to the Constitutional Convention in 1787.",
+      "check": {
+        "question": "A key weakness of the Articles was that Congress could not...",
+        "options": [
+          "Levy taxes",
+          "Declare independence",
+          "Meet in person"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "federalist",
+      "title": "The Federalist Papers",
+      "body": "Alexander Hamilton, James Madison and John Jay wrote 85 essays in 1787 and 1788 under the pen name Publius. They explained the proposed Constitution and argued for its ratification, especially in New York.",
+      "check": {
+        "question": "The Federalist Papers were written to...",
+        "options": [
+          "Declare war on Britain",
+          "Abolish the Senate",
+          "Persuade states to ratify the Constitution"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "id": "marbury",
+      "title": "Marbury v. Madison",
+      "body": "In 1803 the Supreme Court, led by Chief Justice John Marshall, ruled in Marbury v. Madison that it could strike down laws that conflict with the Constitution. This established the power of judicial review.",
+      "check": {
+        "question": "Marbury v. Madison established...",
+        "options": [
+          "Presidential veto power",
+          "Judicial review",
+          "The electoral college"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "railroads",
+      "title": "Railroads and the transcontinental link",
+      "body": "The first transcontinental railroad was completed on May 10, 1869 at Promontory Summit, Utah, joining the Union Pacific and Central Pacific lines. It cut cross-country travel from months to about a week and reshaped trade and settlement.",
+      "check": {
+        "question": "The first transcontinental railroad was completed in...",
+        "options": [
+          "1869",
+          "1812",
+          "1929"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "reconstruction-amendments",
+      "title": "The Reconstruction Amendments",
+      "body": "After the Civil War three amendments changed the Constitution: the 13th (1865) abolished slavery, the 14th (1868) granted citizenship and equal protection of the laws, and the 15th (1870) barred denying the vote because of race.",
+      "check": {
+        "question": "Which amendment guarantees equal protection of the laws?",
+        "options": [
+          "13th",
+          "14th",
+          "15th"
+        ],
+        "answer": 1
+      }
     }
   ]
 }

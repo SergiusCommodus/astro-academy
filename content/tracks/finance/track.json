@@ -74,6 +74,76 @@
         ],
         "answer": 1
       }
+    },
+    {
+      "id": "credit-score",
+      "title": "Credit scores",
+      "body": "A credit score estimates how reliably you repay debt. FICO scores range from 300 to 850. Payment history is the largest factor, followed by how much of your available credit you use. Paying on time and keeping balances low helps.",
+      "check": {
+        "question": "Which factor weighs most in a FICO score?",
+        "options": [
+          "Your income",
+          "Payment history",
+          "Your age"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "inflation",
+      "title": "Inflation",
+      "body": "Inflation is a general rise in prices over time, which lowers purchasing power. At 3 percent inflation, something that costs $100 today costs about $103 next year, so cash that earns less than inflation loses real value.",
+      "check": {
+        "question": "Inflation reduces...",
+        "options": [
+          "Purchasing power",
+          "Prices",
+          "Interest owed"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "diversification",
+      "title": "Diversification",
+      "body": "Diversifying means spreading money across many investments so one failure hurts less. It lowers risk tied to a single company or sector, but it cannot remove the risk of the whole market falling.",
+      "check": {
+        "question": "Diversification cannot remove...",
+        "options": [
+          "Company-specific risk",
+          "Sector risk",
+          "The risk of the whole market falling"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "id": "marginal-tax",
+      "title": "Marginal tax rates",
+      "body": "Under a progressive system, each rate applies only to the slice of income inside its bracket. Moving into a higher bracket does not tax all your income at the higher rate, only the portion above the threshold.",
+      "check": {
+        "question": "If a raise pushes you into a higher bracket, the higher rate applies to...",
+        "options": [
+          "All of your income",
+          "Only the income above the threshold",
+          "Only your savings"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "debt-payoff",
+      "title": "Debt payoff methods",
+      "body": "The avalanche method pays extra toward the highest interest rate first, which minimizes total interest. The snowball method pays the smallest balance first, which can build motivation. Both work if you keep paying every minimum.",
+      "check": {
+        "question": "Which method minimizes total interest?",
+        "options": [
+          "Snowball",
+          "Random order",
+          "Avalanche"
+        ],
+        "answer": 2
+      }
     }
   ]
 }
