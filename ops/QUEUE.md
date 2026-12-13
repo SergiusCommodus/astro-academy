@@ -88,5 +88,5 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
 ## Still open, ask George if it blocks progress
 - [ ] Exact invite code distribution mechanism for Aura (who generates codes,
       how George hands them out)
-- [ ] Whether the human anatomy track needs any disclaimer given its exam
+- [x] (added by default, remove if unwanted) Whether the human anatomy track needs any disclaimer given its exam
       level depth (not medical advice, study aid only)

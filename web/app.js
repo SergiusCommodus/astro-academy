@@ -50,7 +50,7 @@ async function trackView(id) {
     if (cert) document.getElementById('mk').onclick = () => { const name = document.getElementById('nm').value.trim(); if (name) document.getElementById('cert').innerHTML = certificateSvg({ name, trackTitle: t.title, date: new Date().toISOString().slice(0, 10) }) + '<button onclick="print()">Print</button>'; };
     return;
   }
-  app.innerHTML = `${nav()}<div class="card"><div class="step">${esc(t.title)} · lesson ${p.done + 1} of ${p.total}</div><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p><p><strong>${esc(l.check.question)}</strong></p>${l.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`;
+  app.innerHTML = `${nav()}<div class="card"><div class="step">${esc(t.title)} · lesson ${p.done + 1} of ${p.total}</div><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${t.disclaimer ? `<p class="muted"><em>${esc(t.disclaimer)}</em></p>` : ''}<p><strong>${esc(l.check.question)}</strong></p>${l.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`;
   wireNav();
   app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
     app.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.k === l.check.answer) x.classList.add('good'); });
