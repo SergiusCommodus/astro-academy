@@ -1,0 +1,21 @@
+import { readdirSync, readFileSync } from 'node:fs';
+const dir = new URL('../content/days/', import.meta.url);
+const files = readdirSync(dir).filter(f => f.endsWith('.json')).sort();
+let bad = 0;
+const need = (c, ok, msg, f) => { if (!ok) { console.error(`${f}: ${msg}`); bad++; } };
+const str = v => typeof v === 'string' && v.trim().length > 0;
+const check = (c, f, p) => need(c, c && str(c.question) && Array.isArray(c.options) && c.options.length >= 3 && Number.isInteger(c.answer) && c.answer >= 0 && c.answer < c.options.length, `${p}.check invalid`, f);
+files.forEach((f, i) => {
+  const d = JSON.parse(readFileSync(new URL(f, dir), 'utf8'));
+  need(d, d.day === i + 1, `day should be ${i + 1}`, f);
+  need(d, str(d.theme), 'theme missing', f);
+  need(d, d.word && ['term','pos','definition','example'].every(k => str(d.word[k])), 'word invalid', f);
+  need(d, d.drill && str(d.drill.title) && str(d.drill.instructions) && d.drill.seconds > 0, 'drill invalid', f);
+  need(d, d.concept && ['math','science'].includes(d.concept.subject) && str(d.concept.title) && str(d.concept.explanation), 'concept invalid', f);
+  check(d.concept?.check, f, 'concept');
+  need(d, d.business && ['business','ai'].includes(d.business.kind) && str(d.business.title) && str(d.business.explanation), 'business invalid', f);
+  check(d.business?.check, f, 'business');
+  need(d, d.combined && str(d.combined.title) && str(d.combined.instructions), 'combined invalid', f);
+});
+if (bad) process.exit(1);
+console.log(`${files.length} day(s) valid`);

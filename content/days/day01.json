@@ -1,0 +1,48 @@
+{
+  "id": "day01",
+  "day": 1,
+  "theme": "Clarity",
+  "word": {
+    "term": "lucid",
+    "pos": "adj.",
+    "definition": "Easy to understand; clearly expressed.",
+    "example": "Her lucid summary made the plan obvious to everyone."
+  },
+  "drill": {
+    "title": "Speaking drill",
+    "instructions": "Explain your morning routine in 60 seconds with no filler words.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Percentages",
+    "explanation": "A percentage is a part out of 100. 25% of 80 is 0.25 x 80 = 20.",
+    "check": {
+      "question": "What is 10% of 250?",
+      "options": [
+        "15",
+        "25",
+        "50"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Value proposition",
+    "explanation": "A value proposition says who you help, with what, and why you are better than the alternative.",
+    "check": {
+      "question": "Which is a value proposition?",
+      "options": [
+        "We exist since 2010",
+        "We help busy cooks plan meals in 5 minutes",
+        "Our logo is blue"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 1 challenge",
+    "instructions": "Pitch a lemonade stand in 3 sentences using one percentage."
+  }
+}

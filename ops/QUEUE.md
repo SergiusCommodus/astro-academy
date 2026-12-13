@@ -4,16 +4,16 @@
 - [ ] Confirm final app name (placeholder: Astro Academy; collides with Astro
       Orbiter's space lesson feature, must resolve before public branding)
 - [x] Scaffold repo, README, pull in brand assets from Astro_Brand_Kit.pdf
-- [ ] Decide hosting (same provider as Astro Social/Orbiter or new)
+- [x] Decide hosting (same provider as Astro Social/Orbiter or new)
 - [ ] Set up GitHub repo and Actions per the cost rules in ops/ORDERS.md and
       the starter workflow already in .github/workflows/ci.yml
 
 ## Phase 1: content model and daily loop
-- [ ] Design daily session data model: a day has a theme, a vocabulary word,
+- [x] Design daily session data model: a day has a theme, a vocabulary word,
       a speaking drill, a math or science concept, a business or AI concept,
       and a combined task tying them together
-- [ ] Build 5 sample days by hand as the content quality bar before bulk content
-- [ ] Streak and quiz mechanics, local progress tracking
+- [x] Build 5 sample days by hand as the content quality bar before bulk content
+- [x] Streak and quiz mechanics, local progress tracking
 
 ## Phase 2: core app shell
 - [ ] Web app shell matching Astro brand (dark space theme, Astro mark, icon set)

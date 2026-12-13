@@ -1,0 +1,48 @@
+{
+  "id": "day02",
+  "day": 2,
+  "theme": "Persuasion",
+  "word": {
+    "term": "concise",
+    "pos": "adj.",
+    "definition": "Giving a lot of information in few words.",
+    "example": "A concise email gets answered faster."
+  },
+  "drill": {
+    "title": "Speaking drill",
+    "instructions": "Describe your favorite app in 45 seconds, cutting every unneeded word.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Gravity and orbits",
+    "explanation": "An orbit is continuous falling: a satellite moves sideways fast enough that it keeps missing the Earth.",
+    "check": {
+      "question": "Why does a satellite stay in orbit?",
+      "options": [
+        "No gravity in space",
+        "It falls while moving sideways fast",
+        "Rockets push it constantly"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "What is a prompt",
+    "explanation": "A prompt is the instruction you give an AI model. Clear context and a specific goal give better answers.",
+    "check": {
+      "question": "What makes a prompt better?",
+      "options": [
+        "Being vague",
+        "Clear context and a specific goal",
+        "Using all caps"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 2 challenge",
+    "instructions": "Explain gravity to a friend in 60 seconds, then write the prompt you would give an AI to explain it better."
+  }
+}

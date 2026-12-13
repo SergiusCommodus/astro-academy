@@ -1,1 +1,1 @@
-{ "name": "astro-academy", "version": "0.0.1", "private": true, "description": "Self improvement education app (working title)", "scripts": {} }
+{ "name": "astro-academy", "version": "0.0.1", "private": true, "description": "Self improvement education app (working title)", "scripts": { "test": "node scripts/validate-content.mjs && node --test test/" } }

@@ -1,4 +1,4 @@
-DONE: scaffold + brand tokens/mark committed (Phase 0 item 2)
-NEXT: hosting decision doc, then Phase 1 data model
-BLOCKED: none
-NEEDS GEORGE: name collision (Astro Academy vs Orbiter feature); repo visibility (brand kit is marked private, so repo kept local until you answer)
+DONE: hosting rec, day data model, 5 sample days, streak/quiz module + tests committed (Phase 0-1)
+NEXT: Phase 2 web app shell (static, Deep Space theme)
+BLOCKED: GitHub remote not created: need repo visibility answer (brand kit is marked private)
+NEEDS GEORGE: 1) keep "Astro Academy" or rename (Orbiter collision)? 2) repo public or private? 3) review sample days in content/days as quality bar

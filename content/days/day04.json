@@ -1,0 +1,48 @@
+{
+  "id": "day04",
+  "day": 4,
+  "theme": "Curiosity",
+  "word": {
+    "term": "inquire",
+    "pos": "verb",
+    "definition": "To ask for information.",
+    "example": "She decided to inquire about the schedule."
+  },
+  "drill": {
+    "title": "Speaking drill",
+    "instructions": "Ask and answer 3 why questions about the moon in 60 seconds.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Why the Moon has phases",
+    "explanation": "The Moon is always half lit by the Sun. Phases depend on how much of the lit half we see from Earth.",
+    "check": {
+      "question": "What causes Moon phases?",
+      "options": [
+        "Earth's shadow",
+        "The angle we view its lit half",
+        "Clouds"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "AI can be wrong",
+    "explanation": "AI models can state false things confidently. Always verify important facts from a second source.",
+    "check": {
+      "question": "What should you do with an important AI answer?",
+      "options": [
+        "Trust it",
+        "Verify with another source",
+        "Ignore AI"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 4 challenge",
+    "instructions": "Teach the Moon phases in 60 seconds, then list one fact to verify if an AI had told you."
+  }
+}
