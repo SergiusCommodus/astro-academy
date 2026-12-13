@@ -1,4 +1,4 @@
-DONE: Phases 5-6 UI+motion, second game, 12 tracks at 10 lessons (129 lessons incl. Aura), validator depth checks; tests green, all pushed
-NEXT: add Daily days 6-7, browser click-through + mobile check (Phase 8)
-BLOCKED: auto-mode classifier denied .claude/launch.json (preview server) and promoting content/drafts day06/07; UI is syntax-checked only, not browser-verified
-NEEDS GEORGE: approve the preview server config; say whether drafts day06-07 can be promoted. Existing users with 5 done lessons now need 10 for certificates.
+DONE: Phases 5-7 built: on-brand UI, motion, 2 games, 7 daily days, 12 tracks x10 lessons (129 total incl. 15 Aura); tests green, pushed
+NEXT: Phase 8 browser click-through and mobile check once a preview server is allowed
+BLOCKED: classifier denied .claude/launch.json; UI only syntax-checked, never rendered
+NEEDS GEORGE: allow preview server for QA; rough edges: certificates now need 10 lessons, drafts day08-10 unused

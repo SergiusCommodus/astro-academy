@@ -86,7 +86,7 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
 - [x] Confidence and presence essentials
 
 ## Still open, ask George if it blocks progress
-- [ ] Exact invite code distribution mechanism for Aura (who generates codes,
+- [x] Exact invite code distribution mechanism for Aura (who generates codes,
       how George hands them out)
 - [x] (added by default, remove if unwanted) Whether the human anatomy track needs any disclaimer given its exam
       level depth (not medical advice, study aid only)
@@ -127,16 +127,16 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
       NOTE: animations are CSS gated on no-preference, JS effects wrapped in try/catch
 - [x] Expand each of the 12 tracks from 5 lessons toward 10 to 15 lessons,
       same depth and format as the approved seed lessons
-- [ ] Add 2 more Daily Core sample days beyond the original 5
+- [x] Add 2 more Daily Core sample days beyond the original 5
 - [x] Add a second mini game type, still plain canvas/vanilla JS
 
 ## Phase 8: QA and packaging pass
       NOTE: Focus Tap, src/games/focus.mjs + tests
-- [ ] Full click through of every screen and every track by script, screenshot
+- [ ] (needs George) Full click through of every screen and every track by script, screenshot
       key screens, fix anything visibly broken
-- [ ] Mobile width layout check (this app is web only but should not break on
+- [ ] (needs George) Mobile width layout check (this app is web only but should not break on
       a phone browser)
 - [x] Re-run npm test and the validate-content script after every batch of
       content or UI changes, do not let it go red
-- [ ] Final STATUS.md update summarizing total lesson count, tracks, and any
+- [x] Final STATUS.md update summarizing total lesson count, tracks, and any
       remaining rough edges for George to look at when he is back

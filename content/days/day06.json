@@ -1,0 +1,48 @@
+{
+  "id": "day06",
+  "day": 6,
+  "theme": "Clarity",
+  "word": {
+    "term": "concise",
+    "pos": "adj.",
+    "definition": "Giving a lot of information in few words.",
+    "example": "Her concise update took thirty seconds."
+  },
+  "drill": {
+    "title": "Speaking drill",
+    "instructions": "Describe your favorite app to a friend in 45 seconds. Cut every filler word.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Simple interest",
+    "explanation": "Simple interest is calculated only on the original amount: interest = principal x rate x time. $200 at 5% for 2 years earns 200 x 0.05 x 2 = $20.",
+    "check": {
+      "question": "How much simple interest does $100 earn at 10% for 3 years?",
+      "options": [
+        "$30",
+        "$10",
+        "$33"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Giving AI context",
+    "explanation": "AI answers improve when you state your role, the task, the audience and the format. 'Explain budgeting' is vague; 'Explain budgeting to a college student in 4 bullets' is specific.",
+    "check": {
+      "question": "Which prompt is most specific?",
+      "options": [
+        "Tell me about money",
+        "Explain budgeting to a college student in 4 bullets",
+        "Help"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 6 challenge",
+    "instructions": "Explain simple interest out loud in 45 seconds using one real dollar example."
+  }
+}

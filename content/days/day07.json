@@ -1,0 +1,48 @@
+{
+  "id": "day07",
+  "day": 7,
+  "theme": "Clarity",
+  "word": {
+    "term": "candid",
+    "pos": "adj.",
+    "definition": "Honest and straightforward, even when the truth is uncomfortable.",
+    "example": "He gave candid feedback that helped the team improve."
+  },
+  "drill": {
+    "title": "Speaking drill",
+    "instructions": "Give a 60 second summary of your week with a clear beginning, middle and end. Slow down on key points.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "What a share is",
+    "explanation": "A share of stock is a small slice of ownership in a company. If a company has 1,000 shares and you own 10, you own 1 percent of it.",
+    "check": {
+      "question": "You own 5 of a company's 500 shares. What share of the company do you own?",
+      "options": [
+        "5%",
+        "0.5%",
+        "1%"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Opportunity cost",
+    "explanation": "Opportunity cost is the value of the next best option you give up when you choose something. Spending an evening on a paid side job costs you the free time you could have had instead.",
+    "check": {
+      "question": "Opportunity cost is...",
+      "options": [
+        "The price tag of an item",
+        "The value of the best alternative you give up",
+        "A tax on purchases"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 7 challenge",
+    "instructions": "In 60 seconds, explain one choice you made this week and its opportunity cost."
+  }
+}
