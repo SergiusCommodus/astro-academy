@@ -57,7 +57,7 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
 - [x] Mode switch: daily habit view vs dive in / browse view
 - [x] Build 5 sample days by hand as the quality bar before bulk AI generation
 - [x] Streak and quiz mechanics, local progress tracking
-- [ ] First mini game prototype (ask George for the game building plugins
+- [x] First mini game prototype (plain canvas, George confirmed Dec 13) (ask George for the game building plugins
       before building this from scratch)
 
 ## Phase 2: Knowledge Tracks
