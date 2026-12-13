@@ -23,3 +23,15 @@ With both of those cleared, there should be no remaining items that need
 George. Continue through the rest of ops/QUEUE.md (the correctness pass over
 the 12 tracks, and anything else unchecked) on your own, commit and push as
 you go.
+
+## Current order (Dec 13, 2026, overnight run, from George directly)
+George wants this to run for roughly the next 20 hours unattended, working
+through Phases 5 to 8 in ops/QUEUE.md: heavy visual polish on brand, a real
+animation pass everywhere, deeper content, then QA. Priority order: Phase 5
+and 6 (branding and motion) matter most, do those first and most thoroughly,
+then Phase 7 (content depth), then Phase 8 (QA). Keep committing and pushing
+in small batches as you go rather than one giant commit at the end, and keep
+npm test green after every batch. Do not stop for George's input on anything
+in these phases, they are all things you can judge and execute yourself. If
+you truly run out of unchecked, unblocked work before 20 hours pass, say so
+plainly in STATUS.md rather than inventing busywork.
