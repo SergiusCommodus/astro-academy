@@ -34,3 +34,14 @@ for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) 
 }
 if (tbad) process.exit(1);
 console.log('tracks valid');
+
+// Phase 7 guards: unique lesson ids per track, and the 12 main tracks meet the depth target.
+let dbad = 0;
+for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) {
+  const t = JSON.parse(rf(new URL(`${d.name}/track.json`, tdir), 'utf8'));
+  const ids = t.lessons.map(l => l.id);
+  if (new Set(ids).size !== ids.length) { console.error(`track ${d.name} has duplicate lesson ids`); dbad++; }
+  if (t.segment !== 'aura' && t.lessons.length < 10) { console.error(`track ${d.name} has only ${t.lessons.length} lessons (target 10+)`); dbad++; }
+}
+if (dbad) process.exit(1);
+console.log('track depth ok');

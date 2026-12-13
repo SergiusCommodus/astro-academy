@@ -75,6 +75,76 @@
         ],
         "answer": 0
       }
+    },
+    {
+      "id": "dent-privacy",
+      "title": "Privacy and patient information",
+      "body": "HIPAA protects identifiable patient information, including names, dates, contact details and images that show a face. Do not enter protected information into AI tools your practice has not approved, and follow your office policy.",
+      "check": {
+        "question": "Which is safest to put in a public AI tool?",
+        "options": [
+          "A patient's X-ray with name visible",
+          "A general question about explaining sealants to parents",
+          "A treatment plan with insurance ID"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "dent-numbering",
+      "title": "Tooth numbering",
+      "body": "The Universal Numbering System numbers adult teeth 1 to 32, starting at the upper right third molar (1), across to the upper left third molar (16), then to the lower left third molar (17) and around to the lower right third molar (32). AI can slip on tooth numbers, so always check them.",
+      "check": {
+        "question": "In the Universal system, tooth 1 is the...",
+        "options": [
+          "Upper left central incisor",
+          "Lower right third molar",
+          "Upper right third molar"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "id": "dent-consent",
+      "title": "Explaining treatment and consent",
+      "body": "Informed consent means a patient understands the diagnosis, the proposed treatment, its risks, alternatives and the option to decline. AI can help you draft a plain language explanation, but you review it and the conversation with the patient is yours.",
+      "check": {
+        "question": "Informed consent includes explaining...",
+        "options": [
+          "Only the price",
+          "Risks, alternatives and the option to decline",
+          "Only the benefits"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "dent-iterate",
+      "title": "Refine with follow-ups",
+      "body": "The first AI answer is a draft. Improve it with specific follow-ups such as 'shorter', 'use a table', 'add one example from dentistry', or 'explain this to a beginner'. Vague feedback like 'make it better' gives vague results.",
+      "check": {
+        "question": "Which follow-up is most likely to improve a weak answer?",
+        "options": [
+          "Make it better",
+          "Rewrite it as 5 bullets for a beginner, with one example",
+          "Try again"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "dent-workflow",
+      "title": "Build your personal AI checklist",
+      "body": "Turn what you have learned into a short routine for dentistry: state the role, task, context and format; keep private data out; never paste patient identifiers or images; and verify facts before use. A written checklist makes safe habits automatic.",
+      "check": {
+        "question": "What makes an AI routine safe and repeatable?",
+        "options": [
+          "A written checklist you follow every time",
+          "Using it only when rushed",
+          "Skipping verification when output looks polished"
+        ],
+        "answer": 0
+      }
     }
   ]
 }

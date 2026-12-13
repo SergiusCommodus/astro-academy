@@ -75,6 +75,76 @@
         ],
         "answer": 0
       }
+    },
+    {
+      "id": "gov-handling",
+      "title": "Handling sensitive information",
+      "body": "Classified information and controlled unclassified information (CUI) must stay in authorized systems. Never enter them into public AI tools. Know your agency's rules and, if unsure, ask your security officer before using any tool.",
+      "check": {
+        "question": "If you are unsure whether information is sensitive you should...",
+        "options": [
+          "Paste it and see",
+          "Ask your security officer first",
+          "Remove only the names"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "gov-plain",
+      "title": "Plain language writing",
+      "body": "The Plain Writing Act of 2010 requires U.S. federal agencies to communicate clearly. Plain language means short sentences, active voice, common words and a clear action for the reader. AI can help simplify drafts, and you confirm meaning stays accurate.",
+      "check": {
+        "question": "Plain language favors...",
+        "options": [
+          "Long sentences and jargon",
+          "Short sentences and active voice",
+          "Passive voice"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "gov-sources",
+      "title": "Primary sources",
+      "body": "For law and policy, go to primary sources such as Congress.gov for bills, the Federal Register for rules and notices, and official agency sites. AI can point you toward a topic, but it can misquote or invent citations, so confirm in the source.",
+      "check": {
+        "question": "Where would you confirm the text of a federal rule?",
+        "options": [
+          "An AI chat",
+          "A social media post",
+          "The Federal Register"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "id": "gov-iterate",
+      "title": "Refine with follow-ups",
+      "body": "The first AI answer is a draft. Improve it with specific follow-ups such as 'shorter', 'use a table', 'add one example from government and defense work', or 'explain this to a beginner'. Vague feedback like 'make it better' gives vague results.",
+      "check": {
+        "question": "Which follow-up is most likely to improve a weak answer?",
+        "options": [
+          "Make it better",
+          "Rewrite it as 5 bullets for a beginner, with one example",
+          "Try again"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "gov-workflow",
+      "title": "Build your personal AI checklist",
+      "body": "Turn what you have learned into a short routine for government and defense work: state the role, task, context and format; keep private data out; use only authorized tools and keep sensitive material out; and verify facts before use. A written checklist makes safe habits automatic.",
+      "check": {
+        "question": "What makes an AI routine safe and repeatable?",
+        "options": [
+          "A written checklist you follow every time",
+          "Using it only when rushed",
+          "Skipping verification when output looks polished"
+        ],
+        "answer": 0
+      }
     }
   ]
 }

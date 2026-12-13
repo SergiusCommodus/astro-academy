@@ -75,6 +75,76 @@
         ],
         "answer": 0
       }
+    },
+    {
+      "id": "acct-privacy",
+      "title": "Client confidentiality",
+      "body": "Client financial data is confidential, and tax return information is specially protected by law and professional standards. Do not paste client names, tax IDs or ledgers into AI tools your firm has not approved. Follow firm policy and engagement terms.",
+      "check": {
+        "question": "Which is safest to ask a public AI tool?",
+        "options": [
+          "What does accrual accounting mean?",
+          "Here is my client's full ledger, find errors",
+          "Draft a letter using this client's SSN"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "acct-reconcile",
+      "title": "Reconciliation and anomaly checks",
+      "body": "Reconciling compares two records, such as the bank statement and the ledger, until differences are explained. AI can suggest where to look, such as duplicates or round-number outliers in data you are permitted to use, but you confirm each item against source documents.",
+      "check": {
+        "question": "After AI flags a possible duplicate entry you should...",
+        "options": [
+          "Delete it immediately",
+          "Verify it against the source documents",
+          "Ignore it"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "acct-evidence",
+      "title": "Documentation and audit trail",
+      "body": "Good work papers show what was done, by whom, from what evidence and with what conclusion. If AI helped draft something, record how it was used and that you verified it, so a reviewer can follow your reasoning.",
+      "check": {
+        "question": "Work papers should let a reviewer...",
+        "options": [
+          "Guess your reasoning",
+          "Follow what you did and why",
+          "Skip the source documents"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "acct-iterate",
+      "title": "Refine with follow-ups",
+      "body": "The first AI answer is a draft. Improve it with specific follow-ups such as 'shorter', 'use a table', 'add one example from accounting', or 'explain this to a beginner'. Vague feedback like 'make it better' gives vague results.",
+      "check": {
+        "question": "Which follow-up is most likely to improve a weak answer?",
+        "options": [
+          "Make it better",
+          "Rewrite it as 5 bullets for a beginner, with one example",
+          "Try again"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "acct-workflow",
+      "title": "Build your personal AI checklist",
+      "body": "Turn what you have learned into a short routine for accounting: state the role, task, context and format; keep private data out; recompute every number the AI gives; and verify facts before use. A written checklist makes safe habits automatic.",
+      "check": {
+        "question": "What makes an AI routine safe and repeatable?",
+        "options": [
+          "A written checklist you follow every time",
+          "Using it only when rushed",
+          "Skipping verification when output looks polished"
+        ],
+        "answer": 0
+      }
     }
   ]
 }

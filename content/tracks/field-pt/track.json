@@ -75,6 +75,76 @@
         ],
         "answer": 1
       }
+    },
+    {
+      "id": "pt-soap",
+      "title": "SOAP notes",
+      "body": "A SOAP note has four parts: Subjective (what the patient reports), Objective (measurements and observations), Assessment (your clinical interpretation) and Plan (next steps). AI can help structure your own notes into this format, but you supply and verify every clinical fact.",
+      "check": {
+        "question": "In a SOAP note, measured range of motion belongs under...",
+        "options": [
+          "Subjective",
+          "Objective",
+          "Plan"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "pt-hipaa",
+      "title": "Privacy and patient information",
+      "body": "In the U.S., HIPAA protects identifiable health information. Names, dates, contact details and record numbers are identifiers. Do not enter protected information into AI tools that are not approved by your organization for that use. Removing identifiers is a step, not a guarantee, so follow your policy.",
+      "check": {
+        "question": "Which belongs in a prompt to a non-approved public AI tool?",
+        "options": [
+          "The patient's full name and date of birth",
+          "A general question about progressing a rotator cuff program",
+          "A photo of the chart"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "pt-outcomes",
+      "title": "Outcome measures",
+      "body": "Standardized outcome measures track change. The Berg Balance Scale and Timed Up and Go assess balance and fall risk, while the Lower Extremity Functional Scale reports lower limb function. AI can explain a measure, but you choose it and interpret the score for your patient.",
+      "check": {
+        "question": "Which is commonly used to assess balance?",
+        "options": [
+          "Berg Balance Scale",
+          "Body mass index",
+          "Visual analog pain scale only"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "pt-iterate",
+      "title": "Refine with follow-ups",
+      "body": "The first AI answer is a draft. Improve it with specific follow-ups such as 'shorter', 'use a table', 'add one example from physical therapy', or 'explain this to a beginner'. Vague feedback like 'make it better' gives vague results.",
+      "check": {
+        "question": "Which follow-up is most likely to improve a weak answer?",
+        "options": [
+          "Make it better",
+          "Rewrite it as 5 bullets for a beginner, with one example",
+          "Try again"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "pt-workflow",
+      "title": "Build your personal AI checklist",
+      "body": "Turn what you have learned into a short routine for physical therapy: state the role, task, context and format; keep private data out; keep patient identifiers out of every prompt; and verify facts before use. A written checklist makes safe habits automatic.",
+      "check": {
+        "question": "What makes an AI routine safe and repeatable?",
+        "options": [
+          "A written checklist you follow every time",
+          "Using it only when rushed",
+          "Skipping verification when output looks polished"
+        ],
+        "answer": 0
+      }
     }
   ]
 }

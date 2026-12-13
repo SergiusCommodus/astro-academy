@@ -75,6 +75,76 @@
         ],
         "answer": 0
       }
+    },
+    {
+      "id": "off-privacy",
+      "title": "Keeping company and personal data safe",
+      "body": "Do not paste passwords, customer details, financial data or private employee information into AI tools that your employer has not approved. If you are not sure, ask your manager or IT team and use general descriptions instead.",
+      "check": {
+        "question": "Which is okay for a non-approved AI tool?",
+        "options": [
+          "A customer's account details",
+          "A request to improve the tone of a generic reminder email",
+          "Your login password"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "off-email",
+      "title": "Writing effective email",
+      "body": "A good work email has a clear subject line, states the ask in the first lines, gives a deadline if there is one, and stays short. AI can tighten a draft, but read it to make sure it still sounds like you and says what you mean.",
+      "check": {
+        "question": "Where should the main request go in an email?",
+        "options": [
+          "Near the top",
+          "At the very end",
+          "Hidden in a long paragraph"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "off-spreadsheet",
+      "title": "AI and spreadsheets",
+      "body": "AI can explain a formula, suggest one like SUM or XLOOKUP, or help clean messy data. Always test a formula on a few rows you can check by hand before trusting it on the whole sheet.",
+      "check": {
+        "question": "Before using an AI-written formula you should...",
+        "options": [
+          "Apply it everywhere at once",
+          "Test it on rows you can verify by hand",
+          "Delete the original data"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "off-iterate",
+      "title": "Refine with follow-ups",
+      "body": "The first AI answer is a draft. Improve it with specific follow-ups such as 'shorter', 'use a table', 'add one example from your job', or 'explain this to a beginner'. Vague feedback like 'make it better' gives vague results.",
+      "check": {
+        "question": "Which follow-up is most likely to improve a weak answer?",
+        "options": [
+          "Make it better",
+          "Rewrite it as 5 bullets for a beginner, with one example",
+          "Try again"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "off-workflow",
+      "title": "Build your personal AI checklist",
+      "body": "Turn what you have learned into a short routine for your job: state the role, task, context and format; keep private data out; use only tools your employer allows; and verify facts before use. A written checklist makes safe habits automatic.",
+      "check": {
+        "question": "What makes an AI routine safe and repeatable?",
+        "options": [
+          "A written checklist you follow every time",
+          "Using it only when rushed",
+          "Skipping verification when output looks polished"
+        ],
+        "answer": 0
+      }
     }
   ]
 }

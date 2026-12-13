@@ -75,6 +75,76 @@
         ],
         "answer": 0
       }
+    },
+    {
+      "id": "med-privacy",
+      "title": "Privacy and patient information",
+      "body": "HIPAA protects identifiable health information, and your institution may add stricter rules. Use only AI tools approved for clinical data, and never paste identifiers into public tools. Check policy first when unsure.",
+      "check": {
+        "question": "Before using an AI tool with real patient data you should...",
+        "options": [
+          "Check that your organization approved it for that use",
+          "Assume it is private",
+          "Use it only after hours"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "med-differential",
+      "title": "AI and differential diagnosis",
+      "body": "A differential diagnosis is a ranked list of possible causes. AI can help you brainstorm possibilities, but it can miss the rare or dangerous one and cannot examine the patient. Beware anchoring, where an early idea, including an AI suggestion, crowds out better ones.",
+      "check": {
+        "question": "Anchoring bias means...",
+        "options": [
+          "Weighing all options equally",
+          "Sticking to an early idea despite new evidence",
+          "Ordering extra tests"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "med-evidence",
+      "title": "Weighing evidence",
+      "body": "Systematic reviews and randomized controlled trials generally sit higher in the evidence hierarchy than cohort studies, case series and case reports, because they reduce bias. Study size, design and how well it fits your patient matter too.",
+      "check": {
+        "question": "Which is generally stronger evidence for a treatment effect?",
+        "options": [
+          "A single case report",
+          "Expert opinion alone",
+          "A well-run randomized controlled trial"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "id": "med-iterate",
+      "title": "Refine with follow-ups",
+      "body": "The first AI answer is a draft. Improve it with specific follow-ups such as 'shorter', 'use a table', 'add one example from medicine', or 'explain this to a beginner'. Vague feedback like 'make it better' gives vague results.",
+      "check": {
+        "question": "Which follow-up is most likely to improve a weak answer?",
+        "options": [
+          "Make it better",
+          "Rewrite it as 5 bullets for a beginner, with one example",
+          "Try again"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "med-workflow",
+      "title": "Build your personal AI checklist",
+      "body": "Turn what you have learned into a short routine for medicine: state the role, task, context and format; keep private data out; state clearly that output is a draft for clinician review; and verify facts before use. A written checklist makes safe habits automatic.",
+      "check": {
+        "question": "What makes an AI routine safe and repeatable?",
+        "options": [
+          "A written checklist you follow every time",
+          "Using it only when rushed",
+          "Skipping verification when output looks polished"
+        ],
+        "answer": 0
+      }
     }
   ]
 }

@@ -75,6 +75,76 @@
         ],
         "answer": 1
       }
+    },
+    {
+      "id": "ops-privacy",
+      "title": "Protecting company data",
+      "body": "Customer lists, contracts, pricing and internal metrics are confidential. Only use AI tools your company has approved, and describe a problem generally instead of pasting sensitive documents when a tool is not approved.",
+      "check": {
+        "question": "Which is the safer way to get help from a non-approved tool?",
+        "options": [
+          "Paste the full contract",
+          "Describe the situation generically without confidential details",
+          "Upload the customer list"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ops-bottleneck",
+      "title": "Process mapping and bottlenecks",
+      "body": "A process map lists each step in order. The bottleneck is the slowest step, and it limits how much the whole process can produce. Improving a step that is not the bottleneck does not raise output. AI can help you draft a map, but you check it against what really happens.",
+      "check": {
+        "question": "Speeding up a non-bottleneck step will mostly...",
+        "options": [
+          "Not raise total output",
+          "Double output",
+          "Remove the bottleneck"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "ops-kpis",
+      "title": "Leading and lagging indicators",
+      "body": "A lagging indicator measures results after the fact, such as monthly revenue. A leading indicator predicts them, such as the number of qualified sales calls booked. Good dashboards include both so you can act before results arrive.",
+      "check": {
+        "question": "Qualified sales calls booked is an example of a...",
+        "options": [
+          "Lagging indicator",
+          "Leading indicator",
+          "Fixed cost"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ops-iterate",
+      "title": "Refine with follow-ups",
+      "body": "The first AI answer is a draft. Improve it with specific follow-ups such as 'shorter', 'use a table', 'add one example from operations', or 'explain this to a beginner'. Vague feedback like 'make it better' gives vague results.",
+      "check": {
+        "question": "Which follow-up is most likely to improve a weak answer?",
+        "options": [
+          "Make it better",
+          "Rewrite it as 5 bullets for a beginner, with one example",
+          "Try again"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ops-workflow",
+      "title": "Build your personal AI checklist",
+      "body": "Turn what you have learned into a short routine for operations: state the role, task, context and format; keep private data out; check data the AI summarizes against the source; and verify facts before use. A written checklist makes safe habits automatic.",
+      "check": {
+        "question": "What makes an AI routine safe and repeatable?",
+        "options": [
+          "A written checklist you follow every time",
+          "Using it only when rushed",
+          "Skipping verification when output looks polished"
+        ],
+        "answer": 0
+      }
     }
   ]
 }
