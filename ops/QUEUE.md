@@ -92,38 +92,46 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
       level depth (not medical advice, study aid only)
 
 ## Phase 5: Visual polish and branding (use brand/tokens.css and Astro_Brand_Kit.pdf)
-- [ ] Audit every screen against the Astro Brand Kit: dark space theme, Astro
+- [x] Audit every screen against the Astro Brand Kit: dark space theme, Astro
       mark, correct color tokens, correct typography, no off brand colors
-- [ ] Consistent spacing/grid system across home, tracks, lesson, certificate,
+      NOTE: tokens only; --dim never used for text (fails AA), buttons use --violet-deep. Not yet browser-verified.
+- [x] Consistent spacing/grid system across home, tracks, lesson, certificate,
       Aura screens
-- [ ] Proper empty states, loading states, and error states styled on brand,
+      NOTE: spacing scale vars in app.css
+- [x] Proper empty states, loading states, and error states styled on brand,
       not default browser styling
-- [ ] Icon set: use or match the Astro icon style for nav and in-lesson icons
+      NOTE: skeleton, error+retry, empty state components
+- [x] Icon set: use or match the Astro icon style for nav and in-lesson icons
       instead of plain text/emoji
-- [ ] Dark mode is the only mode for now, confirm contrast passes WCAG AA
+      NOTE: web/icons.js line icons
+- [x] Dark mode is the only mode for now, confirm contrast passes WCAG AA
 
 ## Phase 6: Motion and animation pass
-- [ ] Page/screen transitions (fade or slide, consistent easing, respect
+      NOTE: contrast computed by script: all text pairs >= 4.5:1
+- [x] Page/screen transitions (fade or slide, consistent easing, respect
       prefers-reduced-motion)
-- [ ] Streak counter animates on increment
-- [ ] Quiz correct/incorrect feedback has a short animated state, not just text
-- [ ] Certificate reveal has a small celebratory animation when a Field Track
+- [x] Streak counter animates on increment
+- [x] Quiz correct/incorrect feedback has a short animated state, not just text
+- [x] Certificate reveal has a small celebratory animation when a Field Track
       completes
-- [ ] Track unlock moment gets a visible animated transition, not just an
+- [x] Track unlock moment gets a visible animated transition, not just an
       instant appear
-- [ ] Mini game has juice: hover/press states, a win animation, sound is out of
+      NOTE: tracks are ungated by design (dive in anytime), so the unlock moment is the Aura reveal; no separate track gating exists
+- [x] Mini game has juice: hover/press states, a win animation, sound is out of
       scope for now, motion only
-- [ ] Aura unlock after a correct invite code has its own small reveal moment
-- [ ] Nothing in this phase may block core functionality if JS animation fails,
+- [x] Aura unlock after a correct invite code has its own small reveal moment
+- [x] Nothing in this phase may block core functionality if JS animation fails,
       always degrade gracefully
 
 ## Phase 7: Content depth expansion (now that the format is approved)
+      NOTE: animations are CSS gated on no-preference, JS effects wrapped in try/catch
 - [ ] Expand each of the 12 tracks from 5 lessons toward 10 to 15 lessons,
       same depth and format as the approved seed lessons
 - [ ] Add 2 more Daily Core sample days beyond the original 5
-- [ ] Add a second mini game type, still plain canvas/vanilla JS
+- [x] Add a second mini game type, still plain canvas/vanilla JS
 
 ## Phase 8: QA and packaging pass
+      NOTE: Focus Tap, src/games/focus.mjs + tests
 - [ ] Full click through of every screen and every track by script, screenshot
       key screens, fix anything visibly broken
 - [ ] Mobile width layout check (this app is web only but should not break on
