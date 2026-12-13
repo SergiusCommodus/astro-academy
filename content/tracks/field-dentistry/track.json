@@ -1,0 +1,24 @@
+{
+  "id": "field-dentistry",
+  "title": "Dentistry",
+  "segment": "field",
+  "description": "Using AI and prompt writing in dentistry, and staying current.",
+  "certificate": true,
+  "status": "seed: shared prompt module only; field lessons not yet generated",
+  "lessons": [
+    {
+      "id": "prompt-basics",
+      "title": "Writing a good prompt",
+      "body": "A strong prompt has four parts: Role (who the AI should act as), Task (what to do), Context (what it needs to know) and Format (how to answer). Never paste private or identifying information into a public AI tool.",
+      "check": {
+        "question": "Which is NOT one of the four parts?",
+        "options": [
+          "Role",
+          "Context",
+          "Password"
+        ],
+        "answer": 2
+      }
+    }
+  ]
+}

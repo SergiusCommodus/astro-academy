@@ -1,0 +1,23 @@
+{
+  "id": "us-history",
+  "title": "U.S. history",
+  "segment": "knowledge",
+  "description": "The story of the United States, from founding forward.",
+  "status": "seed: 1 lesson for spot check",
+  "lessons": [
+    {
+      "id": "declaration",
+      "title": "The Declaration of Independence",
+      "body": "The Continental Congress adopted the Declaration of Independence on July 4, 1776. Thomas Jefferson was its principal author. It explained why the thirteen colonies were separating from Great Britain.",
+      "check": {
+        "question": "Who was the principal author?",
+        "options": [
+          "Benjamin Franklin",
+          "Thomas Jefferson",
+          "George Washington"
+        ],
+        "answer": 1
+      }
+    }
+  ]
+}

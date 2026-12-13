@@ -1,0 +1,23 @@
+{
+  "id": "space",
+  "title": "Space",
+  "segment": "knowledge",
+  "description": "How the universe works, from our solar system outward.",
+  "status": "seed: 1 lesson for spot check",
+  "lessons": [
+    {
+      "id": "light-year",
+      "title": "What is a light-year?",
+      "body": "A light-year is a distance, not a time. It is how far light travels in one year, about 9.46 trillion kilometers. Because light takes time to reach us, looking at distant stars means looking back in time.",
+      "check": {
+        "question": "A light-year measures...",
+        "options": [
+          "Time",
+          "Distance",
+          "Brightness"
+        ],
+        "answer": 1
+      }
+    }
+  ]
+}

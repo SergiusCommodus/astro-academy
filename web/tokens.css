@@ -1,8 +1,0 @@
-/* Astro brand tokens, from Astro_Brand_Kit.pdf (Oct 10 2026), Deep Space theme + logo colors */
-:root {
-  --bg: #000000; --app: #050507; --panel: #0A0B10; --surface: #10121A; --surface2: #181B26;
-  --ink: #F2F4FF; --muted: #A9B2CF; --dim: #6B7391; --line: #22263A; --line2: #2F3550;
-  --accent: #9DB4FF; --violet: #3D6BFF; --violet-deep: #2A4ED6; --cyan: #6FD8FF;
-  --free: #3FD99A; --amber: #F2C15A;
-  --logo-ring-start: #B9A8FF; --logo-ring-mid: #7C5CFF; --logo-ring-end: #3FD0F0;
-}

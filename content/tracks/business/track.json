@@ -1,0 +1,23 @@
+{
+  "id": "business",
+  "title": "Business",
+  "segment": "knowledge",
+  "description": "How companies make and keep money.",
+  "status": "seed: 1 lesson for spot check",
+  "lessons": [
+    {
+      "id": "unit-economics",
+      "title": "Unit economics",
+      "body": "Contribution per unit is price minus the variable cost of making and selling one unit. If it is positive, each sale helps cover fixed costs like rent and salaries.",
+      "check": {
+        "question": "Price 10, variable cost 6. Contribution per unit?",
+        "options": [
+          "4",
+          "6",
+          "16"
+        ],
+        "answer": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "anatomy",
+  "title": "Human anatomy (exam level)",
+  "segment": "knowledge",
+  "description": "Origins, insertions, actions and nerves for professionals studying. Study aid only, not medical advice.",
+  "status": "seed: 1 lesson for spot check",
+  "lessons": [
+    {
+      "id": "biceps",
+      "title": "Biceps brachii",
+      "body": "Origin: short head from the coracoid process of the scapula; long head from the supraglenoid tubercle. Insertion: radial tuberosity and bicipital aponeurosis. Actions: elbow flexion, forearm supination, weak shoulder flexion. Nerve: musculocutaneous (C5 and C6).",
+      "check": {
+        "question": "Which nerve supplies biceps brachii?",
+        "options": [
+          "Radial",
+          "Musculocutaneous",
+          "Ulnar"
+        ],
+        "answer": 1
+      }
+    }
+  ]
+}

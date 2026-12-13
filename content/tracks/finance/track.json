@@ -1,0 +1,23 @@
+{
+  "id": "finance",
+  "title": "Financial literacy (deeper)",
+  "segment": "knowledge",
+  "description": "Budgeting, interest, investing basics.",
+  "status": "seed: 1 lesson for spot check",
+  "lessons": [
+    {
+      "id": "compound",
+      "title": "Compound interest",
+      "body": "With compound interest you earn interest on your interest: A = P(1 + r)^t. 1000 at 10% a year for 2 years becomes 1000 x 1.1 x 1.1 = 1210.",
+      "check": {
+        "question": "1000 at 10% compounded yearly for 2 years?",
+        "options": [
+          "1200",
+          "1210",
+          "1100"
+        ],
+        "answer": 1
+      }
+    }
+  ]
+}

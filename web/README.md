@@ -1,1 +1,1 @@
-Static app. Serve the repo root (needs content/days): `npx serve -l 5173 .` then open /web/. Note app.js fetches `content/days/`, so deploy copies content into web/.
+Static app. Serve the repo root (`python -m http.server 5173`), open http://localhost:5173/web/. Imports come from ../src, ../brand, ../content so deploy must publish the repo root (or copy these folders).

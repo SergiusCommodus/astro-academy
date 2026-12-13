@@ -11,7 +11,7 @@ files.forEach((f, i) => {
   need(d, str(d.theme), 'theme missing', f);
   need(d, d.word && ['term','pos','definition','example'].every(k => str(d.word[k])), 'word invalid', f);
   need(d, d.drill && str(d.drill.title) && str(d.drill.instructions) && d.drill.seconds > 0, 'drill invalid', f);
-  need(d, d.concept && ['math','science'].includes(d.concept.subject) && str(d.concept.title) && str(d.concept.explanation), 'concept invalid', f);
+  need(d, d.concept && ['math','science','finance','stock'].includes(d.concept.subject) && str(d.concept.title) && str(d.concept.explanation), 'concept invalid', f);
   check(d.concept?.check, f, 'concept');
   need(d, d.business && ['business','ai'].includes(d.business.kind) && str(d.business.title) && str(d.business.explanation), 'business invalid', f);
   check(d.business?.check, f, 'business');
@@ -19,3 +19,18 @@ files.forEach((f, i) => {
 });
 if (bad) process.exit(1);
 console.log(`${files.length} day(s) valid`);
+
+// Tracks
+import { readdirSync as rd, readFileSync as rf, existsSync } from 'node:fs';
+const tdir = new URL('../content/tracks/', import.meta.url);
+let tbad = 0;
+for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) {
+  const f = new URL(`${d.name}/track.json`, tdir);
+  if (!existsSync(f)) continue;
+  const t = JSON.parse(rf(f, 'utf8'));
+  const ok = str(t.id) && t.id === d.name && str(t.title) && ['knowledge', 'field'].includes(t.segment) && Array.isArray(t.lessons) && t.lessons.length > 0 &&
+    t.lessons.every(l => str(l.id) && str(l.title) && str(l.body) && l.check && str(l.check.question) && l.check.options?.length >= 3 && Number.isInteger(l.check.answer) && l.check.answer < l.check.options.length);
+  if (!ok) { console.error(`track ${d.name} invalid`); tbad++; }
+}
+if (tbad) process.exit(1);
+console.log('tracks valid');

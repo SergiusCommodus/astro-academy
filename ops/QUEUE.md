@@ -45,18 +45,18 @@ content, not tied to George's own training plan), confidence and presence
 essentials. Kept fully separate from the Daily Core speaking pillar.
 
 ## Phase 0: naming and setup
-- [ ] Scaffold repo, README, pull in brand assets from Astro_Brand_Kit.pdf
-- [ ] Decide hosting (same provider as Astro Social/Orbiter or new)
+- [x] Scaffold repo, README, pull in brand assets from Astro_Brand_Kit.pdf
+- [x] Decide hosting (same provider as Astro Social/Orbiter or new)
 - [ ] Set up GitHub repo and Actions per the cost rules in ops/ORDERS.md and
       the starter workflow in .github/workflows/ci.yml
-- [ ] Shared Astro sign in integration plan
+- [x] Shared Astro sign in integration plan
 
 ## Phase 1: Daily Core
-- [ ] Data model for a daily session: theme, vocabulary word, speaking drill,
+- [x] Data model for a daily session: theme, vocabulary word, speaking drill,
       math/finance/stock concept, combined task tying pieces together
 - [ ] Mode switch: daily habit view vs dive in / browse view
-- [ ] Build 5 sample days by hand as the quality bar before bulk AI generation
-- [ ] Streak and quiz mechanics, local progress tracking
+- [x] Build 5 sample days by hand as the quality bar before bulk AI generation
+- [x] Streak and quiz mechanics, local progress tracking
 - [ ] First mini game prototype (ask George for the game building plugins
       before building this from scratch)
 
