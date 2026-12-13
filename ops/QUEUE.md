@@ -16,8 +16,8 @@
 - [x] Streak and quiz mechanics, local progress tracking
 
 ## Phase 2: core app shell
-- [ ] Web app shell matching Astro brand (dark space theme, Astro mark, icon set)
-- [ ] Daily session flow: word, drill, concept, combined task, in that order
+- [x] Web app shell matching Astro brand (dark space theme, Astro mark, icon set)
+- [x] Daily session flow: word, drill, concept, combined task, in that order
 - [ ] Basic account system (shared Astro sign in vs standalone, ask George)
 
 ## Phase 3: course tracks
