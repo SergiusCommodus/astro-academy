@@ -1,0 +1,51 @@
+{
+  "id": "aura-presence",
+  "title": "Confidence and presence",
+  "segment": "aura",
+  "description": "Presence essentials, separate from the speaking pillar.",
+  "status": "AI generated, spot check",
+  "lessons": [
+    {
+      "id": "posture",
+      "title": "Posture and stance",
+      "body": "Stand tall with shoulders relaxed and back, feet roughly shoulder width apart, and weight balanced. Open posture signals ease and attention. Practice by setting a reminder to reset your posture a few times a day.",
+      "check": {
+        "question": "Open posture signals...",
+        "options": [
+          "Ease and attention",
+          "Boredom only",
+          "Anger only"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "listening",
+      "title": "Active listening",
+      "body": "Presence is largely attention. Face the person, put away your phone, nod, and reflect back what you heard: 'So the deadline moved to Friday.' People feel valued when they feel heard.",
+      "check": {
+        "question": "Reflecting back means...",
+        "options": [
+          "Repeating what you heard in your words",
+          "Interrupting",
+          "Changing the topic"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "calm",
+      "title": "Staying composed",
+      "body": "When nervous, slow your breathing: inhale for four counts, exhale for six. A slower exhale helps the body settle. Pause before responding instead of rushing.",
+      "check": {
+        "question": "A slower exhale helps you...",
+        "options": [
+          "Settle",
+          "Panic",
+          "Speed up"
+        ],
+        "answer": 0
+      }
+    }
+  ]
+}

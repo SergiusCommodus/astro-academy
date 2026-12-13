@@ -4,7 +4,7 @@
   "segment": "field",
   "description": "Using AI and prompt writing in medicine, and staying current.",
   "certificate": true,
-  "status": "seed: shared prompt module only; field lessons not yet generated",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "prompt-basics",
@@ -18,6 +18,62 @@
           "Password"
         ],
         "answer": 2
+      }
+    },
+    {
+      "id": "med-draft",
+      "title": "AI for clinical writing drafts",
+      "body": "AI can help draft patient education text or organize notes, using prompts like 'Role: physician. Task: explain what an A1c test measures. Format: 5 sentences, plain language.' Never enter identifiable patient information into tools that your organization has not approved for it, and follow your institution's policies.",
+      "check": {
+        "question": "Before using a patient note in an AI tool you should...",
+        "options": [
+          "Paste it as is",
+          "Check policy and remove identifiers or use an approved tool",
+          "Post it publicly"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "med-summarize",
+      "title": "Summarize literature carefully",
+      "body": "Ask AI to summarize a long document you provide, and tell it the audience and length, for example 'Summarize in 5 bullets for a busy colleague.' Summaries can drop key details or invent them, so read the original for anything that matters.",
+      "check": {
+        "question": "Best use of an AI paper summary is...",
+        "options": [
+          "Replacing reading the paper",
+          "Deciding whether to read the paper closely",
+          "Citing the summary"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "med-verify",
+      "title": "Verify AI medical content",
+      "body": "AI tools can sound confident while being wrong, including making up citations. Treat AI output as a draft: check facts against a trusted source and apply your own professional judgment before using it. Diagnoses, doses and treatment decisions require verified sources and clinical judgment. AI is not a clinician.",
+      "check": {
+        "question": "Who makes the final clinical decision?",
+        "options": [
+          "The AI",
+          "The licensed clinician",
+          "The prompt"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "med-current",
+      "title": "Stay current in medicine",
+      "body": "Stay current through peer reviewed journals, specialty society guidelines and continuing medical education. Use AI to organize and plan reading, and verify every claim in the source.",
+      "check": {
+        "question": "Guidelines most often come from...",
+        "options": [
+          "Specialty societies and expert panels",
+          "Anonymous forums",
+          "AI chat logs"
+        ],
+        "answer": 0
       }
     }
   ]

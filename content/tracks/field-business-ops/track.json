@@ -4,7 +4,7 @@
   "segment": "field",
   "description": "Using AI and prompt writing in business and operations, and staying current.",
   "certificate": true,
-  "status": "seed: shared prompt module only; field lessons not yet generated",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "prompt-basics",
@@ -18,6 +18,62 @@
           "Password"
         ],
         "answer": 2
+      }
+    },
+    {
+      "id": "ops-draft",
+      "title": "AI for drafting SOPs and emails",
+      "body": "AI can draft standard operating procedures and emails: 'Role: operations manager. Task: write a 6 step checklist for onboarding a vendor. Format: numbered list.' Do not paste confidential company data into tools your company has not approved.",
+      "check": {
+        "question": "Which is safest to paste into a public AI tool?",
+        "options": [
+          "A customer list",
+          "A generic checklist request",
+          "Contract terms"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ops-summarize",
+      "title": "Summarize reports and meetings",
+      "body": "Ask AI to summarize a long document you provide, and tell it the audience and length, for example 'Summarize in 5 bullets for a busy colleague.' Summaries can drop key details or invent them, so read the original for anything that matters.",
+      "check": {
+        "question": "An AI summary of a meeting should be...",
+        "options": [
+          "Sent without review",
+          "Checked against the notes",
+          "Treated as legal record"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ops-verify",
+      "title": "Verify AI analysis",
+      "body": "AI tools can sound confident while being wrong, including making up citations. Treat AI output as a draft: check facts against a trusted source and apply your own professional judgment before using it. Spot check any numbers, and ask the AI to show its assumptions.",
+      "check": {
+        "question": "Best response to an AI forecast number is...",
+        "options": [
+          "Accept it",
+          "Ask for assumptions and verify",
+          "Ignore all forecasts"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "ops-current",
+      "title": "Stay current in operations",
+      "body": "Follow industry reports, trade associations and your own metrics. Set a weekly 30 minute reading habit and use AI to help sort and summarize, while keeping the source documents.",
+      "check": {
+        "question": "A good habit for staying current is...",
+        "options": [
+          "Reading once a year",
+          "A short weekly reading routine",
+          "Only relying on AI"
+        ],
+        "answer": 1
       }
     }
   ]

@@ -4,7 +4,7 @@
   "segment": "field",
   "description": "Using AI and prompt writing in accounting, and staying current.",
   "certificate": true,
-  "status": "seed: shared prompt module only; field lessons not yet generated",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "prompt-basics",
@@ -18,6 +18,62 @@
           "Password"
         ],
         "answer": 2
+      }
+    },
+    {
+      "id": "acct-draft",
+      "title": "AI for drafting client communication",
+      "body": "AI can draft clear explanations such as 'Role: accountant. Task: explain what an estimated tax payment is. Context: small business owner. Format: 5 sentences.' Never enter client names, tax IDs or financial records into tools your firm has not approved, and review everything before sending.",
+      "check": {
+        "question": "Which should you never paste into a public AI tool?",
+        "options": [
+          "A client's tax ID",
+          "A generic definition request",
+          "A formatting question"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "acct-summarize",
+      "title": "Summarize standards and rulings",
+      "body": "Ask AI to summarize a long document you provide, and tell it the audience and length, for example 'Summarize in 5 bullets for a busy colleague.' Summaries can drop key details or invent them, so read the original for anything that matters.",
+      "check": {
+        "question": "For a tax rule summary from AI you should...",
+        "options": [
+          "Apply it directly",
+          "Check the primary source",
+          "Skip checking"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "acct-verify",
+      "title": "Verify AI numbers and rules",
+      "body": "AI tools can sound confident while being wrong, including making up citations. Treat AI output as a draft: check facts against a trusted source and apply your own professional judgment before using it. AI can make arithmetic mistakes and cite rules that do not exist. Recompute numbers and confirm rules in the current standard or code.",
+      "check": {
+        "question": "AI gives a total. You should...",
+        "options": [
+          "Trust it",
+          "Recompute and reconcile it",
+          "Round it"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "acct-current",
+      "title": "Stay current in accounting",
+      "body": "Rules change. Follow updates from standard setters and tax authorities, professional bodies such as the AICPA, and meet continuing professional education requirements. AI can help you build a reading plan, not replace the source.",
+      "check": {
+        "question": "Where should a rule be confirmed?",
+        "options": [
+          "The current official standard or code",
+          "AI memory",
+          "Old class notes"
+        ],
+        "answer": 0
       }
     }
   ]

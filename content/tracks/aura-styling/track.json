@@ -1,0 +1,51 @@
+{
+  "id": "aura-styling",
+  "title": "Personal styling",
+  "segment": "aura",
+  "description": "Color, wardrobe and grooming basics.",
+  "status": "AI generated, spot check",
+  "lessons": [
+    {
+      "id": "color-basics",
+      "title": "Color basics",
+      "body": "Skin undertone is often described as warm, cool or neutral. Colors that echo your undertone and contrast tend to look balanced near your face. Try holding a few colors up in natural light and see which makes your skin look even and healthy.",
+      "check": {
+        "question": "Where should you compare colors?",
+        "options": [
+          "Near your face in natural light",
+          "In a dark closet",
+          "Only on a screen"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "fit-first",
+      "title": "Fit beats price",
+      "body": "A well fitting item looks better than an expensive item that fits poorly. For a jacket, shoulder seams should sit at the edge of your shoulders and sleeves should end near the wrist bone. A tailor can fix hems and sleeves cheaply.",
+      "check": {
+        "question": "A jacket's shoulder seam should sit...",
+        "options": [
+          "Past your shoulder",
+          "At the edge of your shoulder",
+          "At your collar"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "grooming-routine",
+      "title": "A simple grooming routine",
+      "body": "Keep it consistent: cleanse your face, moisturize, and use sunscreen of SPF 30 or higher in the morning. Keep nails trimmed, hair clean and cut regularly. Consistency matters more than many products.",
+      "check": {
+        "question": "A good daily sun protection level is...",
+        "options": [
+          "SPF 30 or higher",
+          "SPF 2",
+          "None needed"
+        ],
+        "answer": 0
+      }
+    }
+  ]
+}

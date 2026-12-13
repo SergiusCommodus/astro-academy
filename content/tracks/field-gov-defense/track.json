@@ -4,7 +4,7 @@
   "segment": "field",
   "description": "Using AI and prompt writing in government / defense, and staying current.",
   "certificate": true,
-  "status": "seed: shared prompt module only; field lessons not yet generated",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "prompt-basics",
@@ -18,6 +18,62 @@
           "Password"
         ],
         "answer": 2
+      }
+    },
+    {
+      "id": "gov-draft",
+      "title": "AI for drafting unclassified documents",
+      "body": "AI can help draft plain language drafts of unclassified material, such as a memo outline. Never enter classified, controlled unclassified or sensitive information into public AI tools. Use only tools your organization has authorized, and follow its policy.",
+      "check": {
+        "question": "Which information may NOT go into a public AI tool?",
+        "options": [
+          "Public information",
+          "Classified or controlled information",
+          "A general writing question"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "gov-summarize",
+      "title": "Summarize public documents",
+      "body": "Ask AI to summarize a long document you provide, and tell it the audience and length, for example 'Summarize in 5 bullets for a busy colleague.' Summaries can drop key details or invent them, so read the original for anything that matters. Use public sources only unless an approved tool is provided.",
+      "check": {
+        "question": "Which source is appropriate for a public AI summary?",
+        "options": [
+          "A public policy document",
+          "A classified briefing",
+          "A controlled document"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "gov-verify",
+      "title": "Verify AI output",
+      "body": "AI tools can sound confident while being wrong, including making up citations. Treat AI output as a draft: check facts against a trusted source and apply your own professional judgment before using it. In government work, accuracy and traceability matter: keep the source for every claim.",
+      "check": {
+        "question": "Every claim you use should have...",
+        "options": [
+          "A traceable source",
+          "A confident tone",
+          "An AI label"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "gov-current",
+      "title": "Stay current in your area",
+      "body": "Follow official publications, agency policy updates and approved training. Rules about tools and information handling change, so check your organization's current guidance regularly.",
+      "check": {
+        "question": "For AI tool rules you should follow...",
+        "options": [
+          "Your organization's current policy",
+          "Rumors",
+          "Last year's memo"
+        ],
+        "answer": 0
       }
     }
   ]

@@ -4,7 +4,7 @@
   "segment": "field",
   "description": "Using AI and prompt writing in general office / any job, and staying current.",
   "certificate": true,
-  "status": "seed: shared prompt module only; field lessons not yet generated",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "prompt-basics",
@@ -18,6 +18,62 @@
           "Password"
         ],
         "answer": 2
+      }
+    },
+    {
+      "id": "off-draft",
+      "title": "AI for everyday office writing",
+      "body": "AI can draft emails, agendas and summaries: 'Role: office assistant. Task: write a polite reminder about Friday's deadline. Format: 3 sentences.' Do not paste private company or personal data into tools your employer has not approved.",
+      "check": {
+        "question": "Which prompt detail makes the result better?",
+        "options": [
+          "Audience and format",
+          "Nothing specific",
+          "Random words"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "off-summarize",
+      "title": "Summarize long documents and threads",
+      "body": "Ask AI to summarize a long document you provide, and tell it the audience and length, for example 'Summarize in 5 bullets for a busy colleague.' Summaries can drop key details or invent them, so read the original for anything that matters.",
+      "check": {
+        "question": "After an AI summarizes an email thread you should...",
+        "options": [
+          "Skip the thread entirely",
+          "Check anything important in the thread",
+          "Forward it as official"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "off-verify",
+      "title": "Verify AI output",
+      "body": "AI tools can sound confident while being wrong, including making up citations. Treat AI output as a draft: check facts against a trusted source and apply your own professional judgment before using it.",
+      "check": {
+        "question": "AI gives a date and a phone number. You should...",
+        "options": [
+          "Use them",
+          "Confirm them in the original source",
+          "Guess"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "off-current",
+      "title": "Stay current in any job",
+      "body": "Skills age. Set a small weekly learning habit, such as 20 minutes on a course or industry article, and note one thing you can apply. Use AI to plan and quiz yourself, but check facts in good sources.",
+      "check": {
+        "question": "What keeps skills current?",
+        "options": [
+          "A small regular learning habit",
+          "One big yearly cram",
+          "Avoiding new tools"
+        ],
+        "answer": 0
       }
     }
   ]

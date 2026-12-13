@@ -28,7 +28,7 @@ for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) 
   const f = new URL(`${d.name}/track.json`, tdir);
   if (!existsSync(f)) continue;
   const t = JSON.parse(rf(f, 'utf8'));
-  const ok = str(t.id) && t.id === d.name && str(t.title) && ['knowledge', 'field'].includes(t.segment) && Array.isArray(t.lessons) && t.lessons.length > 0 &&
+  const ok = str(t.id) && t.id === d.name && str(t.title) && ['knowledge', 'field', 'aura'].includes(t.segment) && Array.isArray(t.lessons) && t.lessons.length > 0 &&
     t.lessons.every(l => str(l.id) && str(l.title) && str(l.body) && l.check && str(l.check.question) && l.check.options?.length >= 3 && Number.isInteger(l.check.answer) && l.check.answer < l.check.options.length);
   if (!ok) { console.error(`track ${d.name} invalid`); tbad++; }
 }

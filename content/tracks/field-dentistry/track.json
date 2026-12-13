@@ -4,7 +4,7 @@
   "segment": "field",
   "description": "Using AI and prompt writing in dentistry, and staying current.",
   "certificate": true,
-  "status": "seed: shared prompt module only; field lessons not yet generated",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "prompt-basics",
@@ -18,6 +18,62 @@
           "Password"
         ],
         "answer": 2
+      }
+    },
+    {
+      "id": "dent-draft",
+      "title": "AI for patient education drafts",
+      "body": "Use AI to draft plain language patient handouts, for example 'Role: dental hygienist. Task: explain flossing in 5 steps. Context: adult new patient. Format: numbered list at a 6th grade level.' Never enter patient names or records, and review before sharing.",
+      "check": {
+        "question": "Which belongs in a prompt to a public AI tool?",
+        "options": [
+          "Patient name and chart",
+          "A general topic like flossing steps",
+          "Insurance ID"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "dent-summarize",
+      "title": "Summarize research and guidance",
+      "body": "Ask AI to summarize a long document you provide, and tell it the audience and length, for example 'Summarize in 5 bullets for a busy colleague.' Summaries can drop key details or invent them, so read the original for anything that matters.",
+      "check": {
+        "question": "An AI summary of a guideline is...",
+        "options": [
+          "A replacement for the guideline",
+          "A starting point to check against it",
+          "Always accurate"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "dent-verify",
+      "title": "Verify AI dental content",
+      "body": "AI tools can sound confident while being wrong, including making up citations. Treat AI output as a draft: check facts against a trusted source and apply your own professional judgment before using it. Dosages, drug interactions and treatment indications must be confirmed in reputable references.",
+      "check": {
+        "question": "AI cites a study you cannot find. You should...",
+        "options": [
+          "Cite it anyway",
+          "Treat it as possibly invented",
+          "Ask AI to be more confident"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "dent-current",
+      "title": "Stay current in dentistry",
+      "body": "Follow guidance from bodies such as the American Dental Association, read peer reviewed journals, and meet your state board's continuing education requirements. Use AI to organize your reading list, then read the sources.",
+      "check": {
+        "question": "Continuing education requirements are set by...",
+        "options": [
+          "Your state board",
+          "The AI tool",
+          "Your patients"
+        ],
+        "answer": 0
       }
     }
   ]

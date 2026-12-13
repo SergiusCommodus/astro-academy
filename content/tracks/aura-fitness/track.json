@@ -1,0 +1,51 @@
+{
+  "id": "aura-fitness",
+  "title": "Fitness basics",
+  "segment": "aura",
+  "description": "General fitness principles.",
+  "status": "AI generated, spot check",
+  "lessons": [
+    {
+      "id": "overload",
+      "title": "Progressive overload",
+      "body": "To improve, gradually increase the demand on your body, for example a little more weight, reps or time. Increase slowly and let form lead. Check with a doctor before starting a new program if you have health concerns.",
+      "check": {
+        "question": "Progressive overload means...",
+        "options": [
+          "Gradually increasing demand",
+          "Maxing out every day",
+          "Never changing"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "recovery",
+      "title": "Sleep and recovery",
+      "body": "Adults generally need about 7 to 9 hours of sleep. Muscles and fitness improve during recovery, not only during training, so rest days matter.",
+      "check": {
+        "question": "Adults generally need about...",
+        "options": [
+          "4 hours of sleep",
+          "7 to 9 hours of sleep",
+          "12 hours of sleep"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "nutrition-basics",
+      "title": "Nutrition basics",
+      "body": "Build meals around protein, vegetables, whole grains and healthy fats, and drink water. Individual needs vary, so a registered dietitian or doctor can tailor advice. This is general education.",
+      "check": {
+        "question": "A tailored nutrition plan comes best from...",
+        "options": [
+          "A registered dietitian or doctor",
+          "A random ad",
+          "Guessing"
+        ],
+        "answer": 0
+      }
+    }
+  ]
+}

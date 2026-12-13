@@ -3,7 +3,7 @@
   "title": "Business",
   "segment": "knowledge",
   "description": "How companies make and keep money.",
-  "status": "seed: 1 lesson for spot check",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "unit-economics",
@@ -17,6 +17,62 @@
           "16"
         ],
         "answer": 0
+      }
+    },
+    {
+      "id": "cash-flow",
+      "title": "Cash flow vs profit",
+      "body": "Profit is an accounting result, cash flow is the actual money moving in and out. A profitable business can still fail if customers pay late and it runs out of cash to pay its own bills.",
+      "check": {
+        "question": "Why can a profitable business still fail?",
+        "options": [
+          "It runs out of cash",
+          "Profit is illegal",
+          "It has too many customers"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "funnel",
+      "title": "The marketing funnel",
+      "body": "A common funnel has four stages: awareness, consideration, conversion (the purchase) and retention. Each stage loses some people, so improving one stage can raise total sales.",
+      "check": {
+        "question": "What is the first stage of the funnel?",
+        "options": [
+          "Awareness",
+          "Retention",
+          "Conversion"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "supply-demand",
+      "title": "Supply and demand",
+      "body": "If demand rises while supply stays the same, the price tends to rise. If supply rises while demand stays the same, the price tends to fall. The market settles where quantity supplied equals quantity demanded.",
+      "check": {
+        "question": "Demand rises, supply is fixed. Price tends to...",
+        "options": [
+          "Fall",
+          "Rise",
+          "Stay at zero"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "margins",
+      "title": "Gross margin",
+      "body": "Gross margin is (revenue minus cost of goods sold) divided by revenue. With revenue of 200 and cost of goods sold of 120, gross profit is 80 and gross margin is 40 percent.",
+      "check": {
+        "question": "Revenue 200, cost of goods sold 120. Gross margin?",
+        "options": [
+          "20%",
+          "40%",
+          "60%"
+        ],
+        "answer": 1
       }
     }
   ]

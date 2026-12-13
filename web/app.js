@@ -2,8 +2,9 @@ import { recordCompletion, currentStreak, scoreQuiz, load, save } from '../src/p
 import { completeLesson, trackProgress, nextLesson } from '../src/lessons.mjs';
 import { certificateSvg, canIssueCertificate } from '../src/certificate.mjs';
 import { checkCode } from '../src/aura.mjs';
+import { playMemoryGame } from './game.js';
 const app = document.getElementById('app');
-const STEPS = ['word', 'drill', 'concept', 'business', 'combined'];
+const STEPS = ['word', 'drill', 'concept', 'business', 'game', 'combined'];
 const NUM_DAYS = 5;
 let state = load(localStorage);
 const next = () => Math.min((state.completed || []).length + 1, NUM_DAYS);
@@ -12,7 +13,7 @@ const refreshStreak = () => document.getElementById('streak').textContent = `ðŸ”
 const TRACK_IDS = ['space', 'us-history', 'business', 'anatomy', 'finance', 'field-pt', 'field-dentistry', 'field-medicine', 'field-accounting', 'field-business-ops', 'field-gov-defense', 'field-general-office'];
 const getTrack = async id => (await fetch(`../content/tracks/${id}/track.json`)).json();
 const setState = patch => { state = { ...state, ...patch }; save(localStorage, state); };
-const nav = () => `<nav><button data-go="home">Home</button><button data-go="daily">Daily</button><button data-go="tracks">Tracks</button><button data-go="aura">Aura</button></nav>`;
+const nav = () => `<nav><button data-go="home">Home</button><button data-go="daily">Daily</button><button data-go="tracks">Tracks</button><button data-go="game">Games</button><button data-go="aura">Aura</button></nav>`;
 function wireNav() { app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go)); }
 async function go(view, arg) {
   refreshStreak();
@@ -20,6 +21,7 @@ async function go(view, arg) {
   if (view === 'daily') return daily();
   if (view === 'tracks') return tracks();
   if (view === 'track') return trackView(arg);
+  if (view === 'game') return playMemoryGame(app, best => { setState({ gameBest: Math.max(state.gameBest || 0, best) }); go('home'); });
   if (view === 'aura') return aura();
 }
 function home() {
@@ -50,7 +52,7 @@ async function trackView(id) {
     if (cert) document.getElementById('mk').onclick = () => { const name = document.getElementById('nm').value.trim(); if (name) document.getElementById('cert').innerHTML = certificateSvg({ name, trackTitle: t.title, date: new Date().toISOString().slice(0, 10) }) + '<button onclick="print()">Print</button>'; };
     return;
   }
-  app.innerHTML = `${nav()}<div class="card"><div class="step">${esc(t.title)} · lesson ${p.done + 1} of ${p.total}</div><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${t.disclaimer ? `<p class="muted"><em>${esc(t.disclaimer)}</em></p>` : ''}<p><strong>${esc(l.check.question)}</strong></p>${l.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`;
+  app.innerHTML = `${nav()}<div class="card"><div class="step">${esc(t.title)} · lesson ${p.done + 1} of ${p.total}</div><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${t.disclaimer ? `<p class="muted"><em>${esc(t.disclaimer)}</em></p>` : ''}<p><strong>${esc(l.check.question)}</strong></p>${l.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}<p><button data-go="game">Take a quick brain game break</button></p></div>`;
   wireNav();
   app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
     app.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.k === l.check.answer) x.classList.add('good'); });
@@ -59,7 +61,12 @@ async function trackView(id) {
   });
 }
 async function aura() {
-  if (state.aura) { app.innerHTML = `${nav()}<div class="card"><h2>Aura</h2><p>Welcome. Styling, fitness and presence content is coming.</p></div>`; return wireNav(); }
+  if (state.aura) {
+    const ts = await Promise.all(['aura-styling', 'aura-fitness', 'aura-presence'].map(getTrack));
+    app.innerHTML = `${nav()}<div class="step">Aura</div>` + ts.map(t => { const p = trackProgress(state, t); return `<button class="opt" data-t="${t.id}"><strong>${esc(t.title)}</strong> <span class="muted">${p.done}/${p.total}</span><br><span class="muted">${esc(t.description)}</span></button>`; }).join('');
+    wireNav(); app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => go('track', b.dataset.t));
+    return;
+  }
   app.innerHTML = `${nav()}<div class="card"><h2>Aura (invite only)</h2><input id="code" placeholder="Invite code"><button id="enter">Enter</button><p id="msg" class="muted"></p></div>`;
   wireNav();
   document.getElementById('enter').onclick = async () => {
@@ -71,6 +78,7 @@ const start = () => go(state.mode ? (state.mode === 'habit' ? 'daily' : 'tracks'
 function run(day, i, answers) {
   const step = STEPS[i];
   if (!step) return done(day, answers);
+  if (step === 'game') return playMemoryGame(app, best => { setState({ gameBest: Math.max(state.gameBest || 0, best) }); run(day, i + 1, answers); });
   const pct = (i / STEPS.length) * 100;
   let body = '';
   if (step === 'word') body = `<h2>${esc(day.word.term)} <small class="muted">${esc(day.word.pos)}</small></h2><p>${esc(day.word.definition)}</p><p class="muted">"${esc(day.word.example)}"</p>`;

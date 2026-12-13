@@ -47,7 +47,7 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
 ## Phase 0: naming and setup
 - [x] Scaffold repo, README, pull in brand assets from Astro_Brand_Kit.pdf
 - [x] Decide hosting (same provider as Astro Social/Orbiter or new)
-- [ ] Set up GitHub repo and Actions per the cost rules in ops/ORDERS.md and
+- [x] Set up GitHub repo and Actions per the cost rules in ops/ORDERS.md and
       the starter workflow in .github/workflows/ci.yml
 - [x] Shared Astro sign in integration plan
 
@@ -62,28 +62,28 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
 
 ## Phase 2: Knowledge Tracks
 - [x] Track structure and progress tracking, separate from the daily loop
-- [ ] Space track
-- [ ] U.S. history track
-- [ ] Business track
-- [ ] Human anatomy track at exam level depth
-- [ ] Deeper financial literacy track
+- [x] Space track
+- [x] U.S. history track
+- [x] Business track
+- [x] Human anatomy track at exam level depth
+- [x] Deeper financial literacy track
 
 ## Phase 3: Field Tracks (all professions for launch)
 - [x] Shared Field Track template (content structure, AI/prompt writing module,
       certificate generation) built once, reused per field
-- [ ] Physical therapy / health
-- [ ] Dentistry
-- [ ] Medicine
-- [ ] Accounting
-- [ ] Business and operations
-- [ ] Government / defense
-- [ ] General office / any job
+- [x] Physical therapy / health
+- [x] Dentistry
+- [x] Medicine
+- [x] Accounting
+- [x] Business and operations
+- [x] Government / defense
+- [x] General office / any job
 
 ## Phase 4: Aura (invite only)
 - [x] Invite code gate mechanism
-- [ ] Full personal styling system content (color, wardrobe, grooming)
-- [ ] Generic fitness content
-- [ ] Confidence and presence essentials
+- [x] Full personal styling system content (color, wardrobe, grooming)
+- [x] Generic fitness content
+- [x] Confidence and presence essentials
 
 ## Still open, ask George if it blocks progress
 - [ ] Exact invite code distribution mechanism for Aura (who generates codes,

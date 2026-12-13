@@ -1,0 +1,36 @@
+import json
+def L(id,title,body,q,opts,ans): return {"id":id,"title":title,"body":body,"check":{"question":q,"options":opts,"answer":ans}}
+K={
+"space":[
+L("sun","The Sun is a star","The Sun is a star: a huge ball of hot plasma. In its core, nuclear fusion turns hydrogen into helium and releases energy. The Sun holds about 99.8 percent of all the mass in the solar system.","What powers the Sun?",["Burning coal","Nuclear fusion","Static electricity"],1),
+L("planet-types","Rocky planets and giants","Mercury, Venus, Earth and Mars are small rocky planets. Jupiter and Saturn are gas giants made mostly of hydrogen and helium. Uranus and Neptune are called ice giants.","Which of these is a gas giant?",["Mars","Jupiter","Mercury"],1),
+L("black-holes","Black holes","A black hole is a region where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. Many black holes form when very massive stars collapse at the end of their lives.","What is the event horizon?",["The black hole's surface made of rock","The boundary beyond which nothing can escape","A star near a black hole"],1),
+L("escape-velocity","Escape velocity","Escape velocity is the speed needed to break free of a body's gravity without further propulsion. For Earth it is about 11.2 kilometers per second, which is why rockets need so much energy.","Earth's escape velocity is about...",["1.2 km/s","11.2 km/s","112 km/s"],1)],
+"us-history":[
+L("constitution","The Constitution","The Constitution was written in 1787 at the Constitutional Convention in Philadelphia and took effect after ratification in 1788 and 1789. It divides government into three branches: legislative, executive and judicial.","How many branches of government does it create?",["Two","Three","Four"],1),
+L("bill-of-rights","The Bill of Rights","The Bill of Rights is the first ten amendments to the Constitution, ratified in 1791. The First Amendment protects freedom of religion, speech, the press, assembly and petition.","Which amendment protects freedom of speech?",["First","Fifth","Tenth"],0),
+L("louisiana","The Louisiana Purchase","In 1803 the United States bought the Louisiana Territory from France for about 15 million dollars during Thomas Jefferson's presidency. The purchase roughly doubled the size of the country.","From which country was Louisiana bought?",["Spain","France","Britain"],1),
+L("emancipation","Civil War and emancipation","The Civil War lasted from 1861 to 1865. Abraham Lincoln issued the Emancipation Proclamation, effective January 1, 1863, and the 13th Amendment, ratified in 1865, abolished slavery.","Which amendment abolished slavery?",["10th","13th","19th"],1)],
+"business":[
+L("cash-flow","Cash flow vs profit","Profit is an accounting result, cash flow is the actual money moving in and out. A profitable business can still fail if customers pay late and it runs out of cash to pay its own bills.","Why can a profitable business still fail?",["It runs out of cash","Profit is illegal","It has too many customers"],0),
+L("funnel","The marketing funnel","A common funnel has four stages: awareness, consideration, conversion (the purchase) and retention. Each stage loses some people, so improving one stage can raise total sales.","What is the first stage of the funnel?",["Awareness","Retention","Conversion"],0),
+L("supply-demand","Supply and demand","If demand rises while supply stays the same, the price tends to rise. If supply rises while demand stays the same, the price tends to fall. The market settles where quantity supplied equals quantity demanded.","Demand rises, supply is fixed. Price tends to...",["Fall","Rise","Stay at zero"],1),
+L("margins","Gross margin","Gross margin is (revenue minus cost of goods sold) divided by revenue. With revenue of 200 and cost of goods sold of 120, gross profit is 80 and gross margin is 40 percent.","Revenue 200, cost of goods sold 120. Gross margin?",["20%","40%","60%"],1)],
+"anatomy":[
+L("deltoid","Deltoid","Origin: lateral third of the clavicle (anterior fibers), acromion (middle) and spine of the scapula (posterior). Insertion: deltoid tuberosity of the humerus. Actions: anterior fibers flex and medially rotate, middle fibers abduct, posterior fibers extend and laterally rotate the arm. Nerve: axillary (C5 and C6).","Which nerve supplies the deltoid?",["Axillary","Radial","Median"],0),
+L("quadriceps","Quadriceps femoris","Rectus femoris originates from the anterior inferior iliac spine; the three vasti originate from the femur. All insert through the quadriceps tendon and patellar ligament onto the tibial tuberosity. Action: knee extension, and rectus femoris also flexes the hip. Nerve: femoral (L2 to L4).","Which nerve supplies the quadriceps?",["Sciatic","Femoral","Obturator"],1),
+L("gluteus-maximus","Gluteus maximus","Origin: posterior gluteal line of the ilium, dorsal sacrum and coccyx, and sacrotuberous ligament. Insertion: gluteal tuberosity of the femur and the iliotibial tract. Actions: hip extension and lateral rotation. Nerve: inferior gluteal (L5 to S2).","Which nerve supplies gluteus maximus?",["Superior gluteal","Inferior gluteal","Femoral"],1),
+L("rotator-cuff","Rotator cuff","The rotator cuff is supraspinatus, infraspinatus, teres minor and subscapularis (SITS). They stabilize the glenohumeral joint. Supraspinatus initiates abduction and is supplied by the suprascapular nerve. Subscapularis medially rotates the arm.","Which rotator cuff muscle initiates abduction?",["Supraspinatus","Teres minor","Subscapularis"],0)],
+"finance":[
+L("budget-50-30-20","The 50/30/20 budget","A common guideline splits after-tax income into 50 percent needs, 30 percent wants and 20 percent saving and debt repayment. It is a starting point, not a rule, and you can adjust the shares to your situation.","In the 50/30/20 guideline, what is the 20 percent for?",["Wants","Saving and debt repayment","Taxes"],1),
+L("emergency-fund","Emergency fund","An emergency fund is cash set aside for surprises like job loss or repairs. A common target is three to six months of essential expenses, kept somewhere safe and easy to reach.","A common emergency fund target is...",["One week of spending","3 to 6 months of essentials","One year of luxuries"],1),
+L("index-funds","Stocks and index funds","A stock is a share of ownership in a company. An index fund holds many stocks to track a market index, which spreads risk across many companies, usually with low fees. This is education, not investment advice.","Diversification mainly reduces...",["Risk from any single holding","All risk","Taxes to zero"],0),
+L("apr","APR and borrowing","APR is the yearly cost of borrowing. A credit card at 25 percent APR costs far more over time than a loan at 5 percent, so carrying a balance is expensive. Paying the full statement balance avoids interest.","Which costs more over time?",["5% APR","25% APR","They are equal"],1)],
+}
+for tid,ls in K.items():
+    p=f"content/tracks/{tid}/track.json"; t=json.load(open(p))
+    have={l['id'] for l in t['lessons']}
+    t['lessons']+= [l for l in ls if l['id'] not in have]
+    t['status']="AI generated, seed approved by George; spot check new lessons"
+    json.dump(t,open(p,'w'),indent=2)
+print("ok")

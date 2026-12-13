@@ -3,7 +3,7 @@
   "title": "U.S. history",
   "segment": "knowledge",
   "description": "The story of the United States, from founding forward.",
-  "status": "seed: 1 lesson for spot check",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "declaration",
@@ -15,6 +15,62 @@
           "Benjamin Franklin",
           "Thomas Jefferson",
           "George Washington"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "constitution",
+      "title": "The Constitution",
+      "body": "The Constitution was written in 1787 at the Constitutional Convention in Philadelphia and took effect after ratification in 1788 and 1789. It divides government into three branches: legislative, executive and judicial.",
+      "check": {
+        "question": "How many branches of government does it create?",
+        "options": [
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "bill-of-rights",
+      "title": "The Bill of Rights",
+      "body": "The Bill of Rights is the first ten amendments to the Constitution, ratified in 1791. The First Amendment protects freedom of religion, speech, the press, assembly and petition.",
+      "check": {
+        "question": "Which amendment protects freedom of speech?",
+        "options": [
+          "First",
+          "Fifth",
+          "Tenth"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "louisiana",
+      "title": "The Louisiana Purchase",
+      "body": "In 1803 the United States bought the Louisiana Territory from France for about 15 million dollars during Thomas Jefferson's presidency. The purchase roughly doubled the size of the country.",
+      "check": {
+        "question": "From which country was Louisiana bought?",
+        "options": [
+          "Spain",
+          "France",
+          "Britain"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "emancipation",
+      "title": "Civil War and emancipation",
+      "body": "The Civil War lasted from 1861 to 1865. Abraham Lincoln issued the Emancipation Proclamation, effective January 1, 1863, and the 13th Amendment, ratified in 1865, abolished slavery.",
+      "check": {
+        "question": "Which amendment abolished slavery?",
+        "options": [
+          "10th",
+          "13th",
+          "19th"
         ],
         "answer": 1
       }

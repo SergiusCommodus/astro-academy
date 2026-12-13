@@ -3,7 +3,7 @@
   "title": "Financial literacy (deeper)",
   "segment": "knowledge",
   "description": "Budgeting, interest, investing basics.",
-  "status": "seed: 1 lesson for spot check",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "compound",
@@ -15,6 +15,62 @@
           "1200",
           "1210",
           "1100"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "budget-50-30-20",
+      "title": "The 50/30/20 budget",
+      "body": "A common guideline splits after-tax income into 50 percent needs, 30 percent wants and 20 percent saving and debt repayment. It is a starting point, not a rule, and you can adjust the shares to your situation.",
+      "check": {
+        "question": "In the 50/30/20 guideline, what is the 20 percent for?",
+        "options": [
+          "Wants",
+          "Saving and debt repayment",
+          "Taxes"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "emergency-fund",
+      "title": "Emergency fund",
+      "body": "An emergency fund is cash set aside for surprises like job loss or repairs. A common target is three to six months of essential expenses, kept somewhere safe and easy to reach.",
+      "check": {
+        "question": "A common emergency fund target is...",
+        "options": [
+          "One week of spending",
+          "3 to 6 months of essentials",
+          "One year of luxuries"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "index-funds",
+      "title": "Stocks and index funds",
+      "body": "A stock is a share of ownership in a company. An index fund holds many stocks to track a market index, which spreads risk across many companies, usually with low fees. This is education, not investment advice.",
+      "check": {
+        "question": "Diversification mainly reduces...",
+        "options": [
+          "Risk from any single holding",
+          "All risk",
+          "Taxes to zero"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "apr",
+      "title": "APR and borrowing",
+      "body": "APR is the yearly cost of borrowing. A credit card at 25 percent APR costs far more over time than a loan at 5 percent, so carrying a balance is expensive. Paying the full statement balance avoids interest.",
+      "check": {
+        "question": "Which costs more over time?",
+        "options": [
+          "5% APR",
+          "25% APR",
+          "They are equal"
         ],
         "answer": 1
       }

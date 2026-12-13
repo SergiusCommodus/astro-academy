@@ -1,4 +1,4 @@
-DONE: sign-in plan, track model + 12 seed tracks (1 lesson each, spot check these), mode switch, certificate + Aura gate modules (tests pass); browser-tested OK
-NEXT: generate more track content once you approve seed lessons
-BLOCKED: game infrastructure and sign-in wiring wait on George; GitHub remote waits on repo visibility
-NEEDS GEORGE: game plugins/tools; Astro auth provider details (docs/SIGNIN_PLAN.md); repo public/private; approve seed lessons and certificate design; Aura code distribution; anatomy disclaimer added by default, remove if unwanted
+DONE: public repo live (github.com/SergiusCommodus/astro-academy, CI green), 5-lesson batches for 5 knowledge + 7 field tracks, 3 Aura tracks, canvas memory game (11 tests pass)
+NEXT: browser-test game + Aura list (needs local server approval), then tick the mini game item
+BLOCKED: shared sign-in wiring needs Astro auth provider details
+NEEDS GEORGE: Supabase URL, publishable key, redirect URL; Aura code distribution; spot check new lessons (esp. anatomy, medicine, dentistry)

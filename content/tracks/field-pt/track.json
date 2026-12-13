@@ -4,7 +4,7 @@
   "segment": "field",
   "description": "Using AI and prompt writing in physical therapy / health, and staying current.",
   "certificate": true,
-  "status": "seed: shared prompt module + 1 field lesson",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "prompt-basics",
@@ -30,6 +30,48 @@
           "Include the patient's name",
           "Remove identifiers and review it clinically",
           "Skip review"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "pt-summarize",
+      "title": "Summarize research for practice",
+      "body": "Ask AI to summarize a long document you provide, and tell it the audience and length, for example 'Summarize in 5 bullets for a busy colleague.' Summaries can drop key details or invent them, so read the original for anything that matters. For example, ask for the population, intervention and main result of a study abstract.",
+      "check": {
+        "question": "What should you do with an AI summary of a study that will change your practice?",
+        "options": [
+          "Trust it fully",
+          "Read the original paper",
+          "Delete the paper"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "pt-verify",
+      "title": "Verify AI clinical content",
+      "body": "AI tools can sound confident while being wrong, including making up citations. Treat AI output as a draft: check facts against a trusted source and apply your own professional judgment before using it. Exercise dosages, contraindications and progression criteria must be confirmed against clinical guidelines.",
+      "check": {
+        "question": "Who is responsible for clinical content you give a patient?",
+        "options": [
+          "The AI tool",
+          "You, the clinician",
+          "Nobody"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "pt-current",
+      "title": "Stay current in physical therapy",
+      "body": "Staying current means reading peer reviewed journals, clinical practice guidelines from professional bodies such as APTA, and completing continuing education required by your state licensing board. AI can help you scan and organize reading, not replace it.",
+      "check": {
+        "question": "Which source is most reliable for practice change?",
+        "options": [
+          "A random social post",
+          "Clinical practice guidelines",
+          "An AI chat with no sources"
         ],
         "answer": 1
       }

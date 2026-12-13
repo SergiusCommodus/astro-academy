@@ -3,7 +3,7 @@
   "title": "Space",
   "segment": "knowledge",
   "description": "How the universe works, from our solar system outward.",
-  "status": "seed: 1 lesson for spot check",
+  "status": "AI generated, seed approved by George; spot check new lessons",
   "lessons": [
     {
       "id": "light-year",
@@ -15,6 +15,62 @@
           "Time",
           "Distance",
           "Brightness"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "sun",
+      "title": "The Sun is a star",
+      "body": "The Sun is a star: a huge ball of hot plasma. In its core, nuclear fusion turns hydrogen into helium and releases energy. The Sun holds about 99.8 percent of all the mass in the solar system.",
+      "check": {
+        "question": "What powers the Sun?",
+        "options": [
+          "Burning coal",
+          "Nuclear fusion",
+          "Static electricity"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "planet-types",
+      "title": "Rocky planets and giants",
+      "body": "Mercury, Venus, Earth and Mars are small rocky planets. Jupiter and Saturn are gas giants made mostly of hydrogen and helium. Uranus and Neptune are called ice giants.",
+      "check": {
+        "question": "Which of these is a gas giant?",
+        "options": [
+          "Mars",
+          "Jupiter",
+          "Mercury"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "black-holes",
+      "title": "Black holes",
+      "body": "A black hole is a region where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. Many black holes form when very massive stars collapse at the end of their lives.",
+      "check": {
+        "question": "What is the event horizon?",
+        "options": [
+          "The black hole's surface made of rock",
+          "The boundary beyond which nothing can escape",
+          "A star near a black hole"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "escape-velocity",
+      "title": "Escape velocity",
+      "body": "Escape velocity is the speed needed to break free of a body's gravity without further propulsion. For Earth it is about 11.2 kilometers per second, which is why rockets need so much energy.",
+      "check": {
+        "question": "Earth's escape velocity is about...",
+        "options": [
+          "1.2 km/s",
+          "11.2 km/s",
+          "112 km/s"
         ],
         "answer": 1
       }
