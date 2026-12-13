@@ -18,7 +18,8 @@ function run(day, i, answers) {
   const pct = (i / STEPS.length) * 100;
   let body = '';
   if (step === 'word') body = `<h2>${esc(day.word.term)} <small class="muted">${esc(day.word.pos)}</small></h2><p>${esc(day.word.definition)}</p><p class="muted">"${esc(day.word.example)}"</p>`;
-  if (step === 'drill') body = `<h2>${esc(day.drill.title)}</h2><p>${esc(day.drill.instructions)}</p><p class="muted">${day.drill.seconds} seconds</p>`;
+  if (step === 'drill') body = `<h2>${esc(day.drill.title)}</h2><p>${esc(day.drill.instructions)}</p><p class="muted">${day.drill.seconds} seconds</p><p><strong>Rate yourself (1 low, 3 high)</strong></p>` +
+    ['clarity', 'pace', 'no fillers'].map(k => `<label>${k} <select data-r="${k}"><option>1</option><option>2</option><option selected>3</option></select></label> `).join('');
   if (step === 'concept' || step === 'business') {
     const c = day[step];
     body = `<h2>${esc(c.title)}</h2><p>${esc(c.explanation)}</p><p><strong>${esc(c.check.question)}</strong></p>` +
@@ -27,7 +28,13 @@ function run(day, i, answers) {
   if (step === 'combined') body = `<h2>${esc(day.combined.title)}</h2><p>${esc(day.combined.instructions)}</p>`;
   app.innerHTML = `<div class="bar"><i style="width:${pct}%"></i></div><div class="card"><div class="step">Day ${day.day}: ${esc(day.theme)} · ${step}</div>${body}${step === 'concept' || step === 'business' ? '' : '<button id="go">Done, next</button>'}</div>`;
   const go = document.getElementById('go');
-  if (go) go.onclick = () => run(day, i + 1, answers);
+  if (go) go.onclick = () => {
+    if (step === 'drill') {
+      const r = {}; app.querySelectorAll('[data-r]').forEach(x => r[x.dataset.r] = +x.value);
+      state = { ...state, assessments: [...(state.assessments || []), { day: day.day, ...r }] }; save(localStorage, state);
+    }
+    run(day, i + 1, answers);
+  };
   app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
     const k = +b.dataset.k, c = day[step].check;
     app.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.k === c.answer) x.classList.add('good'); });

@@ -1,0 +1,49 @@
+{
+  "id": "day06",
+  "day": 6,
+  "theme": "Clarity",
+  "status": "DRAFT for George review",
+  "word": {
+    "term": "succinct",
+    "pos": "adj.",
+    "definition": "Briefly and clearly expressed.",
+    "example": "A succinct answer saved everyone time."
+  },
+  "drill": {
+    "title": "Speaking drill",
+    "instructions": "Give directions from your bed to the kitchen in 45 seconds.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "science",
+    "title": "States of matter",
+    "explanation": "Matter is solid, liquid or gas depending on how fast its particles move. Heat makes them move faster.",
+    "check": {
+      "question": "What happens to particles when matter is heated?",
+      "options": [
+        "They move faster",
+        "They stop",
+        "They disappear"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Revenue vs profit",
+    "explanation": "Revenue is money coming in. Profit is revenue minus costs.",
+    "check": {
+      "question": "Revenue 100, costs 70. Profit?",
+      "options": [
+        "170",
+        "30",
+        "70"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 6 challenge",
+    "instructions": "Explain revenue vs profit using a lemonade stand in 60 seconds."
+  }
+}

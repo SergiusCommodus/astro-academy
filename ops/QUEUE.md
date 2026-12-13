@@ -1,38 +1,92 @@
 # Astro Academy build queue
 
+## Decisions locked in (Dec 13, 2026)
+- Name: Astro Academy, kept despite colliding with Astro Orbiter's internal
+  space lesson feature. George needs to rename that Orbiter feature separately,
+  not part of this project, do not touch Orbiter files from this lane.
+- Learning mode: user chooses daily habit style or dive in deep, their call,
+  the app should not force one structure on everyone.
+- Mini games: woven into every segment, not just the daily habit loop. George
+  will supply plugins or tools for building the games, ask him for these
+  before building game infrastructure from scratch.
+- Memory and multitasking training: both generic brain training exercises and
+  versions applied to real work or daily life situations.
+- Monetization: free under the Astro umbrella, no separate pricing for now.
+- Sign in: shared "Sign in with Astro" account system, same as the other apps.
+- Platform: web only for launch, matching Astro Social and Astro Orbiter.
+- Certificates: a simple George approved completion certificate per Field
+  Track, not an accredited credential. Relies on word of mouth and the Astro
+  brand, not formal recognition.
+- Content: AI generated at scale from day one, no manual authorship bottleneck,
+  but spot check early batches for quality before generating in bulk.
+- Aura: invite only access via a code for now, not public and not paid.
+
+## Segments
+
+### 1. Daily Core (always available, the habit loop)
+Vocabulary, speaking and presenting (pacing, filler words, kept separate from
+Aura), memory improvement, multitasking, financial literacy and budgeting,
+stock market basics. Mini games woven throughout.
+
+### 2. Knowledge Tracks (dive in anytime, course library)
+Space, U.S. history, business, human anatomy (exam level depth: origins,
+insertions, actions, nerves, bony landmarks, aimed at PT, medical and fitness
+professionals studying), deeper financial literacy. Mini games woven in.
+
+### 3. Field Tracks (pick your profession, build all of these for launch)
+Physical therapy/health, dentistry, medicine, accounting, business and
+operations, government/defense, general office. Each track teaches how to use
+AI and prompt writing for that specific field plus staying current in it.
+Ends in a George approved completion certificate.
+
+### 4. Aura (invite only, gated by code)
+Full personal styling system (color, wardrobe, grooming), fitness (generic
+content, not tied to George's own training plan), confidence and presence
+essentials. Kept fully separate from the Daily Core speaking pillar.
+
 ## Phase 0: naming and setup
-- [ ] Confirm final app name (placeholder: Astro Academy; collides with Astro
-      Orbiter's space lesson feature, must resolve before public branding)
-- [x] Scaffold repo, README, pull in brand assets from Astro_Brand_Kit.pdf
-- [x] Decide hosting (same provider as Astro Social/Orbiter or new)
+- [ ] Scaffold repo, README, pull in brand assets from Astro_Brand_Kit.pdf
+- [ ] Decide hosting (same provider as Astro Social/Orbiter or new)
 - [ ] Set up GitHub repo and Actions per the cost rules in ops/ORDERS.md and
-      the starter workflow already in .github/workflows/ci.yml
+      the starter workflow in .github/workflows/ci.yml
+- [ ] Shared Astro sign in integration plan
 
-## Phase 1: content model and daily loop
-- [x] Design daily session data model: a day has a theme, a vocabulary word,
-      a speaking drill, a math or science concept, a business or AI concept,
-      and a combined task tying them together
-- [x] Build 5 sample days by hand as the content quality bar before bulk content
-- [x] Streak and quiz mechanics, local progress tracking
+## Phase 1: Daily Core
+- [ ] Data model for a daily session: theme, vocabulary word, speaking drill,
+      math/finance/stock concept, combined task tying pieces together
+- [ ] Mode switch: daily habit view vs dive in / browse view
+- [ ] Build 5 sample days by hand as the quality bar before bulk AI generation
+- [ ] Streak and quiz mechanics, local progress tracking
+- [ ] First mini game prototype (ask George for the game building plugins
+      before building this from scratch)
 
-## Phase 2: core app shell
-- [x] Web app shell matching Astro brand (dark space theme, Astro mark, icon set)
-- [x] Daily session flow: word, drill, concept, combined task, in that order
-- [ ] Basic account system (shared Astro sign in vs standalone, ask George)
+## Phase 2: Knowledge Tracks
+- [ ] Track structure and progress tracking, separate from the daily loop
+- [ ] Space track
+- [ ] U.S. history track
+- [ ] Business track
+- [ ] Human anatomy track at exam level depth
+- [ ] Deeper financial literacy track
 
-## Phase 3: course tracks
-- [x] Track unlock logic after N days in one theme
-- [x] Build the speaking and presenting track first as the template for the rest
+## Phase 3: Field Tracks (all professions for launch)
+- [ ] Shared Field Track template (content structure, AI/prompt writing module,
+      certificate generation) built once, reused per field
+- [ ] Physical therapy / health
+- [ ] Dentistry
+- [ ] Medicine
+- [ ] Accounting
+- [ ] Business and operations
+- [ ] Government / defense
+- [ ] General office / any job
 
-## Phase 4: recording and feedback (only if George confirms this is in scope)
-- [ ] Decide scope: text only self assessment for v1, or basic recording with
-      filler word and pacing feedback
-- [ ] If recording: lightweight client side analysis first, no heavy backend ML
+## Phase 4: Aura (invite only)
+- [ ] Invite code gate mechanism
+- [ ] Full personal styling system content (color, wardrobe, grooming)
+- [ ] Generic fitness content
+- [ ] Confidence and presence essentials
 
-## Open questions for George
-- [ ] Final name
-- [ ] Monetization: free under Astro, or its own pricing
-- [ ] Shared "Sign in with Astro" or standalone accounts
-- [ ] Who authors the first content batch: George reviews drafts, or writes it himself
-- [ ] Is recording and speech analysis in scope for v1 or later
-- [ ] Repo visibility: public or private
+## Still open, ask George if it blocks progress
+- [ ] Exact invite code distribution mechanism for Aura (who generates codes,
+      how George hands them out)
+- [ ] Whether the human anatomy track needs any disclaimer given its exam
+      level depth (not medical advice, study aid only)

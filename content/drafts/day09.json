@@ -1,0 +1,49 @@
+{
+  "id": "day09",
+  "day": 9,
+  "theme": "Clarity",
+  "status": "DRAFT for George review",
+  "word": {
+    "term": "candid",
+    "pos": "adj.",
+    "definition": "Truthful and straightforward.",
+    "example": "She gave candid feedback."
+  },
+  "drill": {
+    "title": "Speaking drill",
+    "instructions": "Give one kind but honest piece of feedback aloud in 30 seconds.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Negative numbers",
+    "explanation": "Negative numbers sit below zero. -3 + 5 = 2: start at -3 and move 5 up.",
+    "check": {
+      "question": "-4 + 6 = ?",
+      "options": [
+        "2",
+        "-2",
+        "10"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Pricing",
+    "explanation": "Price = cost plus the value customers see. Too cheap can signal low quality.",
+    "check": {
+      "question": "Price should reflect...",
+      "options": [
+        "Only your cost",
+        "Cost and customer value",
+        "Competitor's logo"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 9 challenge",
+    "instructions": "Pitch a price for a product and defend it in 60 seconds."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "day08",
+  "day": 8,
+  "theme": "Clarity",
+  "status": "DRAFT for George review",
+  "word": {
+    "term": "nuance",
+    "pos": "noun",
+    "definition": "A subtle difference in meaning or tone.",
+    "example": "There is nuance in how he said yes."
+  },
+  "drill": {
+    "title": "Speaking drill",
+    "instructions": "Say the same sentence three ways (happy, serious, curious) in 45 seconds.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Energy",
+    "explanation": "Energy changes form but is not created or destroyed. A rolling ball turns stored energy into motion.",
+    "check": {
+      "question": "Energy can be...",
+      "options": [
+        "Created freely",
+        "Changed in form",
+        "Destroyed"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Competitors",
+    "explanation": "Know what else solves your customer's problem, including doing nothing.",
+    "check": {
+      "question": "Competitor of a taxi app?",
+      "options": [
+        "Only other taxi apps",
+        "Buses, bikes, walking",
+        "None"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 8 challenge",
+    "instructions": "Compare your idea with one alternative in 60 seconds."
+  }
+}

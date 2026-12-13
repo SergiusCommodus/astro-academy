@@ -1,0 +1,49 @@
+{
+  "id": "day10",
+  "day": 10,
+  "theme": "Clarity",
+  "status": "DRAFT for George review",
+  "word": {
+    "term": "synthesize",
+    "pos": "verb",
+    "definition": "To combine parts into a coherent whole.",
+    "example": "Synthesize the week's lessons into one idea."
+  },
+  "drill": {
+    "title": "Speaking drill",
+    "instructions": "Summarize your week in three sentences, 45 seconds.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Scientific method",
+    "explanation": "Ask a question, form a hypothesis, test it, then compare the result to the hypothesis.",
+    "check": {
+      "question": "What comes after a hypothesis?",
+      "options": [
+        "Test it",
+        "Publish it",
+        "Forget it"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Checking AI work",
+    "explanation": "Ask AI for its sources, then check them yourself. A confident tone is not proof.",
+    "check": {
+      "question": "How to check an AI claim?",
+      "options": [
+        "Trust tone",
+        "Check sources",
+        "Ask twice"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 10 challenge",
+    "instructions": "Run a mini experiment idea past an AI and critique its answer aloud."
+  }
+}

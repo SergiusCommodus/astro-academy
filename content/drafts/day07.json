@@ -1,0 +1,49 @@
+{
+  "id": "day07",
+  "day": 7,
+  "theme": "Clarity",
+  "status": "DRAFT for George review",
+  "word": {
+    "term": "pivotal",
+    "pos": "adj.",
+    "definition": "Of crucial importance.",
+    "example": "The meeting was pivotal for the project."
+  },
+  "drill": {
+    "title": "Speaking drill",
+    "instructions": "Name the single most important point of your day and say why, 30 seconds.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Fractions",
+    "explanation": "A fraction is part of a whole. 3/4 of 20 is 20 divided by 4, times 3, which is 15.",
+    "check": {
+      "question": "3/4 of 20?",
+      "options": [
+        "5",
+        "15",
+        "17"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Giving AI examples",
+    "explanation": "Showing an AI one or two examples of what you want usually works better than describing it.",
+    "check": {
+      "question": "Best way to get a specific style?",
+      "options": [
+        "Show an example",
+        "Say please",
+        "Write longer"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 7 challenge",
+    "instructions": "Show an AI an example of a 30-second summary, then give your own."
+  }
+}
