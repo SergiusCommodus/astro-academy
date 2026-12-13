@@ -3,7 +3,7 @@
 ## Phase 0: naming and setup
 - [ ] Confirm final app name (placeholder: Astro Academy; collides with Astro
       Orbiter's space lesson feature, must resolve before public branding)
-- [ ] Scaffold repo, README, pull in brand assets from Astro_Brand_Kit.pdf
+- [x] Scaffold repo, README, pull in brand assets from Astro_Brand_Kit.pdf
 - [ ] Decide hosting (same provider as Astro Social/Orbiter or new)
 - [ ] Set up GitHub repo and Actions per the cost rules in ops/ORDERS.md and
       the starter workflow already in .github/workflows/ci.yml
