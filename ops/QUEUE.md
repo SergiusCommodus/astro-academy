@@ -125,7 +125,7 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
 
 ## Phase 7: Content depth expansion (now that the format is approved)
       NOTE: animations are CSS gated on no-preference, JS effects wrapped in try/catch
-- [ ] Expand each of the 12 tracks from 5 lessons toward 10 to 15 lessons,
+- [x] Expand each of the 12 tracks from 5 lessons toward 10 to 15 lessons,
       same depth and format as the approved seed lessons
 - [ ] Add 2 more Daily Core sample days beyond the original 5
 - [x] Add a second mini game type, still plain canvas/vanilla JS
@@ -136,7 +136,7 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
       key screens, fix anything visibly broken
 - [ ] Mobile width layout check (this app is web only but should not break on
       a phone browser)
-- [ ] Re-run npm test and the validate-content script after every batch of
+- [x] Re-run npm test and the validate-content script after every batch of
       content or UI changes, do not let it go red
 - [ ] Final STATUS.md update summarizing total lesson count, tracks, and any
       remaining rough edges for George to look at when he is back
