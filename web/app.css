@@ -169,3 +169,35 @@ canvas { display: block; max-width: 100%; height: auto; border-radius: var(--rad
   header.top, nav.tabs, button { display: none !important; }
   body { background: #fff; }
 }
+
+/* Diagrams (Phase 9). Static by default; animated only when motion is allowed. */
+.diagram { margin: var(--sp-4) 0; padding: var(--sp-3); background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); text-align: center; }
+.diagram svg { width: 100%; height: auto; max-height: 300px; display: block; margin: 0 auto; }
+.diagram figcaption { font-size: .85rem; margin-top: var(--sp-2); }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes dg-rot { to { transform: rotate(360deg); } }
+  @keyframes dg-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes dg-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @keyframes dg-grow { from { opacity: 0; transform: scaleY(.1); } to { opacity: 1; transform: none; } }
+  @keyframes dg-pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes dg-cross { from { transform: translateX(-22px); } to { transform: translateX(46px); } }
+  .dg-spin { transform-origin: 150px 90px; animation: dg-rot 12s linear infinite; }
+  .dg-spin.s1 { animation-duration: 5s; } .dg-spin.s2 { animation-duration: 9s; } .dg-spin.s3 { animation-duration: 16s; }
+  .dg-draw { stroke-dasharray: 1; animation: dg-draw 1.6s var(--ease) both; }
+  .dg-step { animation: dg-in .5s var(--ease) both; animation-delay: calc(var(--i, 0) * .25s); }
+  .dg-grow { transform-box: fill-box; transform-origin: bottom; animation: dg-grow .8s var(--ease) both; animation-delay: calc(var(--i, 0) * .25s); }
+  .dg-pulse { animation: dg-pulse 1.6s ease-in-out infinite; }
+  .dg-cross { animation: dg-cross 3s ease-in-out infinite alternate; }
+}
+.learn-block { margin: var(--sp-4) 0; padding: var(--sp-3) var(--sp-4); border-left: 3px solid var(--accent); background: var(--surface2); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+.learn-block .step { margin: 0 0 var(--sp-1); }
+.learn-block.why { border-left-color: var(--amber); }
+.learn-block.ex { border-left-color: var(--cyan); }
+textarea { width: 100%; background: var(--surface2); color: var(--ink); border: 1px solid var(--line2); border-radius: var(--radius-sm); padding: 10px 12px; font: inherit; min-height: 80px; resize: vertical; }
+.stepper { display: flex; gap: var(--sp-2); margin-bottom: var(--sp-3); }
+.stepper span { flex: 1; height: 4px; border-radius: 2px; background: var(--line); }
+.stepper span.on { background: var(--cyan); }
+.board { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3); }
+.board button { margin: 0; }
+.board button.sel { border-color: var(--cyan); }
+.board button.done { opacity: .5; }

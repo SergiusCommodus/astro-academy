@@ -18,7 +18,10 @@
           "Password"
         ],
         "answer": 2
-      }
+      },
+      "why": "Accountants explain technical rules to clients and colleagues all day, and a structured prompt turns a generic AI answer into a usable first draft.",
+      "example": "Weak: 'Explain depreciation.' Strong: 'Role: staff accountant. Task: explain straight-line depreciation. Context: the client is a landscaper who bought a $12,000 mower with a 5-year life and no salvage value. Format: 4 sentences, then one line showing the yearly expense.' The strong version should give $12,000 / 5 = $2,400 a year, which you still check yourself.",
+      "explain": "In your own words, describe the four parts of a prompt and say which one you would most often forget when asking AI about an accounting topic."
     },
     {
       "id": "acct-draft",
@@ -32,7 +35,10 @@
           "A formatting question"
         ],
         "answer": 0
-      }
+      },
+      "why": "Clients often need tax and accounting ideas explained in plain words, and AI can produce a clean first draft so you spend your time on judgment.",
+      "example": "Weak: 'Write an email about taxes.' Strong: 'Role: accountant. Task: draft an email explaining why a sole proprietor pays estimated tax each quarter. Context: the reader has no accounting background; use no real names or amounts. Format: 5 sentences, friendly tone.' You then read it, add the real details yourself in your approved system, and fix anything inaccurate before it goes out.",
+      "explain": "Explain why you must review an AI-drafted client email before sending it, and name one thing you would never put into the prompt."
     },
     {
       "id": "acct-summarize",
@@ -46,7 +52,10 @@
           "Skip checking"
         ],
         "answer": 1
-      }
+      },
+      "why": "Standards, rulings and guidance run to dozens of pages, so a quick summary helps you decide what deserves a careful read.",
+      "example": "Weak: 'Summarize this.' Strong: 'Summarize the public guidance I pasted in 5 bullets for a busy partner. Include who is affected, what changes and the effective date.' Then open the original and confirm the effective date and the scope yourself, because summaries can drop or invent exactly those details.",
+      "explain": "Describe how you would check an AI summary of a long standard before relying on it, and which details you would verify first."
     },
     {
       "id": "acct-verify",
@@ -60,7 +69,10 @@
           "Round it"
         ],
         "answer": 1
-      }
+      },
+      "why": "A wrong number or a rule that does not exist in a client deliverable is a professional liability, however confident the AI sounded.",
+      "example": "You ask AI for 7.5% of $48,200 and it says $3,651. You recompute: 48,200 x 0.075 = $3,615, so the digits were transposed. Later it cites a code section for a deduction rule, so you search the current code or standard to confirm that the section exists and says what the AI claimed.",
+      "explain": "Explain your two-step check for AI output in accounting, one step for numbers and one for rules, and why confident wording is not proof."
     },
     {
       "id": "acct-current",
@@ -74,7 +86,10 @@
           "Old class notes"
         ],
         "answer": 0
-      }
+      },
+      "why": "Standards and tax rules change every year, and falling behind affects both your clients and your continuing education requirements.",
+      "example": "Ask: 'Role: study coach. Task: build a 4-week plan of 30 minutes a week for staying current on accounting standard updates. Format: a table of week, topic and the official source type to read.' The plan is only a schedule. Each week you read the actual update from the standard setter, tax authority or professional body, not the AI's version.",
+      "explain": "Describe the reading routine you would set up to stay current, and say what role AI plays in it and what role the original source plays."
     },
     {
       "id": "acct-privacy",
@@ -88,7 +103,10 @@
           "Draft a letter using this client's SSN"
         ],
         "answer": 0
-      }
+      },
+      "why": "Clients trust you with ledgers, tax IDs and returns, and a single paste into an unapproved tool could breach confidentiality and professional standards.",
+      "example": "Weak prompt: pasting a client's name, tax ID and general ledger and asking 'why is this off?'. Strong prompt: 'Role: senior accountant. Task: list common reasons a rental property ledger differs from the bank by about $3,000. Context: generic scenario, no client data. Format: 5 bullets.' You apply the ideas to the real file inside your firm's approved systems.",
+      "explain": "Explain how you would rewrite a question about a real client so it can be asked safely, and who you would ask if you were unsure of the rule."
     },
     {
       "id": "acct-reconcile",
@@ -102,7 +120,10 @@
           "Ignore it"
         ],
         "answer": 1
-      }
+      },
+      "why": "Reconciliations catch errors, fraud and timing gaps before they reach financial statements, and every unexplained difference is a question a reviewer will ask.",
+      "example": "The bank statement shows $10,450 and the ledger shows $10,730. Subtract an outstanding check of $250 and add a deposit in transit of $500 to the bank side: $10,700. Subtract an unrecorded $30 bank fee from the ledger: $10,700. Both sides now agree. AI can flag a duplicate or a round-number outlier to look at, but you confirm each item against the source documents.",
+      "explain": "Walk through why a bank balance and a ledger balance can differ, and describe what you would do with an item AI flags as suspicious."
     },
     {
       "id": "acct-evidence",
@@ -116,7 +137,10 @@
           "Skip the source documents"
         ],
         "answer": 1
-      }
+      },
+      "why": "Reviewers, auditors and your future self need to follow what you did, and work that cannot be traced is hard to defend.",
+      "example": "A weak note says 'Cash looks fine.' A strong work paper line says: 'Bank reconciliation, prepared by initials, source: bank statement and ledger, reconciling items agreed to the statement, conclusion: no unexplained difference. AI was used to draft the explanation of reconciling items; I verified each against source documents.' A reviewer can now retrace every step.",
+      "explain": "List the four things a good work paper shows, and explain what extra note you would add when AI helped with part of the work."
     },
     {
       "id": "acct-iterate",
@@ -130,7 +154,10 @@
           "Try again"
         ],
         "answer": 1
-      }
+      },
+      "why": "Accountants rarely get the right explanation on the first try, and specific follow-ups are faster than rewriting from scratch.",
+      "example": "AI gives a long explanation of accruals. Weak follow-up: 'Make it better.' Strong follow-up: 'Cut it to 4 sentences and add one example of a $1,200 December utility bill that is paid in January.' The second version targets length and content, so the next draft is much closer to usable.",
+      "explain": "Give two specific follow-up instructions you could use on an AI draft about an accounting concept, and say why they beat 'make it better'."
     },
     {
       "id": "acct-workflow",
@@ -144,7 +171,10 @@
           "Skipping verification when output looks polished"
         ],
         "answer": 0
-      }
+      },
+      "why": "A written routine keeps busy-season shortcuts from becoming confidentiality or accuracy mistakes.",
+      "example": "A sample checklist: 1) Write role, task, context and format. 2) Remove names, tax IDs and ledger data. 3) Use only firm-approved tools. 4) Recompute every number the AI gives. 5) Confirm each rule in the current standard or code. 6) Note in the work paper how AI was used. Keep it on one page next to your desk.",
+      "explain": "Write out your own personal AI checklist for accounting work in 4 to 6 steps and say which step you are most likely to skip."
     }
   ]
 }

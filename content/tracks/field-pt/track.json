@@ -18,7 +18,10 @@
           "Password"
         ],
         "answer": 2
-      }
+      },
+      "why": "Physical therapists write handouts, summaries and notes all day, and a structured prompt turns a vague AI request into a draft that is quick to review.",
+      "example": "Weak prompt: 'Write about knee exercises.' Strong prompt: 'Role: physical therapist. Task: draft a 5 step explanation of a straight leg raise. Context: adult beginner after a general knee strengthening referral. Format: numbered list, 6th grade reading level.' The strong version tells the AI who it is, what to produce, who it is for and how to shape it, and it contains no name, date or record number.",
+      "explain": "Explain in your own words the four parts of a strong prompt and why none of them should include patient identifiers."
     },
     {
       "id": "pt-home-program",
@@ -32,7 +35,10 @@
           "Skip review"
         ],
         "answer": 1
-      }
+      },
+      "why": "Patients are more likely to follow a home program they can read and remember, and AI can speed up drafting clear handouts for your review.",
+      "example": "A therapist asks for a handout on a seated hamstring stretch for an adult beginner, as a numbered list at a 6th grade level. The draft says 'pull your toes toward you' without telling the patient what a mild stretch should feel like or when to stop. The therapist adds that guidance from their own training, checks it fits the patient in front of them, and only then prints it, with no name or identifiers on the draft.",
+      "explain": "Explain how you would turn an AI drafted exercise handout into something safe to give a patient, step by step."
     },
     {
       "id": "pt-summarize",
@@ -46,7 +52,10 @@
           "Delete the paper"
         ],
         "answer": 1
-      }
+      },
+      "why": "Clinicians rarely have time to read every paper, so a quick summary helps decide which studies deserve a close read before changing practice.",
+      "example": "You paste a study abstract and ask: 'Summarize in 5 bullets for a busy colleague, listing population, intervention, comparison and main result.' The summary says the intervention 'significantly improved function' but leaves out that the sample was small and followed for a short time. A good follow-up is 'What were the sample size and follow-up length?', then you open the paper to confirm the answer.",
+      "explain": "Explain why an AI summary is a starting point and what you would check in the original paper before changing your practice."
     },
     {
       "id": "pt-verify",
@@ -60,7 +69,10 @@
           "Nobody"
         ],
         "answer": 1
-      }
+      },
+      "why": "A confident but wrong exercise progression or invented citation given to a patient can cause harm, and the clinician carries the responsibility.",
+      "example": "AI drafts a progression plan and cites a study to support it. You search for the citation and cannot find it, so you treat it as possibly invented. You then check the progression criteria against a clinical practice guideline and your own examination findings, and you change the plan where they disagree.",
+      "explain": "Explain what you would do if an AI answer included a citation you could not find, and why you stay responsible for the content."
     },
     {
       "id": "pt-current",
@@ -74,7 +86,10 @@
           "An AI chat with no sources"
         ],
         "answer": 1
-      }
+      },
+      "why": "Evidence and guidelines in rehabilitation keep changing, and your license requires ongoing learning, so you need a habit that is realistic and reliable.",
+      "example": "A therapist sets aside time each week to read one clinical practice guideline update or journal article. They ask AI to turn a list of article titles into a reading plan sorted by topic, then read the sources themselves. They also keep track of continuing education hours required by their state licensing board.",
+      "explain": "Explain how you would use AI to organize your reading while still relying on guidelines and journals for what you change in practice."
     },
     {
       "id": "pt-soap",
@@ -88,7 +103,10 @@
           "Plan"
         ],
         "answer": 1
-      }
+      },
+      "why": "Clear documentation supports continuity of care and justifies the care you provide, and a consistent SOAP structure makes notes faster to write and easier for others to read.",
+      "example": "A patient says the knee aches on stairs (Subjective). You record knee flexion range and a strength grade at the time of the visit (Objective). You interpret that function is limited by weakness and stiffness (Assessment), and you list next steps such as the exercises to progress and the follow-up visit (Plan). If you ask AI to tidy your typed shorthand into this format, you check that every measurement is still yours and unchanged.",
+      "explain": "Explain what goes in each part of a SOAP note and give one example item for each from a patient visit."
     },
     {
       "id": "pt-hipaa",
@@ -102,7 +120,10 @@
           "A photo of the chart"
         ],
         "answer": 1
-      }
+      },
+      "why": "A privacy breach harms the patient and your organization, and casual use of public AI tools is an easy way to cause one.",
+      "example": "Safe prompt: 'How can I progress a rotator cuff strengthening program for a general adult patient?' Unsafe prompt: one that includes the patient's full name, date of birth and record number from the chart. Even if you remove the name, details like dates and a rare condition might still identify someone, so you follow your organization's policy on approved tools.",
+      "explain": "Explain which details count as identifiers and why removing them is a step, not a guarantee, when using AI tools."
     },
     {
       "id": "pt-outcomes",
@@ -116,7 +137,10 @@
           "Visual analog pain scale only"
         ],
         "answer": 0
-      }
+      },
+      "why": "Standardized measures give you objective numbers to show progress, guide decisions and communicate with patients, payers and other clinicians.",
+      "example": "You test an older adult with the Timed Up and Go at the first visit and again several weeks later to see whether mobility has changed. You also use the Berg Balance Scale for balance and the Lower Extremity Functional Scale for patient reported lower limb function. If AI explains a measure's scoring, you confirm the details against the published instructions and interpret the result for your patient.",
+      "explain": "Explain what an outcome measure is for and how you would choose between a balance measure and a lower limb function measure for a patient."
     },
     {
       "id": "pt-iterate",
@@ -130,7 +154,10 @@
           "Try again"
         ],
         "answer": 1
-      }
+      },
+      "why": "Busy clinicians save time when they steer an AI draft with a few precise follow-ups instead of starting over each time.",
+      "example": "First prompt: 'Explain what a rotator cuff is to a patient.' The reply is long and technical. Weak follow-up: 'Make it better.' Strong follow-up: 'Rewrite as 5 short bullets for a beginner, with one everyday example.' The second follow-up tells the AI the length, format, audience and a required example.",
+      "explain": "Explain why a specific follow-up works better than a vague one and give your own example for a patient education draft."
     },
     {
       "id": "pt-workflow",
@@ -144,7 +171,10 @@
           "Skipping verification when output looks polished"
         ],
         "answer": 0
-      }
+      },
+      "why": "Under time pressure it is easy to skip safeguards, and a short written checklist makes safe AI use a habit in a busy clinic.",
+      "example": "A therapist keeps a card by their computer: 1) Role, task, context, format. 2) No names or identifiers. 3) Is this tool approved? 4) Check facts against a trusted source. 5) Review as the clinician before use. Before drafting a handout, they run through the card in under a minute.",
+      "explain": "Write out your own AI checklist for physical therapy in your own words and explain why each item is on it."
     }
   ]
 }

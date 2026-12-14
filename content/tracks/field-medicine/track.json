@@ -18,7 +18,10 @@
           "Password"
         ],
         "answer": 2
-      }
+      },
+      "why": "Physicians spend much of their day writing, and a well structured prompt produces a more useful draft while keeping identifiable data out.",
+      "example": "Weak prompt: 'Explain diabetes tests.' Strong prompt: 'Role: physician. Task: explain what an A1c test measures. Context: newly concerned adult patient with no medical background. Format: 5 sentences, plain language.' The strong version defines the speaker, job, audience and format, and it contains no patient identifiers.",
+      "explain": "Explain in your own words the four parts of a strong prompt and why identifiable patient data stays out of public tools."
     },
     {
       "id": "med-draft",
@@ -32,7 +35,10 @@
           "Post it publicly"
         ],
         "answer": 1
-      }
+      },
+      "why": "Documentation and patient education take a large share of clinical time, and AI can produce first drafts you then check and edit.",
+      "example": "A physician asks for a short plain language explanation of what an A1c test measures, in 5 sentences. The draft is clear but implies one result fits every patient. The physician edits it to reflect their own practice, reviews it, and uses it as a handout. If they wanted AI help with a real note, they would first check whether their institution approved the tool for that use.",
+      "explain": "Explain how you would use AI for a patient education draft and what policy checks come before using it with any real note."
     },
     {
       "id": "med-summarize",
@@ -46,7 +52,10 @@
           "Citing the summary"
         ],
         "answer": 1
-      }
+      },
+      "why": "The volume of literature is far greater than anyone can read, so triaging papers quickly helps while still protecting you from relying on errors.",
+      "example": "You paste a trial abstract and ask: 'Summarize in 5 bullets for a busy colleague: population, intervention, comparison, main result, and main limitation.' The summary may omit a limitation or misstate a result. You use it to decide whether the paper deserves a close read, then check the numbers in the original.",
+      "explain": "Explain how you would use an AI paper summary to decide what to read, and why you would not cite the summary itself."
     },
     {
       "id": "med-verify",
@@ -60,7 +69,10 @@
           "The prompt"
         ],
         "answer": 1
-      }
+      },
+      "why": "Incorrect diagnoses, doses or treatment decisions can harm patients, and responsibility remains with the licensed clinician, not the tool.",
+      "example": "AI proposes a treatment approach and gives a citation. You cannot find the paper, so you treat it as possibly invented and look up the recommendation in a specialty society guideline. You apply it to your own patient using your judgment, and you do not rely on the AI statement alone.",
+      "explain": "Explain why AI output is only a draft in medicine and who makes the final clinical decision."
     },
     {
       "id": "med-current",
@@ -74,7 +86,10 @@
           "AI chat logs"
         ],
         "answer": 0
-      }
+      },
+      "why": "Medical knowledge changes quickly, and a sustainable reading routine helps you keep your practice aligned with current evidence.",
+      "example": "A physician follows specialty society guideline updates, scans a few peer reviewed journals each week, and completes continuing medical education. They ask AI to group a list of article titles into a reading plan by topic, then read the sources and check each claim. They never act on a guideline claim they have only seen in an AI answer.",
+      "explain": "Explain how you would stay current in medicine, and how AI can help plan your reading without replacing the sources."
     },
     {
       "id": "med-privacy",
@@ -88,7 +103,10 @@
           "Use it only after hours"
         ],
         "answer": 0
-      }
+      },
+      "why": "HIPAA and institutional policies protect patients, and putting identifiable data in an unapproved tool can create legal and ethical problems for you and your organization.",
+      "example": "A physician wants help rewording an explanation for a patient. They write a general prompt without any identifiers and use a tool their organization has approved. If they were unsure whether a tool was approved for clinical data, they would ask their compliance or IT team first rather than assume it is private.",
+      "explain": "Explain what you would check before using an AI tool with anything related to a patient, and why your institution's rules may be stricter than HIPAA alone."
     },
     {
       "id": "med-differential",
@@ -102,7 +120,10 @@
           "Ordering extra tests"
         ],
         "answer": 1
-      }
+      },
+      "why": "Missing a rare but dangerous cause is a classic diagnostic error, and an AI suggestion can feed anchoring just as an early hunch can.",
+      "example": "A clinician lists their top three possible causes for a set of symptoms and then asks AI for other possibilities to consider. The AI adds a less common cause the clinician had not thought of, which prompts them to ask a further history question. The clinician still examines the patient and decides, and they stay alert to the first idea crowding out better ones.",
+      "explain": "Explain what a differential diagnosis is, what anchoring means, and how you would use AI without letting it anchor you."
     },
     {
       "id": "med-evidence",
@@ -116,7 +137,10 @@
           "A well-run randomized controlled trial"
         ],
         "answer": 2
-      }
+      },
+      "why": "Deciding how much weight a study deserves helps you avoid changing care based on weak evidence or ignoring strong evidence.",
+      "example": "You see a case report describing a good outcome with a treatment and a systematic review of randomized controlled trials on the same treatment. The review generally carries more weight because the design reduces bias. Still, you ask whether the trials were large enough and whether their patients resemble the one in front of you.",
+      "explain": "Explain the evidence hierarchy in your own words and why study design is not the only thing that decides how useful a study is for your patient."
     },
     {
       "id": "med-iterate",
@@ -130,7 +154,10 @@
           "Try again"
         ],
         "answer": 1
-      }
+      },
+      "why": "Short, specific follow-ups can turn a rough AI draft into something clear enough to use, which saves time on busy days.",
+      "example": "First prompt: 'Explain hypertension to a patient.' The reply is long and technical. Weak follow-up: 'Make it better.' Strong follow-up: 'Rewrite as 5 bullets for a beginner, with one everyday example.' The strong version states length, audience and an example to include.",
+      "explain": "Explain why specific follow-ups beat vague ones and give an example of your own for a patient explanation."
     },
     {
       "id": "med-workflow",
@@ -144,7 +171,10 @@
           "Skipping verification when output looks polished"
         ],
         "answer": 0
-      }
+      },
+      "why": "A short written routine makes safe AI use consistent, especially when you are busy or tired and more likely to skip steps.",
+      "example": "A physician keeps a short checklist: 1) Role, task, context, format. 2) No identifiable patient data. 3) Is this tool approved? 4) State that the output is a draft for clinician review. 5) Verify facts in a trusted source. Before asking AI to reword an education handout, they run through it in under a minute.",
+      "explain": "Write your own AI checklist for medicine in your own words and explain why each item is on it."
     }
   ]
 }

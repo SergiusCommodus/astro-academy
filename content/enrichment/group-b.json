@@ -1,0 +1,157 @@
+{
+  "anatomy": {
+    "biceps": {
+      "why": "Biceps brachii crosses two joints, and its nerve and C5 and C6 root values underpin the biceps reflex used in clinical testing.",
+      "example": "A client lifts a bar with palms facing up (a supinated curl) and then with palms facing down. The supinated curl feels stronger because biceps inserts on the radial tuberosity, so it both flexes the elbow and supinates the forearm. If the musculocutaneous nerve (C5 and C6) were injured, both elbow flexion and supination would be weak, and the biceps tendon reflex, which tests C5 and C6, would be reduced.",
+      "explain": "Explain in your own words how biceps brachii can both bend the elbow and turn the palm up, and name its nerve."
+    },
+    "deltoid": {
+      "why": "The deltoid powers arm elevation, and its axillary nerve is at risk in shoulder dislocations and humeral neck fractures, a common clinical exam point.",
+      "example": "A patient has a dislocated shoulder and, afterward, cannot lift the arm out to the side beyond the first few degrees and has numb skin over the lateral upper arm. The deltoid inserts on the deltoid tuberosity and its middle fibers abduct the arm, so losing the axillary nerve (C5 and C6) removes most of that action. Supraspinatus can still start abduction, which is why only the first few degrees remain.",
+      "explain": "Describe what each third of the deltoid does to the arm and which nerve supplies the whole muscle."
+    },
+    "quadriceps": {
+      "why": "The quadriceps is the main knee extensor for stairs, standing up and sport, and knee extension strength is a core outcome in lower limb rehabilitation and assessment.",
+      "example": "A person with a femoral nerve (L2 to L4) injury finds the knee buckles when they walk down stairs, because the quadriceps can no longer extend the knee against gravity. In a kick, rectus femoris is the part that also flexes the hip, since it alone arises from the anterior inferior iliac spine. The patellar tendon reflex, which tests L3 and L4, would be weak or absent.",
+      "explain": "Explain why rectus femoris acts at both the hip and the knee while the three vasti act only at the knee."
+    },
+    "gluteus-maximus": {
+      "why": "Gluteus maximus is the key hip extensor for climbing, rising from a chair and sprinting, so weakness here explains many gait and lifting problems that therapists assess.",
+      "example": "A patient with an inferior gluteal nerve (L5 to S2) injury can walk on level ground but struggles to rise from a low chair or climb stairs, because hip extension from a flexed position is weak. When you stand from a deep squat, gluteus maximus pulls the femur back through its gluteal tuberosity and iliotibial tract attachments, extending the hip. Do not confuse this with the superior gluteal nerve, which supplies gluteus medius and minimus.",
+      "explain": "Explain in your own words what gluteus maximus does when you stand up from a squat and which nerve makes it work."
+    },
+    "rotator-cuff": {
+      "why": "Rotator cuff tears and tendinopathy are among the most common shoulder problems, so knowing each muscle and its job helps with both exams and movement assessment.",
+      "example": "A patient cannot start lifting the arm out to the side, but once a helper raises it a little, the deltoid can carry on. That pattern points to supraspinatus, which initiates abduction and is supplied by the suprascapular nerve. If the same patient cannot rotate the arm inward behind the back, subscapularis is a suspect, since it medially rotates the arm.",
+      "explain": "Name the four SITS muscles and explain in your own words how together they keep the humeral head centered in the glenoid."
+    },
+    "pectoralis-major": {
+      "why": "Pectoralis major drives pushing, throwing and hugging movements, and its tendon insertion matters for understanding strength training injuries and surface anatomy of the chest and armpit.",
+      "example": "In a flat bench press the sternocostal head pulls the humerus across the chest, adducting and medially rotating the arm. Switching to an incline press brings the clavicular head in more, because it also flexes the arm. Both heads converge on the lateral lip of the intertubercular groove, and the medial and lateral pectoral nerves supply them.",
+      "explain": "Explain how the two heads of pectoralis major differ in origin and action while sharing a single insertion."
+    },
+    "latissimus-dorsi": {
+      "why": "Latissimus dorsi powers pull-ups, rowing and swimming, and its broad attachments link arm, spine and pelvis, making it a common exam topic.",
+      "example": "During a pull-up from a dead hang, the arms start overhead and are pulled down toward the sides. Latissimus dorsi does this by extending and adducting the humerus through its insertion on the floor of the intertubercular groove, assisted by medial rotation. The thoracodorsal nerve (C6 to C8) supplies it, so damage to that nerve would weaken the pull-down movement but leave the long thoracic nerve territory, serratus anterior, unaffected.",
+      "explain": "Explain which arm movements latissimus dorsi produces and how you would tell its nerve apart from the long thoracic and axillary nerves."
+    },
+    "hamstrings": {
+      "why": "Hamstring strains are very common in sprinting and kicking sports, so knowing the shared origin, actions and split nerve supply helps with injury assessment and exam answers.",
+      "example": "A sprinter feels a sudden pull at the back of the thigh near the buttock fold. The hamstrings arise from the ischial tuberosity, cross both the hip and knee, and extend the hip while flexing the knee, so they work hard as the leg swings forward and the foot lands. The tibial division of the sciatic nerve supplies most of them, while the short head of biceps femoris, which arises from the linea aspera, is supplied by the common fibular division.",
+      "explain": "Explain why most of the hamstrings act at both the hip and the knee, and which part is the exception."
+    },
+    "gastrocnemius": {
+      "why": "Gastrocnemius powers walking, running and jumping through the Achilles tendon, and Achilles injuries and calf testing are routine in physical therapy and sports medicine.",
+      "example": "A person does calf raises with a straight knee and then with a bent knee. The straight knee version is dominated by gastrocnemius, which arises from the femoral condyles and plantar flexes the ankle through the calcaneal tendon. Bending the knee shortens the gastrocnemius so the deeper soleus has to do more of the work. The tibial nerve (S1 and S2) supplies it, and the ankle jerk reflex tests those roots.",
+      "explain": "Explain why gastrocnemius acts at the knee as well as the ankle, and how bending the knee changes its role."
+    },
+    "iliopsoas": {
+      "why": "Iliopsoas is the strongest hip flexor and links the lumbar spine to the thigh, so it features in posture, gait, low back and hip assessments.",
+      "example": "A patient sits on the edge of a table and tries to lift the thigh against resistance. Iliopsoas produces that hip flexion by pulling on the lesser trochanter, with psoas major arising from the lumbar vertebrae and iliacus from the iliac fossa. Weakness in this test could involve the femoral nerve, which supplies iliacus, or the L1 to L3 ventral rami that supply psoas major.",
+      "explain": "Explain how the two parts of iliopsoas start in different places but share one insertion and one main action."
+    }
+  },
+  "finance": {
+    "compound": {
+      "why": "Compounding explains why starting to save early matters so much and why debt can grow faster than people expect.",
+      "example": "Suppose you put 5000 into an account that pays 7 percent a year and leave it for 10 years. The formula gives 5000 x 1.07^10, which is about 5000 x 1.967 = 9836. Simple interest on the same amount would only give 5000 + (5000 x 0.07 x 10) = 8500, so the extra 1336 comes from interest earning interest.",
+      "explain": "Explain in your own words why 1000 at 10 percent grows to more than 1200 over two years."
+    },
+    "budget-50-30-20": {
+      "why": "A simple split gives you a quick way to see where your money is going and whether saving is getting enough room.",
+      "example": "Take monthly after-tax income of 3000. The guideline suggests 1500 for needs such as rent, food and transport, 900 for wants such as dining out and hobbies, and 600 for saving and debt repayment. If your rent and bills already cost 1800, you would adjust, perhaps trimming wants to 700 so you still keep 500 or more for saving.",
+      "explain": "Describe how you would adjust the 50/30/20 shares if your needs cost more than half of your income."
+    },
+    "emergency-fund": {
+      "why": "A cash cushion keeps a surprise bill or job loss from turning into high interest debt.",
+      "example": "Say your essential expenses (rent, utilities, groceries, insurance, transport) add up to 2400 a month. A three to six month target is then 3 x 2400 = 7200 up to 6 x 2400 = 14400. If you can save 300 a month, reaching the lower target takes 24 months, so you might start with a first milestone of one month, 2400.",
+      "explain": "Explain what counts as essential expenses and why an emergency fund should be easy to reach."
+    },
+    "index-funds": {
+      "why": "Index funds are a common low cost way to own many companies at once, so understanding them helps you read about investing with confidence.",
+      "example": "Imagine a fund that tracks an index of 500 companies, and one company makes up 1 percent of the fund. If that company's stock drops 50 percent, the fund falls about 0.5 percent from that holding, which on 10000 invested is about 50. Owning only that single stock would have lost 5000, which shows how holding many companies spreads risk. This is education, not investment advice.",
+      "explain": "Explain in your own words what an index fund holds and why that spreads risk across many companies."
+    },
+    "apr": {
+      "why": "Knowing APR helps you compare loans and understand why carrying a credit card balance quietly costs so much.",
+      "example": "Carry a 2000 balance for one year with no payments made. At 25 percent APR the yearly cost is roughly 2000 x 0.25 = 500 in interest, while at 5 percent it is about 2000 x 0.05 = 100. Monthly, the card charges around 25 / 12 = 2.08 percent, or about 41.67 on 2000, and paying the full statement balance each month avoids that interest.",
+      "explain": "Explain why the same balance costs much more at 25 percent APR than at 5 percent."
+    },
+    "credit-score": {
+      "why": "Your credit score can affect loan approvals, interest rates and sometimes rental applications, so knowing what moves it helps you act on the right habits.",
+      "example": "Suppose you have a 5000 total credit limit and a 1500 balance, so you are using 1500 / 5000 = 30 percent of your available credit. Paying the balance down to 500 lowers that to 10 percent, which usually helps the score. Paying every bill on time matters even more, since payment history is the largest factor.",
+      "explain": "Explain in your own words which two habits matter most for a FICO score and why."
+    },
+    "inflation": {
+      "why": "Inflation quietly shrinks what your money can buy, which is why savings and investment returns are judged against it.",
+      "example": "With 3 percent inflation, something that costs 100 today costs about 100 x 1.03^10 = 134 after 10 years. If your 1000 sits in an account paying 1 percent, after one year you have 1010, but what cost 1000 now costs 1030. Your balance grew, but 1010 / 1030 is only about 98 percent of your old buying power.",
+      "explain": "Explain what it means to lose purchasing power even when your account balance goes up."
+    },
+    "diversification": {
+      "why": "Spreading money across many holdings limits the damage from any one failure, which is a basic principle behind sensible long term investing.",
+      "example": "Put 10000 into one company that then falls 40 percent, and you lose 4000. Spread the same 10000 evenly over 20 companies, which is 500 each, and the same 40 percent fall costs only 200. If the whole market falls 20 percent, both portfolios lose about 2000, which shows what diversification cannot remove.",
+      "explain": "Explain which risk diversification reduces and which risk it cannot remove."
+    },
+    "marginal-tax": {
+      "why": "Understanding brackets clears up the common fear that a raise could leave you with less take-home pay.",
+      "example": "Use a made up system with 10 percent on income up to 10000 and 20 percent on income above that. On 12000 of income you pay 1000 + (2000 x 0.20) = 1400. After a 1000 raise to 13000 you pay 1000 + (3000 x 0.20) = 1600, so the raise costs 200 in extra tax and you keep 800 of it.",
+      "explain": "Explain in your own words why moving into a higher bracket does not tax all of your income at the higher rate."
+    },
+    "debt-payoff": {
+      "why": "Choosing a payoff order can save money or keep you motivated, so knowing both methods helps you pick a plan you will stick with.",
+      "example": "Say you have card A with a 500 balance at 12 percent and card B with a 4000 balance at 24 percent, and 100 extra each month after minimums. B charges about 4000 x 0.02 = 80 interest a month, while A charges about 500 x 0.01 = 5. The avalanche method sends the extra 100 to B to cut interest fastest, while the snowball method clears A first for a quick win.",
+      "explain": "Explain the difference between the avalanche and snowball methods and when you might choose each."
+    }
+  },
+  "aura-styling": {
+    "color-basics": {
+      "why": "Choosing colors that suit your skin makes outfits look more polished and helps you shop with less guesswork.",
+      "example": "Stand by a window in daylight and hold a navy shirt, then an olive one, then a soft white one under your chin. Look at whether your skin looks even and healthy or tired and shadowed with each one. Keep notes or photos of the top two or three so you can reuse them as a base when shopping.",
+      "explain": "Describe how you would test which colors work for you and why natural light and holding them near your face matter."
+    },
+    "fit-first": {
+      "why": "Good fit is the fastest way to look sharp on any budget, and small tailoring fixes cost far less than replacing a garment.",
+      "example": "You try on a jacket in a store and check three things. The shoulder seams sit at the edge of your shoulders, the sleeves end near your wrist bone, and the front closes without pulling. If the sleeves are slightly long, a tailor can shorten them, but wrong shoulders are very hard to fix, so you pass on that jacket.",
+      "explain": "Explain why fit matters more than price and which fit points you would check first on a jacket."
+    },
+    "grooming-routine": {
+      "why": "A short, steady grooming routine makes you look and feel put together without needing lots of products.",
+      "example": "A simple morning might be washing your face, applying moisturizer, then sunscreen of SPF 30 or higher, which takes about three minutes. Once a week you trim your nails, and every four to six weeks you book a haircut. Doing this daily and on schedule beats trying many products now and then.",
+      "explain": "Describe your own minimal daily grooming routine and explain why consistency matters more than product count."
+    }
+  },
+  "aura-fitness": {
+    "overload": {
+      "why": "Your body adapts only when asked to do slightly more than it is used to, so gradual progression is how steady improvement happens.",
+      "example": "Suppose you do 3 sets of 8 reps of a movement with a light weight and finish with good form. Next week you might add a rep to each set, then after reaching 3 sets of 10 you add a small amount of weight and drop back to 8 reps. Small steps like this keep form clean and let your body adjust. Check with a doctor first if you have health concerns.",
+      "explain": "Explain what progressive overload means and name two ways you could increase demand gradually."
+    },
+    "recovery": {
+      "why": "Fitness gains show up during rest, so enough sleep and rest days help you train consistently and feel better.",
+      "example": "Imagine someone who trains hard five days a week but sleeps only five hours a night and feels sluggish. They aim for 7 to 9 hours by setting a regular bedtime, and they plan one or two lighter days each week. Over time training feels easier because recovery keeps pace with the effort.",
+      "explain": "Explain why rest days and sleep are part of training and not a break from it."
+    },
+    "nutrition-basics": {
+      "why": "Simple, balanced eating supports energy and recovery, and knowing when to get tailored advice keeps you from relying on generic claims.",
+      "example": "A basic plate might be half vegetables, a portion of protein like beans, fish or chicken, a portion of whole grains, and a little healthy fat such as olive oil, with water alongside. Someone with a medical condition, allergy or special goal would ask a registered dietitian or doctor to adjust this. The plate is a general starting idea, not a personal prescription.",
+      "explain": "Describe a balanced meal in your own words and explain when you should ask a registered dietitian or doctor."
+    }
+  },
+  "aura-presence": {
+    "posture": {
+      "why": "Your posture affects how approachable and confident you appear, and a small habit can change first impressions in meetings and conversations.",
+      "example": "Before walking into a meeting, plant your feet about shoulder width apart, let your shoulders drop back and down, and balance your weight evenly. Keep your hands visible rather than crossed over your chest. A phone reminder a few times a day prompts you to reset, so open posture slowly becomes your default.",
+      "explain": "Describe what an open stance looks like and how you would build the habit of resetting your posture."
+    },
+    "listening": {
+      "why": "People remember how heard they felt, so active listening builds trust at work and in personal relationships.",
+      "example": "A colleague says the deadline has moved. You turn toward them, put your phone face down, nod, and say, So the deadline moved to Friday, and that affects the review. They confirm or correct you, and you both leave with the same understanding. This short reflection also catches misunderstandings early.",
+      "explain": "Explain in your own words what reflecting back means and give a short example of how you would do it."
+    },
+    "calm": {
+      "why": "A calm response under pressure helps you think clearly and shows composure in interviews, presentations and tense conversations.",
+      "example": "Before a presentation your heart is racing, so you breathe in for four counts and out for six, repeating for about a minute. When a tough question arrives, you pause for a breath rather than answer instantly. The pause gives you time to choose your words and signals you are in control.",
+      "explain": "Explain how a slower exhale and a short pause help you stay composed, and when you would use them."
+    }
+  }
+}

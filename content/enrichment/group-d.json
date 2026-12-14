@@ -1,0 +1,210 @@
+{
+  "field-accounting": {
+    "prompt-basics": {
+      "why": "Accountants explain technical rules to clients and colleagues all day, and a structured prompt turns a generic AI answer into a usable first draft.",
+      "example": "Weak: 'Explain depreciation.' Strong: 'Role: staff accountant. Task: explain straight-line depreciation. Context: the client is a landscaper who bought a $12,000 mower with a 5-year life and no salvage value. Format: 4 sentences, then one line showing the yearly expense.' The strong version should give $12,000 / 5 = $2,400 a year, which you still check yourself.",
+      "explain": "In your own words, describe the four parts of a prompt and say which one you would most often forget when asking AI about an accounting topic."
+    },
+    "acct-draft": {
+      "why": "Clients often need tax and accounting ideas explained in plain words, and AI can produce a clean first draft so you spend your time on judgment.",
+      "example": "Weak: 'Write an email about taxes.' Strong: 'Role: accountant. Task: draft an email explaining why a sole proprietor pays estimated tax each quarter. Context: the reader has no accounting background; use no real names or amounts. Format: 5 sentences, friendly tone.' You then read it, add the real details yourself in your approved system, and fix anything inaccurate before it goes out.",
+      "explain": "Explain why you must review an AI-drafted client email before sending it, and name one thing you would never put into the prompt."
+    },
+    "acct-summarize": {
+      "why": "Standards, rulings and guidance run to dozens of pages, so a quick summary helps you decide what deserves a careful read.",
+      "example": "Weak: 'Summarize this.' Strong: 'Summarize the public guidance I pasted in 5 bullets for a busy partner. Include who is affected, what changes and the effective date.' Then open the original and confirm the effective date and the scope yourself, because summaries can drop or invent exactly those details.",
+      "explain": "Describe how you would check an AI summary of a long standard before relying on it, and which details you would verify first."
+    },
+    "acct-verify": {
+      "why": "A wrong number or a rule that does not exist in a client deliverable is a professional liability, however confident the AI sounded.",
+      "example": "You ask AI for 7.5% of $48,200 and it says $3,651. You recompute: 48,200 x 0.075 = $3,615, so the digits were transposed. Later it cites a code section for a deduction rule, so you search the current code or standard to confirm that the section exists and says what the AI claimed.",
+      "explain": "Explain your two-step check for AI output in accounting, one step for numbers and one for rules, and why confident wording is not proof."
+    },
+    "acct-current": {
+      "why": "Standards and tax rules change every year, and falling behind affects both your clients and your continuing education requirements.",
+      "example": "Ask: 'Role: study coach. Task: build a 4-week plan of 30 minutes a week for staying current on accounting standard updates. Format: a table of week, topic and the official source type to read.' The plan is only a schedule. Each week you read the actual update from the standard setter, tax authority or professional body, not the AI's version.",
+      "explain": "Describe the reading routine you would set up to stay current, and say what role AI plays in it and what role the original source plays."
+    },
+    "acct-privacy": {
+      "why": "Clients trust you with ledgers, tax IDs and returns, and a single paste into an unapproved tool could breach confidentiality and professional standards.",
+      "example": "Weak prompt: pasting a client's name, tax ID and general ledger and asking 'why is this off?'. Strong prompt: 'Role: senior accountant. Task: list common reasons a rental property ledger differs from the bank by about $3,000. Context: generic scenario, no client data. Format: 5 bullets.' You apply the ideas to the real file inside your firm's approved systems.",
+      "explain": "Explain how you would rewrite a question about a real client so it can be asked safely, and who you would ask if you were unsure of the rule."
+    },
+    "acct-reconcile": {
+      "why": "Reconciliations catch errors, fraud and timing gaps before they reach financial statements, and every unexplained difference is a question a reviewer will ask.",
+      "example": "The bank statement shows $10,450 and the ledger shows $10,730. Subtract an outstanding check of $250 and add a deposit in transit of $500 to the bank side: $10,700. Subtract an unrecorded $30 bank fee from the ledger: $10,700. Both sides now agree. AI can flag a duplicate or a round-number outlier to look at, but you confirm each item against the source documents.",
+      "explain": "Walk through why a bank balance and a ledger balance can differ, and describe what you would do with an item AI flags as suspicious."
+    },
+    "acct-evidence": {
+      "why": "Reviewers, auditors and your future self need to follow what you did, and work that cannot be traced is hard to defend.",
+      "example": "A weak note says 'Cash looks fine.' A strong work paper line says: 'Bank reconciliation, prepared by initials, source: bank statement and ledger, reconciling items agreed to the statement, conclusion: no unexplained difference. AI was used to draft the explanation of reconciling items; I verified each against source documents.' A reviewer can now retrace every step.",
+      "explain": "List the four things a good work paper shows, and explain what extra note you would add when AI helped with part of the work."
+    },
+    "acct-iterate": {
+      "why": "Accountants rarely get the right explanation on the first try, and specific follow-ups are faster than rewriting from scratch.",
+      "example": "AI gives a long explanation of accruals. Weak follow-up: 'Make it better.' Strong follow-up: 'Cut it to 4 sentences and add one example of a $1,200 December utility bill that is paid in January.' The second version targets length and content, so the next draft is much closer to usable.",
+      "explain": "Give two specific follow-up instructions you could use on an AI draft about an accounting concept, and say why they beat 'make it better'."
+    },
+    "acct-workflow": {
+      "why": "A written routine keeps busy-season shortcuts from becoming confidentiality or accuracy mistakes.",
+      "example": "A sample checklist: 1) Write role, task, context and format. 2) Remove names, tax IDs and ledger data. 3) Use only firm-approved tools. 4) Recompute every number the AI gives. 5) Confirm each rule in the current standard or code. 6) Note in the work paper how AI was used. Keep it on one page next to your desk.",
+      "explain": "Write out your own personal AI checklist for accounting work in 4 to 6 steps and say which step you are most likely to skip."
+    }
+  },
+  "field-business-ops": {
+    "prompt-basics": {
+      "why": "Operations managers write procedures, updates and requests constantly, and a clear prompt saves editing time on every one of them.",
+      "example": "Weak: 'Write a vendor checklist.' Strong: 'Role: operations manager. Task: write a checklist for onboarding a new packaging supplier. Context: a 40-person company, no real vendor names or prices. Format: numbered list of 6 steps with an owner for each.' The strong version gives the AI who it is, what to do, what situation it is in and the shape of the answer.",
+      "explain": "Describe the four parts of a prompt and show how you would use them to ask for a checklist for a task in your own operation."
+    },
+    "ops-draft": {
+      "why": "SOPs and routine emails take hours to write from nothing, and AI can give you a structured draft to correct against how work is really done.",
+      "example": "Prompt: 'Role: operations manager. Task: write a 6-step checklist for onboarding a vendor. Context: small business, general description only. Format: numbered list, one line per step.' The draft might list steps such as collecting tax forms and setting payment terms. You then edit it to match your real approval chain and have the process owner confirm it.",
+      "explain": "Explain how you would use AI to draft a new SOP and what you would do before sharing it with your team."
+    },
+    "ops-summarize": {
+      "why": "Reports and meeting notes pile up, and a summary lets you decide what needs your attention first.",
+      "example": "Weak: 'Summarize this report.' Strong: 'Summarize the pasted weekly operations report in 5 bullets for the plant manager. List open risks first and keep every number exactly as written.' Then compare the bullets with the report, since a summary could drop a delay or change a figure.",
+      "explain": "Describe how you would ask AI to summarize a meeting and how you would check that nothing important was lost or invented."
+    },
+    "ops-verify": {
+      "why": "Decisions on staffing, inventory and cost rest on numbers, and an unchecked AI error can quietly steer them the wrong way.",
+      "example": "AI says your average order time fell 15% from 20 hours to 17. You check: 15% of 20 is 3, so 17 is correct. But when it says the drop was 'caused by the new scanner,' you ask for its assumptions and find it had no data on that, so you treat the cause as a guess to test.",
+      "explain": "Explain what you would spot check in an AI analysis and why asking the AI to show its assumptions helps."
+    },
+    "ops-current": {
+      "why": "Supply chains, tools and best practices change quickly, and a steady reading habit keeps your decisions from going stale.",
+      "example": "Set a 30 minute weekly slot. Paste public articles you are allowed to use and ask: 'Summarize each in 3 bullets and tag it: supplier, logistics, quality or software.' Keep the links so you can open the original when something affects a decision. Compare what you read against your own metrics before acting.",
+      "explain": "Describe your weekly reading habit for operations and explain how you would use AI to sort it without losing the original sources."
+    },
+    "ops-privacy": {
+      "why": "Pricing, customer lists and contracts give your company its edge, and leaking them to an unapproved tool can harm customers and the business.",
+      "example": "Weak: pasting a supplier contract with prices and asking for a risk review. Strong: 'Role: procurement analyst. Task: list common risks in a 12-month supply contract. Context: general question, no company data. Format: 6 bullets.' You then compare the list to the real contract inside a tool your company has approved.",
+      "explain": "Explain how you can still get AI help on a sensitive problem by describing it generally, and give one example from your work."
+    },
+    "ops-bottleneck": {
+      "why": "Money spent speeding up the wrong step does nothing, so finding the real constraint is the fastest way to raise output.",
+      "example": "An order process handles 10 orders an hour at intake, 4 an hour at review and 12 an hour at packing. Review is the bottleneck, so the whole line produces 4 an hour. Adding a second packer still gives 4. Adding a second reviewer lifts review to 8, so output becomes 8, and now you check whether intake at 10 is next.",
+      "explain": "Using a process you know, name its steps, identify the bottleneck and explain why improving another step would not raise output."
+    },
+    "ops-kpis": {
+      "why": "Lagging numbers tell you what already happened, while leading numbers give you time to fix a problem before the month ends.",
+      "example": "Monthly revenue is a lagging indicator. Qualified sales calls booked is a leading one. Suppose past data shows about 1 in 5 qualified calls becomes a $2,000 order, so 40 calls should mean roughly 8 orders, or $16,000. At mid-month only 10 calls are booked, so you act now rather than wait for the revenue report.",
+      "explain": "Pick a goal in your area, name one leading and one lagging indicator for it, and explain how the leading one lets you act sooner."
+    },
+    "ops-iterate": {
+      "why": "A first AI draft of a procedure or update is rarely final, and targeted follow-ups get you there in minutes.",
+      "example": "AI returns a long onboarding checklist. Weak follow-up: 'Make it better.' Strong follow-up: 'Turn it into a table with columns for step, owner and due day, and cut it to 6 steps.' The next draft changes in exactly the way you asked, which you can then check against how onboarding really works.",
+      "explain": "Give two specific follow-ups you would send on an AI-written operations document and explain why vague feedback fails."
+    },
+    "ops-workflow": {
+      "why": "A short written routine makes safe, consistent AI use the default for you and your team instead of a matter of memory.",
+      "example": "A sample checklist: 1) State role, task, context and format. 2) Leave out customer lists, pricing and contracts. 3) Use only company-approved tools. 4) Check any data the AI summarizes against the source. 5) Verify facts before they go in a plan or report. Post it in your team's shared notes.",
+      "explain": "Write your own AI checklist for operations in 4 to 6 steps and explain which step protects the company most."
+    }
+  },
+  "field-gov-defense": {
+    "prompt-basics": {
+      "why": "Public servants write memos, briefings and public notices all the time, and a clear prompt gives you a draft that needs less rework.",
+      "example": "Weak: 'Write a memo.' Strong: 'Role: program analyst. Task: outline a one-page memo announcing a training session. Context: unclassified, no names, no locations, no program details. Format: heading, 3 bullets and a clear action for the reader.' Notice that the strong prompt also keeps sensitive details out entirely.",
+      "explain": "Describe the four parts of a good prompt and explain how you would keep sensitive details out of one for your work."
+    },
+    "gov-draft": {
+      "why": "Drafting routine unclassified documents is time consuming, but the wrong tool or the wrong content can create a security incident.",
+      "example": "Prompt: 'Role: administrative officer. Task: outline a memo about a routine office schedule change. Context: fully unclassified and generic, with no names or locations. Format: heading, 3 bullet points, one action line.' If the real memo touches anything sensitive, you stop and write it only in the system your organization authorizes for that content.",
+      "explain": "Explain how you decide whether a document is safe to draft with a public AI tool, and who you would ask when unsure."
+    },
+    "gov-summarize": {
+      "why": "Public reports, hearing transcripts and notices can be very long, and a summary helps you find the parts that matter.",
+      "example": "Weak: 'Summarize this.' Strong: 'Summarize the pasted public agency report in 5 bullets for a supervisor. Include the stated purpose, the main findings and any dates.' You then check each bullet against the report and keep the page reference so every claim can be traced.",
+      "explain": "Describe how you would summarize a public document with AI and how you would confirm the summary is faithful to the original."
+    },
+    "gov-verify": {
+      "why": "Government work depends on accuracy and traceability, and an unsupported claim in a briefing can mislead decisions.",
+      "example": "AI states that a regulation sets a particular deadline and names a citation. You search the official source, find that the citation does not exist, and drop the claim. For every claim you keep, you save the source link or document and page so a reviewer can retrace it.",
+      "explain": "Explain why traceability matters in government work and describe how you would verify one claim from an AI draft."
+    },
+    "gov-current": {
+      "why": "Guidance on tools and information handling changes, and relying on an old rule can put you out of compliance.",
+      "example": "Each month you check your organization's official policy page and approved training list, and you note the date you last read them. If an AI tool is not on the authorized list, you do not use it for work content. You can ask AI to quiz you on public material, but the policy itself comes from the official source.",
+      "explain": "Describe where you would check for current guidance on tools and information handling, and how often."
+    },
+    "gov-handling": {
+      "why": "Putting classified or controlled unclassified information into a public tool can be a reportable incident with serious consequences.",
+      "example": "A colleague wants help polishing a paragraph from a document marked as controlled. The safe answer is no for any public AI tool. Instead, ask your security officer which authorized system is allowed, or write a generic version with no details, such as 'draft a status update for a routine equipment delay.'",
+      "explain": "Explain what you would do if you were unsure whether some text could go into an AI tool, and who you would contact."
+    },
+    "gov-plain": {
+      "why": "Federal agencies are required to write clearly, and readers act faster and make fewer errors when documents are plain.",
+      "example": "Before: 'Individuals are required to submit the requisite documentation prior to the commencement of the review process.' After: 'Send us your documents before the review starts.' The rewrite uses a short sentence, active voice, common words and a clear action. If you used AI to simplify, confirm that the meaning and any deadline did not change.",
+      "explain": "Take one dense sentence from your own work and rewrite it in plain language, then say what you checked to keep the meaning."
+    },
+    "gov-sources": {
+      "why": "Policy and legal work must rest on the official text, not on a paraphrase that may be wrong.",
+      "example": "AI says a bill includes a certain provision. You search Congress.gov for the bill and read the actual text. For a rule, you look in the Federal Register for the notice, and for agency policy you open the official agency site. If the AI's citation cannot be found at the source, you treat it as unreliable.",
+      "explain": "Name the primary source you would use for a bill and for a federal rule, and explain how you would test an AI citation."
+    },
+    "gov-iterate": {
+      "why": "First drafts of briefings and notices rarely fit the audience, and specific follow-ups save repeated rewrites.",
+      "example": "AI drafts a long notice. Weak follow-up: 'Improve it.' Strong follow-up: 'Rewrite it for the public at an 8th grade reading level, in 5 sentences, with the deadline in the first sentence.' Then you check that the deadline and requirements still match the official source.",
+      "explain": "Give two specific follow-ups you would use on an unclassified AI draft and explain what you would verify afterward."
+    },
+    "gov-workflow": {
+      "why": "A written checklist helps you follow information handling rules consistently, even on a busy day.",
+      "example": "A sample checklist: 1) Is the content unclassified and not sensitive? 2) Is this tool authorized by my organization? 3) State role, task, context and format. 4) Keep names and details out. 5) Verify every fact and citation at the primary source. 6) Keep the source for each claim. If any answer is no or unsure, stop and ask.",
+      "explain": "Write your own AI checklist for government or defense work in 4 to 6 steps and say what makes you stop and ask first."
+    }
+  },
+  "field-general-office": {
+    "prompt-basics": {
+      "why": "Office staff write emails, agendas and notes every day, and a clear prompt gets a draft you can use rather than one you must rebuild.",
+      "example": "Weak: 'Write a reminder.' Strong: 'Role: office assistant. Task: write a polite reminder about Friday's deadline. Context: the reader is a colleague who has not yet submitted their timesheet; no names. Format: 3 sentences, friendly tone.' The strong version tells the AI who it is, what to write, who it is for and how long.",
+      "explain": "Describe the four parts of a prompt and show how you would use them for a task you do at work every week."
+    },
+    "off-draft": {
+      "why": "Routine writing eats up the day, and AI can produce a first draft of an email or agenda in seconds for you to polish.",
+      "example": "Prompt: 'Role: office assistant. Task: write an agenda for a 30 minute team meeting. Context: topics are the Friday deadline, a new filing process and open questions; no names. Format: numbered list with minutes for each item.' You then fix timings, add real names and check it fits what your manager wants.",
+      "explain": "Explain how you would use AI to draft an agenda or email and what you would change before sending it."
+    },
+    "off-summarize": {
+      "why": "Long email threads and documents are hard to catch up on, and a summary tells you what decision or action is waiting for you.",
+      "example": "Weak: 'Summarize this thread.' Strong: 'Summarize the pasted email thread in 5 bullets for a busy colleague. List decisions made, open questions and who owns each action.' Then skim the thread yourself for the dates and names, since a summary can miss or misstate them.",
+      "explain": "Describe how you would ask AI to summarize a long thread and how you would check that it did not leave out something important."
+    },
+    "off-verify": {
+      "why": "A confident but wrong date, figure or policy in a message to a client or boss can embarrass you and cause real errors.",
+      "example": "AI drafts a note saying a form is due 'by the 15th' and quotes a policy name. Before sending, you check the real due date on the official form or with the policy owner, and you confirm the policy name exists in your company documents. Anything you cannot confirm comes out of the message.",
+      "explain": "Explain what you would check in an AI-written message before sending it and where you would look to confirm it."
+    },
+    "off-current": {
+      "why": "Software, processes and expectations keep changing, and a small regular learning habit keeps your skills from falling behind.",
+      "example": "Block 20 minutes each Friday. Ask AI: 'Role: learning coach. Task: give me 3 quiz questions on the article I just read about shared calendars. Format: question first, answers listed after.' Write down one thing you will apply next week, and check any facts in the article itself.",
+      "explain": "Describe your weekly learning habit and how you would use AI to plan or quiz yourself while still checking facts in good sources."
+    },
+    "off-privacy": {
+      "why": "Employee records, customer details and passwords belong to other people, and pasting them into an unapproved tool can break trust and company rules.",
+      "example": "Weak: pasting a list of customer names, emails and order totals and asking for help formatting it. Strong: 'Role: office assistant. Task: show me how to format a 3-column customer list in a spreadsheet. Context: fake sample rows like Customer A. Format: step-by-step.' You then apply the steps to the real list in an approved tool.",
+      "explain": "Explain how you would describe a problem to AI without including private data, and who you would ask if you were unsure."
+    },
+    "off-email": {
+      "why": "Busy readers decide in seconds whether to act on an email, so a clear subject line and early ask get faster replies.",
+      "example": "Weak: Subject 'Question', body starts with three paragraphs of background. Strong: Subject 'Timesheets needed by Friday 5 pm'. Body: 'Please send your timesheet by Friday at 5 pm. Late timesheets miss this payroll run. Reply if you need help.' The ask and deadline come first, and the whole message is 3 short lines.",
+      "explain": "Rewrite an email you sent recently so the ask and deadline appear in the first lines, and describe what you changed."
+    },
+    "off-spreadsheet": {
+      "why": "Spreadsheets run a lot of office work, and AI can explain or suggest a formula, but a wrong formula can quietly give bad totals.",
+      "example": "You ask AI for a formula to total column B and it suggests =SUM(B2:B6). Test on values you can check by hand: 120, 80, 95, 60 and 45 add to 400. If the sheet shows 400, you trust it for the full list. For a lookup such as XLOOKUP, test a few rows where you already know the right answer.",
+      "explain": "Explain how you would test a formula that AI gave you before using it on a whole sheet."
+    },
+    "off-iterate": {
+      "why": "A first AI draft is only a starting point, and specific follow-ups get you a better version in less time than rewriting it yourself.",
+      "example": "AI writes a long announcement about a new filing process. Weak follow-up: 'Make it better.' Strong follow-up: 'Shorten it to 3 sentences, put the start date first and add a bullet list of the 2 steps staff need to take.' The result changes in just the ways you asked.",
+      "explain": "Give two specific follow-ups you could send on an AI draft from your own job and explain why they work better than vague feedback."
+    },
+    "off-workflow": {
+      "why": "A short checklist turns good AI habits into routine, so you stay safe and accurate even when you are rushing.",
+      "example": "A sample checklist: 1) State role, task, context and format. 2) Leave out passwords, customer details and private employee information. 3) Use only tools my employer allows. 4) Read the result and check dates, names and numbers. 5) Verify facts in a good source. Keep it in a note on your desktop.",
+      "explain": "Write your own AI checklist for your job in 4 to 6 steps and say which step you will rely on most."
+    }
+  }
+}

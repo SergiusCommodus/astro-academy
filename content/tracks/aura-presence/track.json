@@ -17,7 +17,10 @@
           "Anger only"
         ],
         "answer": 0
-      }
+      },
+      "why": "Your posture affects how approachable and confident you appear, and a small habit can change first impressions in meetings and conversations.",
+      "example": "Before walking into a meeting, plant your feet about shoulder width apart, let your shoulders drop back and down, and balance your weight evenly. Keep your hands visible rather than crossed over your chest. A phone reminder a few times a day prompts you to reset, so open posture slowly becomes your default.",
+      "explain": "Describe what an open stance looks like and how you would build the habit of resetting your posture."
     },
     {
       "id": "listening",
@@ -31,7 +34,10 @@
           "Changing the topic"
         ],
         "answer": 0
-      }
+      },
+      "why": "People remember how heard they felt, so active listening builds trust at work and in personal relationships.",
+      "example": "A colleague says the deadline has moved. You turn toward them, put your phone face down, nod, and say, So the deadline moved to Friday, and that affects the review. They confirm or correct you, and you both leave with the same understanding. This short reflection also catches misunderstandings early.",
+      "explain": "Explain in your own words what reflecting back means and give a short example of how you would do it."
     },
     {
       "id": "calm",
@@ -45,7 +51,10 @@
           "Speed up"
         ],
         "answer": 0
-      }
+      },
+      "why": "A calm response under pressure helps you think clearly and shows composure in interviews, presentations and tense conversations.",
+      "example": "Before a presentation your heart is racing, so you breathe in for four counts and out for six, repeating for about a minute. When a tough question arrives, you pause for a breath rather than answer instantly. The pause gives you time to choose your words and signals you are in control.",
+      "explain": "Explain how a slower exhale and a short pause help you stay composed, and when you would use them."
     }
   ]
 }

@@ -17,7 +17,10 @@
           "16"
         ],
         "answer": 0
-      }
+      },
+      "why": "Before you launch a product or take a job in a business, knowing whether each sale actually makes money tells you if the idea can work.",
+      "example": "A coffee cart sells a cup for 4 dollars, and the beans, cup and milk cost 1.50 dollars. Contribution per unit is 4 - 1.50 = 2.50 dollars. If rent and fixed costs are 1,000 dollars a month, each cup chips in 2.50 dollars toward covering that 1,000.",
+      "explain": "In one or two sentences, explain what contribution per unit is and why it matters for covering fixed costs."
     },
     {
       "id": "cash-flow",
@@ -31,7 +34,10 @@
           "It has too many customers"
         ],
         "answer": 0
-      }
+      },
+      "why": "Many real companies and freelancers get into trouble not because they lose money on paper, but because cash arrives later than bills are due.",
+      "example": "A freelancer finishes a 10,000 dollar job and invoices the client, who pays in 60 days. Meanwhile 7,000 dollars of costs are due in 30 days. On paper there is 3,000 dollars of profit, but for those 30 days the freelancer is short 7,000 dollars of cash and may miss payments.",
+      "explain": "In one or two sentences, explain the difference between profit and cash flow and why late payments can sink a profitable business."
     },
     {
       "id": "funnel",
@@ -45,7 +51,10 @@
           "Conversion"
         ],
         "answer": 0
-      }
+      },
+      "why": "If you ever sell anything, run a page or work in marketing, the funnel shows you where you lose people and where a small fix helps most.",
+      "example": "Say 1,000 people become aware of a shop, 10 percent consider buying (100 people), and 20 percent of those convert (20 buyers). If a better checkout lifts conversion from 20 to 30 percent, buyers rise from 20 to 30 without any more advertising. Retention then keeps those buyers coming back.",
+      "explain": "In one or two sentences, explain the four funnel stages and why improving just one stage can raise total sales."
     },
     {
       "id": "supply-demand",
@@ -59,7 +68,10 @@
           "Stay at zero"
         ],
         "answer": 1
-      }
+      },
+      "why": "It explains why prices jump at busy times, like concert tickets or hotel rooms, and why they fall when there is plenty to go around.",
+      "example": "Imagine a concert with 100 seats. At 50 dollars, 150 people want a seat, so demand beats supply and the price tends to rise. As the price climbs, some people drop out until only about 100 still want to buy, and that is where quantity supplied equals quantity demanded.",
+      "explain": "In one or two sentences, explain how supply and demand together push prices up or down toward a settling point."
     },
     {
       "id": "margins",
@@ -73,7 +85,10 @@
           "60%"
         ],
         "answer": 1
-      }
+      },
+      "why": "Margins show how much of every dollar of sales is left after the direct cost of the goods, which helps you compare products and judge whether a business is healthy.",
+      "example": "A shop has revenue of 500 dollars and cost of goods sold of 350. Gross profit is 500 - 350 = 150. Gross margin is 150 / 500 = 0.30, or 30 percent, meaning 30 cents of each sales dollar is left to pay other costs.",
+      "explain": "In one or two sentences, explain how to calculate gross margin and what it tells you about a business."
     },
     {
       "id": "swot",
@@ -87,7 +102,10 @@
           "A new competitor entering the market"
         ],
         "answer": 2
-      }
+      },
+      "why": "SWOT is a quick way to size up a business, a job offer or a personal project and to see what you control versus what you must respond to.",
+      "example": "Consider a small bakery. A skilled baker is a strength and having cash for only one month is a weakness, both internal. A new office building nearby is an opportunity and a big chain opening across the street is a threat, both external.",
+      "explain": "In one or two sentences, explain how SWOT separates internal factors from external ones and give an example of each."
     },
     {
       "id": "cac-ltv",
@@ -101,7 +119,10 @@
           "5 to 1"
         ],
         "answer": 1
-      }
+      },
+      "why": "These two numbers tell a business whether the money spent to win a customer is paid back, which decides if growth is healthy or just expensive.",
+      "example": "A company spends 2,400 dollars on marketing and sales and wins 30 new customers. CAC is 2,400 / 30 = 80 dollars. If each customer brings 200 dollars of profit over time, the LTV to CAC ratio is 200 / 80 = 2.5, below the 3 times rule of thumb, so the company should cut CAC or raise LTV.",
+      "explain": "In one or two sentences, explain what CAC and LTV are and why the ratio between them matters."
     },
     {
       "id": "break-even",
@@ -115,7 +136,10 @@
           "200"
         ],
         "answer": 0
-      }
+      },
+      "why": "Knowing your break-even point tells you how much you must sell before a venture stops losing money, which is useful before you spend on anything.",
+      "example": "A stall has fixed costs of 3,000 dollars, sells a product for 25 dollars and pays 15 dollars in variable cost. Contribution per unit is 25 - 15 = 10, so break-even is 3,000 / 10 = 300 units. Selling 299 loses a little, and selling 301 starts to make a profit.",
+      "explain": "In one or two sentences, explain how to find the break-even point and what happens above and below it."
     },
     {
       "id": "pricing",
@@ -129,7 +153,10 @@
           "What the product is worth to the customer"
         ],
         "answer": 2
-      }
+      },
+      "why": "Price is one of the few levers that directly changes profit, and choosing how to set it can matter as much as the product itself.",
+      "example": "Cost-plus: a product costs 20 dollars to make and you add a 50 percent markup, so the price is 20 + 10 = 30 dollars. Value-based: if the same product saves a customer 500 dollars a month, a price of 100 dollars is still a bargain to them and earns far more than 30. The catch is that you must really know what customers value.",
+      "explain": "In one or two sentences, explain how cost-plus pricing differs from value-based pricing and when value-based can earn more."
     },
     {
       "id": "moat",
@@ -143,7 +170,10 @@
           "Needs no marketing"
         ],
         "answer": 1
-      }
+      },
+      "why": "A moat explains why some companies stay profitable for decades while others get copied away, which helps when judging a business, a career or a startup idea.",
+      "example": "Take a network effect. A messaging app with 10 users allows 45 possible pairs of people to chat (10 x 9 / 2). With 100 users it allows 4,950 pairs (100 x 99 / 2). Ten times more users gives about 110 times more connections, so each new user makes the app more valuable and harder for a rival to beat.",
+      "explain": "In one or two sentences, explain what a moat is and describe one example, such as a network effect."
     }
   ]
 }

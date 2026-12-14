@@ -17,7 +17,10 @@
           "Ulnar"
         ],
         "answer": 1
-      }
+      },
+      "why": "Biceps brachii crosses two joints, and its nerve and C5 and C6 root values underpin the biceps reflex used in clinical testing.",
+      "example": "A client lifts a bar with palms facing up (a supinated curl) and then with palms facing down. The supinated curl feels stronger because biceps inserts on the radial tuberosity, so it both flexes the elbow and supinates the forearm. If the musculocutaneous nerve (C5 and C6) were injured, both elbow flexion and supination would be weak, and the biceps tendon reflex, which tests C5 and C6, would be reduced.",
+      "explain": "Explain in your own words how biceps brachii can both bend the elbow and turn the palm up, and name its nerve."
     },
     {
       "id": "deltoid",
@@ -31,7 +34,10 @@
           "Median"
         ],
         "answer": 0
-      }
+      },
+      "why": "The deltoid powers arm elevation, and its axillary nerve is at risk in shoulder dislocations and humeral neck fractures, a common clinical exam point.",
+      "example": "A patient has a dislocated shoulder and, afterward, cannot lift the arm out to the side beyond the first few degrees and has numb skin over the lateral upper arm. The deltoid inserts on the deltoid tuberosity and its middle fibers abduct the arm, so losing the axillary nerve (C5 and C6) removes most of that action. Supraspinatus can still start abduction, which is why only the first few degrees remain.",
+      "explain": "Describe what each third of the deltoid does to the arm and which nerve supplies the whole muscle."
     },
     {
       "id": "quadriceps",
@@ -45,7 +51,10 @@
           "Obturator"
         ],
         "answer": 1
-      }
+      },
+      "why": "The quadriceps is the main knee extensor for stairs, standing up and sport, and knee extension strength is a core outcome in lower limb rehabilitation and assessment.",
+      "example": "A person with a femoral nerve (L2 to L4) injury finds the knee buckles when they walk down stairs, because the quadriceps can no longer extend the knee against gravity. In a kick, rectus femoris is the part that also flexes the hip, since it alone arises from the anterior inferior iliac spine. The patellar tendon reflex, which tests L3 and L4, would be weak or absent.",
+      "explain": "Explain why rectus femoris acts at both the hip and the knee while the three vasti act only at the knee."
     },
     {
       "id": "gluteus-maximus",
@@ -59,7 +68,10 @@
           "Femoral"
         ],
         "answer": 1
-      }
+      },
+      "why": "Gluteus maximus is the key hip extensor for climbing, rising from a chair and sprinting, so weakness here explains many gait and lifting problems that therapists assess.",
+      "example": "A patient with an inferior gluteal nerve (L5 to S2) injury can walk on level ground but struggles to rise from a low chair or climb stairs, because hip extension from a flexed position is weak. When you stand from a deep squat, gluteus maximus pulls the femur back through its gluteal tuberosity and iliotibial tract attachments, extending the hip. Do not confuse this with the superior gluteal nerve, which supplies gluteus medius and minimus.",
+      "explain": "Explain in your own words what gluteus maximus does when you stand up from a squat and which nerve makes it work."
     },
     {
       "id": "rotator-cuff",
@@ -73,7 +85,10 @@
           "Subscapularis"
         ],
         "answer": 0
-      }
+      },
+      "why": "Rotator cuff tears and tendinopathy are among the most common shoulder problems, so knowing each muscle and its job helps with both exams and movement assessment.",
+      "example": "A patient cannot start lifting the arm out to the side, but once a helper raises it a little, the deltoid can carry on. That pattern points to supraspinatus, which initiates abduction and is supplied by the suprascapular nerve. If the same patient cannot rotate the arm inward behind the back, subscapularis is a suspect, since it medially rotates the arm.",
+      "explain": "Name the four SITS muscles and explain in your own words how together they keep the humeral head centered in the glenoid."
     },
     {
       "id": "pectoralis-major",
@@ -87,7 +102,10 @@
           "Medial epicondyle of the humerus"
         ],
         "answer": 1
-      }
+      },
+      "why": "Pectoralis major drives pushing, throwing and hugging movements, and its tendon insertion matters for understanding strength training injuries and surface anatomy of the chest and armpit.",
+      "example": "In a flat bench press the sternocostal head pulls the humerus across the chest, adducting and medially rotating the arm. Switching to an incline press brings the clavicular head in more, because it also flexes the arm. Both heads converge on the lateral lip of the intertubercular groove, and the medial and lateral pectoral nerves supply them.",
+      "explain": "Explain how the two heads of pectoralis major differ in origin and action while sharing a single insertion."
     },
     {
       "id": "latissimus-dorsi",
@@ -101,7 +119,10 @@
           "Thoracodorsal nerve"
         ],
         "answer": 2
-      }
+      },
+      "why": "Latissimus dorsi powers pull-ups, rowing and swimming, and its broad attachments link arm, spine and pelvis, making it a common exam topic.",
+      "example": "During a pull-up from a dead hang, the arms start overhead and are pulled down toward the sides. Latissimus dorsi does this by extending and adducting the humerus through its insertion on the floor of the intertubercular groove, assisted by medial rotation. The thoracodorsal nerve (C6 to C8) supplies it, so damage to that nerve would weaken the pull-down movement but leave the long thoracic nerve territory, serratus anterior, unaffected.",
+      "explain": "Explain which arm movements latissimus dorsi produces and how you would tell its nerve apart from the long thoracic and axillary nerves."
     },
     {
       "id": "hamstrings",
@@ -115,7 +136,10 @@
           "Greater trochanter"
         ],
         "answer": 0
-      }
+      },
+      "why": "Hamstring strains are very common in sprinting and kicking sports, so knowing the shared origin, actions and split nerve supply helps with injury assessment and exam answers.",
+      "example": "A sprinter feels a sudden pull at the back of the thigh near the buttock fold. The hamstrings arise from the ischial tuberosity, cross both the hip and knee, and extend the hip while flexing the knee, so they work hard as the leg swings forward and the foot lands. The tibial division of the sciatic nerve supplies most of them, while the short head of biceps femoris, which arises from the linea aspera, is supplied by the common fibular division.",
+      "explain": "Explain why most of the hamstrings act at both the hip and the knee, and which part is the exception."
     },
     {
       "id": "gastrocnemius",
@@ -129,7 +153,10 @@
           "Eversion"
         ],
         "answer": 1
-      }
+      },
+      "why": "Gastrocnemius powers walking, running and jumping through the Achilles tendon, and Achilles injuries and calf testing are routine in physical therapy and sports medicine.",
+      "example": "A person does calf raises with a straight knee and then with a bent knee. The straight knee version is dominated by gastrocnemius, which arises from the femoral condyles and plantar flexes the ankle through the calcaneal tendon. Bending the knee shortens the gastrocnemius so the deeper soleus has to do more of the work. The tibial nerve (S1 and S2) supplies it, and the ankle jerk reflex tests those roots.",
+      "explain": "Explain why gastrocnemius acts at the knee as well as the ankle, and how bending the knee changes its role."
     },
     {
       "id": "iliopsoas",
@@ -143,7 +170,10 @@
           "Lesser trochanter"
         ],
         "answer": 2
-      }
+      },
+      "why": "Iliopsoas is the strongest hip flexor and links the lumbar spine to the thigh, so it features in posture, gait, low back and hip assessments.",
+      "example": "A patient sits on the edge of a table and tries to lift the thigh against resistance. Iliopsoas produces that hip flexion by pulling on the lesser trochanter, with psoas major arising from the lumbar vertebrae and iliacus from the iliac fossa. Weakness in this test could involve the femoral nerve, which supplies iliacus, or the L1 to L3 ventral rami that supply psoas major.",
+      "explain": "Explain how the two parts of iliopsoas start in different places but share one insertion and one main action."
     }
   ],
   "disclaimer": "Study aid only. Not medical advice and not a substitute for your textbook, instructor or clinical judgment."

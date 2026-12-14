@@ -1,0 +1,158 @@
+{
+"field-pt": {
+"prompt-basics": {
+"why": "Physical therapists write handouts, summaries and notes all day, and a structured prompt turns a vague AI request into a draft that is quick to review.",
+"example": "Weak prompt: 'Write about knee exercises.' Strong prompt: 'Role: physical therapist. Task: draft a 5 step explanation of a straight leg raise. Context: adult beginner after a general knee strengthening referral. Format: numbered list, 6th grade reading level.' The strong version tells the AI who it is, what to produce, who it is for and how to shape it, and it contains no name, date or record number.",
+"explain": "Explain in your own words the four parts of a strong prompt and why none of them should include patient identifiers."
+},
+"pt-home-program": {
+"why": "Patients are more likely to follow a home program they can read and remember, and AI can speed up drafting clear handouts for your review.",
+"example": "A therapist asks for a handout on a seated hamstring stretch for an adult beginner, as a numbered list at a 6th grade level. The draft says 'pull your toes toward you' without telling the patient what a mild stretch should feel like or when to stop. The therapist adds that guidance from their own training, checks it fits the patient in front of them, and only then prints it, with no name or identifiers on the draft.",
+"explain": "Explain how you would turn an AI drafted exercise handout into something safe to give a patient, step by step."
+},
+"pt-summarize": {
+"why": "Clinicians rarely have time to read every paper, so a quick summary helps decide which studies deserve a close read before changing practice.",
+"example": "You paste a study abstract and ask: 'Summarize in 5 bullets for a busy colleague, listing population, intervention, comparison and main result.' The summary says the intervention 'significantly improved function' but leaves out that the sample was small and followed for a short time. A good follow-up is 'What were the sample size and follow-up length?', then you open the paper to confirm the answer.",
+"explain": "Explain why an AI summary is a starting point and what you would check in the original paper before changing your practice."
+},
+"pt-verify": {
+"why": "A confident but wrong exercise progression or invented citation given to a patient can cause harm, and the clinician carries the responsibility.",
+"example": "AI drafts a progression plan and cites a study to support it. You search for the citation and cannot find it, so you treat it as possibly invented. You then check the progression criteria against a clinical practice guideline and your own examination findings, and you change the plan where they disagree.",
+"explain": "Explain what you would do if an AI answer included a citation you could not find, and why you stay responsible for the content."
+},
+"pt-current": {
+"why": "Evidence and guidelines in rehabilitation keep changing, and your license requires ongoing learning, so you need a habit that is realistic and reliable.",
+"example": "A therapist sets aside time each week to read one clinical practice guideline update or journal article. They ask AI to turn a list of article titles into a reading plan sorted by topic, then read the sources themselves. They also keep track of continuing education hours required by their state licensing board.",
+"explain": "Explain how you would use AI to organize your reading while still relying on guidelines and journals for what you change in practice."
+},
+"pt-soap": {
+"why": "Clear documentation supports continuity of care and justifies the care you provide, and a consistent SOAP structure makes notes faster to write and easier for others to read.",
+"example": "A patient says the knee aches on stairs (Subjective). You record knee flexion range and a strength grade at the time of the visit (Objective). You interpret that function is limited by weakness and stiffness (Assessment), and you list next steps such as the exercises to progress and the follow-up visit (Plan). If you ask AI to tidy your typed shorthand into this format, you check that every measurement is still yours and unchanged.",
+"explain": "Explain what goes in each part of a SOAP note and give one example item for each from a patient visit."
+},
+"pt-hipaa": {
+"why": "A privacy breach harms the patient and your organization, and casual use of public AI tools is an easy way to cause one.",
+"example": "Safe prompt: 'How can I progress a rotator cuff strengthening program for a general adult patient?' Unsafe prompt: one that includes the patient's full name, date of birth and record number from the chart. Even if you remove the name, details like dates and a rare condition might still identify someone, so you follow your organization's policy on approved tools.",
+"explain": "Explain which details count as identifiers and why removing them is a step, not a guarantee, when using AI tools."
+},
+"pt-outcomes": {
+"why": "Standardized measures give you objective numbers to show progress, guide decisions and communicate with patients, payers and other clinicians.",
+"example": "You test an older adult with the Timed Up and Go at the first visit and again several weeks later to see whether mobility has changed. You also use the Berg Balance Scale for balance and the Lower Extremity Functional Scale for patient reported lower limb function. If AI explains a measure's scoring, you confirm the details against the published instructions and interpret the result for your patient.",
+"explain": "Explain what an outcome measure is for and how you would choose between a balance measure and a lower limb function measure for a patient."
+},
+"pt-iterate": {
+"why": "Busy clinicians save time when they steer an AI draft with a few precise follow-ups instead of starting over each time.",
+"example": "First prompt: 'Explain what a rotator cuff is to a patient.' The reply is long and technical. Weak follow-up: 'Make it better.' Strong follow-up: 'Rewrite as 5 short bullets for a beginner, with one everyday example.' The second follow-up tells the AI the length, format, audience and a required example.",
+"explain": "Explain why a specific follow-up works better than a vague one and give your own example for a patient education draft."
+},
+"pt-workflow": {
+"why": "Under time pressure it is easy to skip safeguards, and a short written checklist makes safe AI use a habit in a busy clinic.",
+"example": "A therapist keeps a card by their computer: 1) Role, task, context, format. 2) No names or identifiers. 3) Is this tool approved? 4) Check facts against a trusted source. 5) Review as the clinician before use. Before drafting a handout, they run through the card in under a minute.",
+"explain": "Write out your own AI checklist for physical therapy in your own words and explain why each item is on it."
+}
+},
+"field-dentistry": {
+"prompt-basics": {
+"why": "Dental teams write patient instructions and office communications constantly, and a clear prompt gets a usable draft faster while keeping private details out.",
+"example": "Weak prompt: 'Tell me about flossing.' Strong prompt: 'Role: dental hygienist. Task: explain flossing in 5 steps. Context: adult new patient who has never flossed. Format: numbered list at a 6th grade level.' The strong prompt names who is speaking, the job, the audience and the shape of the answer, and it includes no patient name or chart details.",
+"explain": "Explain in your own words the four parts of a strong prompt and why a dental prompt should never include chart details."
+},
+"dent-draft": {
+"why": "Patients follow instructions better when they understand them, and AI can speed up writing plain language handouts that you then review.",
+"example": "A hygienist asks for a handout on caring for a new filling, written for a worried adult patient as 5 short bullets. The draft is friendly but vague about when to call the office. The hygienist adds the office's own guidance from their training and policy, checks the wording, and prints it with no patient names or records involved.",
+"explain": "Explain how you would use AI to draft a patient handout and what you would check before sharing it."
+},
+"dent-summarize": {
+"why": "Guidelines and studies are long, and a quick summary helps you decide what to read in full before changing a clinical routine.",
+"example": "You paste a guideline section and ask: 'Summarize in 5 bullets for a busy colleague, and note any recommendations that depend on patient risk.' The summary flattens a conditional recommendation into a simple rule. You catch this by reading the original wording and correct the summary before sharing it with the team.",
+"explain": "Explain why an AI summary of a guideline is a starting point and describe how you would check it against the source."
+},
+"dent-verify": {
+"why": "A wrong drug interaction or treatment indication in a patient document is a real safety risk, and AI can state errors with full confidence.",
+"example": "AI drafts a patient handout and cites a study to support a claim. You cannot find the study, so you treat it as possibly invented and look up the claim in a reputable dental reference. You change the handout to match what the reference says and leave out the citation you could not confirm.",
+"explain": "Explain what you would do when AI gives a citation or clinical statement you cannot confirm, and why."
+},
+"dent-current": {
+"why": "Dental guidance and techniques change over time, and your license depends on meeting your state board's continuing education requirements.",
+"example": "A dentist follows updates from the American Dental Association and reads a few peer reviewed journals. They ask AI to organize a list of article titles into a reading plan by topic, then read the actual papers. They also track continuing education credits against what their state board requires.",
+"explain": "Explain how you would stay current in dentistry and what role AI should play in that routine."
+},
+"dent-privacy": {
+"why": "Dental records include names, dates, contact details and images, and putting them in an unapproved AI tool can breach HIPAA and patient trust.",
+"example": "Safe prompt: 'How can I explain sealants to parents of a young child in plain language?' Unsafe prompt: a pasted treatment plan with a patient's name and insurance ID, or an X-ray image with a name visible. If you are unsure whether a tool is approved, you check your office policy before using it.",
+"explain": "Explain which dental information counts as protected and how you would decide whether something is safe to put in an AI tool."
+},
+"dent-numbering": {
+"why": "A wrong tooth number in a chart, referral or treatment plan can lead to confusion or treatment on the wrong tooth, so numbers must always be double checked.",
+"example": "In the Universal system, tooth 1 is the upper right third molar and numbers run across the top to tooth 16, the upper left third molar. Tooth 17 is the lower left third molar, and numbers run along the bottom to tooth 32, the lower right third molar. So tooth 3 is the upper right first molar and tooth 30 is the lower right first molar. If AI gives you a number for a described tooth, you check it against your chart.",
+"explain": "Explain how the Universal Numbering System runs around the mouth, naming the four corner teeth, and why you check AI tooth numbers."
+},
+"dent-consent": {
+"why": "Informed consent protects patients and the practice, and clear explanations help patients make decisions they understand.",
+"example": "Before a procedure, the dentist explains the diagnosis, what the treatment involves, the risks, the alternatives including doing nothing, and that the patient may decline. They may use an AI drafted plain language summary as a leave behind, after editing it to match what they actually discussed. The conversation itself, and the patient's questions, stay with the dentist.",
+"explain": "Explain what informed consent includes and describe how you would use an AI draft without replacing the conversation with the patient."
+},
+"dent-iterate": {
+"why": "A few precise follow-ups can turn a rough AI draft into something usable, which saves time in a busy practice.",
+"example": "First prompt: 'Explain gum disease to a patient.' The reply is long and clinical. Weak follow-up: 'Make it better.' Strong follow-up: 'Rewrite as 5 bullets for a beginner, with one everyday comparison.' The strong version states the length, audience and a required example.",
+"explain": "Explain why specific follow-ups work better than vague ones and give your own example for a dental patient handout."
+},
+"dent-workflow": {
+"why": "In a busy practice, a short written checklist keeps safe AI habits consistent across the whole team, including on rushed days.",
+"example": "A practice posts a short card at the front desk and operatories: 1) Role, task, context, format. 2) No patient names, records or images. 3) Is this tool approved by the office? 4) Verify facts in a trusted reference. 5) A clinician reviews before anything reaches a patient. A new hygienist follows the card on their first day.",
+"explain": "Write your own AI checklist for dentistry in your own words and explain why each item matters."
+}
+},
+"field-medicine": {
+"prompt-basics": {
+"why": "Physicians spend much of their day writing, and a well structured prompt produces a more useful draft while keeping identifiable data out.",
+"example": "Weak prompt: 'Explain diabetes tests.' Strong prompt: 'Role: physician. Task: explain what an A1c test measures. Context: newly concerned adult patient with no medical background. Format: 5 sentences, plain language.' The strong version defines the speaker, job, audience and format, and it contains no patient identifiers.",
+"explain": "Explain in your own words the four parts of a strong prompt and why identifiable patient data stays out of public tools."
+},
+"med-draft": {
+"why": "Documentation and patient education take a large share of clinical time, and AI can produce first drafts you then check and edit.",
+"example": "A physician asks for a short plain language explanation of what an A1c test measures, in 5 sentences. The draft is clear but implies one result fits every patient. The physician edits it to reflect their own practice, reviews it, and uses it as a handout. If they wanted AI help with a real note, they would first check whether their institution approved the tool for that use.",
+"explain": "Explain how you would use AI for a patient education draft and what policy checks come before using it with any real note."
+},
+"med-summarize": {
+"why": "The volume of literature is far greater than anyone can read, so triaging papers quickly helps while still protecting you from relying on errors.",
+"example": "You paste a trial abstract and ask: 'Summarize in 5 bullets for a busy colleague: population, intervention, comparison, main result, and main limitation.' The summary may omit a limitation or misstate a result. You use it to decide whether the paper deserves a close read, then check the numbers in the original.",
+"explain": "Explain how you would use an AI paper summary to decide what to read, and why you would not cite the summary itself."
+},
+"med-verify": {
+"why": "Incorrect diagnoses, doses or treatment decisions can harm patients, and responsibility remains with the licensed clinician, not the tool.",
+"example": "AI proposes a treatment approach and gives a citation. You cannot find the paper, so you treat it as possibly invented and look up the recommendation in a specialty society guideline. You apply it to your own patient using your judgment, and you do not rely on the AI statement alone.",
+"explain": "Explain why AI output is only a draft in medicine and who makes the final clinical decision."
+},
+"med-current": {
+"why": "Medical knowledge changes quickly, and a sustainable reading routine helps you keep your practice aligned with current evidence.",
+"example": "A physician follows specialty society guideline updates, scans a few peer reviewed journals each week, and completes continuing medical education. They ask AI to group a list of article titles into a reading plan by topic, then read the sources and check each claim. They never act on a guideline claim they have only seen in an AI answer.",
+"explain": "Explain how you would stay current in medicine, and how AI can help plan your reading without replacing the sources."
+},
+"med-privacy": {
+"why": "HIPAA and institutional policies protect patients, and putting identifiable data in an unapproved tool can create legal and ethical problems for you and your organization.",
+"example": "A physician wants help rewording an explanation for a patient. They write a general prompt without any identifiers and use a tool their organization has approved. If they were unsure whether a tool was approved for clinical data, they would ask their compliance or IT team first rather than assume it is private.",
+"explain": "Explain what you would check before using an AI tool with anything related to a patient, and why your institution's rules may be stricter than HIPAA alone."
+},
+"med-differential": {
+"why": "Missing a rare but dangerous cause is a classic diagnostic error, and an AI suggestion can feed anchoring just as an early hunch can.",
+"example": "A clinician lists their top three possible causes for a set of symptoms and then asks AI for other possibilities to consider. The AI adds a less common cause the clinician had not thought of, which prompts them to ask a further history question. The clinician still examines the patient and decides, and they stay alert to the first idea crowding out better ones.",
+"explain": "Explain what a differential diagnosis is, what anchoring means, and how you would use AI without letting it anchor you."
+},
+"med-evidence": {
+"why": "Deciding how much weight a study deserves helps you avoid changing care based on weak evidence or ignoring strong evidence.",
+"example": "You see a case report describing a good outcome with a treatment and a systematic review of randomized controlled trials on the same treatment. The review generally carries more weight because the design reduces bias. Still, you ask whether the trials were large enough and whether their patients resemble the one in front of you.",
+"explain": "Explain the evidence hierarchy in your own words and why study design is not the only thing that decides how useful a study is for your patient."
+},
+"med-iterate": {
+"why": "Short, specific follow-ups can turn a rough AI draft into something clear enough to use, which saves time on busy days.",
+"example": "First prompt: 'Explain hypertension to a patient.' The reply is long and technical. Weak follow-up: 'Make it better.' Strong follow-up: 'Rewrite as 5 bullets for a beginner, with one everyday example.' The strong version states length, audience and an example to include.",
+"explain": "Explain why specific follow-ups beat vague ones and give an example of your own for a patient explanation."
+},
+"med-workflow": {
+"why": "A short written routine makes safe AI use consistent, especially when you are busy or tired and more likely to skip steps.",
+"example": "A physician keeps a short checklist: 1) Role, task, context, format. 2) No identifiable patient data. 3) Is this tool approved? 4) State that the output is a draft for clinician review. 5) Verify facts in a trusted source. Before asking AI to reword an education handout, they run through it in under a minute.",
+"explain": "Write your own AI checklist for medicine in your own words and explain why each item is on it."
+}
+}
+}

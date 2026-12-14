@@ -18,7 +18,10 @@
           "Password"
         ],
         "answer": 2
-      }
+      },
+      "why": "Operations managers write procedures, updates and requests constantly, and a clear prompt saves editing time on every one of them.",
+      "example": "Weak: 'Write a vendor checklist.' Strong: 'Role: operations manager. Task: write a checklist for onboarding a new packaging supplier. Context: a 40-person company, no real vendor names or prices. Format: numbered list of 6 steps with an owner for each.' The strong version gives the AI who it is, what to do, what situation it is in and the shape of the answer.",
+      "explain": "Describe the four parts of a prompt and show how you would use them to ask for a checklist for a task in your own operation."
     },
     {
       "id": "ops-draft",
@@ -32,7 +35,10 @@
           "Contract terms"
         ],
         "answer": 1
-      }
+      },
+      "why": "SOPs and routine emails take hours to write from nothing, and AI can give you a structured draft to correct against how work is really done.",
+      "example": "Prompt: 'Role: operations manager. Task: write a 6-step checklist for onboarding a vendor. Context: small business, general description only. Format: numbered list, one line per step.' The draft might list steps such as collecting tax forms and setting payment terms. You then edit it to match your real approval chain and have the process owner confirm it.",
+      "explain": "Explain how you would use AI to draft a new SOP and what you would do before sharing it with your team."
     },
     {
       "id": "ops-summarize",
@@ -46,7 +52,10 @@
           "Treated as legal record"
         ],
         "answer": 1
-      }
+      },
+      "why": "Reports and meeting notes pile up, and a summary lets you decide what needs your attention first.",
+      "example": "Weak: 'Summarize this report.' Strong: 'Summarize the pasted weekly operations report in 5 bullets for the plant manager. List open risks first and keep every number exactly as written.' Then compare the bullets with the report, since a summary could drop a delay or change a figure.",
+      "explain": "Describe how you would ask AI to summarize a meeting and how you would check that nothing important was lost or invented."
     },
     {
       "id": "ops-verify",
@@ -60,7 +69,10 @@
           "Ignore all forecasts"
         ],
         "answer": 1
-      }
+      },
+      "why": "Decisions on staffing, inventory and cost rest on numbers, and an unchecked AI error can quietly steer them the wrong way.",
+      "example": "AI says your average order time fell 15% from 20 hours to 17. You check: 15% of 20 is 3, so 17 is correct. But when it says the drop was 'caused by the new scanner,' you ask for its assumptions and find it had no data on that, so you treat the cause as a guess to test.",
+      "explain": "Explain what you would spot check in an AI analysis and why asking the AI to show its assumptions helps."
     },
     {
       "id": "ops-current",
@@ -74,7 +86,10 @@
           "Only relying on AI"
         ],
         "answer": 1
-      }
+      },
+      "why": "Supply chains, tools and best practices change quickly, and a steady reading habit keeps your decisions from going stale.",
+      "example": "Set a 30 minute weekly slot. Paste public articles you are allowed to use and ask: 'Summarize each in 3 bullets and tag it: supplier, logistics, quality or software.' Keep the links so you can open the original when something affects a decision. Compare what you read against your own metrics before acting.",
+      "explain": "Describe your weekly reading habit for operations and explain how you would use AI to sort it without losing the original sources."
     },
     {
       "id": "ops-privacy",
@@ -88,7 +103,10 @@
           "Upload the customer list"
         ],
         "answer": 1
-      }
+      },
+      "why": "Pricing, customer lists and contracts give your company its edge, and leaking them to an unapproved tool can harm customers and the business.",
+      "example": "Weak: pasting a supplier contract with prices and asking for a risk review. Strong: 'Role: procurement analyst. Task: list common risks in a 12-month supply contract. Context: general question, no company data. Format: 6 bullets.' You then compare the list to the real contract inside a tool your company has approved.",
+      "explain": "Explain how you can still get AI help on a sensitive problem by describing it generally, and give one example from your work."
     },
     {
       "id": "ops-bottleneck",
@@ -102,7 +120,10 @@
           "Remove the bottleneck"
         ],
         "answer": 0
-      }
+      },
+      "why": "Money spent speeding up the wrong step does nothing, so finding the real constraint is the fastest way to raise output.",
+      "example": "An order process handles 10 orders an hour at intake, 4 an hour at review and 12 an hour at packing. Review is the bottleneck, so the whole line produces 4 an hour. Adding a second packer still gives 4. Adding a second reviewer lifts review to 8, so output becomes 8, and now you check whether intake at 10 is next.",
+      "explain": "Using a process you know, name its steps, identify the bottleneck and explain why improving another step would not raise output."
     },
     {
       "id": "ops-kpis",
@@ -116,7 +137,10 @@
           "Fixed cost"
         ],
         "answer": 1
-      }
+      },
+      "why": "Lagging numbers tell you what already happened, while leading numbers give you time to fix a problem before the month ends.",
+      "example": "Monthly revenue is a lagging indicator. Qualified sales calls booked is a leading one. Suppose past data shows about 1 in 5 qualified calls becomes a $2,000 order, so 40 calls should mean roughly 8 orders, or $16,000. At mid-month only 10 calls are booked, so you act now rather than wait for the revenue report.",
+      "explain": "Pick a goal in your area, name one leading and one lagging indicator for it, and explain how the leading one lets you act sooner."
     },
     {
       "id": "ops-iterate",
@@ -130,7 +154,10 @@
           "Try again"
         ],
         "answer": 1
-      }
+      },
+      "why": "A first AI draft of a procedure or update is rarely final, and targeted follow-ups get you there in minutes.",
+      "example": "AI returns a long onboarding checklist. Weak follow-up: 'Make it better.' Strong follow-up: 'Turn it into a table with columns for step, owner and due day, and cut it to 6 steps.' The next draft changes in exactly the way you asked, which you can then check against how onboarding really works.",
+      "explain": "Give two specific follow-ups you would send on an AI-written operations document and explain why vague feedback fails."
     },
     {
       "id": "ops-workflow",
@@ -144,7 +171,10 @@
           "Skipping verification when output looks polished"
         ],
         "answer": 0
-      }
+      },
+      "why": "A short written routine makes safe, consistent AI use the default for you and your team instead of a matter of memory.",
+      "example": "A sample checklist: 1) State role, task, context and format. 2) Leave out customer lists, pricing and contracts. 3) Use only company-approved tools. 4) Check any data the AI summarizes against the source. 5) Verify facts before they go in a plan or report. Post it in your team's shared notes.",
+      "explain": "Write your own AI checklist for operations in 4 to 6 steps and explain which step protects the company most."
     }
   ]
 }

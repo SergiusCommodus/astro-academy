@@ -17,7 +17,10 @@
           "1100"
         ],
         "answer": 1
-      }
+      },
+      "why": "Compounding explains why starting to save early matters so much and why debt can grow faster than people expect.",
+      "example": "Suppose you put 5000 into an account that pays 7 percent a year and leave it for 10 years. The formula gives 5000 x 1.07^10, which is about 5000 x 1.967 = 9836. Simple interest on the same amount would only give 5000 + (5000 x 0.07 x 10) = 8500, so the extra 1336 comes from interest earning interest.",
+      "explain": "Explain in your own words why 1000 at 10 percent grows to more than 1200 over two years."
     },
     {
       "id": "budget-50-30-20",
@@ -31,7 +34,10 @@
           "Taxes"
         ],
         "answer": 1
-      }
+      },
+      "why": "A simple split gives you a quick way to see where your money is going and whether saving is getting enough room.",
+      "example": "Take monthly after-tax income of 3000. The guideline suggests 1500 for needs such as rent, food and transport, 900 for wants such as dining out and hobbies, and 600 for saving and debt repayment. If your rent and bills already cost 1800, you would adjust, perhaps trimming wants to 700 so you still keep 500 or more for saving.",
+      "explain": "Describe how you would adjust the 50/30/20 shares if your needs cost more than half of your income."
     },
     {
       "id": "emergency-fund",
@@ -45,7 +51,10 @@
           "One year of luxuries"
         ],
         "answer": 1
-      }
+      },
+      "why": "A cash cushion keeps a surprise bill or job loss from turning into high interest debt.",
+      "example": "Say your essential expenses (rent, utilities, groceries, insurance, transport) add up to 2400 a month. A three to six month target is then 3 x 2400 = 7200 up to 6 x 2400 = 14400. If you can save 300 a month, reaching the lower target takes 24 months, so you might start with a first milestone of one month, 2400.",
+      "explain": "Explain what counts as essential expenses and why an emergency fund should be easy to reach."
     },
     {
       "id": "index-funds",
@@ -59,7 +68,10 @@
           "Taxes to zero"
         ],
         "answer": 0
-      }
+      },
+      "why": "Index funds are a common low cost way to own many companies at once, so understanding them helps you read about investing with confidence.",
+      "example": "Imagine a fund that tracks an index of 500 companies, and one company makes up 1 percent of the fund. If that company's stock drops 50 percent, the fund falls about 0.5 percent from that holding, which on 10000 invested is about 50. Owning only that single stock would have lost 5000, which shows how holding many companies spreads risk. This is education, not investment advice.",
+      "explain": "Explain in your own words what an index fund holds and why that spreads risk across many companies."
     },
     {
       "id": "apr",
@@ -73,7 +85,10 @@
           "They are equal"
         ],
         "answer": 1
-      }
+      },
+      "why": "Knowing APR helps you compare loans and understand why carrying a credit card balance quietly costs so much.",
+      "example": "Carry a 2000 balance for one year with no payments made. At 25 percent APR the yearly cost is roughly 2000 x 0.25 = 500 in interest, while at 5 percent it is about 2000 x 0.05 = 100. Monthly, the card charges around 25 / 12 = 2.08 percent, or about 41.67 on 2000, and paying the full statement balance each month avoids that interest.",
+      "explain": "Explain why the same balance costs much more at 25 percent APR than at 5 percent."
     },
     {
       "id": "credit-score",
@@ -87,7 +102,10 @@
           "Your age"
         ],
         "answer": 1
-      }
+      },
+      "why": "Your credit score can affect loan approvals, interest rates and sometimes rental applications, so knowing what moves it helps you act on the right habits.",
+      "example": "Suppose you have a 5000 total credit limit and a 1500 balance, so you are using 1500 / 5000 = 30 percent of your available credit. Paying the balance down to 500 lowers that to 10 percent, which usually helps the score. Paying every bill on time matters even more, since payment history is the largest factor.",
+      "explain": "Explain in your own words which two habits matter most for a FICO score and why."
     },
     {
       "id": "inflation",
@@ -101,7 +119,10 @@
           "Interest owed"
         ],
         "answer": 0
-      }
+      },
+      "why": "Inflation quietly shrinks what your money can buy, which is why savings and investment returns are judged against it.",
+      "example": "With 3 percent inflation, something that costs 100 today costs about 100 x 1.03^10 = 134 after 10 years. If your 1000 sits in an account paying 1 percent, after one year you have 1010, but what cost 1000 now costs 1030. Your balance grew, but 1010 / 1030 is only about 98 percent of your old buying power.",
+      "explain": "Explain what it means to lose purchasing power even when your account balance goes up."
     },
     {
       "id": "diversification",
@@ -115,7 +136,10 @@
           "The risk of the whole market falling"
         ],
         "answer": 2
-      }
+      },
+      "why": "Spreading money across many holdings limits the damage from any one failure, which is a basic principle behind sensible long term investing.",
+      "example": "Put 10000 into one company that then falls 40 percent, and you lose 4000. Spread the same 10000 evenly over 20 companies, which is 500 each, and the same 40 percent fall costs only 200. If the whole market falls 20 percent, both portfolios lose about 2000, which shows what diversification cannot remove.",
+      "explain": "Explain which risk diversification reduces and which risk it cannot remove."
     },
     {
       "id": "marginal-tax",
@@ -129,7 +153,10 @@
           "Only your savings"
         ],
         "answer": 1
-      }
+      },
+      "why": "Understanding brackets clears up the common fear that a raise could leave you with less take-home pay.",
+      "example": "Use a made up system with 10 percent on income up to 10000 and 20 percent on income above that. On 12000 of income you pay 1000 + (2000 x 0.20) = 1400. After a 1000 raise to 13000 you pay 1000 + (3000 x 0.20) = 1600, so the raise costs 200 in extra tax and you keep 800 of it.",
+      "explain": "Explain in your own words why moving into a higher bracket does not tax all of your income at the higher rate."
     },
     {
       "id": "debt-payoff",
@@ -143,7 +170,10 @@
           "Avalanche"
         ],
         "answer": 2
-      }
+      },
+      "why": "Choosing a payoff order can save money or keep you motivated, so knowing both methods helps you pick a plan you will stick with.",
+      "example": "Say you have card A with a 500 balance at 12 percent and card B with a 4000 balance at 24 percent, and 100 extra each month after minimums. B charges about 4000 x 0.02 = 80 interest a month, while A charges about 500 x 0.01 = 5. The avalanche method sends the extra 100 to B to cut interest fastest, while the snowball method clears A first for a quick win.",
+      "explain": "Explain the difference between the avalanche and snowball methods and when you might choose each."
     }
   ]
 }

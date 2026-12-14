@@ -18,7 +18,10 @@
           "Password"
         ],
         "answer": 2
-      }
+      },
+      "why": "Public servants write memos, briefings and public notices all the time, and a clear prompt gives you a draft that needs less rework.",
+      "example": "Weak: 'Write a memo.' Strong: 'Role: program analyst. Task: outline a one-page memo announcing a training session. Context: unclassified, no names, no locations, no program details. Format: heading, 3 bullets and a clear action for the reader.' Notice that the strong prompt also keeps sensitive details out entirely.",
+      "explain": "Describe the four parts of a good prompt and explain how you would keep sensitive details out of one for your work."
     },
     {
       "id": "gov-draft",
@@ -32,7 +35,10 @@
           "A general writing question"
         ],
         "answer": 1
-      }
+      },
+      "why": "Drafting routine unclassified documents is time consuming, but the wrong tool or the wrong content can create a security incident.",
+      "example": "Prompt: 'Role: administrative officer. Task: outline a memo about a routine office schedule change. Context: fully unclassified and generic, with no names or locations. Format: heading, 3 bullet points, one action line.' If the real memo touches anything sensitive, you stop and write it only in the system your organization authorizes for that content.",
+      "explain": "Explain how you decide whether a document is safe to draft with a public AI tool, and who you would ask when unsure."
     },
     {
       "id": "gov-summarize",
@@ -46,7 +52,10 @@
           "A controlled document"
         ],
         "answer": 0
-      }
+      },
+      "why": "Public reports, hearing transcripts and notices can be very long, and a summary helps you find the parts that matter.",
+      "example": "Weak: 'Summarize this.' Strong: 'Summarize the pasted public agency report in 5 bullets for a supervisor. Include the stated purpose, the main findings and any dates.' You then check each bullet against the report and keep the page reference so every claim can be traced.",
+      "explain": "Describe how you would summarize a public document with AI and how you would confirm the summary is faithful to the original."
     },
     {
       "id": "gov-verify",
@@ -60,7 +69,10 @@
           "An AI label"
         ],
         "answer": 0
-      }
+      },
+      "why": "Government work depends on accuracy and traceability, and an unsupported claim in a briefing can mislead decisions.",
+      "example": "AI states that a regulation sets a particular deadline and names a citation. You search the official source, find that the citation does not exist, and drop the claim. For every claim you keep, you save the source link or document and page so a reviewer can retrace it.",
+      "explain": "Explain why traceability matters in government work and describe how you would verify one claim from an AI draft."
     },
     {
       "id": "gov-current",
@@ -74,7 +86,10 @@
           "Last year's memo"
         ],
         "answer": 0
-      }
+      },
+      "why": "Guidance on tools and information handling changes, and relying on an old rule can put you out of compliance.",
+      "example": "Each month you check your organization's official policy page and approved training list, and you note the date you last read them. If an AI tool is not on the authorized list, you do not use it for work content. You can ask AI to quiz you on public material, but the policy itself comes from the official source.",
+      "explain": "Describe where you would check for current guidance on tools and information handling, and how often."
     },
     {
       "id": "gov-handling",
@@ -88,7 +103,10 @@
           "Remove only the names"
         ],
         "answer": 1
-      }
+      },
+      "why": "Putting classified or controlled unclassified information into a public tool can be a reportable incident with serious consequences.",
+      "example": "A colleague wants help polishing a paragraph from a document marked as controlled. The safe answer is no for any public AI tool. Instead, ask your security officer which authorized system is allowed, or write a generic version with no details, such as 'draft a status update for a routine equipment delay.'",
+      "explain": "Explain what you would do if you were unsure whether some text could go into an AI tool, and who you would contact."
     },
     {
       "id": "gov-plain",
@@ -102,7 +120,10 @@
           "Passive voice"
         ],
         "answer": 1
-      }
+      },
+      "why": "Federal agencies are required to write clearly, and readers act faster and make fewer errors when documents are plain.",
+      "example": "Before: 'Individuals are required to submit the requisite documentation prior to the commencement of the review process.' After: 'Send us your documents before the review starts.' The rewrite uses a short sentence, active voice, common words and a clear action. If you used AI to simplify, confirm that the meaning and any deadline did not change.",
+      "explain": "Take one dense sentence from your own work and rewrite it in plain language, then say what you checked to keep the meaning."
     },
     {
       "id": "gov-sources",
@@ -116,7 +137,10 @@
           "The Federal Register"
         ],
         "answer": 2
-      }
+      },
+      "why": "Policy and legal work must rest on the official text, not on a paraphrase that may be wrong.",
+      "example": "AI says a bill includes a certain provision. You search Congress.gov for the bill and read the actual text. For a rule, you look in the Federal Register for the notice, and for agency policy you open the official agency site. If the AI's citation cannot be found at the source, you treat it as unreliable.",
+      "explain": "Name the primary source you would use for a bill and for a federal rule, and explain how you would test an AI citation."
     },
     {
       "id": "gov-iterate",
@@ -130,7 +154,10 @@
           "Try again"
         ],
         "answer": 1
-      }
+      },
+      "why": "First drafts of briefings and notices rarely fit the audience, and specific follow-ups save repeated rewrites.",
+      "example": "AI drafts a long notice. Weak follow-up: 'Improve it.' Strong follow-up: 'Rewrite it for the public at an 8th grade reading level, in 5 sentences, with the deadline in the first sentence.' Then you check that the deadline and requirements still match the official source.",
+      "explain": "Give two specific follow-ups you would use on an unclassified AI draft and explain what you would verify afterward."
     },
     {
       "id": "gov-workflow",
@@ -144,7 +171,10 @@
           "Skipping verification when output looks polished"
         ],
         "answer": 0
-      }
+      },
+      "why": "A written checklist helps you follow information handling rules consistently, even on a busy day.",
+      "example": "A sample checklist: 1) Is the content unclassified and not sensitive? 2) Is this tool authorized by my organization? 3) State role, task, context and format. 4) Keep names and details out. 5) Verify every fact and citation at the primary source. 6) Keep the source for each claim. If any answer is no or unsure, stop and ask.",
+      "explain": "Write your own AI checklist for government or defense work in 4 to 6 steps and say what makes you stop and ask first."
     }
   ]
 }

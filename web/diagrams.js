@@ -1,0 +1,95 @@
+// Small animated SVG diagrams for visual lessons. Every diagram is complete and readable as a static image;
+// animation is added by CSS classes (.dg-*) only when the user has not asked for reduced motion.
+import { REGIONS, regionByLesson } from '../src/anatomy-map.mjs';
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const wrap = (inner, label, vb = '0 0 300 180') => `<figure class="diagram"><svg viewBox="${vb}" role="img" aria-label="${esc(label)}">${inner}</svg><figcaption class="muted">${esc(label)}</figcaption></figure>`;
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" fill="var(--muted)" font-size="11" text-anchor="middle" ${o}>${esc(s)}</text>`;
+
+export const orbit = () => wrap(`<circle cx="150" cy="90" r="16" fill="var(--amber)"/>
+  ${[[34, 'var(--cyan)', 6, 's1'], [56, 'var(--free)', 8, 's2'], [78, 'var(--logo-ring-mid)', 11, 's3']].map(([r, c, pr, k]) => `<circle cx="150" cy="90" r="${r}" fill="none" stroke="var(--line2)" stroke-dasharray="2 4"/><g class="dg-spin ${k}"><circle cx="${150 + r}" cy="90" r="${pr / 2 + 2}" fill="${c}"/></g>`).join('')}
+  ${T(150, 174, 'Planets orbit the Sun; closer planets move faster')}`, 'Planets orbiting the Sun');
+
+export const moon = () => wrap(`<circle cx="150" cy="90" r="18" fill="var(--violet)"/>${T(150, 94, 'Earth', 'fill="#fff"')}
+  <circle cx="150" cy="90" r="58" fill="none" stroke="var(--line2)" stroke-dasharray="2 4"/>
+  <g class="dg-spin s3"><circle cx="208" cy="90" r="9" fill="var(--ink)"/><path d="M208 81a9 9 0 0 0 0 18z" fill="#2b2f45"/></g>
+  <path d="M10 70h40M10 90h40M10 110h40" stroke="var(--amber)" stroke-width="2"/>${T(30, 56, 'Sunlight')}
+  ${T(150, 172, 'Half the Moon is always lit; phases come from our viewing angle')}`, 'The Moon orbiting Earth with half always lit by the Sun');
+
+export const transit = () => wrap(`<circle cx="70" cy="62" r="26" fill="var(--amber)"/><g class="dg-cross"><circle cx="70" cy="62" r="7" fill="#000"/></g>
+  <path d="M130 140h20" stroke="var(--line2)"/>
+  <path class="dg-draw" pathLength="1" d="M20 130H110L125 148H175L190 130H280" fill="none" stroke="var(--cyan)" stroke-width="2.5"/>
+  ${T(150, 172, 'Brightness dips while a planet crosses its star')}${T(235, 122, 'brightness', 'font-size="10"')}`, 'Transit method: a planet passing in front of a star dims its light');
+
+export const flow = (steps, label) => {
+  const n = steps.length, w = Math.min(96, (280 - (n - 1) * 14) / n), x0 = (300 - (n * w + (n - 1) * 14)) / 2;
+  return wrap(steps.map((s, i) => {
+    const x = x0 + i * (w + 14), words = String(s).split(' '), lines = [];
+    let cur = ''; for (const wd of words) { if ((cur + ' ' + wd).trim().length > Math.max(7, Math.floor(w / 6.2))) { lines.push(cur); cur = wd; } else cur = (cur + ' ' + wd).trim(); } lines.push(cur);
+    return `<g class="dg-step" style="--i:${i}"><rect x="${x}" y="60" width="${w}" height="60" rx="10" fill="var(--surface2)" stroke="var(--accent)"/>${lines.slice(0, 3).map((ln, k) => `<text x="${x + w / 2}" y="${95 - (Math.min(lines.length, 3) - 1) * 6 + k * 13}" fill="var(--ink)" font-size="11" text-anchor="middle">${esc(ln)}</text>`).join('')}${i < n - 1 ? `<path d="M${x + w + 2} 90h10m-4-4l4 4-4 4" stroke="var(--cyan)" fill="none" stroke-width="2"/>` : ''}</g>`;
+  }).join(''), label || steps.join(', '));
+};
+
+export const beforeAfter = (before, after, label) => wrap(`
+  <g class="dg-step" style="--i:0"><rect x="14" y="40" width="130" height="100" rx="12" fill="var(--surface2)" stroke="var(--danger)"/>${T(79, 62, 'BEFORE', 'fill="var(--danger)" font-weight="700"')}${wrapText(79, 84, before)}</g>
+  <path d="M148 90h6m-3-4l4 4-4 4" stroke="var(--cyan)" fill="none" stroke-width="2"/>
+  <g class="dg-step" style="--i:1"><rect x="156" y="40" width="130" height="100" rx="12" fill="var(--surface2)" stroke="var(--free)"/>${T(221, 62, 'AFTER', 'fill="var(--free)" font-weight="700"')}${wrapText(221, 84, after)}</g>`, label);
+function wrapText(cx, y, s) {
+  const lines = []; let cur = '';
+  for (const w of String(s).split(' ')) { if ((cur + ' ' + w).trim().length > 20) { lines.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); } lines.push(cur);
+  return lines.slice(0, 4).map((l, i) => `<text x="${cx}" y="${y + i * 14}" fill="var(--ink)" font-size="10.5" text-anchor="middle">${esc(l)}</text>`).join('');
+}
+
+export const funnel = () => wrap(['Awareness', 'Interest', 'Decision', 'Purchase'].map((s, i) => {
+  const w = 260 - i * 55, x = (300 - w) / 2, y = 14 + i * 38;
+  return `<g class="dg-step" style="--i:${i}"><rect x="${x}" y="${y}" width="${w}" height="32" rx="8" fill="var(--surface2)" stroke="var(--accent)" opacity="${1 - i * 0.12}"/><text x="150" y="${y + 21}" fill="var(--ink)" font-size="12" text-anchor="middle">${s}</text></g>`;
+}).join(''), 'Marketing funnel: fewer people at each step');
+
+export const compound = () => {
+  const vals = [0, 5, 10, 15, 20, 25, 30].map(t => [t, 1000 * 1.07 ** t]), mx = vals.at(-1)[1];
+  const pts = vals.map(([t, v]) => `${30 + t * 8} ${150 - (v / mx) * 120}`).join(' L');
+  return wrap(`<path d="M30 150H270M30 30V150" stroke="var(--line2)"/><path class="dg-draw" pathLength="1" d="M${pts}" fill="none" stroke="var(--free)" stroke-width="3"/>
+    <path d="M30 ${150 - (1000 / mx) * 120} L270 ${150 - (1000 / mx) * 120}" stroke="var(--dim)" stroke-dasharray="4 4"/>
+    ${T(30, 168, 'Year 0')}${T(270, 168, 'Year 30')}${T(240, 40, '$7,612', 'fill="var(--free)" font-weight="700"')}${T(60, 136, '$1,000 start')}`, '$1,000 growing at 7 percent a year for 30 years becomes about $7,612');
+};
+export const budget = () => wrap(`${[['Needs 50%', 50, 'var(--violet-deep)'], ['Wants 30%', 30, 'var(--cyan)'], ['Savings 20%', 20, 'var(--free)']].map(([l, p, c], i, a) => { const x = 20 + a.slice(0, i).reduce((s, q) => s + q[1], 0) * 2.6; return `<g class="dg-grow" style="--i:${i}"><rect x="${x}" y="60" width="${p * 2.6}" height="50" fill="${c}"/><text x="${x + p * 1.3}" y="90" fill="#000" font-size="11" font-weight="700" text-anchor="middle">${l}</text></g>`; }).join('')}${T(150, 140, 'Of after-tax income')}`, '50/30/20 budget split of after-tax income');
+export const inflation = () => wrap(`<g class="dg-grow" style="--i:0"><rect x="60" y="30" width="60" height="100" fill="var(--accent)"/></g><g class="dg-grow" style="--i:1"><rect x="180" y="${130 - 74.4}" width="60" height="74.4" fill="var(--amber)"/></g>
+  ${T(90, 146, 'Today: $100')}${T(210, 146, 'In 10 years at 3%: buys about $74')}${T(150, 16, 'Same $100, less buying power')}`, 'Inflation shrinks what $100 can buy: about $74 of today\'s purchasing power after 10 years at 3 percent');
+export const breakEven = () => wrap(`<path d="M30 150H270M30 30V150" stroke="var(--line2)"/>
+  <path d="M30 120H270" stroke="var(--danger)" stroke-width="2"/><path class="dg-draw" pathLength="1" d="M30 120L270 40" stroke="var(--free)" stroke-width="3" fill="none"/>
+  <path d="M30 150L270 70" stroke="var(--dim)" stroke-dasharray="3 3" fill="none"/>
+  <circle cx="150" cy="80" r="5" fill="var(--amber)"/>${T(150, 70, 'break-even', 'fill="var(--amber)"')}${T(150, 168, 'Units sold')}${T(262, 112, 'fixed cost', 'fill="var(--danger)" font-size="9"')}${T(250, 36, 'revenue', 'fill="var(--free)" font-size="9"')}`, 'Break-even: where revenue crosses total cost');
+
+// Labeled body diagram (front and back silhouettes) with the region for this lesson highlighted.
+const FIG = x => `<g transform="translate(${x} 0)" fill="var(--surface2)" stroke="var(--line2)"><circle cx="100" cy="28" r="18"/><path d="M62 56h76l6 60-12 4-6 40H74l-6-40-12-4z"/><path d="M58 60l-20 60 12 4 16-50zM142 60l20 60-12 4-16-50z"/><path d="M74 160h26v150H80zM100 160h26l-6 150h-20z"/></g>`;
+export function body(regionId, highlightAll = false) {
+  const r = regionByLesson(regionId); if (!r) return '';
+  const view = r.view, off = view === 'front' ? 0 : 0;
+  const shapes = (reg, on) => reg.shapes.map(([cx, cy, rx, ry]) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" class="${on ? 'dg-pulse' : ''}" fill="${on ? 'var(--cyan)' : 'var(--line2)'}" opacity="${on ? 0.85 : 0.25}" stroke="${on ? 'var(--ink)' : 'none'}"/>`).join('');
+  const all = REGIONS.filter(x => x.view === view);
+  return `<figure class="diagram"><svg viewBox="0 0 200 320" role="img" aria-label="${esc(r.label)} highlighted on the ${view} of the body" style="max-height:300px">${FIG(0)}${all.filter(x => x.id !== r.id).map(x => shapes(x, false)).join('')}${shapes(r, true)}
+    <text x="100" y="316" fill="var(--muted)" font-size="10" text-anchor="middle">${view === 'front' ? 'Front view' : 'Back view'}</text></svg><figcaption class="muted">${esc(r.label)} (${view} view)</figcaption></figure>`;
+}
+export const bodyPlain = (view, highlightId) => {
+  const all = REGIONS.filter(x => x.view === view);
+  return `<svg viewBox="0 0 200 320" role="img" aria-label="Body ${view} view" style="max-height:320px">${FIG(0)}${all.map(x => x.shapes.map(([cx, cy, rx, ry]) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" class="${x.id === highlightId ? 'dg-pulse' : ''}" fill="${x.id === highlightId ? 'var(--cyan)' : 'var(--line2)'}" opacity="${x.id === highlightId ? 0.9 : 0.3}" stroke="${x.id === highlightId ? 'var(--ink)' : 'none'}"/>`).join('')).join('')}</svg>`;
+};
+
+const PROMPT = () => flow(['Role', 'Task', 'Context', 'Format', 'Check'], 'A strong prompt: role, task, context, format, then check the result');
+const VERIFY = () => flow(['AI draft', 'Check sources', 'Use your judgment', 'Use it'], 'Treat AI output as a draft you verify before using');
+const ITER = () => beforeAfter('"Make it better"', 'Rewrite as 5 bullets for a beginner with one example', 'A vague follow-up versus a specific one');
+const FLOWCHK = () => flow(['Role, task, context, format', 'No private data', 'Verify facts', 'Save the checklist'], 'A repeatable safe AI routine');
+export function diagramFor(trackId, lessonId) {
+  const f = {
+    space: { sun: orbit, 'planet-types': orbit, moon, exoplanets: transit, 'star-life': () => flow(['Gas cloud', 'Main sequence star', 'Red giant', 'White dwarf'], 'Life of a Sun-like star'), 'big-bang': () => flow(['Hot dense start', 'Expansion', 'First atoms', 'Stars and galaxies'], 'The universe expanding from a hot, dense start') },
+    finance: { compound, 'budget-50-30-20': budget, inflation },
+    business: { funnel, 'break-even': breakEven, 'unit-economics': () => flow(['Price', 'minus variable cost', 'Contribution per unit'], 'Contribution per unit = price minus variable cost'), swot: () => flow(['Strengths and weaknesses (inside)', 'Opportunities and threats (outside)', 'Choose actions'], 'SWOT sorts internal and external factors') },
+    'field-pt': { 'pt-soap': () => flow(['Subjective', 'Objective', 'Assessment', 'Plan'], 'SOAP note order') },
+    'field-business-ops': { 'ops-bottleneck': () => flow(['Intake', 'Review (slowest)', 'Approval', 'Ship'], 'The slowest step limits total output') },
+  };
+  if (trackId === 'anatomy') return body(lessonId);
+  if (/prompt-basics$/.test(lessonId)) return PROMPT();
+  if (/-iterate$/.test(lessonId)) return ITER();
+  if (/-verify$/.test(lessonId)) return VERIFY();
+  if (/-workflow$/.test(lessonId)) return FLOWCHK();
+  return f[trackId]?.[lessonId]?.() || '';
+}

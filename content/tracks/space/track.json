@@ -17,7 +17,10 @@
           "Brightness"
         ],
         "answer": 1
-      }
+      },
+      "why": "Space distances are so large that everyday units fail, and knowing that starlight is old helps you understand what you see in the night sky.",
+      "example": "The nearest star system, Proxima Centauri, is about 4.2 light-years away. Multiply 4.2 by 9.46 trillion km and you get roughly 39.7 trillion km. Since its light takes 4.2 years to reach us, the glow you would see tonight left that star about 4.2 years ago.",
+      "explain": "In one or two sentences, explain why a light-year is a distance and not a time, and what it means that looking at far stars is looking back in time."
     },
     {
       "id": "sun",
@@ -31,7 +34,10 @@
           "Static electricity"
         ],
         "answer": 1
-      }
+      },
+      "why": "Almost all the light and heat that keeps Earth alive comes from one star, so understanding how it works explains why life here is possible.",
+      "example": "Imagine the whole solar system's mass were split into 1,000 equal pieces. About 998 pieces would be the Sun (99.8 percent), leaving only about 2 pieces for every planet, moon and asteroid combined. In the Sun's core, hydrogen is fused into helium, and that process releases the energy we feel as sunlight.",
+      "explain": "In one or two sentences, explain what makes the Sun shine and why it dominates the solar system."
     },
     {
       "id": "planet-types",
@@ -45,7 +51,10 @@
           "Mercury"
         ],
         "answer": 1
-      }
+      },
+      "why": "Knowing the planet families tells you which worlds you could ever stand on and which are giant balls of gas, which matters for exploration.",
+      "example": "Sort the planets by the lesson's groups. Mercury, Venus, Earth and Mars go in the small rocky group (4 planets), Jupiter and Saturn in the gas giant group (2), and Uranus and Neptune in the ice giant group (2). That accounts for all 8 planets, and only the first group has a solid surface you could land on.",
+      "explain": "In one or two sentences, explain how rocky planets, gas giants and ice giants differ and give an example of each."
     },
     {
       "id": "black-holes",
@@ -59,7 +68,10 @@
           "A star near a black hole"
         ],
         "answer": 1
-      }
+      },
+      "why": "Black holes show how extreme gravity can get, and they are a key part of how astronomers understand the life and death of massive stars.",
+      "example": "Picture a probe sending a light signal home as it falls toward a black hole. While the probe is still outside the event horizon, the signal can escape and reach us. Once the probe crosses the event horizon, even light cannot get out, so nothing it sends can ever reach us again.",
+      "explain": "In one or two sentences, explain what the event horizon is and why nothing can come back from beyond it."
     },
     {
       "id": "escape-velocity",
@@ -73,7 +85,10 @@
           "112 km/s"
         ],
         "answer": 1
-      }
+      },
+      "why": "It explains why launching a rocket is so hard and expensive, and why reaching other worlds takes enormous amounts of fuel.",
+      "example": "Earth's escape velocity is about 11.2 km/s. In kilometers per hour that is 11.2 x 3,600 = 40,320 km/h. Every minute at that speed covers about 11.2 x 60 = 672 km, so a rocket must reach this kind of speed, and carry the fuel to do it, to leave without further propulsion.",
+      "explain": "In one or two sentences, explain what escape velocity means and why rockets need so much energy to leave Earth."
     },
     {
       "id": "moon",
@@ -87,7 +102,10 @@
           "Clouds in our atmosphere"
         ],
         "answer": 1
-      }
+      },
+      "why": "The Moon's phases are one of the most common things people see in the sky, and understanding them corrects a very widespread myth about Earth's shadow.",
+      "example": "Half of the Moon is always lit by the Sun. When the Moon sits roughly between Earth and the Sun, the lit half faces away from us, so we see almost none of it. About halfway around its orbit, the Moon is on the far side of Earth from the Sun, so we look straight at the lit half and see a full Moon.",
+      "explain": "In one or two sentences, explain what causes the Moon's phases and why Earth's shadow is not the reason."
     },
     {
       "id": "galaxies",
@@ -101,7 +119,10 @@
           "Triangulum"
         ],
         "answer": 0
-      }
+      },
+      "why": "Knowing that we live inside a galaxy, and where in it, gives you a real sense of our cosmic address beyond just the solar system.",
+      "example": "Say the Milky Way has 200 billion stars. If you could count one star every second without stopping, 200 billion seconds is about 6,300 years (200 billion divided by about 31.5 million seconds in a year). The Sun is just one of those stars, sitting in a spiral arm far from the center.",
+      "explain": "In one or two sentences, explain what a galaxy is and describe where the Sun sits in the Milky Way."
     },
     {
       "id": "star-life",
@@ -115,7 +136,10 @@
           "A white dwarf"
         ],
         "answer": 2
-      }
+      },
+      "why": "The life cycle of stars explains where heavy elements come from and what the Sun's long-term future looks like.",
+      "example": "Follow two stars. A very massive star burns through fuel, ends in a supernova explosion and leaves behind a neutron star or a black hole. A star like the Sun instead swells into a red giant, sheds its outer layers, and leaves a small white dwarf. The starting mass decides which path it takes.",
+      "explain": "In one or two sentences, explain how a massive star's ending differs from the Sun's ending."
     },
     {
       "id": "exoplanets",
@@ -129,7 +153,10 @@
           "Radio signals from a planet"
         ],
         "answer": 0
-      }
+      },
+      "why": "Finding planets around other stars is how scientists search for worlds that might be like Earth and might one day be studied for signs of life.",
+      "example": "Suppose a telescope measures a star's brightness and sees it dip by 1 percent, say from 100 to 99 units, and the dip repeats every 3 days. The repeating dip suggests something passes in front of the star every 3 days, which would be a planet orbiting once every 3 days. A bigger planet blocks more light and makes a deeper dip.",
+      "explain": "In one or two sentences, explain how the transit method detects a planet that we cannot see directly."
     },
     {
       "id": "big-bang",
@@ -143,7 +170,10 @@
           "100 trillion years"
         ],
         "answer": 1
-      }
+      },
+      "why": "The age and expansion of the universe frame the biggest question of all, where everything came from, and show that science can test it with real evidence.",
+      "example": "Shrink the universe's 13.8 billion years into 13.8 years so that each year stands for 1 billion real years. The Big Bang is year 0 and today is year 13.8. Think of raisin bread rising in an oven: as the dough expands, every raisin moves away from the others, much like galaxies in an expanding universe.",
+      "explain": "In one or two sentences, explain how old the universe is and why the cosmic microwave background supports the Big Bang model."
     }
   ]
 }

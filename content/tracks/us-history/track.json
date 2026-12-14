@@ -17,7 +17,10 @@
           "George Washington"
         ],
         "answer": 1
-      }
+      },
+      "why": "The Declaration is the founding statement of why the United States exists, and its ideas about liberty are still quoted in debates about rights today.",
+      "example": "Count the years from the date it was adopted. July 4, 1776 to July 4, 2026 is 250 years. Thomas Jefferson drafted it as the principal author, and Congress adopted it to explain to Britain and the world why the thirteen colonies were separating.",
+      "explain": "In one or two sentences, explain what the Declaration of Independence was written to do and who mainly wrote it."
     },
     {
       "id": "constitution",
@@ -31,7 +34,10 @@
           "Four"
         ],
         "answer": 1
-      }
+      },
+      "why": "The Constitution is the rulebook for how American government works, so it shapes laws, elections and your everyday rights.",
+      "example": "Follow a new law through the three branches. Congress (legislative) passes a bill, the president (executive) signs it and carries it out, and the courts (judicial) can decide how it applies in a dispute. Splitting the job three ways means no single group holds all the power.",
+      "explain": "In one or two sentences, explain what the three branches of government are and why the Constitution divides power among them."
     },
     {
       "id": "bill-of-rights",
@@ -45,7 +51,10 @@
           "Tenth"
         ],
         "answer": 0
-      }
+      },
+      "why": "These ten amendments protect everyday freedoms, like speaking your mind or practicing your religion, from being taken away by the government.",
+      "example": "Suppose a resident writes a letter to the local newspaper criticizing a city policy. Under the First Amendment, the government cannot simply punish that person for speaking out. The same amendment also covers religion, the press, peaceful assembly and petitioning the government.",
+      "explain": "In one or two sentences, explain what the Bill of Rights is and name some freedoms the First Amendment protects."
     },
     {
       "id": "louisiana",
@@ -59,7 +68,10 @@
           "Britain"
         ],
         "answer": 1
-      }
+      },
+      "why": "One land deal reshaped the map and the future of the country, and it shows how a single decision can change a nation's size and direction.",
+      "example": "In 1803, during Jefferson's presidency, the United States paid France about 15 million dollars for the Louisiana Territory. The purchase roughly doubled the country's size, so if the nation had been 1 unit of land before, it was about 2 units afterward. A single treaty did what years of settlement could not.",
+      "explain": "In one or two sentences, explain what the Louisiana Purchase was and how it changed the United States."
     },
     {
       "id": "emancipation",
@@ -73,7 +85,10 @@
           "19th"
         ],
         "answer": 1
-      }
+      },
+      "why": "This period explains how slavery ended in the United States and how a war changed the meaning of freedom for millions of people.",
+      "example": "Line up the dates. The war began in 1861, and the Emancipation Proclamation took effect January 1, 1863, about two years in. The war ended in 1865, and the 13th Amendment, ratified that same year, abolished slavery in the Constitution itself. The proclamation was a wartime order, while the amendment made abolition permanent law.",
+      "explain": "In one or two sentences, explain the difference between the Emancipation Proclamation and the 13th Amendment."
     },
     {
       "id": "articles",
@@ -87,7 +102,10 @@
           "Meet in person"
         ],
         "answer": 0
-      }
+      },
+      "why": "The failure of the first government shows why strong, balanced institutions matter and explains why the Constitution looks the way it does.",
+      "example": "Imagine Congress under the Articles needing money to repay war debts. It could not levy taxes, so it could only ask the states to contribute, and states could simply decline. With money unreliable and no power over trade between states, many leaders concluded the system was too weak and called the 1787 convention.",
+      "explain": "In one or two sentences, explain why the Articles of Confederation were weak and what that led to."
     },
     {
       "id": "federalist",
@@ -101,7 +119,10 @@
           "Persuade states to ratify the Constitution"
         ],
         "answer": 2
-      }
+      },
+      "why": "These essays show how a big public argument was won with reasoning, and they are still used to understand what the Constitution was meant to do.",
+      "example": "Picture a New York voter in 1787 or 1788 who is unsure about the new Constitution. They read an essay signed Publius, written by Hamilton, Madison or Jay, that answers their worries one at a time. Across 85 essays, the three authors made the case for ratification under one shared pen name.",
+      "explain": "In one or two sentences, explain who wrote the Federalist Papers and why they were written."
     },
     {
       "id": "marbury",
@@ -115,7 +136,10 @@
           "The electoral college"
         ],
         "answer": 1
-      }
+      },
+      "why": "This decision is why courts can overturn laws today, which affects everything from free speech cases to civil rights.",
+      "example": "Imagine Congress passed a law that clearly conflicts with the Constitution. Under the principle set in Marbury v. Madison (1803), a court can declare that law invalid because the Constitution is the higher law. Chief Justice John Marshall's ruling gave the Supreme Court this power of judicial review.",
+      "explain": "In one or two sentences, explain what judicial review is and how Marbury v. Madison created it."
     },
     {
       "id": "railroads",
@@ -129,7 +153,10 @@
           "1929"
         ],
         "answer": 0
-      }
+      },
+      "why": "The railroad linked a continent and changed how fast people, goods and news could move, an early version of how technology shrinks distances today.",
+      "example": "Take a trip that once took about 4 months, roughly 120 days, going across the country. After the railroad was completed on May 10, 1869, the same trip took about a week, or 7 days. That is about 120 divided by 7, or around 17 times faster, which made trade and settlement far easier.",
+      "explain": "In one or two sentences, explain what the first transcontinental railroad connected and how it changed travel and trade."
     },
     {
       "id": "reconstruction-amendments",
@@ -143,7 +170,10 @@
           "15th"
         ],
         "answer": 1
-      }
+      },
+      "why": "These three amendments are the legal basis for citizenship, equal treatment and voting rights, and they still come up in courts and news today.",
+      "example": "Match each situation to an amendment. A person held in slavery being freed relates to the 13th (1865). A state treating a citizen unequally under its laws relates to the 14th (1868). A man being turned away from voting because of his race relates to the 15th (1870).",
+      "explain": "In one or two sentences, explain what each of the 13th, 14th and 15th Amendments did."
     }
   ]
 }

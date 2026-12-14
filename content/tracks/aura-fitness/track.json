@@ -17,7 +17,10 @@
           "Never changing"
         ],
         "answer": 0
-      }
+      },
+      "why": "Your body adapts only when asked to do slightly more than it is used to, so gradual progression is how steady improvement happens.",
+      "example": "Suppose you do 3 sets of 8 reps of a movement with a light weight and finish with good form. Next week you might add a rep to each set, then after reaching 3 sets of 10 you add a small amount of weight and drop back to 8 reps. Small steps like this keep form clean and let your body adjust. Check with a doctor first if you have health concerns.",
+      "explain": "Explain what progressive overload means and name two ways you could increase demand gradually."
     },
     {
       "id": "recovery",
@@ -31,7 +34,10 @@
           "12 hours of sleep"
         ],
         "answer": 1
-      }
+      },
+      "why": "Fitness gains show up during rest, so enough sleep and rest days help you train consistently and feel better.",
+      "example": "Imagine someone who trains hard five days a week but sleeps only five hours a night and feels sluggish. They aim for 7 to 9 hours by setting a regular bedtime, and they plan one or two lighter days each week. Over time training feels easier because recovery keeps pace with the effort.",
+      "explain": "Explain why rest days and sleep are part of training and not a break from it."
     },
     {
       "id": "nutrition-basics",
@@ -45,7 +51,10 @@
           "Guessing"
         ],
         "answer": 0
-      }
+      },
+      "why": "Simple, balanced eating supports energy and recovery, and knowing when to get tailored advice keeps you from relying on generic claims.",
+      "example": "A basic plate might be half vegetables, a portion of protein like beans, fish or chicken, a portion of whole grains, and a little healthy fat such as olive oil, with water alongside. Someone with a medical condition, allergy or special goal would ask a registered dietitian or doctor to adjust this. The plate is a general starting idea, not a personal prescription.",
+      "explain": "Describe a balanced meal in your own words and explain when you should ask a registered dietitian or doctor."
     }
   ]
 }

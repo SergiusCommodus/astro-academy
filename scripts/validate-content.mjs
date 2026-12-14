@@ -51,3 +51,15 @@ const words = files.map(f => JSON.parse(readFileSync(new URL(f, dir), 'utf8')).w
 const dupes = words.filter((w, i) => words.indexOf(w) !== i);
 if (dupes.length) { console.error(`duplicate daily words: ${dupes.join(', ')}`); process.exit(1); }
 console.log('daily words unique');
+
+// Phase 9: every lesson must teach before it tests (worked example, why it matters, explain-it-back prompt).
+let tbad2 = 0;
+for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) {
+  const t = JSON.parse(rf(new URL(`${d.name}/track.json`, tdir), 'utf8'));
+  for (const l of t.lessons) {
+    if (!(str(l.why) && str(l.example) && str(l.explain))) { console.error(`${d.name}/${l.id}: missing why/example/explain`); tbad2++; }
+    else if (l.example.trim().length < 60) { console.error(`${d.name}/${l.id}: example too short to be a worked example`); tbad2++; }
+  }
+}
+if (tbad2) process.exit(1);
+console.log('lessons teach before they test');

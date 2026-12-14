@@ -17,7 +17,10 @@
           "Only on a screen"
         ],
         "answer": 0
-      }
+      },
+      "why": "Choosing colors that suit your skin makes outfits look more polished and helps you shop with less guesswork.",
+      "example": "Stand by a window in daylight and hold a navy shirt, then an olive one, then a soft white one under your chin. Look at whether your skin looks even and healthy or tired and shadowed with each one. Keep notes or photos of the top two or three so you can reuse them as a base when shopping.",
+      "explain": "Describe how you would test which colors work for you and why natural light and holding them near your face matter."
     },
     {
       "id": "fit-first",
@@ -31,7 +34,10 @@
           "At your collar"
         ],
         "answer": 1
-      }
+      },
+      "why": "Good fit is the fastest way to look sharp on any budget, and small tailoring fixes cost far less than replacing a garment.",
+      "example": "You try on a jacket in a store and check three things. The shoulder seams sit at the edge of your shoulders, the sleeves end near your wrist bone, and the front closes without pulling. If the sleeves are slightly long, a tailor can shorten them, but wrong shoulders are very hard to fix, so you pass on that jacket.",
+      "explain": "Explain why fit matters more than price and which fit points you would check first on a jacket."
     },
     {
       "id": "grooming-routine",
@@ -45,7 +51,10 @@
           "None needed"
         ],
         "answer": 0
-      }
+      },
+      "why": "A short, steady grooming routine makes you look and feel put together without needing lots of products.",
+      "example": "A simple morning might be washing your face, applying moisturizer, then sunscreen of SPF 30 or higher, which takes about three minutes. Once a week you trim your nails, and every four to six weeks you book a haircut. Doing this daily and on schedule beats trying many products now and then.",
+      "explain": "Describe your own minimal daily grooming routine and explain why consistency matters more than product count."
     }
   ]
 }

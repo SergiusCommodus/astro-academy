@@ -1,0 +1,158 @@
+{
+  "space": {
+    "light-year": {
+      "why": "Space distances are so large that everyday units fail, and knowing that starlight is old helps you understand what you see in the night sky.",
+      "example": "The nearest star system, Proxima Centauri, is about 4.2 light-years away. Multiply 4.2 by 9.46 trillion km and you get roughly 39.7 trillion km. Since its light takes 4.2 years to reach us, the glow you would see tonight left that star about 4.2 years ago.",
+      "explain": "In one or two sentences, explain why a light-year is a distance and not a time, and what it means that looking at far stars is looking back in time."
+    },
+    "sun": {
+      "why": "Almost all the light and heat that keeps Earth alive comes from one star, so understanding how it works explains why life here is possible.",
+      "example": "Imagine the whole solar system's mass were split into 1,000 equal pieces. About 998 pieces would be the Sun (99.8 percent), leaving only about 2 pieces for every planet, moon and asteroid combined. In the Sun's core, hydrogen is fused into helium, and that process releases the energy we feel as sunlight.",
+      "explain": "In one or two sentences, explain what makes the Sun shine and why it dominates the solar system."
+    },
+    "planet-types": {
+      "why": "Knowing the planet families tells you which worlds you could ever stand on and which are giant balls of gas, which matters for exploration.",
+      "example": "Sort the planets by the lesson's groups. Mercury, Venus, Earth and Mars go in the small rocky group (4 planets), Jupiter and Saturn in the gas giant group (2), and Uranus and Neptune in the ice giant group (2). That accounts for all 8 planets, and only the first group has a solid surface you could land on.",
+      "explain": "In one or two sentences, explain how rocky planets, gas giants and ice giants differ and give an example of each."
+    },
+    "black-holes": {
+      "why": "Black holes show how extreme gravity can get, and they are a key part of how astronomers understand the life and death of massive stars.",
+      "example": "Picture a probe sending a light signal home as it falls toward a black hole. While the probe is still outside the event horizon, the signal can escape and reach us. Once the probe crosses the event horizon, even light cannot get out, so nothing it sends can ever reach us again.",
+      "explain": "In one or two sentences, explain what the event horizon is and why nothing can come back from beyond it."
+    },
+    "escape-velocity": {
+      "why": "It explains why launching a rocket is so hard and expensive, and why reaching other worlds takes enormous amounts of fuel.",
+      "example": "Earth's escape velocity is about 11.2 km/s. In kilometers per hour that is 11.2 x 3,600 = 40,320 km/h. Every minute at that speed covers about 11.2 x 60 = 672 km, so a rocket must reach this kind of speed, and carry the fuel to do it, to leave without further propulsion.",
+      "explain": "In one or two sentences, explain what escape velocity means and why rockets need so much energy to leave Earth."
+    },
+    "moon": {
+      "why": "The Moon's phases are one of the most common things people see in the sky, and understanding them corrects a very widespread myth about Earth's shadow.",
+      "example": "Half of the Moon is always lit by the Sun. When the Moon sits roughly between Earth and the Sun, the lit half faces away from us, so we see almost none of it. About halfway around its orbit, the Moon is on the far side of Earth from the Sun, so we look straight at the lit half and see a full Moon.",
+      "explain": "In one or two sentences, explain what causes the Moon's phases and why Earth's shadow is not the reason."
+    },
+    "galaxies": {
+      "why": "Knowing that we live inside a galaxy, and where in it, gives you a real sense of our cosmic address beyond just the solar system.",
+      "example": "Say the Milky Way has 200 billion stars. If you could count one star every second without stopping, 200 billion seconds is about 6,300 years (200 billion divided by about 31.5 million seconds in a year). The Sun is just one of those stars, sitting in a spiral arm far from the center.",
+      "explain": "In one or two sentences, explain what a galaxy is and describe where the Sun sits in the Milky Way."
+    },
+    "star-life": {
+      "why": "The life cycle of stars explains where heavy elements come from and what the Sun's long-term future looks like.",
+      "example": "Follow two stars. A very massive star burns through fuel, ends in a supernova explosion and leaves behind a neutron star or a black hole. A star like the Sun instead swells into a red giant, sheds its outer layers, and leaves a small white dwarf. The starting mass decides which path it takes.",
+      "explain": "In one or two sentences, explain how a massive star's ending differs from the Sun's ending."
+    },
+    "exoplanets": {
+      "why": "Finding planets around other stars is how scientists search for worlds that might be like Earth and might one day be studied for signs of life.",
+      "example": "Suppose a telescope measures a star's brightness and sees it dip by 1 percent, say from 100 to 99 units, and the dip repeats every 3 days. The repeating dip suggests something passes in front of the star every 3 days, which would be a planet orbiting once every 3 days. A bigger planet blocks more light and makes a deeper dip.",
+      "explain": "In one or two sentences, explain how the transit method detects a planet that we cannot see directly."
+    },
+    "big-bang": {
+      "why": "The age and expansion of the universe frame the biggest question of all, where everything came from, and show that science can test it with real evidence.",
+      "example": "Shrink the universe's 13.8 billion years into 13.8 years so that each year stands for 1 billion real years. The Big Bang is year 0 and today is year 13.8. Think of raisin bread rising in an oven: as the dough expands, every raisin moves away from the others, much like galaxies in an expanding universe.",
+      "explain": "In one or two sentences, explain how old the universe is and why the cosmic microwave background supports the Big Bang model."
+    }
+  },
+  "us-history": {
+    "declaration": {
+      "why": "The Declaration is the founding statement of why the United States exists, and its ideas about liberty are still quoted in debates about rights today.",
+      "example": "Count the years from the date it was adopted. July 4, 1776 to July 4, 2026 is 250 years. Thomas Jefferson drafted it as the principal author, and Congress adopted it to explain to Britain and the world why the thirteen colonies were separating.",
+      "explain": "In one or two sentences, explain what the Declaration of Independence was written to do and who mainly wrote it."
+    },
+    "constitution": {
+      "why": "The Constitution is the rulebook for how American government works, so it shapes laws, elections and your everyday rights.",
+      "example": "Follow a new law through the three branches. Congress (legislative) passes a bill, the president (executive) signs it and carries it out, and the courts (judicial) can decide how it applies in a dispute. Splitting the job three ways means no single group holds all the power.",
+      "explain": "In one or two sentences, explain what the three branches of government are and why the Constitution divides power among them."
+    },
+    "bill-of-rights": {
+      "why": "These ten amendments protect everyday freedoms, like speaking your mind or practicing your religion, from being taken away by the government.",
+      "example": "Suppose a resident writes a letter to the local newspaper criticizing a city policy. Under the First Amendment, the government cannot simply punish that person for speaking out. The same amendment also covers religion, the press, peaceful assembly and petitioning the government.",
+      "explain": "In one or two sentences, explain what the Bill of Rights is and name some freedoms the First Amendment protects."
+    },
+    "louisiana": {
+      "why": "One land deal reshaped the map and the future of the country, and it shows how a single decision can change a nation's size and direction.",
+      "example": "In 1803, during Jefferson's presidency, the United States paid France about 15 million dollars for the Louisiana Territory. The purchase roughly doubled the country's size, so if the nation had been 1 unit of land before, it was about 2 units afterward. A single treaty did what years of settlement could not.",
+      "explain": "In one or two sentences, explain what the Louisiana Purchase was and how it changed the United States."
+    },
+    "emancipation": {
+      "why": "This period explains how slavery ended in the United States and how a war changed the meaning of freedom for millions of people.",
+      "example": "Line up the dates. The war began in 1861, and the Emancipation Proclamation took effect January 1, 1863, about two years in. The war ended in 1865, and the 13th Amendment, ratified that same year, abolished slavery in the Constitution itself. The proclamation was a wartime order, while the amendment made abolition permanent law.",
+      "explain": "In one or two sentences, explain the difference between the Emancipation Proclamation and the 13th Amendment."
+    },
+    "articles": {
+      "why": "The failure of the first government shows why strong, balanced institutions matter and explains why the Constitution looks the way it does.",
+      "example": "Imagine Congress under the Articles needing money to repay war debts. It could not levy taxes, so it could only ask the states to contribute, and states could simply decline. With money unreliable and no power over trade between states, many leaders concluded the system was too weak and called the 1787 convention.",
+      "explain": "In one or two sentences, explain why the Articles of Confederation were weak and what that led to."
+    },
+    "federalist": {
+      "why": "These essays show how a big public argument was won with reasoning, and they are still used to understand what the Constitution was meant to do.",
+      "example": "Picture a New York voter in 1787 or 1788 who is unsure about the new Constitution. They read an essay signed Publius, written by Hamilton, Madison or Jay, that answers their worries one at a time. Across 85 essays, the three authors made the case for ratification under one shared pen name.",
+      "explain": "In one or two sentences, explain who wrote the Federalist Papers and why they were written."
+    },
+    "marbury": {
+      "why": "This decision is why courts can overturn laws today, which affects everything from free speech cases to civil rights.",
+      "example": "Imagine Congress passed a law that clearly conflicts with the Constitution. Under the principle set in Marbury v. Madison (1803), a court can declare that law invalid because the Constitution is the higher law. Chief Justice John Marshall's ruling gave the Supreme Court this power of judicial review.",
+      "explain": "In one or two sentences, explain what judicial review is and how Marbury v. Madison created it."
+    },
+    "railroads": {
+      "why": "The railroad linked a continent and changed how fast people, goods and news could move, an early version of how technology shrinks distances today.",
+      "example": "Take a trip that once took about 4 months, roughly 120 days, going across the country. After the railroad was completed on May 10, 1869, the same trip took about a week, or 7 days. That is about 120 divided by 7, or around 17 times faster, which made trade and settlement far easier.",
+      "explain": "In one or two sentences, explain what the first transcontinental railroad connected and how it changed travel and trade."
+    },
+    "reconstruction-amendments": {
+      "why": "These three amendments are the legal basis for citizenship, equal treatment and voting rights, and they still come up in courts and news today.",
+      "example": "Match each situation to an amendment. A person held in slavery being freed relates to the 13th (1865). A state treating a citizen unequally under its laws relates to the 14th (1868). A man being turned away from voting because of his race relates to the 15th (1870).",
+      "explain": "In one or two sentences, explain what each of the 13th, 14th and 15th Amendments did."
+    }
+  },
+  "business": {
+    "unit-economics": {
+      "why": "Before you launch a product or take a job in a business, knowing whether each sale actually makes money tells you if the idea can work.",
+      "example": "A coffee cart sells a cup for 4 dollars, and the beans, cup and milk cost 1.50 dollars. Contribution per unit is 4 - 1.50 = 2.50 dollars. If rent and fixed costs are 1,000 dollars a month, each cup chips in 2.50 dollars toward covering that 1,000.",
+      "explain": "In one or two sentences, explain what contribution per unit is and why it matters for covering fixed costs."
+    },
+    "cash-flow": {
+      "why": "Many real companies and freelancers get into trouble not because they lose money on paper, but because cash arrives later than bills are due.",
+      "example": "A freelancer finishes a 10,000 dollar job and invoices the client, who pays in 60 days. Meanwhile 7,000 dollars of costs are due in 30 days. On paper there is 3,000 dollars of profit, but for those 30 days the freelancer is short 7,000 dollars of cash and may miss payments.",
+      "explain": "In one or two sentences, explain the difference between profit and cash flow and why late payments can sink a profitable business."
+    },
+    "funnel": {
+      "why": "If you ever sell anything, run a page or work in marketing, the funnel shows you where you lose people and where a small fix helps most.",
+      "example": "Say 1,000 people become aware of a shop, 10 percent consider buying (100 people), and 20 percent of those convert (20 buyers). If a better checkout lifts conversion from 20 to 30 percent, buyers rise from 20 to 30 without any more advertising. Retention then keeps those buyers coming back.",
+      "explain": "In one or two sentences, explain the four funnel stages and why improving just one stage can raise total sales."
+    },
+    "supply-demand": {
+      "why": "It explains why prices jump at busy times, like concert tickets or hotel rooms, and why they fall when there is plenty to go around.",
+      "example": "Imagine a concert with 100 seats. At 50 dollars, 150 people want a seat, so demand beats supply and the price tends to rise. As the price climbs, some people drop out until only about 100 still want to buy, and that is where quantity supplied equals quantity demanded.",
+      "explain": "In one or two sentences, explain how supply and demand together push prices up or down toward a settling point."
+    },
+    "margins": {
+      "why": "Margins show how much of every dollar of sales is left after the direct cost of the goods, which helps you compare products and judge whether a business is healthy.",
+      "example": "A shop has revenue of 500 dollars and cost of goods sold of 350. Gross profit is 500 - 350 = 150. Gross margin is 150 / 500 = 0.30, or 30 percent, meaning 30 cents of each sales dollar is left to pay other costs.",
+      "explain": "In one or two sentences, explain how to calculate gross margin and what it tells you about a business."
+    },
+    "swot": {
+      "why": "SWOT is a quick way to size up a business, a job offer or a personal project and to see what you control versus what you must respond to.",
+      "example": "Consider a small bakery. A skilled baker is a strength and having cash for only one month is a weakness, both internal. A new office building nearby is an opportunity and a big chain opening across the street is a threat, both external.",
+      "explain": "In one or two sentences, explain how SWOT separates internal factors from external ones and give an example of each."
+    },
+    "cac-ltv": {
+      "why": "These two numbers tell a business whether the money spent to win a customer is paid back, which decides if growth is healthy or just expensive.",
+      "example": "A company spends 2,400 dollars on marketing and sales and wins 30 new customers. CAC is 2,400 / 30 = 80 dollars. If each customer brings 200 dollars of profit over time, the LTV to CAC ratio is 200 / 80 = 2.5, below the 3 times rule of thumb, so the company should cut CAC or raise LTV.",
+      "explain": "In one or two sentences, explain what CAC and LTV are and why the ratio between them matters."
+    },
+    "break-even": {
+      "why": "Knowing your break-even point tells you how much you must sell before a venture stops losing money, which is useful before you spend on anything.",
+      "example": "A stall has fixed costs of 3,000 dollars, sells a product for 25 dollars and pays 15 dollars in variable cost. Contribution per unit is 25 - 15 = 10, so break-even is 3,000 / 10 = 300 units. Selling 299 loses a little, and selling 301 starts to make a profit.",
+      "explain": "In one or two sentences, explain how to find the break-even point and what happens above and below it."
+    },
+    "pricing": {
+      "why": "Price is one of the few levers that directly changes profit, and choosing how to set it can matter as much as the product itself.",
+      "example": "Cost-plus: a product costs 20 dollars to make and you add a 50 percent markup, so the price is 20 + 10 = 30 dollars. Value-based: if the same product saves a customer 500 dollars a month, a price of 100 dollars is still a bargain to them and earns far more than 30. The catch is that you must really know what customers value.",
+      "explain": "In one or two sentences, explain how cost-plus pricing differs from value-based pricing and when value-based can earn more."
+    },
+    "moat": {
+      "why": "A moat explains why some companies stay profitable for decades while others get copied away, which helps when judging a business, a career or a startup idea.",
+      "example": "Take a network effect. A messaging app with 10 users allows 45 possible pairs of people to chat (10 x 9 / 2). With 100 users it allows 4,950 pairs (100 x 99 / 2). Ten times more users gives about 110 times more connections, so each new user makes the app more valuable and harder for a rival to beat.",
+      "explain": "In one or two sentences, explain what a moat is and describe one example, such as a network effect."
+    }
+  }
+}

@@ -18,7 +18,10 @@
           "Password"
         ],
         "answer": 2
-      }
+      },
+      "why": "Office staff write emails, agendas and notes every day, and a clear prompt gets a draft you can use rather than one you must rebuild.",
+      "example": "Weak: 'Write a reminder.' Strong: 'Role: office assistant. Task: write a polite reminder about Friday's deadline. Context: the reader is a colleague who has not yet submitted their timesheet; no names. Format: 3 sentences, friendly tone.' The strong version tells the AI who it is, what to write, who it is for and how long.",
+      "explain": "Describe the four parts of a prompt and show how you would use them for a task you do at work every week."
     },
     {
       "id": "off-draft",
@@ -32,7 +35,10 @@
           "Random words"
         ],
         "answer": 0
-      }
+      },
+      "why": "Routine writing eats up the day, and AI can produce a first draft of an email or agenda in seconds for you to polish.",
+      "example": "Prompt: 'Role: office assistant. Task: write an agenda for a 30 minute team meeting. Context: topics are the Friday deadline, a new filing process and open questions; no names. Format: numbered list with minutes for each item.' You then fix timings, add real names and check it fits what your manager wants.",
+      "explain": "Explain how you would use AI to draft an agenda or email and what you would change before sending it."
     },
     {
       "id": "off-summarize",
@@ -46,7 +52,10 @@
           "Forward it as official"
         ],
         "answer": 1
-      }
+      },
+      "why": "Long email threads and documents are hard to catch up on, and a summary tells you what decision or action is waiting for you.",
+      "example": "Weak: 'Summarize this thread.' Strong: 'Summarize the pasted email thread in 5 bullets for a busy colleague. List decisions made, open questions and who owns each action.' Then skim the thread yourself for the dates and names, since a summary can miss or misstate them.",
+      "explain": "Describe how you would ask AI to summarize a long thread and how you would check that it did not leave out something important."
     },
     {
       "id": "off-verify",
@@ -60,7 +69,10 @@
           "Guess"
         ],
         "answer": 1
-      }
+      },
+      "why": "A confident but wrong date, figure or policy in a message to a client or boss can embarrass you and cause real errors.",
+      "example": "AI drafts a note saying a form is due 'by the 15th' and quotes a policy name. Before sending, you check the real due date on the official form or with the policy owner, and you confirm the policy name exists in your company documents. Anything you cannot confirm comes out of the message.",
+      "explain": "Explain what you would check in an AI-written message before sending it and where you would look to confirm it."
     },
     {
       "id": "off-current",
@@ -74,7 +86,10 @@
           "Avoiding new tools"
         ],
         "answer": 0
-      }
+      },
+      "why": "Software, processes and expectations keep changing, and a small regular learning habit keeps your skills from falling behind.",
+      "example": "Block 20 minutes each Friday. Ask AI: 'Role: learning coach. Task: give me 3 quiz questions on the article I just read about shared calendars. Format: question first, answers listed after.' Write down one thing you will apply next week, and check any facts in the article itself.",
+      "explain": "Describe your weekly learning habit and how you would use AI to plan or quiz yourself while still checking facts in good sources."
     },
     {
       "id": "off-privacy",
@@ -88,7 +103,10 @@
           "Your login password"
         ],
         "answer": 1
-      }
+      },
+      "why": "Employee records, customer details and passwords belong to other people, and pasting them into an unapproved tool can break trust and company rules.",
+      "example": "Weak: pasting a list of customer names, emails and order totals and asking for help formatting it. Strong: 'Role: office assistant. Task: show me how to format a 3-column customer list in a spreadsheet. Context: fake sample rows like Customer A. Format: step-by-step.' You then apply the steps to the real list in an approved tool.",
+      "explain": "Explain how you would describe a problem to AI without including private data, and who you would ask if you were unsure."
     },
     {
       "id": "off-email",
@@ -102,7 +120,10 @@
           "Hidden in a long paragraph"
         ],
         "answer": 0
-      }
+      },
+      "why": "Busy readers decide in seconds whether to act on an email, so a clear subject line and early ask get faster replies.",
+      "example": "Weak: Subject 'Question', body starts with three paragraphs of background. Strong: Subject 'Timesheets needed by Friday 5 pm'. Body: 'Please send your timesheet by Friday at 5 pm. Late timesheets miss this payroll run. Reply if you need help.' The ask and deadline come first, and the whole message is 3 short lines.",
+      "explain": "Rewrite an email you sent recently so the ask and deadline appear in the first lines, and describe what you changed."
     },
     {
       "id": "off-spreadsheet",
@@ -116,7 +137,10 @@
           "Delete the original data"
         ],
         "answer": 1
-      }
+      },
+      "why": "Spreadsheets run a lot of office work, and AI can explain or suggest a formula, but a wrong formula can quietly give bad totals.",
+      "example": "You ask AI for a formula to total column B and it suggests =SUM(B2:B6). Test on values you can check by hand: 120, 80, 95, 60 and 45 add to 400. If the sheet shows 400, you trust it for the full list. For a lookup such as XLOOKUP, test a few rows where you already know the right answer.",
+      "explain": "Explain how you would test a formula that AI gave you before using it on a whole sheet."
     },
     {
       "id": "off-iterate",
@@ -130,7 +154,10 @@
           "Try again"
         ],
         "answer": 1
-      }
+      },
+      "why": "A first AI draft is only a starting point, and specific follow-ups get you a better version in less time than rewriting it yourself.",
+      "example": "AI writes a long announcement about a new filing process. Weak follow-up: 'Make it better.' Strong follow-up: 'Shorten it to 3 sentences, put the start date first and add a bullet list of the 2 steps staff need to take.' The result changes in just the ways you asked.",
+      "explain": "Give two specific follow-ups you could send on an AI draft from your own job and explain why they work better than vague feedback."
     },
     {
       "id": "off-workflow",
@@ -144,7 +171,10 @@
           "Skipping verification when output looks polished"
         ],
         "answer": 0
-      }
+      },
+      "why": "A short checklist turns good AI habits into routine, so you stay safe and accurate even when you are rushing.",
+      "example": "A sample checklist: 1) State role, task, context and format. 2) Leave out passwords, customer details and private employee information. 3) Use only tools my employer allows. 4) Read the result and check dates, names and numbers. 5) Verify facts in a good source. Keep it in a note on your desktop.",
+      "explain": "Write your own AI checklist for your job in 4 to 6 steps and say which step you will rely on most."
     }
   ]
 }
