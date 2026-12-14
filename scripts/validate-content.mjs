@@ -45,3 +45,9 @@ for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) 
 }
 if (dbad) process.exit(1);
 console.log('track depth ok');
+
+// Daily words must be unique across days.
+const words = files.map(f => JSON.parse(readFileSync(new URL(f, dir), 'utf8')).word.term.toLowerCase());
+const dupes = words.filter((w, i) => words.indexOf(w) !== i);
+if (dupes.length) { console.error(`duplicate daily words: ${dupes.join(', ')}`); process.exit(1); }
+console.log('daily words unique');

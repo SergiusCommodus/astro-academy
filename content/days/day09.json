@@ -2,12 +2,11 @@
   "id": "day09",
   "day": 9,
   "theme": "Clarity",
-  "status": "DRAFT for George review",
   "word": {
-    "term": "candid",
+    "term": "pragmatic",
     "pos": "adj.",
-    "definition": "Truthful and straightforward.",
-    "example": "She gave candid feedback."
+    "definition": "Dealing with things sensibly and realistically rather than ideally.",
+    "example": "Her pragmatic plan fit the budget and the deadline."
   },
   "drill": {
     "title": "Speaking drill",
