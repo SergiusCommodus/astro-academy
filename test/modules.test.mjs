@@ -23,3 +23,18 @@ test('aura code check is case and space insensitive', async () => {
   assert.ok(!(await checkCode('nope', [h])));
   assert.ok(!(await checkCode('astro-123', [])));
 });
+test('certificate requires every lesson in the track, whatever the count', () => {
+  const mk = n => ({ id: 'x', certificate: true, lessons: Array.from({ length: n }, (_, i) => ({ id: 'l' + i })) });
+  for (const n of [1, 5, 10, 13]) {
+    const t = mk(n); let s = {};
+    t.lessons.slice(0, -1).forEach(l => { s = completeLesson(s, 'x', l.id); });
+    assert.ok(!canIssueCertificate(t, trackProgress(s, t)), `n=${n} one short`);
+    s = completeLesson(s, 'x', t.lessons.at(-1).id);
+    assert.ok(canIssueCertificate(t, trackProgress(s, t)), `n=${n} all done`);
+  }
+  // lessons added after a user finished: certificate is withdrawn until they finish the new ones
+  const grown = mk(11); let s = {}; mk(10).lessons.forEach(l => { s = completeLesson(s, 'x', l.id); });
+  assert.ok(!canIssueCertificate(grown, trackProgress(s, grown)));
+  // empty track never qualifies
+  assert.ok(!canIssueCertificate(mk(0), trackProgress({}, mk(0))));
+});
