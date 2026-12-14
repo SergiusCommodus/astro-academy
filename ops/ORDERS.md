@@ -68,3 +68,18 @@ pass, say so plainly in STATUS.md rather than inventing busywork.
 The standing no-push order from earlier tonight is still in effect and is
 not lifted by this order: commit locally only, no GitHub push, no pull
 request, no Actions trigger. Stop before any push and wait for George.
+
+## Current order, Dec 14 2026 11:50, from George directly
+George wants a longer unattended run, several hours, not minutes. Phase 10
+finished fast because 16 content agents ran in parallel on independent
+files; that was correct behavior, not a bug. Work Phase 11 in
+ops/QUEUE.md top to bottom. Where tasks are independent (separate tracks,
+separate muscles), parallelize freely. Where a task depends on content
+written earlier in this same phase (review quizzes need their track's
+lessons first), do it after, not alongside. Commit in small batches, keep
+npm test and the content validator green after every batch. Do not stop for
+George's input on anything in Phase 11.
+
+The standing no-push order from Dec 13 2026 23:01 is still in effect and is
+not lifted by this order: commit locally only, no GitHub push, no pull
+request, no Actions trigger. Stop before any push and wait for George.

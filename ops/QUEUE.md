@@ -192,3 +192,30 @@ Phase 10 result (local only, nothing pushed): 30 daily days (30 unique words, dr
 12 Knowledge and Field tracks at 22 lessons each (264); 3 Aura tracks at 10 each (30); 294 lessons total; 143 lessons
 carry a data-driven animated diagram (flow, timeline, cycle, bars, before/after), including 12 of 22 US history lessons
 and 20 of 30 Aura lessons. Genuinely non-visual lessons (mostly AI prompting and policy) have no diagram by design.
+
+## Phase 11: Depth and real engineering, sized for a multi-hour run (George priority, Dec 14 2026 11:50)
+Phase 10 finished in under 30 minutes because 16 content agents ran in
+parallel on independent files. This phase mixes in work that cannot be
+split that way, so size tasks for real hours, not minutes.
+- [ ] Daily Core: 30 days to 90 days, still no repeated words, drills or
+      topics across all 90
+- [ ] Every Knowledge and Field track: 22 lessons toward 35-40 lessons,
+      same exam-level depth and format as the existing approved lessons
+- [ ] All 3 Aura tracks: 10 lessons each toward 20 lessons each
+- [ ] Build a mixed-review quiz every 10 lessons per track, pulling
+      questions from the lessons already written in that span (this needs
+      the lesson content to exist first, so do it after each track's
+      expansion, not in parallel with it)
+- [ ] Expand Label the body to cover every muscle introduced across all
+      anatomy lessons, not just the original 10, with a real coordinate map
+      for each new muscle (this is engineering work, test it in the browser)
+- [ ] Make explain-it-back actually gradable: a simple keyword/rubric check
+      against the lesson's own concept, not just a self-check text box;
+      cover it with tests
+- [ ] Add animated diagrams to any new lesson from this phase where the
+      subject is visual, same renderer and layout rules as Phase 10
+- [ ] Re-run npm test and the content validator after every batch, keep it
+      green the whole time; browser-verify at least one full track end to
+      end and the new review quiz and graded explain-it-back
+- [ ] Update ops/STATUS.md with new totals and any rough edges when this
+      phase is done or time runs out
