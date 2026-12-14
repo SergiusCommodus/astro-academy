@@ -16,7 +16,9 @@ export function scenarioRound(lessons, rng = Math.random) {
   if (pool.length < 3) return null;
   const [target, ...others] = shuffle(pool, rng);
   const options = shuffle([target, ...others.slice(0, 2)], rng);
-  return { prompt: target.example, options: options.map(o => o.title), answer: options.indexOf(target), lessonId: target.id };
+  const escRe = t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const prompt = target.example.replace(new RegExp(escRe(target.title), 'gi'), '___'); // never give the answer away
+  return { prompt, options: options.map(o => o.title), answer: options.indexOf(target), lessonId: target.id };
 }
 
 // Label the diagram: regions [{ id, label, view }]. Ask to identify the highlighted region among 3 labels.

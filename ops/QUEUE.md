@@ -170,20 +170,25 @@ teaching step before it is not acceptable, no matter how good the question is.
 Goal: a lot more content, same quality bar as Phase 9 (Learn step, worked
 example, why-it-matters, explain-it-back on every new lesson). No shortcuts
 on depth to hit a number.
-- [ ] Expand Daily Core from 10 days to 30 days: new vocab words, speaking
+- [x] Expand Daily Core from 10 days to 30 days: new vocab words, speaking
       drills, concepts and business bits each day, no repeated words or
       drills across all 30 days
-- [ ] Expand every Knowledge and Field track from its current 10-15 lessons
+- [x] Expand every Knowledge and Field track from its current 10-15 lessons
       toward 20-25 lessons, same exam-level depth and format as the existing
       approved lessons in that track
-- [ ] Expand all 3 Aura tracks from 3 lessons each toward 10 lessons each,
+- [x] Expand all 3 Aura tracks from 3 lessons each toward 10 lessons each,
       same depth and gating as the existing Aura lessons
-- [ ] Add animated diagrams to any track that still has none where the
+- [x] Add animated diagrams to any track that still has none where the
       subject is visual (check Aura and US history first), skip tracks that
       are genuinely non-visual
-- [ ] Keep the 4 existing mini game types tied to real content as lessons
+- [x] Keep the 4 existing mini game types tied to real content as lessons
       grow; add a 5th game type only if a natural fit appears, do not force one
-- [ ] Re-run npm test and the content validator after every batch of new
+- [x] Re-run npm test and the content validator after every batch of new
       content, keep it green the whole time
-- [ ] Update ops/STATUS.md with new total lesson count, day count, and any
+- [x] Update ops/STATUS.md with new total lesson count, day count, and any
       rough edges, when this phase is done or time runs out
+
+Phase 10 result (local only, nothing pushed): 30 daily days (30 unique words, drills, concept and business topics);
+12 Knowledge and Field tracks at 22 lessons each (264); 3 Aura tracks at 10 each (30); 294 lessons total; 143 lessons
+carry a data-driven animated diagram (flow, timeline, cycle, bars, before/after), including 12 of 22 US history lessons
+and 20 of 30 Aura lessons. Genuinely non-visual lessons (mostly AI prompting and policy) have no diagram by design.

@@ -24,3 +24,17 @@ test('every anatomy lesson has a body region or a diagram spec', () => {
   const t = JSON.parse(readFileSync(new URL('../content/tracks/anatomy/track.json', import.meta.url), 'utf8'));
   for (const l of t.lessons) assert.ok(regionByLesson(l.id) || l.diagram, `no body region or diagram spec for ${l.id}`);
 });
+
+test('scenarioRound hides the answer title inside the scenario text', () => {
+  const lessons = [
+    { id: 'a', title: 'Opportunity cost', example: 'Opportunity cost is what you give up: choosing a movie over a shift costs the wage.' },
+    { id: 'b', title: 'Sunk cost', example: 'You paid 100 for a ticket you cannot refund.' },
+    { id: 'c', title: 'Break even', example: 'Fixed costs of 500 divided by a margin of 5 gives 100 units.' }
+  ];
+  for (let i = 0; i < 30; i++) {
+    const r = scenarioRound(lessons);
+    const title = lessons.find(l => l.id === r.lessonId).title;
+    assert.equal(r.prompt.toLowerCase().includes(title.toLowerCase()), false);
+    assert.equal(r.options[r.answer], title);
+  }
+});
