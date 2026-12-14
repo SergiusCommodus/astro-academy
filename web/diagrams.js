@@ -75,11 +75,48 @@ export const bodyPlain = (view, highlightId) => {
   return `<svg class="tall" viewBox="0 0 200 320" role="img" aria-label="Body ${view} view">${FIG(0)}${all.map(x => x.shapes.map(([cx, cy, rx, ry]) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" class="${x.id === highlightId ? 'dg-pulse' : ''}" fill="${x.id === highlightId ? 'var(--cyan)' : 'var(--line2)'}" opacity="${x.id === highlightId ? 0.9 : 0.3}" stroke="${x.id === highlightId ? 'var(--ink)' : 'none'}"/>`).join('')).join('')}</svg>`;
 };
 
+
+// ---- Data-driven diagrams: a lesson may carry { diagram: { type, ... } } in its JSON (validated by scripts/validate-content.mjs).
+export const DIAGRAM_TYPES = ['flow', 'timeline', 'beforeAfter', 'bars', 'cycle'];
+const lines = (str, n) => { const out = []; let cur = ''; for (const w of String(str).split(' ')) { if ((cur + ' ' + w).trim().length > n) { out.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); } out.push(cur); return out.slice(0, 3); };
+const label = (x, y, str, n, o = '') => lines(str, n).map((l, i) => `<text x="${x}" y="${y + i * 12}" fill="var(--ink)" font-size="10" text-anchor="middle" ${o}>${esc(l)}</text>`).join('');
+export const timeline = (events, caption) => {
+  const n = events.length, step = 260 / Math.max(1, n - 1);
+  return wrap(`<path d="M20 90H280" stroke="var(--line2)" stroke-width="2"/>` + events.map((e, i) => {
+    const x = n === 1 ? 150 : 20 + i * step, up = i % 2 === 0;
+    return `<g class="dg-step" style="--i:${i}"><circle cx="${x}" cy="90" r="6" fill="var(--cyan)"/><text x="${x}" y="${up ? 72 : 112}" fill="var(--amber)" font-size="11" font-weight="700" text-anchor="middle">${esc(e.when)}</text>${label(x, up ? 56 - (lines(e.what, 16).length - 1) * 12 : 126, e.what, 16)}</g>`;
+  }).join(''), caption || events.map(e => `${e.when}: ${e.what}`).join('; '));
+};
+export const bars = (items, unit, caption) => {
+  const mx = Math.max(...items.map(b => b.value)) || 1, n = items.length, w = Math.min(56, 240 / n - 10), gap = (280 - n * w) / (n + 1);
+  return wrap(`<path d="M20 140H290" stroke="var(--line2)"/>` + items.map((b, i) => {
+    const h = Math.max(4, (b.value / mx) * 96), x = gap + 10 + i * (w + gap);
+    return `<g class="dg-grow" style="--i:${i}"><rect x="${x}" y="${140 - h}" width="${w}" height="${h}" rx="4" fill="${['var(--accent)', 'var(--cyan)', 'var(--free)', 'var(--amber)', 'var(--logo-ring-mid)'][i % 5]}"/><text x="${x + w / 2}" y="${134 - h}" fill="var(--ink)" font-size="10" font-weight="700" text-anchor="middle">${esc(b.value)}${esc(unit || '')}</text>${label(x + w / 2, 154, b.label, Math.max(8, Math.floor(w / 5)))}</g>`;
+  }).join(''), caption || items.map(b => `${b.label} ${b.value}${unit || ''}`).join(', '));
+};
+export const cycle = (steps, caption) => {
+  const n = steps.length, cx = 150, cy = 90, r = 58;
+  return wrap(`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(--line2)" stroke-dasharray="3 5"/>` + steps.map((s, i) => {
+    const a = -Math.PI / 2 + (i / n) * 2 * Math.PI, x = cx + r * Math.cos(a), y = cy + r * Math.sin(a);
+    return `<g class="dg-step" style="--i:${i}"><circle cx="${x}" cy="${y}" r="13" fill="var(--surface2)" stroke="var(--accent)"/><text x="${x}" y="${y + 4}" fill="var(--cyan)" font-size="11" font-weight="700" text-anchor="middle">${i + 1}</text></g>`;
+  }).join('') + steps.map((s, i) => { const a = -Math.PI / 2 + (i / n) * 2 * Math.PI, left = Math.cos(a) < -0.3, right = Math.cos(a) > 0.3, x = cx + (r + 22) * Math.cos(a), y = cy + (r + 18) * Math.sin(a) + 4; return `<text x="${x}" y="${y}" fill="var(--ink)" font-size="10" text-anchor="${right ? 'start' : left ? 'end' : 'middle'}">${esc(s)}</text>`; }).join(''), caption || steps.join(' then '));
+};
+export function fromSpec(d) {
+  if (!d || typeof d !== 'object') return '';
+  if (d.type === 'flow') return flow(d.steps, d.caption);
+  if (d.type === 'timeline') return timeline(d.events, d.caption);
+  if (d.type === 'beforeAfter') return beforeAfter(d.before, d.after, d.caption);
+  if (d.type === 'bars') return bars(d.bars, d.unit, d.caption);
+  if (d.type === 'cycle') return cycle(d.steps, d.caption);
+  return '';
+}
+
 const PROMPT = () => flow(['Role', 'Task', 'Context', 'Format', 'Check'], 'A strong prompt: role, task, context, format, then check the result');
 const VERIFY = () => flow(['AI draft', 'Check sources', 'Use your judgment', 'Use it'], 'Treat AI output as a draft you verify before using');
 const ITER = () => beforeAfter('"Make it better"', 'Rewrite as 5 bullets for a beginner with one example', 'A vague follow-up versus a specific one');
 const FLOWCHK = () => flow(['Role, task, context, format', 'No private data', 'Verify facts', 'Save the checklist'], 'A repeatable safe AI routine');
-export function diagramFor(trackId, lessonId) {
+export function diagramFor(trackId, lessonId, lesson) {
+  if (lesson?.diagram) { const h = fromSpec(lesson.diagram); if (h) return h; }
   const f = {
     space: { sun: orbit, 'planet-types': orbit, moon, exoplanets: transit, 'star-life': () => flow(['Gas cloud', 'Main sequence star', 'Red giant', 'White dwarf'], 'Life of a Sun-like star'), 'big-bang': () => flow(['Hot dense start', 'Expansion', 'First atoms', 'Stars and galaxies'], 'The universe expanding from a hot, dense start') },
     finance: { compound, 'budget-50-30-20': budget, inflation },

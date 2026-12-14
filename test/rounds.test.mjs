@@ -20,7 +20,7 @@ test('scenario round points at the right concept', () => {
 test('label round answer matches target region', () => {
   for (let k = 0; k < 20; k++) { const r = labelRound(REGIONS); assert.equal(r.options[r.answer], REGIONS.find(x => x.id === r.regionId).label); assert.equal(new Set(r.options).size, 3); const view = r.view; assert.ok(r.options.every(o => REGIONS.find(x => x.label === o).view === view), 'distractors share the view'); }
 });
-test('every anatomy lesson has a body diagram region', () => {
+test('every anatomy lesson has a body region or a diagram spec', () => {
   const t = JSON.parse(readFileSync(new URL('../content/tracks/anatomy/track.json', import.meta.url), 'utf8'));
-  for (const l of t.lessons) assert.ok(regionByLesson(l.id), `no region for ${l.id}`);
+  for (const l of t.lessons) assert.ok(regionByLesson(l.id) || l.diagram, `no body region or diagram spec for ${l.id}`);
 });

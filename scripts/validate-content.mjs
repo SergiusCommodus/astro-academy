@@ -63,3 +63,20 @@ for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) 
 }
 if (tbad2) process.exit(1);
 console.log('lessons teach before they test');
+
+// Diagram specs (optional per lesson) must be well formed so the UI can always render them.
+let gbad = 0;
+for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) {
+  const t = JSON.parse(rf(new URL(`${d.name}/track.json`, tdir), 'utf8'));
+  for (const l of t.lessons) {
+    const g = l.diagram; if (g === undefined) continue;
+    const arr = (a, lo, hi) => Array.isArray(a) && a.length >= lo && a.length <= hi && a.every(x => typeof x === 'string' ? x.trim() : true);
+    const ok = g && ((g.type === 'flow' && arr(g.steps, 2, 5) && g.steps.every(str)) || (g.type === 'cycle' && arr(g.steps, 3, 6) && g.steps.every(str)) ||
+      (g.type === 'timeline' && arr(g.events, 3, 6) && g.events.every(e => str(e.when) && str(e.what))) ||
+      (g.type === 'beforeAfter' && str(g.before) && str(g.after)) ||
+      (g.type === 'bars' && arr(g.bars, 2, 5) && g.bars.every(b => str(b.label) && typeof b.value === 'number')));
+    if (!ok) { console.error(`${d.name}/${l.id}: invalid diagram spec`); gbad++; }
+  }
+}
+if (gbad) process.exit(1);
+console.log('diagram specs ok');

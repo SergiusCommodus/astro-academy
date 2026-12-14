@@ -178,7 +178,7 @@ async function trackView(id, my, celebrate) {
 const noteKey = (t, l) => `${t.id}/${l.id}`;
 function stepper(n) { return `<div class="stepper" aria-hidden="true"><span class="on"></span><span class="${n > 1 ? 'on' : ''}"></span></div>`; }
 function learnScreen(t, l, p) {
-  const notes = state.notes || {}, dg = safeStr(() => diagramFor(t.id, l.id));
+  const notes = state.notes || {}, dg = safeStr(() => diagramFor(t.id, l.id, l));
   show(`<div class="bar" aria-hidden="true"><i style="width:${(p.done / p.total) * 100}%"></i></div>
     <div class="card">${stepper(1)}<div class="step">Step 1 of 2 · Learn · ${esc(t.title)} · lesson ${p.done + 1} of ${p.total}</div><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${dg}
     ${l.example ? `<div class="learn-block ex"><div class="step">Worked example</div>${esc(l.example)}</div>` : ''}
