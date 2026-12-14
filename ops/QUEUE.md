@@ -132,9 +132,9 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
 
 ## Phase 8: QA and packaging pass
       NOTE: Focus Tap, src/games/focus.mjs + tests
-- [ ] (needs George) Full click through of every screen and every track by script, screenshot
+- [x] Full click through of every screen and every track by script, screenshot
       key screens, fix anything visibly broken
-- [ ] (needs George) Mobile width layout check (this app is web only but should not break on
+- [x] Mobile width layout check (this app is web only but should not break on
       a phone browser)
 - [x] Re-run npm test and the validate-content script after every batch of
       content or UI changes, do not let it go red
