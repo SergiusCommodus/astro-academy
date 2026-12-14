@@ -69,7 +69,7 @@ export function playFocusGame(container, onDone) {
   container.innerHTML = `<div class="view">${shell('Focus tap', 'Tap the cyan cell. Leave the amber cell alone.')}</div>`;
   const canvas = container.querySelector('#gc'), ctx = canvas.getContext('2d'), msg = container.querySelector('#gmsg'), bn = container.querySelector('#gbanner'), stats = container.querySelector('#gstats');
   let state = newFocus(), round = null, flash = null, hover = -1, pressed = -1, alive = true, tapped = false, timer = 0, started = false;
-  const S = 100, G = 10; // cell size, gap
+  const S = 93, G = 10; // cell size, gap: 3*93 + 4*10 = 319, fits the 320 canvas
   const cellRect = i => ({ x: G + (i % 3) * (S + G), y: G + Math.floor(i / 3) * (S + G) });
   const draw = () => {
     ctx.clearRect(0, 0, 320, 320);
