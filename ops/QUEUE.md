@@ -165,3 +165,25 @@ teaching step before it is not acceptable, no matter how good the question is.
       from three options
 - [x] Keep the animation and motion standards from Phase 6 for every new
       Learn/Check/game screen this phase adds
+
+## Phase 10: Content expansion, 20 hour unattended run (George priority, Dec 13 2026 23:44)
+Goal: a lot more content, same quality bar as Phase 9 (Learn step, worked
+example, why-it-matters, explain-it-back on every new lesson). No shortcuts
+on depth to hit a number.
+- [ ] Expand Daily Core from 10 days to 30 days: new vocab words, speaking
+      drills, concepts and business bits each day, no repeated words or
+      drills across all 30 days
+- [ ] Expand every Knowledge and Field track from its current 10-15 lessons
+      toward 20-25 lessons, same exam-level depth and format as the existing
+      approved lessons in that track
+- [ ] Expand all 3 Aura tracks from 3 lessons each toward 10 lessons each,
+      same depth and gating as the existing Aura lessons
+- [ ] Add animated diagrams to any track that still has none where the
+      subject is visual (check Aura and US history first), skip tracks that
+      are genuinely non-visual
+- [ ] Keep the 4 existing mini game types tied to real content as lessons
+      grow; add a 5th game type only if a natural fit appears, do not force one
+- [ ] Re-run npm test and the content validator after every batch of new
+      content, keep it green the whole time
+- [ ] Update ops/STATUS.md with new total lesson count, day count, and any
+      rough edges, when this phase is done or time runs out

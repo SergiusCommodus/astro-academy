@@ -55,3 +55,16 @@ George wants real teaching, not guess-the-answer: see Phase 9 in
 ops/QUEUE.md. This is a priority, work it alongside or right after the
 current task list, do not treat it as optional polish. The standing no-push
 order from earlier tonight still applies, commit locally only.
+
+## Current order, Dec 13 2026 23:44, from George directly
+George wants 20 hours of content work, lanes running unattended. Work
+Phase 10 in ops/QUEUE.md top to bottom. Commit in small batches as you go,
+keep npm test and the content validator green after every batch. Do not stop
+for George's input on anything in Phase 10, it is all content you can judge
+and build yourself using the existing approved lessons as the format and
+depth bar. If you truly run out of unchecked, unblocked work before 20 hours
+pass, say so plainly in STATUS.md rather than inventing busywork.
+
+The standing no-push order from earlier tonight is still in effect and is
+not lifted by this order: commit locally only, no GitHub push, no pull
+request, no Actions trigger. Stop before any push and wait for George.
