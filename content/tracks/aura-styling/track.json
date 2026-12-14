@@ -55,6 +55,221 @@
       "why": "A short, steady grooming routine makes you look and feel put together without needing lots of products.",
       "example": "A simple morning might be washing your face, applying moisturizer, then sunscreen of SPF 30 or higher, which takes about three minutes. Once a week you trim your nails, and every four to six weeks you book a haircut. Doing this daily and on schedule beats trying many products now and then.",
       "explain": "Describe your own minimal daily grooming routine and explain why consistency matters more than product count."
+    },
+    {
+      "id": "color-contrast-levels",
+      "title": "Contrast level in outfits",
+      "body": "Contrast is the difference in lightness between your skin, hair and eyes, and it can be low, medium or high. Outfits that match your natural contrast, such as soft tones for low contrast or crisp light and dark pairings for high contrast, tend to look harmonious. You can still wear anything you enjoy, since contrast is a guide and not a rule. A simple way to adjust is to choose the lightness of the items closest to your face first.",
+      "check": {
+        "question": "What does contrast level describe?",
+        "options": [
+          "The lightness difference between your skin, hair and eyes",
+          "How shiny a fabric is",
+          "How many colors an outfit has"
+        ],
+        "answer": 0
+      },
+      "why": "Knowing your natural contrast gives you a quick filter for choosing outfits that look balanced instead of washed out or overpowering.",
+      "example": "Someone with light hair and light skin has low contrast, so a charcoal top with a white collar might feel heavy near their face. They try a soft gray top with a cream layer and it feels more balanced. Someone with dark hair and light skin can handle the sharp black and white pairing easily.",
+      "explain": "Explain in your own words what contrast level is and how you would use it when picking a top.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Heavy dark top, low contrast face",
+        "after": "Soft matching tone near face",
+        "caption": "Match the lightness near your face to your natural contrast."
+      }
+    },
+    {
+      "id": "capsule-wardrobe-count",
+      "title": "Building a capsule wardrobe",
+      "body": "A capsule wardrobe is a small set of versatile pieces that all mix and match. Pick two or three base colors, add one or two accent colors, and choose items that suit your real life. The number of outfits grows quickly because each top can pair with each bottom. Fewer, better chosen pieces also make getting dressed faster.",
+      "check": {
+        "question": "Why does a capsule wardrobe work?",
+        "options": [
+          "Every piece only works in one outfit",
+          "Pieces mix and match into many outfits",
+          "It needs a new item each week"
+        ],
+        "answer": 1
+      },
+      "why": "A small, well planned wardrobe saves money and time because every piece earns its place in many outfits.",
+      "example": "Say you own 5 tops, 3 bottoms and 2 layers such as a jacket and a cardigan. That gives 5 x 3 = 15 top and bottom pairs. Each pair can be worn with no layer or either of 2 layers, which is 3 options, so 15 x 3 = 45 outfits from only 10 items.",
+      "explain": "Describe how you would choose pieces for a small wardrobe and why mixing and matching multiplies your outfits.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Tops",
+            "value": 5
+          },
+          {
+            "label": "Bottoms",
+            "value": 3
+          },
+          {
+            "label": "Layers",
+            "value": 2
+          },
+          {
+            "label": "Outfits",
+            "value": 45
+          }
+        ],
+        "unit": "count",
+        "caption": "10 items can combine into 45 outfits."
+      }
+    },
+    {
+      "id": "fabric-and-care",
+      "title": "Fabric and care labels",
+      "body": "Natural fibers such as cotton, linen and wool breathe well, while synthetics such as polyester dry fast and resist wrinkles. Blends mix the strengths of both. The care label tells you the wash temperature, whether to tumble dry, and whether the item is dry clean only. Following it protects the fit and color, and washing less often and in cold water usually helps clothes last.",
+      "check": {
+        "question": "Where do you find correct washing instructions?",
+        "options": [
+          "The shop receipt",
+          "The price tag",
+          "The care label"
+        ],
+        "answer": 2
+      },
+      "why": "Matching fabric to the season and following care labels keeps clothes comfortable and extends their life, which saves money.",
+      "example": "You buy a wool sweater labeled hand wash cold and lay flat to dry. Instead of putting it in a hot dryer, which can shrink wool, you wash it cold in a sink and dry it flat on a towel. It keeps its size, and you wash it only after a few wears.",
+      "explain": "Explain why care labels matter and give one example of how fabric choice changes comfort or care.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Read care label",
+          "Sort by color",
+          "Wash as labeled",
+          "Dry as labeled"
+        ],
+        "caption": "A simple laundry routine."
+      }
+    },
+    {
+      "id": "tailoring-fix-or-skip",
+      "title": "Tailoring: fix or skip",
+      "body": "Some fit problems are cheap and easy to fix, and others are not. Hems, sleeve length and trouser length are usually simple, and waist and side seams can often be taken in. Shoulders, chest structure and a collar that is far too tight are difficult or impossible to alter well. Try an item on, check the hard parts first, and only count on a tailor for the easy ones.",
+      "check": {
+        "question": "Which fix is usually easiest for a tailor?",
+        "options": [
+          "Shortening a hem",
+          "Rebuilding the shoulders",
+          "Changing the fabric"
+        ],
+        "answer": 0
+      },
+      "why": "Knowing which fit issues are fixable lets you buy good items that are slightly off while avoiding costly mistakes.",
+      "example": "A pair of trousers fits well at the waist and hips but pools at the ankle. A hem costs a small fraction of a new pair, so you buy them and book a tailor. A blazer that pulls across the back and shoulders is a pass, because that cannot be fixed cleanly.",
+      "explain": "Describe which fit problems you would pay a tailor to fix and which you would treat as a reason not to buy.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Check shoulders first",
+          "Check waist and hips",
+          "Spot easy fixes",
+          "Buy or pass"
+        ],
+        "caption": "Check hard-to-fix areas before easy ones."
+      }
+    },
+    {
+      "id": "occasion-dress-codes",
+      "title": "Reading dress codes",
+      "body": "Dress codes are shorthand for how formal an event is. Casual means everyday clothes in good condition, business casual means neat separates without a full suit, and formal or black tie means a suit or evening wear. When unsure, ask the host, check the venue, or choose slightly smarter than you expect. Comfort and fit matter at every level.",
+      "check": {
+        "question": "If a dress code is unclear, what is a good first step?",
+        "options": [
+          "Wear whatever is nearest",
+          "Ask the host or check the venue",
+          "Dress as casually as possible"
+        ],
+        "answer": 1
+      },
+      "why": "Reading dress codes correctly helps you feel at ease and show respect for the occasion without overspending on clothes.",
+      "example": "An invitation says smart casual for a dinner. You are not sure, so you message the host, who says no suit needed but no sneakers or shorts. You choose clean dark trousers or a skirt, a collared or knit top, and simple leather shoes.",
+      "explain": "Explain how you would work out what to wear to an event with an unclear dress code.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Casual",
+            "what": "Neat everyday clothes"
+          },
+          {
+            "when": "Smart casual",
+            "what": "Tidy trousers, collared top"
+          },
+          {
+            "when": "Business",
+            "what": "Jacket and structured pieces"
+          },
+          {
+            "when": "Formal",
+            "what": "Suit or evening wear"
+          }
+        ],
+        "caption": "Dress codes from relaxed to formal."
+      }
+    },
+    {
+      "id": "barber-and-stylist-talk",
+      "title": "Talking to your barber or stylist",
+      "body": "A good haircut starts with clear communication. Bring two or three photos of styles you like, and describe length in simple terms or numbers, such as how much to take off. Mention your hair texture, how much time you spend styling, and any partings or cowlicks. If you are unsure, ask for a little less and trim again later, since hair is easy to cut off but slow to regrow.",
+      "check": {
+        "question": "If you feel unsure about length, what is safest?",
+        "options": [
+          "Ask for the shortest cut",
+          "Say nothing and hope",
+          "Ask for a little less and trim again later"
+        ],
+        "answer": 2
+      },
+      "why": "Clear requests reduce haircuts you regret and help your barber or stylist give you something that fits your daily routine.",
+      "example": "You show two photos and say you want about an inch off the sides and a little more on top, and that you only have five minutes to style in the morning. The stylist notes your cowlick and adjusts the layers. Six weeks later you book a trim before it loses shape.",
+      "explain": "Describe what you would say and show at your next haircut so the result matches what you want.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Bring photos",
+          "State length",
+          "Share styling time",
+          "Review before finishing"
+        ],
+        "caption": "Four steps to a better haircut."
+      }
+    },
+    {
+      "id": "cost-per-wear",
+      "title": "Shopping with cost per wear",
+      "body": "Cost per wear is the price of an item divided by the number of times you expect to wear it. A cheap item worn twice can cost more per wear than a pricier item worn often. It helps you compare options honestly and avoid impulse buys. Set a budget before shopping and ask whether you can build at least three outfits around a piece.",
+      "check": {
+        "question": "How do you calculate cost per wear?",
+        "options": [
+          "Price divided by number of wears",
+          "Number of wears minus price",
+          "Price times number of wears"
+        ],
+        "answer": 0
+      },
+      "why": "Cost per wear shows which purchases are actually good value, so you spend on what you use and skip what you will not.",
+      "example": "A coat costs 120 and you expect to wear it 60 times this winter, so it costs 2 per wear. A 30 party top worn twice costs 15 per wear. The coat is the cheaper choice per use, even though it costs four times as much upfront.",
+      "explain": "Explain cost per wear in your own words and use it to compare two items you have considered buying.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Coat 120 / 60 wears",
+            "value": 2
+          },
+          {
+            "label": "Top 30 / 2 wears",
+            "value": 15
+          }
+        ],
+        "unit": "per wear",
+        "caption": "Higher price can mean lower cost per wear."
+      }
     }
   ]
 }

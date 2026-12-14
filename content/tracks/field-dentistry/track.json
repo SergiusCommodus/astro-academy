@@ -175,6 +175,286 @@
       "why": "In a busy practice, a short written checklist keeps safe AI habits consistent across the whole team, including on rushed days.",
       "example": "A practice posts a short card at the front desk and operatories: 1) Role, task, context, format. 2) No patient names, records or images. 3) Is this tool approved by the office? 4) Verify facts in a trusted reference. 5) A clinician reviews before anything reaches a patient. A new hygienist follows the card on their first day.",
       "explain": "Write your own AI checklist for dentistry in your own words and explain why each item matters."
+    },
+    {
+      "id": "dent-ai-treatment-plan",
+      "title": "AI for treatment plan communication",
+      "body": "After the clinician has made the diagnosis and plan, AI can help turn clinical wording into plain language the patient can follow. Give it the general procedure and the audience, never the patient's identity or chart. Ask it not to promise outcomes, state prices or invent risks. The clinician then edits the draft so it matches what was actually recommended and discussed.",
+      "check": {
+        "question": "What should an AI drafted treatment explanation never replace?",
+        "options": [
+          "The clinician's own diagnosis and conversation with the patient",
+          "A spell check",
+          "A larger font"
+        ],
+        "answer": 0
+      },
+      "why": "Patients accept care better when they understand it, and AI can speed up plain wording while the clinician still owns the recommendation.",
+      "example": "Sample prompt: 'Role: dental office patient educator. Task: explain in about 120 words why a crown is sometimes placed after a root canal. Context: adult with no dental background who is worried about cost; do not state prices or promise results. Format: 3 short paragraphs at a 6th grade level, then 3 questions the patient may want to ask.' The dentist edits the draft to match their own plan and uses it as a leave behind.",
+      "explain": "Explain how you would use AI to help explain a treatment plan, and what you would keep out of the prompt and check afterward.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Clinician diagnoses",
+          "Draft general wording",
+          "Clinician edits",
+          "Talk with patient"
+        ],
+        "caption": "AI drafts the words; the clinician owns the plan and the conversation."
+      }
+    },
+    {
+      "id": "dent-ai-documentation",
+      "title": "AI and clinical documentation",
+      "body": "Clinical notes are legal records, so what is written must reflect what actually happened. AI is safest for blank templates, checklists and wording help that contain no patient information. If your office approves a tool that drafts notes from a visit, the clinician must read, correct and sign the result. The signing clinician is responsible for accuracy, no matter how the first draft was produced.",
+      "check": {
+        "question": "Who is responsible for the accuracy of a clinical note that AI helped draft?",
+        "options": [
+          "The AI vendor",
+          "The clinician who reviews and signs it",
+          "The front office staff"
+        ],
+        "answer": 1
+      },
+      "why": "Notes support patient care, billing and legal protection, and an unchecked AI error in a record can follow a patient for years.",
+      "example": "Sample prompt: 'Role: dental office administrator. Task: create a blank template for a periodontal maintenance visit note, headings only. Context: no patient information; include medical history update, findings, treatment provided, home care instructions and next visit. Format: bulleted headings I can paste into our system.' The team fills in real findings by hand, so the note records what was done and no patient data went into the tool.",
+      "explain": "Explain why the clinician stays responsible for a note that AI helped write, and describe a safe way to use AI for documentation."
+    },
+    {
+      "id": "dent-ai-radiograph-privacy",
+      "title": "Radiographs, charts and AI privacy",
+      "body": "A radiograph or chart can carry identifiers beyond the visible name, such as date of birth, patient ID, dates and metadata stored inside the image file. Cropping a name off a screenshot does not guarantee the image is de-identified. Under HIPAA, protected information should only go to tools your practice has approved, usually with a business associate agreement in place. When unsure, ask your privacy officer first and use a general text question instead.",
+      "check": {
+        "question": "What does cropping the name off a radiograph screenshot do?",
+        "options": [
+          "It makes any AI tool legal to use",
+          "It fully de-identifies the image",
+          "It does not guarantee de-identification, since other identifiers and metadata may remain"
+        ],
+        "answer": 2
+      },
+      "why": "Images and charts hold more identifying detail than people expect, and one careless upload to an unapproved tool can become a reportable breach.",
+      "example": "A dentist wants help describing a bone pattern seen on a patient's panoramic image. Instead of uploading the file, they type a general prompt: 'Role: oral radiology educator. Task: list features to note when describing a radiolucent area near a root tip. Context: teaching notes, no patient data. Format: 5 bullets.' The image stays in the office system and the dentist makes the diagnosis.",
+      "explain": "Explain why cropping a name is not enough to protect a radiograph, and what you would do instead before asking AI for help."
+    },
+    {
+      "id": "dent-ai-limits-bias",
+      "title": "Limits and bias of AI tools",
+      "body": "AI tools learn from the data they were trained on, so they can perform unevenly for groups or conditions that data underrepresents, such as different ages, skin and mucosal tones or less common presentations. They may be out of date, give generic answers and sound equally sure when wrong. Useful habits are asking the tool what it is unsure about, asking what to verify, and checking any clinical claim in a trusted reference. AI support should never be the only basis for a clinical decision.",
+      "check": {
+        "question": "An AI tool was trained mostly on images from one population. What is the concern?",
+        "options": [
+          "It may perform worse for patients unlike its training data",
+          "None, because AI is neutral",
+          "It will refuse to answer"
+        ],
+        "answer": 0
+      },
+      "why": "Knowing where AI is weak helps you catch errors that would otherwise fall hardest on patients the tool saw least during training.",
+      "example": "Sample prompt: 'Role: dental quality educator. Task: list 5 ways an AI caries detection tool could perform unevenly. Context: staff training session, no vendor named. Format: bullets with a one line reason each, and mark any point you are unsure about.' The team then checks each point against published evaluations before changing how they use the tool.",
+      "explain": "Explain two ways AI can be biased or wrong in dentistry and how you would guard against each."
+    },
+    {
+      "id": "dent-ai-evidence-search",
+      "title": "Using AI to search the evidence",
+      "body": "A good clinical question names the patient group, the intervention, a comparison and the outcome. AI can help turn your question into search terms and suggest where to look, such as PubMed or a systematic review database. It cannot be trusted to supply real citations, because it may invent them. Systematic reviews and randomized trials generally give stronger evidence than case reports or expert opinion, so read the abstract and methods of the actual papers.",
+      "check": {
+        "question": "AI suggests a paper that seems to answer your question. What is the best verification?",
+        "options": [
+          "Trust it if the title sounds right",
+          "Find the paper in PubMed or the journal and read its abstract and methods",
+          "Ask the AI whether it is sure"
+        ],
+        "answer": 1
+      },
+      "why": "Evidence based decisions depend on real studies, and AI can produce references that look correct but do not exist.",
+      "example": "Sample prompt: 'Role: dental research librarian. Task: suggest PubMed search terms. Context: I want to know whether a chlorhexidine mouth rinse reduces plaque more than a water rinse in adults. Format: a table of key terms and synonyms, then one example search string.' The dentist runs the search in PubMed, reads a systematic review's methods and conclusions, and ignores any citation the AI listed that cannot be found.",
+      "explain": "Explain how you would use AI to start an evidence search and how you would confirm that the sources are real and sound.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Clinical question",
+          "AI search terms",
+          "Search PubMed",
+          "Read and appraise"
+        ],
+        "caption": "AI helps with the search plan; you read the real sources."
+      }
+    },
+    {
+      "id": "dent-caries-process",
+      "title": "The caries process and risk",
+      "body": "Dental caries is a dynamic process, not a hole that appears overnight. Bacteria in plaque ferment dietary sugars into acid, and when the pH at the tooth surface falls below the critical level, minerals leave the enamel. Saliva, fluoride and a rise in pH let minerals return, which is called remineralization. When demineralization outweighs remineralization over time, a lesion forms. Risk factors include frequent sugar exposure, poor plaque control, low salivary flow, exposed root surfaces and past caries.",
+      "check": {
+        "question": "Which statement best describes caries?",
+        "options": [
+          "An infection caused by a single sugar",
+          "A one way process that cannot be slowed",
+          "A balance between demineralization and remineralization that can tip either way"
+        ],
+        "answer": 2
+      },
+      "why": "Understanding caries as a balance shows why prevention, diet counseling and fluoride can stop early lesions before a filling is needed.",
+      "example": "Patient A drinks one sweet drink with lunch. Patient B sips a sweet drink every 15 minutes for 3 hours, about 12 separate acid exposures. Each exposure lowers the plaque pH for a time, so Patient B gives enamel far less recovery time even if the total sugar is similar. The hygienist counsels on frequency, not only on amount.",
+      "explain": "Explain the caries process as a balance and name two factors that tip it toward lesion formation.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Sugar eaten",
+          "Plaque makes acid",
+          "pH drops",
+          "Minerals lost",
+          "Saliva and fluoride",
+          "Minerals return"
+        ],
+        "caption": "Each cycle either loses or regains mineral."
+      }
+    },
+    {
+      "id": "dent-perio-probing",
+      "title": "Periodontal probing and attachment loss",
+      "body": "A periodontal probe measures the depth from the gum margin to the base of the sulcus or pocket, usually recorded at six sites per tooth. A healthy sulcus is generally about 1 to 3 mm deep, and bleeding on probing is a sign of inflammation. Probing depth alone does not show how much support has been lost. Clinical attachment loss adds recession to the probing depth, measured from the cementoenamel junction. Current staging of periodontitis uses attachment loss, radiographic bone loss, tooth loss and case complexity together.",
+      "check": {
+        "question": "A site has a 4 mm probing depth and 2 mm of recession. What is the clinical attachment loss?",
+        "options": [
+          "6 mm",
+          "2 mm",
+          "4 mm"
+        ],
+        "answer": 0
+      },
+      "why": "Attachment loss shows true loss of support, so it guides diagnosis and monitoring better than pocket depth alone.",
+      "example": "On tooth 19, the distal site reads 4 mm probing depth with 2 mm of recession, so the clinical attachment loss is 6 mm. A neighboring site reads 4 mm with no recession, so its attachment loss is 4 mm. Both pockets look the same depth, yet the first has lost more support, and the dentist weighs this with radiographs and other findings before staging.",
+      "explain": "Explain the difference between probing depth and clinical attachment loss and why both are recorded.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Probing depth",
+            "value": 4
+          },
+          {
+            "label": "Recession",
+            "value": 2
+          },
+          {
+            "label": "Attachment loss",
+            "value": 6
+          }
+        ],
+        "unit": "mm",
+        "caption": "Attachment loss = probing depth + recession."
+      }
+    },
+    {
+      "id": "dent-tooth-surfaces",
+      "title": "Tooth surfaces and charting terms",
+      "body": "Each tooth surface has a standard name used in charting and treatment plans. Mesial faces toward the midline and distal faces away from it. Occlusal is the chewing surface of back teeth and incisal is the biting edge of front teeth. Facial or buccal faces the cheek or lip, and lingual faces the tongue, called palatal on upper teeth. Restorations are named by the surfaces they involve, so MOD means mesial, occlusal and distal.",
+      "check": {
+        "question": "Which surface of a lower molar faces the tongue?",
+        "options": [
+          "Buccal",
+          "Lingual",
+          "Mesial"
+        ],
+        "answer": 1
+      },
+      "why": "Clear surface names prevent charting errors, and wrong surfaces in a plan or referral can mean the wrong tooth area is treated.",
+      "example": "A chart entry reads 'tooth 19, MOD composite.' Tooth 19 is the lower left first molar, and the entry means a filling covering the mesial, occlusal and distal surfaces. If AI drafted a plan that said 'DO,' you would catch that the mesial surface is missing and correct it against the chart before the plan goes any further.",
+      "explain": "Explain what MOD means and describe how mesial, distal, buccal and lingual relate to the mouth."
+    },
+    {
+      "id": "dent-radiograph-types",
+      "title": "Common dental radiograph types",
+      "body": "Different images answer different questions. A bitewing shows the crowns of upper and lower back teeth together and is the standard image for finding caries between teeth and checking the crest of the bone. A periapical shows the whole tooth, including the root tip and surrounding bone, and is used for pain, infection and root treatment. A panoramic image shows both jaws on one picture, which suits an overview but gives less fine detail. Selection should be based on each patient's needs and the principle of keeping exposure as low as reasonably achievable.",
+      "check": {
+        "question": "Which image is best for finding caries between back teeth?",
+        "options": [
+          "Occlusal",
+          "Panoramic",
+          "Bitewing"
+        ],
+        "answer": 2
+      },
+      "why": "Choosing the right image gets the answer you need while limiting radiation, and it helps you understand what each image can and cannot show.",
+      "example": "A patient reports pain on biting at tooth 30. A bitewing shows the crown and the crest of the bone but cuts off the root tip, so the dentist takes a periapical to see the apex and the bone around it. A panoramic image would show the whole jaw but with less detail of this one tooth.",
+      "explain": "Explain what bitewing, periapical and panoramic images are each best for, and why one image type is not enough for every question."
+    },
+    {
+      "id": "dent-standard-precautions",
+      "title": "Infection control and standard precautions",
+      "body": "Standard precautions assume that every patient's blood, saliva and body fluids could be infectious, so the same protections apply to everyone. They include hand hygiene, personal protective equipment such as gloves, masks and eyewear, safe handling of sharps, and cleaning and disinfecting surfaces. Instruments are cleaned first, then packaged and sterilized if they are heat tolerant. Sterilization is checked with indicators, including regular biological monitoring with spore tests. Follow your office protocol and current CDC and OSHA guidance.",
+      "check": {
+        "question": "Standard precautions apply to...",
+        "options": [
+          "All patients, every visit",
+          "Only patients known to have an infection",
+          "Only patients having surgery"
+        ],
+        "answer": 0
+      },
+      "why": "Many infections have no visible signs, so treating everyone the same protects patients and the dental team from unrecognized risk.",
+      "example": "A hygienist finishes a cleaning on a patient who reported no health problems. The used instruments still go through the same steps as for any patient: cleaned, packaged, sterilized and stored, and the chair and counters are disinfected before the next person. The routine does not change based on how healthy the patient seems.",
+      "explain": "Explain why standard precautions are applied to every patient and name three parts of the routine.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Clean",
+          "Package",
+          "Sterilize",
+          "Store"
+        ],
+        "caption": "Reprocessing heat tolerant instruments."
+      }
+    },
+    {
+      "id": "dent-fluoride-mechanisms",
+      "title": "How fluoride protects teeth",
+      "body": "The main benefit of fluoride is topical, meaning it works at the tooth surface in the mouth. Small, steady amounts of fluoride in saliva and plaque fluid help minerals return to enamel after an acid attack. During remineralization, fluoride is built into the enamel crystal, which makes it more resistant to later acid. Fluoride also reduces acid production by plaque bacteria. Effects depend on regular exposure, so daily use of fluoride toothpaste is the foundation of home care.",
+      "check": {
+        "question": "How does topical fluoride mainly protect teeth?",
+        "options": [
+          "It removes plaque on its own",
+          "It helps remineralize enamel and makes it more acid resistant",
+          "It whitens the enamel"
+        ],
+        "answer": 1
+      },
+      "why": "Knowing that fluoride works at the surface explains why frequent low level exposure beats rare large exposure, and why advice focuses on daily habits.",
+      "example": "A patient with early white spot lesions near the gum line is told to brush twice daily with fluoride toothpaste and to spit out the excess without rinsing, so fluoride stays on the teeth longer. The hygienist explains that each brushing gives enamel a chance to regain mineral. At recall, the lesions are checked for change.",
+      "explain": "Explain how fluoride helps enamel recover after an acid attack and why daily exposure matters.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Acid attack: enamel loses mineral",
+        "after": "Fluoride present: mineral returns, stronger crystal"
+      }
+    },
+    {
+      "id": "dent-oral-cancer-screening",
+      "title": "Oral cancer screening basics",
+      "body": "An oral cancer screening is a visual and hands on exam of the lips, tongue, floor of mouth, cheeks, palate and throat area, plus the lymph nodes of the neck. Known risk factors include tobacco, heavy alcohol use, HPV for oropharyngeal cancers, and sun exposure for lip cancer. Warning signs include a sore that does not heal, a red or white patch, a lump or an unexplained firm area. A lesion without a clear cause that persists for about two weeks needs follow up, and a biopsy is what confirms a diagnosis. Document findings and your follow up plan.",
+      "check": {
+        "question": "A mouth sore with no clear cause is still present after two weeks. What is the best next step?",
+        "options": [
+          "Assume it is from brushing",
+          "Wait several more months",
+          "Refer or arrange evaluation, which may include a biopsy"
+        ],
+        "answer": 2
+      },
+      "why": "Oral cancer found early is far more treatable, and the routine dental visit is often the only time anyone looks.",
+      "example": "At a routine recall, a hygienist notices a firm, painless ulcer about 1 cm wide on the lateral border of a patient's tongue. The patient says it has been there for three weeks. She documents size, location and appearance, tells the dentist at once, and a referral for evaluation is arranged.",
+      "explain": "Explain what an oral cancer screening includes and what you do when a lesion does not resolve.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Ask about history",
+          "Look and feel",
+          "Document findings",
+          "Refer if persistent"
+        ],
+        "caption": "Screening and follow up at a routine visit."
+      }
     }
   ]
 }

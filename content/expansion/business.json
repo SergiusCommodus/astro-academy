@@ -1,0 +1,324 @@
+{
+  "business": [
+    {
+      "id": "income-statement",
+      "title": "The income statement",
+      "body": "An income statement shows how a business did over a period, such as a month or a year. It starts with revenue, subtracts the cost of goods sold to get gross profit, then subtracts operating expenses like rent and salaries to get operating profit. Finally, interest and taxes come off, leaving net profit, the bottom line. Reading it from top to bottom shows exactly where each dollar of sales went.",
+      "check": {
+        "question": "Revenue is 50,000, cost of goods sold is 30,000 and operating expenses are 12,000. What is the operating profit?",
+        "options": [
+          "20,000",
+          "8,000",
+          "38,000"
+        ],
+        "answer": 1
+      },
+      "why": "Anyone running a shop, freelancing or judging a company needs to see which costs eat the profit before deciding what to fix.",
+      "example": "A shop has revenue of 80,000 dollars and cost of goods sold of 48,000. Gross profit is 80,000 - 48,000 = 32,000. Operating expenses of 20,000 leave operating profit of 12,000, and 4,000 of interest and tax leaves net profit of 8,000, a net margin of 8,000 / 80,000 = 10 percent.",
+      "explain": "In your own words, explain the steps from revenue down to net profit on an income statement.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          { "label": "Revenue", "value": 80 },
+          { "label": "Gross profit", "value": 32 },
+          { "label": "Operating profit", "value": 12 },
+          { "label": "Net profit", "value": 8 }
+        ],
+        "unit": "thousand dollars",
+        "caption": "Each step down removes more costs from the 80,000 of sales."
+      }
+    },
+    {
+      "id": "balance-sheet",
+      "title": "The balance sheet",
+      "body": "A balance sheet is a snapshot of what a business owns and owes on one day. Assets are things of value the business owns, liabilities are what it owes to others, and equity is what is left for the owners. The three always connect through one rule: assets equal liabilities plus equity. Unlike an income statement, it does not cover a period, it freezes a single moment.",
+      "check": {
+        "question": "A business has assets of 90,000 and liabilities of 35,000. What is its equity?",
+        "options": [
+          "125,000",
+          "35,000",
+          "55,000"
+        ],
+        "answer": 2
+      },
+      "why": "Lenders, buyers and investors read the balance sheet to judge whether a business owns enough to cover what it owes.",
+      "example": "A bakery owns 10,000 dollars of cash and 40,000 of ovens and equipment, so assets are 50,000. It owes 20,000 on a bank loan, which is its liability. Equity is assets minus liabilities, so 50,000 - 20,000 = 30,000, and 20,000 + 30,000 matches the 50,000 of assets.",
+      "explain": "In your own words, explain what assets, liabilities and equity are and how they are linked.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          { "label": "Assets", "value": 50 },
+          { "label": "Liabilities", "value": 20 },
+          { "label": "Equity", "value": 30 }
+        ],
+        "unit": "thousand dollars",
+        "caption": "Liabilities plus equity always add up to assets."
+      }
+    },
+    {
+      "id": "working-capital",
+      "title": "Working capital",
+      "body": "Working capital is current assets minus current liabilities. Current assets are cash and things that turn into cash within a year, like money customers owe and stock waiting to be sold. Current liabilities are bills due within a year. Positive working capital means a business can cover its short-term bills, while negative working capital is a warning sign even if the business is profitable on paper.",
+      "check": {
+        "question": "Current assets are 60,000 and current liabilities are 80,000. What is the working capital?",
+        "options": [
+          "Negative 20,000",
+          "Positive 20,000",
+          "140,000"
+        ],
+        "answer": 0
+      },
+      "why": "It shows whether a business, or your own side project, can pay its next few months of bills without scrambling for emergency money.",
+      "example": "A shop holds 12,000 dollars of cash, 18,000 of customer invoices and 10,000 of stock, so current assets are 40,000. It owes suppliers 15,000 and a short-term loan of 10,000, so current liabilities are 25,000. Working capital is 40,000 - 25,000 = 15,000, and the current ratio is 40,000 / 25,000 = 1.6.",
+      "explain": "In your own words, explain what working capital is and why a negative number is a warning sign.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Cash",
+          "Buy stock",
+          "Sell to customer",
+          "Wait for payment"
+        ],
+        "caption": "Working capital is the money tied up while this loop turns."
+      }
+    },
+    {
+      "id": "market-sizing",
+      "title": "Market sizing",
+      "body": "Market sizing estimates how much money a product could realistically bring in. The bottom-up method multiplies the number of people who could buy by the share who will, and by how much each spends per year. It is more believable than saying 1 percent of a huge market will buy, because every step can be checked against real data. Even a rough number tells you whether an idea is worth pursuing.",
+      "check": {
+        "question": "A town has 200,000 people, 5 percent would buy a product, and each spends 100 dollars a year. What is the yearly market?",
+        "options": [
+          "10,000 dollars",
+          "1,000,000 dollars",
+          "20,000,000 dollars"
+        ],
+        "answer": 1
+      },
+      "why": "Before spending months on a business or a side project, a quick market estimate shows if enough customers could ever pay for it.",
+      "example": "A city has 500,000 people. If 4 percent would buy a weekly meal box, that is 500,000 x 0.04 = 20,000 customers. If each spends 600 dollars a year, the market is 20,000 x 600 = 12,000,000 dollars a year.",
+      "explain": "In your own words, describe how you would size the market for a new product using the bottom-up method.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "500,000 people",
+          "4% buy: 20,000",
+          "600 each a year",
+          "12 million market"
+        ],
+        "caption": "Multiply buyers by spend to get the market."
+      }
+    },
+    {
+      "id": "business-models",
+      "title": "Business models",
+      "body": "A business model explains who pays, for what, and how often. Common models include one-time sales, subscriptions, advertising where someone else pays for the audience, and marketplaces that take a commission on trades between others. The same product can earn very different amounts depending on the model. Subscriptions give steady, predictable income, while one-time sales need a constant stream of new buyers.",
+      "check": {
+        "question": "A marketplace takes an 8 percent commission on 5,000 dollars of sales. How much does it earn?",
+        "options": [
+          "400 dollars",
+          "40 dollars",
+          "4,000 dollars"
+        ],
+        "answer": 0
+      },
+      "why": "Choosing how you charge shapes your income, your cash flow and your risk, whether you sell a product, an app or your own skills.",
+      "example": "A gadget sold once for 120 dollars brings in 120 per customer. Offering it as a subscription at 15 dollars a month, a customer who stays 12 months pays 15 x 12 = 180 dollars. The subscription earns 60 dollars more per customer and the income is easier to predict.",
+      "explain": "In your own words, compare a one-time sale with a subscription and say when each might be better.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "One-time sale: 120 dollars",
+        "after": "Subscription: 180 dollars in a year",
+        "caption": "The same gadget earns more under a subscription."
+      }
+    },
+    {
+      "id": "funding-stages",
+      "title": "Startup funding stages",
+      "body": "Startups usually raise money in rounds, each giving investors a share of the company. Early seed money turns an idea into a first product, a Series A funds a proven model to grow, and later rounds pay for expansion. Pre-money valuation is the company's value before the cash arrives, and post-money is that value plus the new cash. An investor's share equals the amount invested divided by the post-money valuation, and every round dilutes the founders.",
+      "check": {
+        "question": "An investor puts in 300,000 at a pre-money valuation of 900,000. What share of the company do they get?",
+        "options": [
+          "33%",
+          "30%",
+          "25%"
+        ],
+        "answer": 2
+      },
+      "why": "If you ever found, join or invest in a young company, understanding rounds shows how much of it the founders and employees really keep.",
+      "example": "A founder owns 100 percent and raises 500,000 dollars at a 2,000,000 pre-money valuation. Post-money is 2,000,000 + 500,000 = 2,500,000. The investor owns 500,000 / 2,500,000 = 20 percent, so the founder keeps 80 percent.",
+      "explain": "In your own words, explain how pre-money and post-money valuation decide how much of the company an investor gets.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "Seed", "what": "Cash to build a first product" },
+          { "when": "Series A", "what": "Prove the model and start to grow" },
+          { "when": "Series B", "what": "Scale up and enter new markets" },
+          { "when": "Exit", "what": "Sale or public listing" }
+        ],
+        "caption": "Each round trades a share of the company for cash."
+      }
+    },
+    {
+      "id": "hiring-delegation",
+      "title": "Hiring and delegation",
+      "body": "A good hire fills a clear gap, and a bad hire costs salary, training time and lost momentum. Delegation means handing a task to someone else along with a clear outcome and the authority to do it. The key idea is opportunity cost: if your time is worth more per hour than the helper's, delegating frees you for higher value work. Good delegation sets the goal, agrees check-in points and then lets the person work.",
+      "check": {
+        "question": "A manager's time is worth 60 dollars an hour. A 4-hour task can be done by someone paid 20 dollars an hour. If the freed hours go to 60-dollar work, what is the gain?",
+        "options": [
+          "240 dollars",
+          "160 dollars",
+          "80 dollars"
+        ],
+        "answer": 1
+      },
+      "why": "Whether you run a team, a club or a business of one, learning what to hand off is how you stop being the bottleneck.",
+      "example": "An owner's time is worth 80 dollars an hour but she spends 5 hours a week on bookkeeping. A bookkeeper does it for 25 dollars an hour, costing 5 x 25 = 125. Her freed 5 hours earn 5 x 80 = 400, so the weekly gain is 400 - 125 = 275 dollars.",
+      "explain": "In your own words, explain why delegating can pay off even when you could do the task better yourself.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Define the outcome",
+          "Give the authority",
+          "Agree check-ins",
+          "Review the result"
+        ],
+        "caption": "Clear delegation has four simple steps."
+      }
+    },
+    {
+      "id": "operations-bottleneck",
+      "title": "Operations and bottlenecks",
+      "body": "Operations is how a business turns inputs into finished products or services. Any process is a chain of steps, and the slowest step, the bottleneck, sets the speed of the whole chain. Speeding up a step that is not the bottleneck adds nothing to output. To improve a process, find the bottleneck, improve it, then check where the new bottleneck appears.",
+      "check": {
+        "question": "Three steps handle 25, 15 and 20 items per hour. How many items per hour can the whole process finish?",
+        "options": [
+          "15",
+          "20",
+          "60"
+        ],
+        "answer": 0
+      },
+      "why": "Whether you manage a kitchen, a school project or a factory line, fixing the right step gains far more than working harder everywhere.",
+      "example": "A pizza shop makes dough at 60 per hour, adds toppings at 40, bakes at 30 and boxes at 50. Output is limited by the oven at 30 per hour. Speeding up toppings to 80 changes nothing, but raising the oven to 45 lifts output to 40 per hour, where toppings become the new bottleneck.",
+      "explain": "In your own words, explain what a bottleneck is and why improving other steps does not help.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          { "label": "Dough", "value": 60 },
+          { "label": "Toppings", "value": 40 },
+          { "label": "Oven", "value": 30 },
+          { "label": "Boxing", "value": 50 }
+        ],
+        "unit": "pizzas per hour",
+        "caption": "The oven is the lowest bar, so it sets the output."
+      }
+    },
+    {
+      "id": "project-planning",
+      "title": "Project planning and the critical path",
+      "body": "A project is a set of tasks, and some tasks cannot start until others finish. Tasks that depend on each other form chains, and the longest chain is called the critical path. It sets the minimum time for the whole project, so a delay on the critical path delays everything. Tasks off that path have slack, which means they can slip a little without moving the finish date.",
+      "check": {
+        "question": "Task A takes 4 days then B takes 6 days. Task C takes 7 days alongside them. Then D takes 2 days once B and C are done. What is the shortest total time?",
+        "options": [
+          "9 days",
+          "19 days",
+          "12 days"
+        ],
+        "answer": 2
+      },
+      "why": "Planning an event, a product launch or a school project is easier when you know which tasks truly control the finish date.",
+      "example": "A website needs design (5 days) then build (10 days), and copywriting (6 days) can run at the same time. Testing (3 days) starts when both finish. Design, build and test take 5 + 10 + 3 = 18 days, while copy then test takes 6 + 3 = 9 days, so the critical path is 18 days.",
+      "explain": "In your own words, explain what the critical path is and why delays on it matter more than delays elsewhere.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Design 5 days",
+          "Build 10 days",
+          "Test 3 days"
+        ],
+        "caption": "The longest chain is the critical path: 18 days."
+      }
+    },
+    {
+      "id": "kpis-okrs",
+      "title": "KPIs and OKRs",
+      "body": "A KPI, or key performance indicator, is a number that tracks the ongoing health of something important, like monthly sales or customer complaints. OKRs, which stand for objectives and key results, set a direction. An objective is a bold goal in words, and each key result is a measurable target that shows if you got there. Progress on a key result is how far you have moved divided by the distance you planned to travel.",
+      "check": {
+        "question": "A key result is to cut delivery time from 60 minutes to 40 minutes. It is now 50 minutes. How much progress has been made?",
+        "options": [
+          "25%",
+          "50%",
+          "83%"
+        ],
+        "answer": 1
+      },
+      "why": "Clear, measurable goals help teams, students and individuals focus on the few things that matter instead of feeling busy.",
+      "example": "A cafe sets the objective of becoming the neighborhood favorite, with a key result of raising repeat visits from 30 percent to 45 percent of customers. Today it is 36 percent. Progress is (36 - 30) / (45 - 30) = 6 / 15 = 40 percent of the way.",
+      "explain": "In your own words, explain the difference between an objective and a key result, and how to measure progress.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          { "label": "Start", "value": 30 },
+          { "label": "Now", "value": 36 },
+          { "label": "Target", "value": 45 }
+        ],
+        "unit": "percent repeat visits",
+        "caption": "Now is 6 of the 15 points needed, so 40 percent progress."
+      }
+    },
+    {
+      "id": "negotiation",
+      "title": "Negotiation basics",
+      "body": "Negotiation works best when you prepare before you talk. Each side has a walk-away point, the worst deal it would still accept, and the best alternative if no deal happens. The range between the two walk-away points is the zone of possible agreement, and any price inside it can work for both sides. If the ranges do not overlap, there is no deal to find, so knowing your alternatives gives you real strength.",
+      "check": {
+        "question": "A seller will not go below 350 and a buyer will not pay above 500. Which price can both sides accept?",
+        "options": [
+          "420",
+          "300",
+          "560"
+        ],
+        "answer": 0
+      },
+      "why": "Salaries, rent, supplier prices and big purchases are all negotiated, and preparing your limits and alternatives often changes the result.",
+      "example": "A seller of a used machine will accept no less than 800 dollars, and the buyer will pay at most 1,000. The zone of agreement runs from 800 to 1,000, a width of 200 dollars. A deal at 900 splits the gap evenly, giving each side 100 dollars of benefit.",
+      "explain": "In your own words, explain what a walk-away point and a zone of agreement are in a negotiation.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          { "label": "Seller minimum", "value": 800 },
+          { "label": "Buyer maximum", "value": 1000 }
+        ],
+        "unit": "dollars",
+        "caption": "Any price between these two bars can work for both."
+      }
+    },
+    {
+      "id": "risk-ethics",
+      "title": "Risk and ethics in business",
+      "body": "Risk can be sized by multiplying the chance of something going wrong by what it would cost, which gives the expected loss. A business can accept a risk, reduce it, insure against it or avoid it, and it reviews the list as things change. Ethics adds a second question beyond what is legal or profitable: is it fair and honest to customers, staff and the public? Cutting ethical corners may save money now, but it can destroy trust, which is hard to rebuild.",
+      "check": {
+        "question": "There is a 10 percent chance of a 50,000 dollar loss this year. What is the expected loss?",
+        "options": [
+          "500 dollars",
+          "50,000 dollars",
+          "5,000 dollars"
+        ],
+        "answer": 2
+      },
+      "why": "Every decision about safety, honesty or spending on protection becomes clearer when you weigh how likely and how costly the downside is.",
+      "example": "A shop faces a 5 percent yearly chance of a data breach costing 200,000 dollars, so expected loss is 0.05 x 200,000 = 10,000. A security upgrade costing 4,000 cuts the chance to 2 percent, so expected loss falls to 0.02 x 200,000 = 4,000. The saving is 6,000, minus the 4,000 cost, a net gain of 2,000 dollars.",
+      "explain": "In your own words, explain how to size a risk and why ethics matters beyond the numbers.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Spot the risk",
+          "Size chance and cost",
+          "Reduce or insure it",
+          "Review and repeat"
+        ],
+        "caption": "Risk management is a loop, not a one-time check."
+      }
+    }
+  ]
+}

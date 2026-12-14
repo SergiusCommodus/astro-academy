@@ -1,0 +1,48 @@
+{
+  "id": "day27",
+  "day": 27,
+  "theme": "Mastery",
+  "word": {
+    "term": "tangible",
+    "pos": "adj.",
+    "definition": "Real and clear enough to be seen, touched or measured.",
+    "example": "The project produced tangible results: 40 new customers in a month."
+  },
+  "drill": {
+    "title": "Interruption drill",
+    "instructions": "Talk about your favorite hobby for 60 seconds while a friend interrupts twice. Pause, answer briefly, then return to where you stopped.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Slope of a line",
+    "explanation": "In y = mx + b, m is the slope (how much y rises for each 1 step in x) and b is where the line crosses the y axis. For y = 2x + 3, when x is 4 then y = 2 x 4 + 3 = 11. Every extra step in x adds 2 to y.",
+    "check": {
+      "question": "For y = 2x + 3, what is y when x = 4?",
+      "options": [
+        "9",
+        "14",
+        "11"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Asking for a format",
+    "explanation": "You can tell an AI exactly how to shape its answer: a table, 3 bullet points or a 50 word paragraph. Clear formats make the result easier to use and check. Say the format, the length and the audience in one sentence.",
+    "check": {
+      "question": "Which prompt is more useful?",
+      "options": [
+        "Explain budgets in 3 bullet points for a teenager",
+        "Tell me about budgets",
+        "Budgets"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 27 challenge",
+    "instructions": "Describe a tangible result from your week, handling one interruption calmly, and mention the line y = 2x + 3 as a growth rule for something you track."
+  }
+}

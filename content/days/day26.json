@@ -1,0 +1,48 @@
+{
+  "id": "day26",
+  "day": 26,
+  "theme": "Mastery",
+  "word": {
+    "term": "scrutinize",
+    "pos": "verb",
+    "definition": "To examine something closely and carefully, looking for errors.",
+    "example": "Before signing, she took time to scrutinize every line of the contract."
+  },
+  "drill": {
+    "title": "Elevator pitch drill",
+    "instructions": "Pitch an idea for a product or project to a stranger in a lift: who it helps, what it does and one clear ask, in 30 seconds.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Force and acceleration",
+    "explanation": "Newton's second law says force equals mass times acceleration, F = m x a. A 10 kg cart accelerating at 3 m/s2 needs a force of 10 x 3 = 30 newtons. The same push on a heavier cart gives a smaller acceleration.",
+    "check": {
+      "question": "What force accelerates a 10 kg cart at 3 m/s2?",
+      "options": [
+        "13 N",
+        "30 N",
+        "3.3 N"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Customer interviews",
+    "explanation": "Ask people about what they actually did, not what they might do. 'Tell me about the last time you booked a trip' reveals real problems, while 'Would you use an app for trips?' invites polite guesses. Listen for repeated pains and workarounds.",
+    "check": {
+      "question": "Which interview question gives the most reliable information?",
+      "options": [
+        "Would you pay for this?",
+        "Do you like my idea?",
+        "Tell me about the last time you had this problem"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 26 challenge",
+    "instructions": "Interview a friend about a problem they had recently using three open questions, then scrutinize one answer for a hidden need."
+  }
+}

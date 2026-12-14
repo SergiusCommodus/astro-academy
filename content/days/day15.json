@@ -1,0 +1,48 @@
+{
+  "id": "day15",
+  "day": 15,
+  "theme": "Structure",
+  "word": {
+    "term": "empathy",
+    "pos": "noun",
+    "definition": "The ability to understand and share another person's feelings.",
+    "example": "Her empathy helped her notice the new student felt left out."
+  },
+  "drill": {
+    "title": "Impromptu answer",
+    "instructions": "Ask a friend or yourself a random question like 'What is the best invention?' and answer in 60 seconds with a point, a reason and an example.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Median",
+    "explanation": "The median is the middle value when numbers are sorted. For 3, 9, 4, 100, 5, sorted is 3, 4, 5, 9, 100, so the median is 5, while the mean is 24.2. The median is not pulled around by one huge value.",
+    "check": {
+      "question": "What is the median of 2, 8, 5, 11, 4?",
+      "options": [
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Target customer",
+    "explanation": "A target customer is the specific group you build for. 'Everyone' is too vague. 'Busy parents who want 15 minute dinners' tells you what to make, where to advertise and what to say.",
+    "check": {
+      "question": "Which is the clearest target customer?",
+      "options": [
+        "Anyone with a phone",
+        "Students aged 14 to 18 who want study help",
+        "People in general"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 15 challenge",
+    "instructions": "Describe your target customer for an imaginary product in 60 seconds, showing empathy for what they need."
+  }
+}

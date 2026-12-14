@@ -1,0 +1,320 @@
+{
+  "field-general-office": [
+    {
+      "id": "off-meeting-notes-ai",
+      "title": "AI for meeting notes and follow-ups",
+      "body": "AI can turn rough meeting notes into a clean summary, a list of decisions and an action list with owners and dates. It can only work with what you give it, so include the real decisions and deadlines in your notes. Use only notes you are allowed to share with the tool, and remove names or sensitive details if the tool is not approved. Always read the result against your own notes before sending it to the team.",
+      "check": {
+        "question": "AI turns your notes into an action list and one owner is missing. What is the best step?",
+        "options": [
+          "Let the AI pick an owner so the list looks complete",
+          "Check your notes, fill in the owner yourself or ask the team, then send",
+          "Delete that action so nobody notices the gap"
+        ],
+        "answer": 1
+      },
+      "why": "Follow-ups are where meetings succeed or fail, and AI makes a clear action list quick, but only you know what was truly agreed.",
+      "example": "Prompt: 'Role: office assistant. Task: turn these rough notes into a summary and an action table. Context: weekly planning meeting; notes use roles like Team Lead and Finance, no personal names; deadline for the budget form is Friday. Format: 3 bullet summary, then a table with Action, Owner, Due date.' Compare the table with your notes, correct anything wrong, then send it within the hour.",
+      "explain": "Explain how you would use AI to turn meeting notes into follow-ups, and what you would check before sending them.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Rough notes",
+          "AI drafts actions",
+          "You check owners",
+          "Send same day"
+        ],
+        "caption": "AI drafts the list, you confirm it is true."
+      }
+    },
+    {
+      "id": "off-tone-rewrite",
+      "title": "Rewriting for tone and audience",
+      "body": "The same message can need a different tone for a manager, a client or a new colleague. AI is good at rewriting a draft if you name the audience, the tone and the length. Keep the facts fixed by telling it not to change dates, numbers or commitments. Read the new version carefully, because a polished tone can quietly change what you actually promised.",
+      "check": {
+        "question": "You ask AI to make a blunt message sound more polite. What should you verify afterward?",
+        "options": [
+          "That it uses as many long words as possible",
+          "That the message is longer than before",
+          "That the dates, numbers and commitments are unchanged"
+        ],
+        "answer": 2
+      },
+      "why": "Tone shapes how people react to your message, and AI can adjust it fast, but it must not change what you are actually saying.",
+      "example": "Draft: 'Your report is late again. Send it today.' Prompt: 'Rewrite for a senior client, polite and firm, 3 sentences. Keep the deadline of 5 pm today and do not add apologies or new promises.' Result: 'Thank you for your work on this. We still need the report, and the deadline is 5 pm today. Please let me know if anything is blocking you.'",
+      "explain": "Describe how you would ask AI to rewrite a message for a different audience and how you would confirm the facts stayed the same.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Your report is late again. Send it today.",
+        "after": "We still need the report by 5 pm today. Tell me if anything is blocking you."
+      }
+    },
+    {
+      "id": "off-research-verify",
+      "title": "Research with AI, then verify",
+      "body": "AI is useful for getting started on a topic: it can list questions to ask, outline the main ideas and suggest where to look. It can also state wrong facts or invent sources and quotes with full confidence. For any claim you will rely on, find it in a trusted source such as an official site, a policy document or a named publication. If you cannot confirm it, leave it out or label it as unverified.",
+      "check": {
+        "question": "AI gives you a statistic and a source name for a client report. What do you do?",
+        "options": [
+          "Find the source yourself and confirm the number before using it",
+          "Use it, because AI included a source name",
+          "Round the number to be safe and cite the AI"
+        ],
+        "answer": 0
+      },
+      "why": "Reports and decisions built on made-up facts damage your credibility, and checking a source takes minutes compared with fixing a public mistake.",
+      "example": "Prompt: 'Role: research assistant. Task: list 5 questions I should answer before recommending a new shared calendar tool for a 40 person office. Format: numbered list.' AI also claims 'most teams save 3 hours a week.' You search for that figure, find no reliable source, and leave the claim out of your recommendation.",
+      "explain": "Explain your own process for using AI to start research and how you decide which claims you must verify.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Ask AI for ideas",
+          "List claims to use",
+          "Check trusted source",
+          "Keep only proven"
+        ],
+        "caption": "Unverified claims stay out."
+      }
+    },
+    {
+      "id": "off-prompt-chaining",
+      "title": "Prompt chaining for bigger tasks",
+      "body": "Prompt chaining means splitting a large task into a series of smaller prompts, where each step uses the result of the one before. For example, first ask for an outline, then for a draft of one section, then for a tighter version. Each step is easier to check and correct than one huge request. You stay in charge by reviewing the output between steps and fixing problems early.",
+      "check": {
+        "question": "Why is a chain of smaller prompts often better than one giant prompt?",
+        "options": [
+          "It makes the AI use more computing power",
+          "You can review and correct each step before the next one builds on it",
+          "It removes the need to check the final result"
+        ],
+        "answer": 1
+      },
+      "why": "Big requests produce muddy results, while small steps let you catch a wrong turn early instead of rewriting everything at the end.",
+      "example": "Task: a one page proposal for a new filing process. Step 1: 'Give a 5 point outline for a proposal to move paper files to a shared drive, for a manager audience.' Step 2: 'Expand point 2 into 4 sentences with one risk.' Step 3: 'Shorten the whole thing to 250 words.' You fix the outline before any writing happens.",
+      "explain": "Pick a larger task from your job and break it into three prompts you would run one after another.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Outline",
+          "Draft one part",
+          "Review and fix",
+          "Tighten and finish"
+        ],
+        "caption": "Review between each step."
+      }
+    },
+    {
+      "id": "off-prompt-templates",
+      "title": "Reusable prompt templates",
+      "body": "If you do the same kind of task every week, save a prompt template with blanks to fill in. A good template keeps the role, task and format fixed and marks the parts that change, such as [AUDIENCE], [DEADLINE] and [KEY POINTS]. This saves time and makes results consistent. Keep templates free of private data, and update them whenever you notice a fix you keep making by hand.",
+      "check": {
+        "question": "Which part of a reusable template should be written as a blank to fill in?",
+        "options": [
+          "The format you always want, such as 3 bullets",
+          "The role, if it is always the same",
+          "The details that change each time, such as the audience and deadline"
+        ],
+        "answer": 2
+      },
+      "why": "Repeating a good prompt from memory is slow and inconsistent, while a saved template gives you the same quality in seconds each time.",
+      "example": "Template: 'Role: office assistant. Task: write a reminder email about [TASK]. Context: the reader is [AUDIENCE] and the deadline is [DEADLINE]; no names. Format: 3 sentences, friendly, subject line first.' This week you fill in: timesheets, all staff, Friday 5 pm. Next week you fill in different blanks and reuse the rest.",
+      "explain": "Write a template with at least two blanks for a task you repeat, and say what stays fixed.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Retype a new prompt from memory every time",
+        "after": "Fill the blanks in a saved template"
+      }
+    },
+    {
+      "id": "off-confidential-ip",
+      "title": "Confidentiality and intellectual property with AI",
+      "body": "Anything you paste into an AI tool may be stored or used according to that tool's terms, so only use approved tools for work content. Client contracts, unreleased plans and personal data should stay out unless your employer has approved the tool and the use. Work you create for your employer usually belongs to the employer, and some text AI produces may resemble existing material. When in doubt, ask your manager or legal team and describe the task in general terms.",
+      "check": {
+        "question": "You need help wording a contract clause. What is the safest approach?",
+        "options": [
+          "Paste the full signed contract into any free AI tool",
+          "Upload it only if the AI says it is private",
+          "Describe the situation in general terms without client details, using an approved tool"
+        ],
+        "answer": 2
+      },
+      "why": "A single careless paste can expose client or company secrets, and the consequences land on you, not the tool.",
+      "example": "Weak: pasting a signed client contract and asking 'simplify this.' Strong: 'Role: office assistant. Task: explain in plain words what a payment term of net 30 means. Context: general question, no client details. Format: 3 sentences.' You then apply the idea to your real contract yourself, or ask legal to review it.",
+      "explain": "Explain what kinds of work content you would keep out of an AI tool, and who you would ask if you were unsure."
+    },
+    {
+      "id": "off-eisenhower",
+      "title": "Prioritize with the Eisenhower matrix",
+      "body": "The Eisenhower matrix sorts tasks by two questions: is it urgent, and is it important. Urgent and important tasks you do now. Important but not urgent tasks you schedule, which is where planning and learning live. Urgent but not important tasks you delegate or shorten, and tasks that are neither you drop. The aim is to spend more time on important work before it becomes urgent.",
+      "check": {
+        "question": "A task is important but has no deadline this week. Where does it go?",
+        "options": [
+          "Do it now, since all important work is urgent",
+          "Schedule it on your calendar for a specific time",
+          "Delete it because it is not urgent"
+        ],
+        "answer": 1
+      },
+      "why": "Without a way to sort tasks, the loudest request wins, and important work keeps slipping until it becomes a crisis.",
+      "example": "Your list: finish a client report due today (do now), plan next quarter's filing cleanup (schedule Thursday 2 pm for 1 hour), answer a routine supplier query that a colleague can handle (delegate), and reply to a mass promo email (drop). By sorting 4 tasks in 2 minutes, you protect the hour that matters.",
+      "explain": "Sort five tasks from your own week into the four boxes and explain one decision.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Do now",
+          "Schedule it",
+          "Delegate it",
+          "Drop it"
+        ],
+        "caption": "Urgent+important, important, urgent only, neither."
+      }
+    },
+    {
+      "id": "off-agenda",
+      "title": "Writing an agenda that runs the meeting",
+      "body": "A good agenda states the purpose of the meeting, lists topics in priority order, gives each one a time limit and names who leads it. Mark whether each item is for information, discussion or a decision, so people know how to prepare. Send it at least a day ahead along with any documents to read. If a topic needs no discussion, send it as a message instead of using meeting time.",
+      "check": {
+        "question": "What makes an agenda item more useful than just a topic title?",
+        "options": [
+          "Making the title as short as possible",
+          "Listing every attendee on each item",
+          "Adding a time limit, a lead person and whether it needs a decision"
+        ],
+        "answer": 2
+      },
+      "why": "A clear agenda keeps a meeting on time and on purpose, and saves everyone from sitting through talk that could have been an email.",
+      "example": "A 30 minute team meeting: 1) Friday deadline status, 5 min, lead Sam, information. 2) New filing process, 15 min, lead Priya, decision needed. 3) Open questions, 5 min, all. 4) Recap actions, 5 min, lead Sam. Times add up to 30, and the decision item gets the most space.",
+      "explain": "Write an agenda for a short meeting you attend with times, leads and the type of each item.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "0 min",
+            "what": "Deadline status"
+          },
+          {
+            "when": "5 min",
+            "what": "Filing process decision"
+          },
+          {
+            "when": "20 min",
+            "what": "Open questions"
+          },
+          {
+            "when": "25 min",
+            "what": "Recap actions"
+          }
+        ]
+      }
+    },
+    {
+      "id": "off-sumif",
+      "title": "Spreadsheet function: SUMIF",
+      "body": "SUMIF adds up numbers only for rows that meet a condition. Its pattern is =SUMIF(range, criteria, sum_range): the range holds the values you test, the criteria is what to match, and the sum_range holds the numbers to add. All ranges should cover the same rows. Test it on a small set you can total by hand before applying it to a large sheet.",
+      "check": {
+        "question": "In =SUMIF(A2:A7,\"North\",B2:B7), what does B2:B7 represent?",
+        "options": [
+          "The numbers that get added when column A says North",
+          "The text that is searched for",
+          "The cell that shows the criteria"
+        ],
+        "answer": 0
+      },
+      "why": "Totals by region, category or person are a daily office task, and SUMIF does them in one formula instead of manual adding.",
+      "example": "Column A has regions: North, South, North, East, North, South. Column B has sales: 120, 80, 95, 60, 45, 70. The formula =SUMIF(A2:A7,\"North\",B2:B7) adds 120 + 95 + 45 and returns 260. Check by hand first: the three North rows really do total 260. South would return 150.",
+      "explain": "Explain in your own words what each of the three parts of SUMIF does, using a small example from your work.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "North",
+            "value": 260
+          },
+          {
+            "label": "South",
+            "value": 150
+          },
+          {
+            "label": "East",
+            "value": 60
+          }
+        ],
+        "unit": "sales"
+      }
+    },
+    {
+      "id": "off-file-naming",
+      "title": "File naming and version control habits",
+      "body": "A consistent file name makes documents easy to find and sort. A common pattern is date first in year-month-day form, then a short project or topic, then a version, such as 2025-03-14_Budget_v2. Avoid names like final or final2 because nobody can tell which is newest. Keep one agreed home for each file, and note what changed in each new version.",
+      "check": {
+        "question": "Why put the date in year-month-day order at the start of a file name?",
+        "options": [
+          "It makes the file open faster",
+          "It makes files sort in time order automatically",
+          "It stops other people from editing the file"
+        ],
+        "answer": 1
+      },
+      "why": "People lose hours hunting for the right file or editing an old copy, and a shared naming habit prevents both.",
+      "example": "Messy: Budget final, Budget final2, Budget REAL final. Clean: 2025-03-10_Budget_v1, 2025-03-12_Budget_v2, 2025-03-14_Budget_v3_approved. Sorted by name, they appear in order, and everyone can see v3 is the newest without opening any file.",
+      "explain": "Describe the naming pattern you would use for your own files and why it helps your team.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Budget final, Budget final2, Budget REAL final",
+        "after": "2025-03-14_Budget_v3_approved"
+      }
+    },
+    {
+      "id": "off-status-update",
+      "title": "Writing a project status update",
+      "body": "A useful status update is short and follows the same structure every time: where the project stands, what was done, what is next, and what help or decisions you need. Say plainly if you are on track, at risk or late, and give the reason and the new date if it moved. Leaving out bad news does not make it go away, and early warnings give others time to help.",
+      "check": {
+        "question": "A task will miss its deadline by a week. What should the update say?",
+        "options": [
+          "That the project is at risk or late, why, the new date and any help needed",
+          "Nothing, in case it recovers by itself",
+          "Only the good news, with the delay mentioned next time"
+        ],
+        "answer": 0
+      },
+      "why": "Managers make decisions from your update, and a clear honest status lets them help in time instead of finding out at the deadline.",
+      "example": "Subject: Filing project status, week 3. Status: at risk. Done: 400 of 600 files moved. Next: finish remaining 200 by Friday the 21st. Issue: scanner broke on Tuesday, so the date moved from the 14th. Need: approval to use the other floor's scanner for 2 days.",
+      "explain": "Write a four part status update for a task you are working on now, including one honest risk."
+    },
+    {
+      "id": "off-choose-chart",
+      "title": "Choosing the right chart",
+      "body": "The best chart depends on the question you want to answer. Use a line chart to show change over time, a bar chart to compare categories, and a pie chart only for a few parts of a whole that add to 100 percent. Keep it simple: a clear title, labeled axes, and no decoration that hides the message. Start bar chart axes at zero so the bar lengths are honest.",
+      "check": {
+        "question": "You want to show how monthly sales changed across 12 months. Which chart fits best?",
+        "options": [
+          "A line chart with months on the horizontal axis",
+          "A pie chart with 12 slices",
+          "A table of colors with no axis"
+        ],
+        "answer": 0
+      },
+      "why": "A wrong chart can hide the point or mislead your audience, while the right one lets people see the answer in a few seconds.",
+      "example": "You have 3 regions with sales of 260, 150 and 60. To compare them, use a bar chart with bars of those heights, starting at zero. To show one region's sales across 12 months, use a line chart. A pie chart of the 3 regions works only if the audience cares about shares of the total, which is 470.",
+      "explain": "Pick a chart type for a real question at your work and explain why it fits better than the other types.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "North",
+            "value": 260
+          },
+          {
+            "label": "South",
+            "value": 150
+          },
+          {
+            "label": "East",
+            "value": 60
+          }
+        ],
+        "unit": "sales by region"
+      }
+    }
+  ]
+}

@@ -174,6 +174,364 @@
       "why": "The age and expansion of the universe frame the biggest question of all, where everything came from, and show that science can test it with real evidence.",
       "example": "Shrink the universe's 13.8 billion years into 13.8 years so that each year stands for 1 billion real years. The Big Bang is year 0 and today is year 13.8. Think of raisin bread rising in an oven: as the dough expands, every raisin moves away from the others, much like galaxies in an expanding universe.",
       "explain": "In one or two sentences, explain how old the universe is and why the cosmic microwave background supports the Big Bang model."
+    },
+    {
+      "id": "astronomical-unit",
+      "title": "The astronomical unit",
+      "body": "Inside the solar system, astronomers measure distance in astronomical units. One astronomical unit (AU) is the average distance from Earth to the Sun, about 150 million kilometers. Mercury orbits at about 0.39 AU, Jupiter at about 5.2 AU and Neptune at about 30 AU. Sunlight needs about 8.3 minutes to cover 1 AU, so the farther a planet is, the longer its light and radio signals take to travel.",
+      "check": {
+        "question": "A planet orbits at 4 AU from the Sun. Compared with Earth, it is...",
+        "options": [
+          "4 times as far from the Sun",
+          "Half as far from the Sun",
+          "The same distance from the Sun"
+        ],
+        "answer": 0
+      },
+      "why": "Mission planners use AU to judge travel times and signal delays, which is why messages from distant probes take hours to arrive.",
+      "example": "Jupiter is about 5.2 AU away, so its distance is 5.2 x 150 million km = about 780 million km. Light takes 8.3 minutes per AU, so sunlight needs about 5.2 x 8.3 = 43 minutes to reach Jupiter. A radio message from Earth to a probe there would take a similar time to cross the same gap.",
+      "explain": "In one or two sentences, explain what an astronomical unit is and why it is handy for the solar system.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Mercury",
+            "value": 0.39
+          },
+          {
+            "label": "Earth",
+            "value": 1
+          },
+          {
+            "label": "Jupiter",
+            "value": 5.2
+          },
+          {
+            "label": "Saturn",
+            "value": 9.5
+          }
+        ],
+        "unit": "AU",
+        "caption": "Average distance from the Sun in astronomical units."
+      }
+    },
+    {
+      "id": "seasons",
+      "title": "Why we have seasons",
+      "body": "Earth's axis is tilted about 23.5 degrees compared with its orbit around the Sun. When the Northern Hemisphere tilts toward the Sun it gets more direct sunlight and longer days, so it is summer there while the Southern Hemisphere has winter. Seasons are not caused by Earth being closer to or farther from the Sun. In fact Earth is closest to the Sun in early January, during Northern Hemisphere winter.",
+      "check": {
+        "question": "Why is it winter in Canada while it is summer in Australia?",
+        "options": [
+          "Australia is closer to the Sun at that time",
+          "The two hemispheres are tilted toward and away from the Sun",
+          "The Moon blocks some sunlight from Canada"
+        ],
+        "answer": 1
+      },
+      "why": "Seasons shape farming, weather and daily life, and the tilt explanation corrects the common belief that distance from the Sun is the cause.",
+      "example": "Earth is about 147 million km from the Sun in January and about 152 million km in July, a difference of only 5 million km, or roughly 3 percent. If distance caused seasons, July would be the coldest month in the north, yet it is the warmest. In June the northern tilt toward the Sun gives a place at 40 degrees north about 15 hours of daylight.",
+      "explain": "In one or two sentences, explain what causes the seasons and why distance from the Sun is not the reason.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "June: north tilts toward the Sun, long days, northern summer",
+        "after": "December: north tilts away, short days, northern winter",
+        "caption": "The same 23.5 degree tilt points different hemispheres at the Sun as Earth orbits."
+      }
+    },
+    {
+      "id": "eclipses",
+      "title": "Solar and lunar eclipses",
+      "body": "A solar eclipse happens when the Moon passes between the Sun and Earth and its shadow falls on part of our planet. A lunar eclipse happens when Earth passes between the Sun and the Moon, so Earth's shadow falls on the Moon. The Moon's orbit is tilted about 5 degrees compared with Earth's orbit, so the three bodies usually do not line up exactly. That is why we do not get an eclipse every month.",
+      "check": {
+        "question": "During a lunar eclipse, which body is in the middle?",
+        "options": [
+          "The Moon",
+          "The Sun",
+          "Earth"
+        ],
+        "answer": 2
+      },
+      "why": "Eclipses can be predicted years ahead because orbits follow exact rules, which shows how well we understand the motions of the Sun, Earth and Moon.",
+      "example": "There is a new Moon about every 29.5 days, so a year has about 12 of them. If every new Moon blocked the Sun we would see 12 solar eclipses a year, but a year has only 2 to 5. The Moon's tilted orbit usually carries its shadow just above or below Earth.",
+      "explain": "In one or two sentences, explain how a solar eclipse differs from a lunar eclipse and why eclipses are not monthly.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Sun",
+          "Earth in the middle",
+          "Moon in Earth's shadow"
+        ],
+        "caption": "Order of bodies during a lunar eclipse."
+      }
+    },
+    {
+      "id": "asteroids-comets",
+      "title": "Asteroids and comets",
+      "body": "Asteroids are rocky or metallic leftovers from the early solar system, and most orbit in the main belt between Mars and Jupiter. Comets are mixtures of ice, dust and rock that mostly come from the cold outer solar system. When a comet nears the Sun, its ices turn to gas and release dust, forming a glowing cloud and a tail. The tail is pushed by sunlight and the solar wind, so it always points away from the Sun.",
+      "check": {
+        "question": "Which way does a comet's tail point?",
+        "options": [
+          "Away from the Sun",
+          "Always behind the comet's path",
+          "Toward the Sun"
+        ],
+        "answer": 0
+      },
+      "why": "Asteroids and comets are preserved building material from the birth of the planets, and some could one day threaten Earth, so tracking them matters.",
+      "example": "A comet falling toward the Sun trails its tail behind it, because the tail points away from the Sun and the comet is heading toward it. After the comet swings around and heads back out, the tail still points away from the Sun, so now it leads the comet. Halley's comet came back in 1986 and is expected again in 2061.",
+      "explain": "In one or two sentences, explain how asteroids and comets differ and why a comet's tail points away from the Sun.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Far from the Sun: frozen nucleus, no tail",
+        "after": "Near the Sun: ice turns to gas, tail points away",
+        "caption": "How a comet changes as it approaches the Sun."
+      }
+    },
+    {
+      "id": "star-colors",
+      "title": "Star colors and temperature",
+      "body": "A star's color tells us its surface temperature. Cooler stars glow red or orange, medium stars like the Sun look yellow-white, and the hottest stars look blue-white. The Sun's surface is about 5,800 kelvin. Stars with a surface above about 10,000 kelvin look blue-white, while red stars are around 3,500 kelvin or less.",
+      "check": {
+        "question": "A star looks blue-white. Compared with the Sun, its surface is...",
+        "options": [
+          "Cooler",
+          "Hotter",
+          "Exactly the same temperature"
+        ],
+        "answer": 1
+      },
+      "why": "Color is one of the easiest things to measure from far away, so it lets astronomers sort stars by temperature without ever visiting them.",
+      "example": "Betelgeuse looks red-orange and has a surface near 3,500 kelvin. Rigel looks blue-white and has a surface near 12,000 kelvin, roughly 12,000 divided by 3,500 = 3.4 times hotter. The Sun, at 5,800 kelvin, sits between them, which is why its light looks yellow-white.",
+      "explain": "In one or two sentences, explain what a star's color tells us and how a red star differs from a blue one.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Betelgeuse (red)",
+            "value": 3500
+          },
+          {
+            "label": "Sun (yellow-white)",
+            "value": 5800
+          },
+          {
+            "label": "Rigel (blue-white)",
+            "value": 12000
+          }
+        ],
+        "unit": "K",
+        "caption": "Approximate surface temperatures in kelvin."
+      }
+    },
+    {
+      "id": "parallax",
+      "title": "Measuring star distances with parallax",
+      "body": "Parallax is the small apparent shift of a nearby star against distant background stars when we view it from two different places. As Earth moves around the Sun, we see a nearby star from opposite sides of our orbit six months apart. The smaller the shift, the farther away the star is. One parsec is the distance of a star with a parallax of 1 arcsecond, and it equals about 3.26 light-years.",
+      "check": {
+        "question": "A star has a parallax of 0.25 arcseconds. About how far away is it?",
+        "options": [
+          "0.25 parsecs",
+          "2 parsecs",
+          "4 parsecs"
+        ],
+        "answer": 2
+      },
+      "why": "Parallax is the first rung of the cosmic distance ladder, the direct method that the longer-range distance tools are checked against.",
+      "example": "Distance in parsecs is 1 divided by the parallax in arcseconds. A star with a parallax of 0.5 arcseconds is 1 / 0.5 = 2 parsecs away. Convert with 3.26 light-years per parsec and you get 2 x 3.26 = about 6.5 light-years.",
+      "explain": "In one or two sentences, explain how parallax lets us measure the distance to a star.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Earth on one side",
+          "Earth on far side",
+          "Star seems to shift",
+          "Shift gives distance"
+        ],
+        "caption": "Observing six months apart reveals a nearby star's parallax."
+      }
+    },
+    {
+      "id": "dark-matter",
+      "title": "Dark matter and dark energy",
+      "body": "Stars far from the center of a galaxy orbit nearly as fast as stars closer in, which is more than the visible matter's gravity can explain. Astronomers infer that extra unseen mass is present and call it dark matter, because it gives off no light we can detect. Separately, the expansion of the universe is speeding up, and the unknown cause is called dark energy. Measurements suggest the universe is about 5 percent ordinary matter, 27 percent dark matter and 68 percent dark energy.",
+      "check": {
+        "question": "Fast outer stars in galaxies suggest that...",
+        "options": [
+          "Extra unseen mass is adding gravity",
+          "The stars are made of dark energy",
+          "The galaxies are shrinking"
+        ],
+        "answer": 0
+      },
+      "why": "Most of the universe is not ordinary matter, so dark matter and dark energy are among the biggest open questions in science.",
+      "example": "Imagine splitting the universe's total contents into 1,000 equal pieces. About 50 pieces would be the ordinary matter that makes stars, planets and people, about 270 would be dark matter and about 680 would be dark energy. All the atoms we have ever seen are only a small slice.",
+      "explain": "In one or two sentences, explain why astronomers think dark matter exists and how dark energy is different.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Ordinary matter",
+            "value": 5
+          },
+          {
+            "label": "Dark matter",
+            "value": 27
+          },
+          {
+            "label": "Dark energy",
+            "value": 68
+          }
+        ],
+        "unit": "%",
+        "caption": "Approximate share of the universe's total content."
+      }
+    },
+    {
+      "id": "redshift-hubble",
+      "title": "Redshift and Hubble's law",
+      "body": "When a light source moves away from us, its light is stretched to longer wavelengths, which shifts it toward red. This is called redshift. In 1929 Edwin Hubble showed that more distant galaxies are redshifted more, meaning they recede faster. This pattern, known as Hubble's law, is evidence that space itself is expanding. The expansion rate is roughly 70 kilometers per second for every megaparsec of distance.",
+      "check": {
+        "question": "A galaxy's light is strongly redshifted. This tells us the galaxy is...",
+        "options": [
+          "Moving toward us",
+          "Moving away from us",
+          "Hotter than the Sun"
+        ],
+        "answer": 1
+      },
+      "why": "Redshift is how astronomers measure the expansion of the universe and estimate its age, using only the light that reaches our telescopes.",
+      "example": "Use 70 km/s per megaparsec (a megaparsec is about 3.26 million light-years). A galaxy 100 megaparsecs away recedes at about 70 x 100 = 7,000 km/s. A galaxy twice as far, at 200 megaparsecs, recedes at about 14,000 km/s.",
+      "explain": "In one or two sentences, explain what redshift is and what Hubble's law says about distant galaxies.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Source at rest: light has its normal wavelength",
+        "after": "Source receding: light is stretched and looks redder",
+        "caption": "Redshift is a stretching of light from a receding source."
+      }
+    },
+    {
+      "id": "orbits",
+      "title": "How orbits work",
+      "body": "An orbit is a constant fall around a body, not a lack of gravity. A satellite is pulled toward Earth all the time, but it also moves sideways so fast that the curved ground falls away beneath it as quickly as it drops. At the International Space Station's height of about 400 kilometers, that speed is roughly 7.7 kilometers per second. Higher orbits move more slowly and take longer to complete a lap.",
+      "check": {
+        "question": "Why does a satellite in orbit not fall to the ground?",
+        "options": [
+          "Gravity does not reach that high",
+          "It is pushed up by the air",
+          "It falls constantly but moves sideways fast enough to keep missing Earth"
+        ],
+        "answer": 2
+      },
+      "why": "Every satellite for navigation, weather and communication stays up because of this balance, so understanding it explains how we use space every day.",
+      "example": "The space station travels about 7.7 km/s and completes an orbit in about 90 minutes, or 5,400 seconds. In one lap it covers 7.7 x 5,400 = about 41,600 km, which matches a circle around Earth with a radius of about 6,800 km (Earth's radius plus 400 km altitude). That works out to about 16 sunrises a day for the crew.",
+      "explain": "In one or two sentences, explain why a satellite stays in orbit instead of falling to the ground.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Gravity pulls it down",
+          "It moves sideways fast",
+          "Ground curves away",
+          "It keeps falling around"
+        ],
+        "caption": "An orbit is a fall that keeps missing the planet."
+      }
+    },
+    {
+      "id": "rocket-staging",
+      "title": "Rockets and staging",
+      "body": "A rocket moves by throwing hot gas backward, and the gas pushes the rocket forward. Because rockets must carry all their fuel, most of their launch mass is propellant and heavy tanks. Staging solves part of this problem by dropping empty tanks and engines once they have done their job. A smaller, lighter rocket is then easier to accelerate with the same push, which lets the upper stages reach orbital speed.",
+      "check": {
+        "question": "Why do rockets drop their empty stages?",
+        "options": [
+          "The engines have less mass to accelerate",
+          "The tanks block the exhaust",
+          "Gravity is weaker without the tanks"
+        ],
+        "answer": 0
+      },
+      "why": "Staging is why we can reach orbit and the Moon with chemical rockets, and it is the idea behind reusable rockets that land and fly again.",
+      "example": "Ignoring gravity and fuel burned, acceleration is thrust divided by mass. An engine pushing with 1,000,000 newtons on a 100,000 kg rocket gives 10 m/s squared. After dropping 40,000 kg of empty stage, the same push on 60,000 kg gives about 16.7 m/s squared, much more acceleration.",
+      "explain": "In one or two sentences, explain why a rocket sheds its empty stages as it climbs.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Liftoff",
+          "Stage 1 drops away",
+          "Stage 2 burns",
+          "Payload in orbit"
+        ],
+        "caption": "A staged launch gets lighter as it climbs."
+      }
+    },
+    {
+      "id": "space-race",
+      "title": "The space race timeline",
+      "body": "The space age began on 4 October 1957 when the Soviet Union launched Sputnik 1, the first artificial satellite. In 1961 Yuri Gagarin became the first human in space, orbiting Earth once in Vostok 1. In 1969 Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon. The Cold War rivalry between the United States and the Soviet Union drove this very rapid progress.",
+      "check": {
+        "question": "Which order of these events is correct?",
+        "options": [
+          "Apollo 11, Sputnik 1, Gagarin's flight",
+          "Sputnik 1, Gagarin's flight, Apollo 11",
+          "Gagarin's flight, Apollo 11, Sputnik 1"
+        ],
+        "answer": 1
+      },
+      "why": "Early space missions created the technology behind satellites, GPS and weather forecasting, and they show how quickly a goal can be reached with focused effort.",
+      "example": "Count the gaps in the timeline. From Sputnik in 1957 to Gagarin in 1961 is 4 years. From Gagarin's flight in 1961 to the Moon landing in 1969 is 8 years, so humans went from a single orbit to walking on another world in just 12 years after Sputnik.",
+      "explain": "In one or two sentences, explain the order of the first satellite, the first human in space and the first Moon landing.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "1957",
+            "what": "Sputnik 1, first satellite"
+          },
+          {
+            "when": "1961",
+            "what": "Gagarin, first human in space"
+          },
+          {
+            "when": "1969",
+            "what": "Apollo 11 lands on the Moon"
+          },
+          {
+            "when": "1990",
+            "what": "Hubble Space Telescope launched"
+          },
+          {
+            "when": "1998",
+            "what": "First ISS module launched"
+          }
+        ],
+        "caption": "Key milestones of the first four decades of spaceflight."
+      }
+    },
+    {
+      "id": "telescopes",
+      "title": "How telescopes see farther",
+      "body": "A telescope gathers more light than the human eye and focuses it to form an image. The bigger its main mirror or lens, called the aperture, the more light it collects and the fainter the objects it can show. Light-gathering power depends on the area, so it grows with the square of the diameter. Space telescopes such as Hubble avoid blurring and absorption by Earth's atmosphere, and the James Webb Space Telescope observes infrared light to see very distant, redshifted galaxies.",
+      "check": {
+        "question": "A telescope has 3 times the mirror diameter of another. It collects about how much more light?",
+        "options": [
+          "3 times",
+          "6 times",
+          "9 times"
+        ],
+        "answer": 2
+      },
+      "why": "Telescopes are how we learn almost everything about the universe, and bigger or better-placed ones keep revealing fainter and more distant objects.",
+      "example": "Compare a 10 cm telescope with a 20 cm one. The diameter doubles, so the collecting area grows by 2 x 2 = 4 times. Four times as much light means the larger telescope can show stars about four times fainter in the same amount of viewing time.",
+      "explain": "In one or two sentences, explain why a bigger telescope sees fainter objects and why some telescopes fly in space.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Starlight enters",
+          "Mirror collects it",
+          "Light is focused",
+          "Detector records image"
+        ],
+        "caption": "The path of light through a reflecting telescope."
+      }
     }
   ]
 }

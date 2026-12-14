@@ -1,0 +1,48 @@
+{
+  "id": "day16",
+  "day": 16,
+  "theme": "Persuasion",
+  "word": {
+    "term": "feasible",
+    "pos": "adj.",
+    "definition": "Possible to do; practical and achievable.",
+    "example": "The team agreed the plan was feasible with the time they had."
+  },
+  "drill": {
+    "title": "Persuade a friend",
+    "instructions": "Convince a friend to try a new habit in 60 seconds: open with a hook, give one reason, end with a clear ask.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Density",
+    "explanation": "Density is mass divided by volume. An object with 300 g of mass in 100 cm3 has density 300 / 100 = 3 g/cm3. Water is 1 g/cm3, so anything less dense than water floats and anything denser sinks.",
+    "check": {
+      "question": "A block has mass 300 g and volume 100 cm3. What is its density?",
+      "options": [
+        "30 g/cm3",
+        "0.33 g/cm3",
+        "3 g/cm3"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Iterating on prompts",
+    "explanation": "The first AI answer is a draft. Improve it by replying with specific changes: 'shorter', 'more formal', 'add a real example'. Small follow ups usually beat starting over.",
+    "check": {
+      "question": "The AI answer is too long. What is a good next step?",
+      "options": [
+        "Ask it to shorten the answer to 100 words",
+        "Close the chat",
+        "Accept it as is"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 16 challenge",
+    "instructions": "Argue that a plan is feasible, using density or floating as your example, and finish with a clear ask."
+  }
+}

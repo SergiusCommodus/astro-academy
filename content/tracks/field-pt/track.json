@@ -175,6 +175,315 @@
       "why": "Under time pressure it is easy to skip safeguards, and a short written checklist makes safe AI use a habit in a busy clinic.",
       "example": "A therapist keeps a card by their computer: 1) Role, task, context, format. 2) No names or identifiers. 3) Is this tool approved? 4) Check facts against a trusted source. 5) Review as the clinician before use. Before drafting a handout, they run through the card in under a minute.",
       "explain": "Write out your own AI checklist for physical therapy in your own words and explain why each item is on it."
+    },
+    {
+      "id": "pt-ai-hep-constraints",
+      "title": "Prompt patterns for exercise program drafts",
+      "body": "A reliable pattern for drafting a home exercise program is role, task, context, constraints and format. Constraints are where you protect the patient: state the equipment available, the movements to avoid, the reading level and the number of exercises, and ask the AI to flag anything it is unsure about. The AI does not know the patient, so it cannot decide what is appropriate for them. You select, edit and prescribe from the draft after your own examination.",
+      "check": {
+        "question": "Why add constraints such as equipment and movements to avoid to a program drafting prompt?",
+        "options": [
+          "So the draft fits the situation you describe and is quicker for you to review",
+          "So the AI can decide what suits the patient",
+          "So you no longer need to review the draft"
+        ],
+        "answer": 0
+      },
+      "why": "Constraints turn a generic list into a draft that fits your clinic and setting, which cuts editing time while the clinical decisions stay with you.",
+      "example": "Sample prompt: 'Role: physical therapist. Task: draft 4 general lower body strengthening exercises for an adult beginner. Context: home setting, a chair and a countertop only. Constraints: no jumping, no floor transfers, flag anything you are unsure about. Format: numbered list with one line of setup each, 6th grade reading level.' The draft comes back with a floor bridge, which breaks the no floor rule, so you remove it and swap in a sit to stand from a chair.",
+      "explain": "Explain the five parts of the prompt pattern and why the constraints part matters most for patient safety.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Role and task",
+          "Context",
+          "Constraints",
+          "Format",
+          "Clinician review"
+        ],
+        "caption": "Build the prompt in order, then review as the clinician."
+      }
+    },
+    {
+      "id": "pt-ai-reading-level",
+      "title": "Patient education at the right reading level",
+      "body": "Health materials work best when they are written in plain language, and a common target is about a 6th grade reading level. AI can rewrite a technical explanation at a stated level, shorten sentences and swap jargon for everyday words. Rewriting can quietly change meaning, so compare the new version against the original for dropped cautions or changed facts. The best test is still to ask the patient to say it back in their own words.",
+      "check": {
+        "question": "After AI simplifies an explanation, what is the most important check?",
+        "options": [
+          "That the text is as short as possible",
+          "That the meaning and safety cautions are unchanged",
+          "That the wording sounds impressive"
+        ],
+        "answer": 1
+      },
+      "why": "Patients follow instructions they understand, and simpler wording only helps if the clinical meaning and safety advice survive the rewrite.",
+      "example": "You paste a general paragraph about why tendons need time to adapt and prompt: 'Rewrite for an adult at a 6th grade reading level, 4 short sentences, keep the advice to stop and call the clinic if pain gets sharply worse.' The first draft is clear but drops the call the clinic sentence. You ask for it to be added back, then confirm the final text matches your original advice before handing it out.",
+      "explain": "Explain how you would use AI to simplify an education handout and what you would compare against the original.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Eccentric loading promotes tendon remodeling",
+        "after": "Slow lowering helps a tendon get stronger"
+      }
+    },
+    {
+      "id": "pt-ai-evidence-appraisal",
+      "title": "Using AI to search and appraise evidence",
+      "body": "AI can help you turn a clinical question into search terms, such as using the PICO structure of population, intervention, comparison and outcome. It can also act as a checklist when you appraise a paper you supply, prompting questions about sample size, randomization, blinding, follow up and dropouts. It should not be the source of the evidence itself, because AI tools can invent references that look real. Take the terms to a database such as PubMed and read the papers yourself.",
+      "check": {
+        "question": "What is the safest way to use AI when looking for evidence?",
+        "options": [
+          "Ask it for the best study and cite what it names",
+          "Ask it to summarize the field and skip the papers",
+          "Use it to build search terms and appraisal questions, then read the real papers"
+        ],
+        "answer": 2
+      },
+      "why": "Good evidence use saves time, but a fabricated reference or a skimmed summary can push you toward a change that the real research does not support.",
+      "example": "Sample prompt: 'Role: research librarian. Task: turn this question into PICO and suggest 5 search terms with synonyms. Question: in older adults, does balance training compared with usual care reduce falls? Format: table.' You run the terms in PubMed, pick a randomized trial, then ask AI for a list of appraisal questions about allocation, blinding and dropouts, and answer them yourself from the paper.",
+      "explain": "Explain how you would split the work between AI and yourself when answering a clinical question from the literature.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Clinical question",
+          "AI builds PICO terms",
+          "Search a database",
+          "Read the papers",
+          "Decide in practice"
+        ],
+        "caption": "AI supports steps one and two. You own the rest."
+      }
+    },
+    {
+      "id": "pt-ai-bias-transparency",
+      "title": "Bias, limits and being open about AI use",
+      "body": "AI tools learn from existing text and images, so they can reflect gaps and bias, such as examples that under represent certain ages, body types, cultures or languages. They also lack knowledge of the individual in front of you and cannot examine a patient. Where AI shapes something that reaches a patient, be open about it according to your organization's policy, and be ready to explain how you checked the content. Your professional obligations do not transfer to the tool.",
+      "check": {
+        "question": "An AI drafted handout uses examples that suit only one kind of patient. What is the best response?",
+        "options": [
+          "Adapt the content for your actual patients and follow your organization's disclosure policy",
+          "Give it out because the AI produced it",
+          "Stop using any written materials"
+        ],
+        "answer": 0
+      },
+      "why": "Patients differ in age, culture, language and ability, and a tool that reflects only some of them can mislead others unless a clinician adapts and owns the result.",
+      "example": "A clinic drafts a balance handout and the AI examples all assume a large home with stairs and a garden. A therapist who works with many apartment dwellers rewrites the examples for small spaces, then adds a line the clinic's policy requires about AI assisted drafting. The final version is the therapist's reviewed work, not the raw output.",
+      "explain": "Explain two ways AI output can be biased or limited and what you would do to stay accountable.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Raw AI draft used as written",
+        "after": "Clinician adapted, checked and disclosed per policy"
+      }
+    },
+    {
+      "id": "pt-ai-prompt-library",
+      "title": "Building a reusable prompt library",
+      "body": "A prompt library is a short collection of tested prompts for tasks you repeat, such as plain language handouts, appointment reminder wording or study appraisal questions. Store each one as a template with blanks you fill in, for example the audience, the reading level and the length. Keep patient identifiers out of the templates themselves. Review the library every few months and retire prompts that no longer give good results or that conflict with updated policy.",
+      "check": {
+        "question": "What belongs in a reusable prompt template?",
+        "options": [
+          "A specific patient's name and diagnosis so it is ready to send",
+          "Role, task and format with blanks for audience and length, and no identifiers",
+          "The pasted text of a past patient note"
+        ],
+        "answer": 1
+      },
+      "why": "Reusing tested prompts saves drafting time and keeps results consistent, while a template with no identifiers makes the safe habit the default.",
+      "example": "A therapist saves this template: 'Role: physical therapist. Task: explain [topic] for [audience]. Format: [number] short bullets at a [grade] reading level. Include: one everyday example. Do not include: dosing.' Filling it with topic as tendon healing, audience as adult beginner, 5 bullets and 6th grade takes seconds. Every few months they check each saved prompt still works and fits clinic policy.",
+      "explain": "Describe one prompt you would save as a template, listing the blanks you would leave in it."
+    },
+    {
+      "id": "pt-gait-phases",
+      "title": "Phases of the gait cycle",
+      "body": "One gait cycle runs from initial contact of one foot to the next initial contact of the same foot. During typical walking, stance takes up about 60 percent of the cycle and swing about 40 percent. Stance is commonly divided into initial contact, loading response, midstance, terminal stance and preswing, and swing into initial swing, midswing and terminal swing. There are two periods of double support, when both feet are on the ground, each about 10 percent of the cycle in typical walking. Slower walking lengthens stance and double support.",
+      "check": {
+        "question": "In typical walking, which statement about the gait cycle is correct?",
+        "options": [
+          "Stance and swing are exactly equal",
+          "Swing is the larger share of the cycle, about 60 percent",
+          "Stance is the larger share of the cycle, about 60 percent"
+        ],
+        "answer": 2
+      },
+      "why": "Knowing the normal timing of stance and swing lets you recognize and describe where a patient's walking departs from typical, which guides your examination and treatment.",
+      "example": "An observation checklist lists phases in order: initial contact, loading response, midstance, terminal stance, preswing, initial swing, midswing, terminal swing. If a patient with weakness favors one leg, you may see them spend less time in stance on that side, so that stance falls from about 60 percent toward a smaller share while the other leg takes more. You record this as an observation and look for the cause with your examination.",
+      "explain": "Explain the two main parts of the gait cycle, their approximate share of the cycle, and what double support is.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Stance",
+            "value": 60
+          },
+          {
+            "label": "Swing",
+            "value": 40
+          }
+        ],
+        "unit": "% of cycle"
+      }
+    },
+    {
+      "id": "pt-mmt-grades",
+      "title": "Manual muscle testing grades",
+      "body": "Manual muscle testing grades strength from 0 to 5. Grade 0 is no palpable contraction and grade 1 is a flicker of contraction without movement. Grade 2 is full range with gravity eliminated, grade 3 is full range against gravity with no added resistance, grade 4 is full range against gravity with moderate resistance, and grade 5 is full range against strong resistance. Grade 3 is the key threshold, since it means the muscle can move the limb against gravity alone. Grades 4 and 5 are more subjective, because they depend on the tester's judgment of resistance.",
+      "check": {
+        "question": "A patient lifts a limb through full range against gravity but cannot tolerate any added resistance. What grade fits?",
+        "options": [
+          "3",
+          "4",
+          "2"
+        ],
+        "answer": 0
+      },
+      "why": "A shared grading scale lets clinicians record and compare strength consistently, and the gravity threshold at grade 3 shapes how you position and test.",
+      "example": "You test shoulder flexion in sitting. The patient raises the arm to full range against gravity, but gives way as soon as you add light resistance, so you record 3 out of 5. At the next visit the patient holds the position against moderate resistance, and you record 4 out of 5. A grade of 2 would require retesting with the arm supported so gravity is eliminated.",
+      "explain": "Explain what separates grade 2, grade 3 and grade 4, and why grade 3 is the key threshold.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "0",
+            "what": "No contraction"
+          },
+          {
+            "when": "1",
+            "what": "Flicker only"
+          },
+          {
+            "when": "2",
+            "what": "Full range, gravity out"
+          },
+          {
+            "when": "3",
+            "what": "Full range vs gravity"
+          },
+          {
+            "when": "4",
+            "what": "Moderate resistance"
+          },
+          {
+            "when": "5",
+            "what": "Strong resistance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt-goniometry",
+      "title": "Goniometry basics",
+      "body": "A goniometer measures joint angle. The center, called the fulcrum, is placed over the joint axis, the stationary arm is aligned with the proximal segment and the moving arm with the distal segment. Measurements are recorded in degrees and the starting position is usually 0 degrees. Passive and active range can differ, so state which you measured. Repeat measures are only comparable if you use the same landmarks, patient position and device each time, and a single measure has some error that you should allow for.",
+      "check": {
+        "question": "Why use the same landmarks and position at every measurement?",
+        "options": [
+          "To make the numbers look larger",
+          "So a change in the number reflects a change in the patient and not in your method",
+          "Because the goniometer will not work otherwise"
+        ],
+        "answer": 1
+      },
+      "why": "Reliable range of motion numbers let you show real change over time, and sloppy technique can make a patient seem better or worse when nothing has changed.",
+      "example": "At the first visit you measure active knee flexion in supine at 105 degrees, using the greater trochanter, the lateral knee joint line and the lateral malleolus as landmarks. Two weeks later you use the same landmarks and position and record 118 degrees, a gain of 13 degrees. Because repeat goniometric measures commonly vary by several degrees, a gain of this size is more convincing than a gain of 2 or 3.",
+      "explain": "Explain how you place a goniometer and why consistency matters when you compare measurements across visits.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Position patient",
+          "Find landmarks",
+          "Align fulcrum and arms",
+          "Read the angle",
+          "Record with method"
+        ],
+        "caption": "Repeat the same steps each visit."
+      }
+    },
+    {
+      "id": "pt-icf-framework",
+      "title": "The ICF framework",
+      "body": "The International Classification of Functioning, Disability and Health, or ICF, describes health through interacting components. These are body functions and structures, activities, participation, environmental factors and personal factors, all considered alongside the health condition. Impairments are problems in body function or structure, activity limitations are difficulties executing tasks, and participation restrictions are problems in life situations. It helps you look beyond a diagnosis to what matters in a person's daily life, and it supports goal setting.",
+      "check": {
+        "question": "A patient cannot attend a weekly community class because the venue has no step free entrance. Which ICF idea does this best illustrate?",
+        "options": [
+          "A personal factor only",
+          "A body structure impairment only",
+          "A participation restriction influenced by an environmental factor"
+        ],
+        "answer": 2
+      },
+      "why": "Using a framework that spans body, activity, participation and context helps you set goals that matter to the person and not only to the diagnosis.",
+      "example": "A patient with knee weakness has reduced quadriceps strength (body function) and difficulty climbing stairs (activity). They no longer attend a family event on the second floor of a building (participation), and the building has no lift (environment). Their goal becomes reaching the second floor with a rail, and your plan targets both strength and a practical strategy.",
+      "explain": "Explain the ICF components using one patient scenario of your own, naming at least three of them.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Body function",
+          "Activity",
+          "Participation",
+          "Environmental factors",
+          "Personal factors"
+        ]
+      }
+    },
+    {
+      "id": "pt-red-flags",
+      "title": "Red flags and referral",
+      "body": "Red flags are findings in the history or examination that raise concern for serious pathology and may need medical referral. Examples include unexplained weight loss, a past history of cancer with new pain, constant pain that is not relieved by position or rest, fever, and new bladder or bowel dysfunction or saddle numbness, which can signal cauda equina syndrome and needs urgent attention. One flag alone is not a diagnosis, and the pattern and context matter. Follow your local scope of practice and your organization's referral pathway.",
+      "check": {
+        "question": "A patient with back pain reports new saddle numbness and difficulty controlling the bladder. What is the appropriate response?",
+        "options": [
+          "Treat it as an urgent concern and arrange immediate medical referral",
+          "Ask the patient to monitor it for a few days",
+          "Continue the usual exercise plan and recheck next week"
+        ],
+        "answer": 0
+      },
+      "why": "Most musculoskeletal complaints are not serious, but missing the few that are can cause lasting harm, so screening and timely referral are core safety skills.",
+      "example": "A patient with several weeks of low back pain mentions that the pain wakes them nightly and does not change with position, and that they have lost weight without trying. Neither finding proves anything alone, but together they raise concern. You document what you found, explain it to the patient and send a referral to their physician under your clinic's pathway, instead of progressing the exercises.",
+      "explain": "Explain what a red flag is, give two examples, and describe what you do when you find a worrying pattern."
+    },
+    {
+      "id": "pt-progressive-loading",
+      "title": "Principles of progressive loading",
+      "body": "Tissues adapt to the demands placed on them, an idea often described as the SAID principle: specific adaptation to imposed demands. Progressive overload means gradually raising the demand as the tissue adapts, for example by changing load, repetitions, range, speed or complexity. Change one variable at a time so you can tell what the patient tolerated, and use the response to guide the next step. Recovery between sessions is part of adaptation, so progression is paced and not constant.",
+      "check": {
+        "question": "Why change one training variable at a time when progressing a program?",
+        "options": [
+          "It makes the program look simpler on paper",
+          "It lets you attribute a poor response to a specific change and adjust",
+          "It guarantees that the patient will improve"
+        ],
+        "answer": 1
+      },
+      "why": "Careful progression gives tissue enough challenge to adapt without overshooting, and changing one variable at a time keeps the patient's response interpretable.",
+      "example": "A patient performs a sit to stand from a standard chair comfortably and with good control. Rather than changing everything, you raise only the demand, for example by lowering the seat height, and keep repetitions the same. At the next visit the patient reports tolerating it, so you consider the next change. If symptoms had flared, you would know the seat height was the likely cause.",
+      "explain": "Explain the idea of progressive overload and why changing one variable at a time is useful.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Apply a manageable load",
+          "Recover and adapt",
+          "Reassess response",
+          "Change one variable"
+        ]
+      }
+    },
+    {
+      "id": "pt-pain-science",
+      "title": "Pain science basics",
+      "body": "Pain is an output of the nervous system that is influenced by many inputs, including tissue signals, past experience, beliefs, mood, sleep and context. Nociception is the detection of potentially harmful stimuli, and it is neither necessary nor sufficient for pain, so pain does not always match the degree of tissue damage. In persistent pain, the nervous system can become more sensitive, which is called sensitization. Explaining this in clear and non threatening language, and using graded activity, can help patients feel safer to move.",
+      "check": {
+        "question": "Which statement best reflects current pain science?",
+        "options": [
+          "Pain is only a psychological experience",
+          "Pain level always equals the amount of tissue damage",
+          "Pain is influenced by many factors, so it does not always match tissue damage"
+        ],
+        "answer": 2
+      },
+      "why": "How you explain pain affects how patients feel about moving, and an accurate, reassuring message supports recovery while an alarming one can add fear.",
+      "example": "A patient with long standing back pain believes that every twinge means the spine is being damaged, so they avoid bending. You explain in plain words that the nervous system can turn up the volume on pain signals, and that gentle graded movement is safe and helps it turn down. You then agree a small first goal, such as bending to reach a low shelf, and review how it felt.",
+      "explain": "Explain the difference between nociception and pain and how it changes the way you talk with a patient."
     }
   ]
 }

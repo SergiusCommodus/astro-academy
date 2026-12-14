@@ -1,0 +1,482 @@
+[
+  {
+    "id": "day11",
+    "day": 11,
+    "theme": "Structure",
+    "word": {
+      "term": "ambiguous",
+      "pos": "adj.",
+      "definition": "Open to more than one meaning; not clearly stated.",
+      "example": "The ambiguous instruction left two people doing the same task."
+    },
+    "drill": {
+      "title": "Explain a process",
+      "instructions": "Explain how to make a cup of tea using the words first, second and third, in 60 seconds.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Probability",
+      "explanation": "Probability is the chance something happens: favorable outcomes divided by total outcomes. On a fair six sided die, an even number can be 2, 4 or 6, so the chance is 3/6 = 1/2, or 50%.",
+      "check": {
+        "question": "What is the chance of rolling a 5 or 6 on a fair six sided die?",
+        "options": [
+          "1/6",
+          "1/3",
+          "1/2"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Profit margin",
+      "explanation": "Profit margin shows how much of each sale you keep: profit divided by revenue. If you sell $200 of goods and your costs are $150, profit is $50, so the margin is 50/200 = 25%.",
+      "check": {
+        "question": "Revenue is $500 and costs are $400. What is the profit margin?",
+        "options": [
+          "10%",
+          "80%",
+          "20%"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 11 challenge",
+      "instructions": "Explain how to calculate a profit margin in three numbered steps, and avoid any ambiguous wording."
+    }
+  },
+  {
+    "id": "day12",
+    "day": 12,
+    "theme": "Structure",
+    "word": {
+      "term": "brevity",
+      "pos": "noun",
+      "definition": "The quality of using few words; shortness.",
+      "example": "Her brevity in meetings meant everyone could act on her message quickly."
+    },
+    "drill": {
+      "title": "Elevator pitch",
+      "instructions": "Pitch an idea for a new school club in 30 seconds: who it helps, what it does, and one reason to join.",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Photosynthesis",
+      "explanation": "Photosynthesis is how plants make food. Using light energy, they turn water and carbon dioxide into glucose (sugar) and release oxygen. The oxygen we breathe is largely a by product of this process.",
+      "check": {
+        "question": "Which gas do plants release during photosynthesis?",
+        "options": [
+          "Oxygen",
+          "Carbon dioxide",
+          "Nitrogen"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Specifying a format",
+      "explanation": "AI gives better answers when you say the shape you want. Instead of 'tell me about solar power', try 'explain solar power in 3 bullet points, under 50 words, for a 12 year old'. Length, audience and layout all steer the result.",
+      "check": {
+        "question": "Which prompt is most likely to give a usable answer?",
+        "options": [
+          "Solar power",
+          "Explain solar power in 3 bullet points for a 12 year old",
+          "Tell me everything you know"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 12 challenge",
+      "instructions": "Pitch photosynthesis to a skeptical friend in 30 seconds, using the word brevity once and no extra detail."
+    }
+  },
+  {
+    "id": "day13",
+    "day": 13,
+    "theme": "Structure",
+    "word": {
+      "term": "cohesive",
+      "pos": "adj.",
+      "definition": "Well connected so that the parts form a unified whole.",
+      "example": "The speaker gave a cohesive talk where every point built on the last."
+    },
+    "drill": {
+      "title": "Tell a story",
+      "instructions": "Tell a 90 second story about a time something went wrong, with a clear beginning, a turning point, and an ending.",
+      "seconds": 90
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Compound interest",
+      "explanation": "Compound interest means you earn interest on your earlier interest too. Put $100 at 10% a year: after year one you have $110, after year two $110 x 1.10 = $121, while simple interest would give only $120.",
+      "check": {
+        "question": "$200 earns 5% compound interest per year. How much after 2 years?",
+        "options": [
+          "$220.00",
+          "$221.00",
+          "$220.50"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Break even point",
+      "explanation": "The break even point is the number of sales where you stop losing money. Divide fixed costs by the profit on each unit. With $600 fixed costs and $6 profit per unit (price $10, cost $4), you break even at 600 / 6 = 100 units.",
+      "check": {
+        "question": "Fixed costs are $500 and each unit earns $5 profit. How many units to break even?",
+        "options": [
+          "100",
+          "50",
+          "500"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 13 challenge",
+      "instructions": "Tell a short story about a small business that reached its break even point, and use the word cohesive to describe how the team worked."
+    }
+  },
+  {
+    "id": "day14",
+    "day": 14,
+    "theme": "Structure",
+    "word": {
+      "term": "diligent",
+      "pos": "adj.",
+      "definition": "Careful and steady in effort; hardworking.",
+      "example": "A diligent student, he reviewed his notes every evening."
+    },
+    "drill": {
+      "title": "Describe an object",
+      "instructions": "Describe a pair of scissors in 45 seconds without saying its name, so a listener could guess it.",
+      "seconds": 45
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Diversification",
+      "explanation": "Diversification means spreading money across many holdings so one poor result matters less. If one company is only 5% of a portfolio and it falls 50%, the whole portfolio drops about 2.5%, not 50%. This is general education, not advice.",
+      "check": {
+        "question": "Why do investors diversify?",
+        "options": [
+          "To guarantee a profit",
+          "To reduce the impact of any one holding doing badly",
+          "To make prices go up"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Few shot examples",
+      "explanation": "Showing AI two or three examples of what you want helps it copy the pattern. For instance, give two product names in your style, then ask for five more. Examples often work better than long descriptions.",
+      "check": {
+        "question": "What is a few shot prompt?",
+        "options": [
+          "A prompt limited to three words",
+          "A prompt sent three times",
+          "A prompt that includes a few examples of the wanted output"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 14 challenge",
+      "instructions": "Describe the idea of diversification using an everyday object, like a basket of eggs, and mention one diligent habit an investor might have."
+    }
+  },
+  {
+    "id": "day15",
+    "day": 15,
+    "theme": "Structure",
+    "word": {
+      "term": "empathy",
+      "pos": "noun",
+      "definition": "The ability to understand and share another person's feelings.",
+      "example": "Her empathy helped her notice the new student felt left out."
+    },
+    "drill": {
+      "title": "Impromptu answer",
+      "instructions": "Ask a friend or yourself a random question like 'What is the best invention?' and answer in 60 seconds with a point, a reason and an example.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Median",
+      "explanation": "The median is the middle value when numbers are sorted. For 3, 9, 4, 100, 5, sorted is 3, 4, 5, 9, 100, so the median is 5, while the mean is 24.2. The median is not pulled around by one huge value.",
+      "check": {
+        "question": "What is the median of 2, 8, 5, 11, 4?",
+        "options": [
+          "5",
+          "4",
+          "6"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Target customer",
+      "explanation": "A target customer is the specific group you build for. 'Everyone' is too vague. 'Busy parents who want 15 minute dinners' tells you what to make, where to advertise and what to say.",
+      "check": {
+        "question": "Which is the clearest target customer?",
+        "options": [
+          "Anyone with a phone",
+          "Students aged 14 to 18 who want study help",
+          "People in general"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 15 challenge",
+      "instructions": "Describe your target customer for an imaginary product in 60 seconds, showing empathy for what they need."
+    }
+  },
+  {
+    "id": "day16",
+    "day": 16,
+    "theme": "Persuasion",
+    "word": {
+      "term": "feasible",
+      "pos": "adj.",
+      "definition": "Possible to do; practical and achievable.",
+      "example": "The team agreed the plan was feasible with the time they had."
+    },
+    "drill": {
+      "title": "Persuade a friend",
+      "instructions": "Convince a friend to try a new habit in 60 seconds: open with a hook, give one reason, end with a clear ask.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Density",
+      "explanation": "Density is mass divided by volume. An object with 300 g of mass in 100 cm3 has density 300 / 100 = 3 g/cm3. Water is 1 g/cm3, so anything less dense than water floats and anything denser sinks.",
+      "check": {
+        "question": "A block has mass 300 g and volume 100 cm3. What is its density?",
+        "options": [
+          "30 g/cm3",
+          "0.33 g/cm3",
+          "3 g/cm3"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Iterating on prompts",
+      "explanation": "The first AI answer is a draft. Improve it by replying with specific changes: 'shorter', 'more formal', 'add a real example'. Small follow ups usually beat starting over.",
+      "check": {
+        "question": "The AI answer is too long. What is a good next step?",
+        "options": [
+          "Ask it to shorten the answer to 100 words",
+          "Close the chat",
+          "Accept it as is"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 16 challenge",
+      "instructions": "Argue that a plan is feasible, using density or floating as your example, and finish with a clear ask."
+    }
+  },
+  {
+    "id": "day17",
+    "day": 17,
+    "theme": "Persuasion",
+    "word": {
+      "term": "gauge",
+      "pos": "verb",
+      "definition": "To estimate or judge something, such as feelings or interest.",
+      "example": "She paused to gauge how the audience was reacting."
+    },
+    "drill": {
+      "title": "Pace and pause",
+      "instructions": "Say three sentences about your favorite place slowly, with a deliberate two second pause after each, for about 40 seconds.",
+      "seconds": 40
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Inflation",
+      "explanation": "Inflation is the general rise in prices over time, so the same money buys less. If inflation is 10% and an item costs $50 today, it costs about 50 x 1.10 = $55 next year.",
+      "check": {
+        "question": "An item costs $50. After 10% inflation, what is its price?",
+        "options": [
+          "$51",
+          "$55",
+          "$60"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Supply and demand",
+      "explanation": "When many people want something (high demand) and little is available (low supply), prices tend to rise. When supply is large and demand is weak, prices tend to fall.",
+      "check": {
+        "question": "Demand for umbrellas jumps on a rainy day and supply stays the same. What tends to happen to price?",
+        "options": [
+          "It falls",
+          "It stays exactly the same",
+          "It rises"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 17 challenge",
+      "instructions": "Gauge your own pacing: explain supply and demand in 45 seconds using pauses, then say which pause worked best."
+    }
+  },
+  {
+    "id": "day18",
+    "day": 18,
+    "theme": "Persuasion",
+    "word": {
+      "term": "hypothesis",
+      "pos": "noun",
+      "definition": "A testable explanation or prediction that has not yet been proven.",
+      "example": "Her hypothesis was that plants grow taller with more light."
+    },
+    "drill": {
+      "title": "Both sides",
+      "instructions": "Argue for a topic like 'homework should be shorter' for 30 seconds, then argue against it for 30 seconds.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Speed of sound",
+      "explanation": "Sound travels through air at about 343 m/s. Count the seconds between lightning and thunder: 3 seconds means about 3 x 343 = 1029 m, roughly 1 km away.",
+      "check": {
+        "question": "At 343 m/s, how far does sound travel in 2 seconds?",
+        "options": [
+          "686 m",
+          "172 m",
+          "1372 m"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Privacy and AI",
+      "explanation": "Do not paste passwords, ID numbers or other people's private details into an AI tool. Treat chats as something that could be stored or seen. Remove names and numbers first.",
+      "check": {
+        "question": "Which should you NOT paste into an AI chat?",
+        "options": [
+          "A public poem",
+          "Your bank password",
+          "A general question about recipes"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 18 challenge",
+      "instructions": "State a hypothesis about how sound or privacy works, then argue it for 45 seconds."
+    }
+  },
+  {
+    "id": "day19",
+    "day": 19,
+    "theme": "Persuasion",
+    "word": {
+      "term": "incentive",
+      "pos": "noun",
+      "definition": "Something that motivates a person to act.",
+      "example": "The discount was a strong incentive to buy early."
+    },
+    "drill": {
+      "title": "Compare two things",
+      "instructions": "Compare two options, like bus versus bike, in 60 seconds using 'on one hand' and 'on the other hand', then give a verdict.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Unit rates",
+      "explanation": "A unit rate is a price or amount for one unit. 8 pens for $6 costs 6 / 8 = $0.75 per pen. Dividing lets you compare deals fairly: 5 pens for $4 is $0.80 each, so the 8 pack is cheaper per pen.",
+      "check": {
+        "question": "What is the cost per pen for 8 pens at $6?",
+        "options": [
+          "$1.33",
+          "$0.60",
+          "$0.75"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Minimum viable product",
+      "explanation": "A minimum viable product (MVP) is the smallest version of an idea that real customers can try. Build it, learn what they use, then improve, instead of spending months on features nobody wants.",
+      "check": {
+        "question": "What is an MVP?",
+        "options": [
+          "The simplest version you can test with real customers",
+          "The final perfect product",
+          "A product with every feature"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 19 challenge",
+      "instructions": "Compare two ways to sell a product, name the incentive for customers, and use a unit rate in your argument."
+    }
+  },
+  {
+    "id": "day20",
+    "day": 20,
+    "theme": "Persuasion",
+    "word": {
+      "term": "leverage",
+      "pos": "noun",
+      "definition": "Using an advantage to get a bigger result.",
+      "example": "He used his writing skill as leverage to win the project."
+    },
+    "drill": {
+      "title": "Two minute talk",
+      "instructions": "Give a 2 minute talk on something you know well, with an opening hook, three points, and a closing ask.",
+      "seconds": 120
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Dividends",
+      "explanation": "A dividend is a share of profit some companies pay to shareholders, usually per share. If a company pays $0.25 per share and you hold 200 shares, you receive 200 x 0.25 = $50. Dividends are not guaranteed. General education only.",
+      "check": {
+        "question": "A company pays $0.25 per share. How much for 200 shares?",
+        "options": [
+          "$25",
+          "$50",
+          "$200"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Ask for sources",
+      "explanation": "AI can invent facts or sources that sound real. Ask it to name where claims come from, then check the sources yourself. If you cannot find a source, treat the claim as unverified.",
+      "check": {
+        "question": "AI cites a study. What should you do before trusting it?",
+        "options": [
+          "Assume it is real",
+          "Ask the AI if it is sure and stop there",
+          "Look up the study yourself"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 20 challenge",
+      "instructions": "Give a 2 minute talk that uses the word leverage, one concept from this week and a call to action."
+    }
+  }
+]

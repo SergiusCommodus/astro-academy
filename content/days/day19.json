@@ -1,0 +1,48 @@
+{
+  "id": "day19",
+  "day": 19,
+  "theme": "Persuasion",
+  "word": {
+    "term": "incentive",
+    "pos": "noun",
+    "definition": "Something that motivates a person to act.",
+    "example": "The discount was a strong incentive to buy early."
+  },
+  "drill": {
+    "title": "Compare two things",
+    "instructions": "Compare two options, like bus versus bike, in 60 seconds using 'on one hand' and 'on the other hand', then give a verdict.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Unit rates",
+    "explanation": "A unit rate is a price or amount for one unit. 8 pens for $6 costs 6 / 8 = $0.75 per pen. Dividing lets you compare deals fairly: 5 pens for $4 is $0.80 each, so the 8 pack is cheaper per pen.",
+    "check": {
+      "question": "What is the cost per pen for 8 pens at $6?",
+      "options": [
+        "$1.33",
+        "$0.60",
+        "$0.75"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Minimum viable product",
+    "explanation": "A minimum viable product (MVP) is the smallest version of an idea that real customers can try. Build it, learn what they use, then improve, instead of spending months on features nobody wants.",
+    "check": {
+      "question": "What is an MVP?",
+      "options": [
+        "The simplest version you can test with real customers",
+        "The final perfect product",
+        "A product with every feature"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 19 challenge",
+    "instructions": "Compare two ways to sell a product, name the incentive for customers, and use a unit rate in your argument."
+  }
+}

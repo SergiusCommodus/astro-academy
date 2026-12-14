@@ -1,0 +1,166 @@
+{
+  "anatomy": [
+    {
+      "id": "gluteus-medius-minimus",
+      "title": "Gluteus medius and minimus",
+      "body": "Origin: gluteus medius arises from the outer surface of the ilium between the anterior and posterior gluteal lines; gluteus minimus arises between the anterior and inferior gluteal lines. Insertion: medius onto the lateral surface of the greater trochanter, minimus onto its anterior surface. Actions: abduct the hip; the anterior fibers also medially rotate it. During single leg stance they hold the pelvis level. Nerve: superior gluteal nerve (L4, L5, S1). Clinical note: in a positive Trendelenburg sign the pelvis drops on the side opposite the weak (stance) leg.",
+      "check": {
+        "question": "In a positive Trendelenburg sign, which side of the pelvis drops?",
+        "options": [
+          "The side opposite the weak stance leg",
+          "The same side as the weak stance leg",
+          "Neither side, the trunk simply rotates"
+        ],
+        "answer": 0
+      },
+      "why": "These two muscles keep the pelvis level when you stand on one leg, so their nerve and the Trendelenburg sign are classic gait exam points.",
+      "example": "A patient stands on the right leg only, and the left side of the pelvis sags downward. The right gluteus medius and minimus, which insert on the greater trochanter, are not holding the pelvis level, pointing to a problem with the right superior gluteal nerve (L4, L5, S1) or the muscles themselves. The sign is named for the side of the sagging pelvis being opposite the weak muscles.",
+      "explain": "Explain in your own words why standing on one leg needs gluteus medius and minimus, and what the Trendelenburg sign shows.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: outer ilium",
+          "Insertion: trochanter",
+          "Action: abducts hip",
+          "Nerve: sup. gluteal"
+        ],
+        "caption": "Gluteus medius and minimus: abduct the hip and level the pelvis."
+      }
+    },
+    {
+      "id": "tibialis-anterior",
+      "title": "Tibialis anterior",
+      "body": "Origin: lateral condyle and upper two thirds of the lateral surface of the tibia, and the interosseous membrane. Insertion: medial cuneiform and the base of the first metatarsal. Actions: dorsiflexes the ankle and inverts the foot. Nerve: deep fibular (peroneal) nerve (L4 and L5). Clinical note: damage to the common fibular nerve, for example at the neck of the fibula, weakens dorsiflexion and causes foot drop.",
+      "check": {
+        "question": "Which movement is the main action of tibialis anterior?",
+        "options": [
+          "Plantar flexion",
+          "Dorsiflexion with inversion",
+          "Eversion with plantar flexion"
+        ],
+        "answer": 1
+      },
+      "why": "Tibialis anterior lifts the foot during the swing phase of walking, so its action and nerve explain foot drop and a high stepping gait.",
+      "example": "A patient catches the toes on the ground while walking and lifts the knee high to clear the foot. The foot cannot be pulled up because tibialis anterior, the main dorsiflexor, is weak. An injury to the common fibular nerve at the neck of the fibula spares the thigh muscles but affects the deep fibular nerve (L4 and L5) that supplies it.",
+      "explain": "Explain how tibialis anterior lifts the foot, and why damage to the fibular nerve produces foot drop.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: lateral tibia",
+          "Insertion: cuneiform",
+          "Action: dorsiflexes",
+          "Nerve: deep fibular"
+        ],
+        "caption": "Tibialis anterior: dorsiflexes and inverts the foot."
+      }
+    },
+    {
+      "id": "sternocleidomastoid",
+      "title": "Sternocleidomastoid",
+      "body": "Origin: the sternal head from the manubrium of the sternum and the clavicular head from the medial third of the clavicle. Insertion: mastoid process of the temporal bone and the lateral half of the superior nuchal line. Actions: one side tilts the head to the same side and rotates the face to the opposite side; both sides together flex the neck. Nerve: motor supply from the spinal accessory nerve (cranial nerve XI). Clinical note: congenital torticollis involves a shortened sternocleidomastoid.",
+      "check": {
+        "question": "When the right sternocleidomastoid contracts alone, the face turns toward the...",
+        "options": [
+          "Left side",
+          "Right side",
+          "Front, with no rotation"
+        ],
+        "answer": 0
+      },
+      "why": "Sternocleidomastoid divides the neck into anterior and posterior triangles and is a key landmark, and its spinal accessory supply is a standard cranial nerve exam question.",
+      "example": "A person turns the head to look over the left shoulder. The right sternocleidomastoid is the main muscle working, since one side rotates the face to the opposite side. If the spinal accessory nerve (cranial nerve XI) were injured on the right, turning the face to the left would be weak and the muscle would look flatter.",
+      "explain": "Explain why the muscle on one side turns the face to the opposite side, and name its nerve.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: manubrium",
+          "Insertion: mastoid",
+          "Action: rotates head",
+          "Nerve: CN XI accessory"
+        ],
+        "caption": "Sternocleidomastoid: tilts the head one way and turns the face the other."
+      }
+    },
+    {
+      "id": "masseter-temporalis",
+      "title": "Masseter and temporalis",
+      "body": "Masseter. Origin: zygomatic arch. Insertion: lateral surface of the ramus and the angle of the mandible. Action: elevates the mandible (closes the jaw). Temporalis. Origin: temporal fossa. Insertion: coronoid process and anterior border of the ramus of the mandible. Actions: elevates the mandible; the posterior fibers retract it. Nerve: both are supplied by the mandibular division of the trigeminal nerve (cranial nerve V3), through the masseteric and deep temporal nerves. Clinical note: you can feel both contract when you clench your teeth.",
+      "check": {
+        "question": "Which nerve supplies the muscles of mastication such as masseter and temporalis?",
+        "options": [
+          "Facial nerve (CN VII)",
+          "Maxillary nerve (CN V2)",
+          "Mandibular nerve (CN V3)"
+        ],
+        "answer": 2
+      },
+      "why": "These are the main jaw closing muscles, and their trigeminal V3 supply separates them from the facial muscles of expression in cranial nerve exams.",
+      "example": "A clinician asks a patient to clench the teeth and feels the muscle bulge over the angle of the jaw (masseter) and above the ear (temporalis). If the mandibular division of the trigeminal nerve were damaged on one side, the bulge there would be weaker and the jaw would clench with less force. The muscles of facial expression would still work because they are supplied by the facial nerve.",
+      "explain": "Explain how masseter and temporalis close the jaw, where each attaches, and which nerve supplies them.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: zygomatic arch",
+          "Insertion: mandible",
+          "Action: closes jaw",
+          "Nerve: CN V3"
+        ],
+        "caption": "Masseter and temporalis: elevate the mandible, supplied by CN V3."
+      }
+    },
+    {
+      "id": "knee-ligaments",
+      "title": "Knee ligaments: ACL, PCL, MCL, LCL",
+      "body": "ACL: from the anterior intercondylar area of the tibia to the medial surface of the lateral femoral condyle; it stops the tibia sliding forward and is torn by sudden pivoting or deceleration; tested by the Lachman or anterior drawer test. PCL: from the posterior intercondylar area of the tibia to the lateral surface of the medial femoral condyle; it stops the tibia sliding backward and is torn by a blow to the front of a bent knee. MCL: from the medial epicondyle of the femur to the medial tibia; it resists valgus force and is injured by a blow to the outer knee. LCL: from the lateral epicondyle of the femur to the head of the fibula; it resists varus force.",
+      "check": {
+        "question": "Which ligament prevents the tibia from sliding forward on the femur?",
+        "options": [
+          "Posterior cruciate ligament",
+          "Medial collateral ligament",
+          "Anterior cruciate ligament"
+        ],
+        "answer": 2
+      },
+      "why": "Knee ligament injuries are among the most common sports injuries, and each ligament is named for the direction of movement it controls.",
+      "example": "A footballer plants the foot, twists and feels the knee give way, and the tibia can be drawn forward on the femur in the Lachman test. That pattern fits an anterior cruciate ligament tear. A tackle to the outer side of the knee would instead strain the medial collateral ligament, which resists valgus force.",
+      "explain": "Explain in your own words what each of the four knee ligaments stops the knee from doing and one way each is injured.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "ACL: stops tibia fwd",
+          "PCL: stops tibia back",
+          "MCL: resists valgus",
+          "LCL: resists varus"
+        ],
+        "caption": "Cruciates control front to back sliding; collaterals control side to side bending."
+      }
+    },
+    {
+      "id": "pelvis-femur-landmarks",
+      "title": "Bony landmarks of the pelvis and femur",
+      "body": "Anterior superior iliac spine (ASIS): attachment of the inguinal ligament, sartorius and tensor fasciae latae; easy to palpate at the front of the pelvis. Ischial tuberosity: the sitting bone, origin of the hamstrings (except the short head of biceps femoris). Greater trochanter: the lateral bump of the upper femur, where gluteus medius and minimus insert. Linea aspera: a ridge on the back of the femoral shaft giving attachment to the adductors, the vasti and the short head of biceps femoris. Clinical note: the highest point of the iliac crest lies at about the level of L4.",
+      "check": {
+        "question": "Which landmark is the origin of most of the hamstrings?",
+        "options": [
+          "Greater trochanter",
+          "Ischial tuberosity",
+          "Linea aspera"
+        ],
+        "answer": 1
+      },
+      "why": "These landmarks are the palpable reference points for muscle attachments and for locating structures in lower limb examination and surface anatomy.",
+      "example": "A therapist asked to find the hamstring origin palpates the sitting bone under the buttock, the ischial tuberosity. To find where gluteus medius inserts, they feel the lateral bump on the upper thigh, the greater trochanter. A strain high at the back of the thigh points toward the origin, while pain at the front of the pelvis near the ASIS suggests sartorius or the inguinal ligament attachments.",
+      "explain": "Explain where you would find each of the four landmarks on a person and name one structure attached to each.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "ASIS: inguinal lig.",
+          "Ischial tub: hamstrings",
+          "Troch: glute med",
+          "Linea aspera: adductors"
+        ],
+        "caption": "Four bony landmarks and a key attachment at each."
+      }
+    }
+  ]
+}

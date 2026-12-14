@@ -41,7 +41,8 @@ for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) 
   const t = JSON.parse(rf(new URL(`${d.name}/track.json`, tdir), 'utf8'));
   const ids = t.lessons.map(l => l.id);
   if (new Set(ids).size !== ids.length) { console.error(`track ${d.name} has duplicate lesson ids`); dbad++; }
-  if (t.segment !== 'aura' && t.lessons.length < 10) { console.error(`track ${d.name} has only ${t.lessons.length} lessons (target 10+)`); dbad++; }
+  const min = t.segment === 'aura' ? 10 : 20;
+  if (t.lessons.length < min) { console.error(`track ${d.name} has only ${t.lessons.length} lessons (target ${min}+)`); dbad++; }
 }
 if (dbad) process.exit(1);
 console.log('track depth ok');
@@ -80,3 +81,16 @@ for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) 
 }
 if (gbad) process.exit(1);
 console.log('diagram specs ok');
+
+// Phase 10: Daily Core must be at least 30 days, with no repeated drills.
+if (files.length < 30) { console.error(`only ${files.length} daily days (target 30)`); process.exit(1); }
+const drills = files.map(f => JSON.parse(readFileSync(new URL(f, dir), 'utf8')).drill.instructions.trim().toLowerCase());
+const dd = drills.filter((x, i) => drills.indexOf(x) !== i);
+if (dd.length) { console.error(`repeated drill instructions: ${dd.length}`); process.exit(1); }
+console.log('30+ days, drills unique');
+
+// Concept and business topics must not repeat across daily days.
+const topics = files.flatMap(f => { const d = JSON.parse(readFileSync(new URL(f, dir), 'utf8')); return [d.concept.title.toLowerCase(), d.business.title.toLowerCase()]; });
+const tdupes = topics.filter((x, i) => topics.indexOf(x) !== i);
+if (tdupes.length) { console.error(`repeated daily topics: ${[...new Set(tdupes)].join(', ')}`); process.exit(1); }
+console.log('daily topics unique');

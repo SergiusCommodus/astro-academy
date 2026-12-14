@@ -1,0 +1,48 @@
+{
+  "id": "day23",
+  "day": 23,
+  "theme": "Depth",
+  "word": {
+    "term": "objective",
+    "pos": "adj.",
+    "definition": "Based on facts rather than personal feelings or opinions.",
+    "example": "A good reviewer gives an objective view, not just what she personally likes."
+  },
+  "drill": {
+    "title": "Surprise question drill",
+    "instructions": "Answer this unexpected question out loud: 'Why are manhole covers round?' Think for 5 seconds, then answer calmly in 45 seconds.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "The rule of 72",
+    "explanation": "Divide 72 by an annual interest rate to estimate how many years it takes money to double. At 8% it takes about 72 / 8 = 9 years. It is a quick mental shortcut for compound growth, not an exact answer.",
+    "check": {
+      "question": "About how many years does money take to double at 6% interest?",
+      "options": [
+        "6",
+        "12",
+        "72"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Summarizing with AI",
+    "explanation": "AI can shorten long text quickly, but tell it the length, the audience and what to keep. Then compare the summary with the original, because a summary can drop or distort an important detail.",
+    "check": {
+      "question": "What should you do after an AI summarizes a document?",
+      "options": [
+        "Compare it with the original for missing or wrong details",
+        "Trust it fully",
+        "Ask it to make it longer"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 23 challenge",
+    "instructions": "Give an objective 45 second answer to 'Is it better to save early or late?' using the rule of 72."
+  }
+}

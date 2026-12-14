@@ -1,0 +1,48 @@
+{
+  "id": "day25",
+  "day": 25,
+  "theme": "Depth",
+  "word": {
+    "term": "resilient",
+    "pos": "adj.",
+    "definition": "Able to recover quickly from difficulty or change.",
+    "example": "The small bakery proved resilient and reopened within a week of the flood."
+  },
+  "drill": {
+    "title": "Describe an object drill",
+    "instructions": "Describe an everyday object on your desk without naming it, using shape, size, texture and purpose, so a listener could guess it, in 40 seconds.",
+    "seconds": 40
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Risk and return",
+    "explanation": "Investments with higher potential returns usually carry a higher risk of loss. A savings account is steady but earns little, while a stock fund can grow more but can also fall. This is general education, not advice, and the right mix depends on goals and time frame.",
+    "check": {
+      "question": "Which statement about risk and return is generally true?",
+      "options": [
+        "Risk and return are unrelated",
+        "Low risk always gives the highest return",
+        "Higher potential return usually comes with more risk"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Protecting private data",
+    "explanation": "Do not paste passwords, private customer details or confidential company files into an AI tool unless you know how the tool stores and uses data. Remove names and numbers first, or use a version approved by your organization.",
+    "check": {
+      "question": "Which is the safest habit with AI tools?",
+      "options": [
+        "Paste everything for better answers",
+        "Share passwords so it can help log in",
+        "Remove private details before sharing text"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 25 challenge",
+    "instructions": "Use the word resilient while explaining in 45 seconds why a higher possible return comes with more risk."
+  }
+}

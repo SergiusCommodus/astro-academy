@@ -1,0 +1,304 @@
+{
+  "field-accounting": [
+    {
+      "id": "acct-ai-anomaly-spotting",
+      "title": "Spot anomalies in permitted data",
+      "body": "AI can scan a list of transactions you are allowed to share and point out items that look unusual, such as duplicates, round amounts, or values far from the typical size. Use it to build a shortlist of items to examine, not to conclude that anything is an error or fraud. Remove names and account numbers first, and confirm your firm or client permits the tool. Every flagged item must be traced to the source record before you rely on it.",
+      "check": {
+        "question": "AI flags one payment as unusual. What is the right next step?",
+        "options": [
+          "Record it as an error and adjust the ledger",
+          "Trace it to the invoice and source record, then decide",
+          "Ignore it because AI flags are usually wrong"
+        ],
+        "answer": 1
+      },
+      "why": "Anomaly screening saves hours of manual scanning, but only source documents can show whether a flagged item is actually an error.",
+      "example": "Sample prompt: 'Role: staff accountant. Task: flag unusual items. Context: anonymized vendor payments in dollars: 1200, 1200, 980, 14500, 1150, with vendor codes only. Format: a table of flagged items with one-line reasons, no conclusions.' The median is 1,200, so 14,500 is about 12 times typical, and the two 1,200 payments may be a duplicate. You then pull the invoices to check.",
+      "explain": "Explain in your own words why an AI anomaly flag is a lead to investigate and not a finding, and what you would check next.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Remove client details",
+          "Ask AI to flag items",
+          "Trace to source",
+          "Record the result"
+        ],
+        "caption": "A flag is only a lead until the source record confirms it."
+      }
+    },
+    {
+      "id": "acct-ai-memo-drafting",
+      "title": "Draft memos and client letters well",
+      "body": "AI is good at turning your rough notes into a clear first draft of a memo or client letter. Give it the role, the audience, the facts you have verified, the tone, and the length. Do not ask it to supply facts you have not checked, because it may invent figures or rules that sound right. Read the draft line by line, confirm every number and date, and make sure the final message is yours.",
+      "check": {
+        "question": "Which input gives the safest, most useful draft of a client letter?",
+        "options": [
+          "A request to write a letter about the client's year end",
+          "Your notes, with the audience, tone and checked figures stated",
+          "The full client file pasted in for the AI to sort out"
+        ],
+        "answer": 2
+      },
+      "why": "Drafting is the most common AI use in practice, and good inputs save editing time while keeping errors and confidentiality problems out of the letter.",
+      "example": "Sample prompt: 'Role: senior accountant writing to a small business owner. Task: draft a 150 word letter explaining that the quarterly bookkeeping review found $2,400 of expenses missing receipts. Context: the figure is verified; use a friendly, plain tone; no client name. Format: greeting, two short paragraphs, a request to send receipts by the 15th.' You then confirm the $2,400 against your workpaper before sending.",
+      "explain": "Describe how you would brief an AI to draft a client letter, naming the facts you would supply and the facts you would refuse to let it invent.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Vague request, generic letter, unchecked facts",
+        "after": "Briefed draft, verified figures, human review"
+      }
+    },
+    {
+      "id": "acct-ai-summarize-verify",
+      "title": "Summarize standards and verify the source",
+      "body": "AI can condense long accounting guidance into a readable outline, which helps when you are learning a topic or preparing to read the full text. A summary is not the authority, though, and the tool may misstate a requirement or cite a paragraph that does not exist. Ask for the paragraph references, then open the official text and compare each key point. Record the version and date of the standard you checked, since guidance gets updated.",
+      "check": {
+        "question": "An AI summary says a standard requires a specific disclosure. What should you do before relying on it?",
+        "options": [
+          "Find that requirement in the official text and confirm the wording",
+          "Ask the AI again and trust it if the answer matches",
+          "Rely on it, because summaries are built from the standard"
+        ],
+        "answer": 0
+      },
+      "why": "Standards drive what you advise, and a confident but wrong summary can slip into work papers unless you verify it against the official text.",
+      "example": "Sample prompt: 'Role: technical accounting reviewer. Task: outline the main requirements of the lease guidance I paste below. Context: I will check your work against the text. Format: 6 bullets, each with the paragraph number it came from.' If the AI returns 6 bullets, you open the source and confirm all 6 paragraph numbers; one that cannot be found gets rejected.",
+      "explain": "Explain how you would use an AI summary of a standard while making sure the final reliance is on the official text.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Paste official text",
+          "Ask for cited summary",
+          "Open each reference",
+          "Note version and date"
+        ],
+        "caption": "Verification turns a summary into something you can rely on."
+      }
+    },
+    {
+      "id": "acct-ai-spreadsheet-help",
+      "title": "Spreadsheet and formula help",
+      "body": "AI can write spreadsheet formulas, explain an unfamiliar one, or suggest a cleaner layout for a reconciliation. Describe the columns, the goal, and the spreadsheet program, and ask it to explain each part of the formula. Never trust a formula until you test it on a small case where you already know the answer. Keep client data out of the prompt by using made up sample rows with the same structure.",
+      "check": {
+        "question": "AI gives you a formula for a totals column. What is the best way to test it?",
+        "options": [
+          "Apply it to the whole file and check the grand total looks plausible",
+          "Run it on a small sample where you know the right answer by hand",
+          "Trust it if the formula runs without an error message"
+        ],
+        "answer": 1
+      },
+      "why": "A formula that runs without an error can still be wrong, and a quick test on known numbers catches mistakes before they spread through a workbook.",
+      "example": "Sample prompt: 'Role: spreadsheet expert. Task: write a formula that totals column B where column A says Travel. Context: A2:A4 are Travel, Meals, Travel; B2:B4 are 100, 250, 150. Format: the formula and a one line explanation.' A correct answer is =SUMIFS(B2:B4,A2:A4,\"Travel\"), and testing it on the sample should return 100 + 150 = 250.",
+      "explain": "Explain how you would test an AI written formula before using it on real work, and why made up sample data helps."
+    },
+    {
+      "id": "acct-ai-review-by-risk",
+      "title": "Match AI review to the risk",
+      "body": "Not every AI output needs the same level of checking. A brainstormed list of client questions is low risk, while a number going into a filing or a statement of a technical rule is high risk. Decide the review level before you use the output, with a second person for the highest risk items. Writing your tiers down gives your team a consistent standard and helps explain your process if a reviewer or client asks about it.",
+      "check": {
+        "question": "Which AI output deserves the most careful review?",
+        "options": [
+          "Ideas for a meeting agenda",
+          "A rewritten email with a friendlier tone",
+          "A calculated figure that will appear in a client report"
+        ],
+        "answer": 2
+      },
+      "why": "Spending the same effort on every output wastes time on trivial items and may leave too little for the figures and rules that can actually cause harm.",
+      "example": "Suppose your team sets three tiers: Tier 1 (brainstorming) needs a quick read, Tier 2 (client emails) needs a full read by the author, and Tier 3 (figures, rules, anything filed) needs source checks plus a second reviewer. An AI computed a $48,000 accrual for a report, so it is Tier 3 and a reviewer recomputes it from the contract before it goes out.",
+      "explain": "Describe three tiers of AI output in your own work and the level of review each one would get.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Classify the output",
+          "Choose review level",
+          "Check and correct",
+          "Log the outcome"
+        ],
+        "caption": "Higher risk output gets a deeper check."
+      }
+    },
+    {
+      "id": "acct-accrual-vs-cash",
+      "title": "Accrual versus cash with an adjusting entry",
+      "body": "Cash basis records revenue and expenses when cash moves, while accrual basis records them when they are earned or incurred. Accrual gives a truer picture of performance for a period because costs line up with the period that caused them. An accrued expense is one incurred but not yet paid, so at period end you record an adjusting entry that debits an expense and credits a liability. The liability clears when the cash is paid later.",
+      "check": {
+        "question": "At year end, wages were earned but unpaid. Under accrual accounting, what happens?",
+        "options": [
+          "Expense is recorded now and a liability is credited",
+          "Nothing is recorded until payday in the new year",
+          "Cash is credited because the wages will be paid soon"
+        ],
+        "answer": 0
+      },
+      "why": "Period end adjusting entries are routine work, and they decide whether profit is reported in the right period.",
+      "example": "On December 31, employees have earned $3,000 of wages that will be paid in January. The adjusting entry is a debit to Wages Expense of $3,000 and a credit to Wages Payable of $3,000. Without it, December expenses would be understated by $3,000 and profit overstated by the same amount.",
+      "explain": "In your own words, explain the difference between cash and accrual accounting and describe what an adjusting entry for an unpaid expense does.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Dec profit overstated, wages not yet recorded",
+        "after": "Dec expense $3,000, Wages Payable $3,000"
+      }
+    },
+    {
+      "id": "acct-straight-line-depreciation",
+      "title": "Straight-line depreciation",
+      "body": "Depreciation spreads the cost of a long-lived asset over the years it is expected to be useful, instead of charging it all in the year of purchase. Under straight-line, annual depreciation is cost minus salvage value, divided by useful life. The expense is the same each year. The asset's book value is its cost less accumulated depreciation, which is an accounting measure and not necessarily its market value.",
+      "check": {
+        "question": "A machine costs $18,000 with $3,000 salvage and a 5 year life. What is annual straight-line depreciation?",
+        "options": [
+          "$3,600",
+          "$6,000",
+          "$3,000"
+        ],
+        "answer": 2
+      },
+      "why": "Depreciation shows up in almost every set of books, and getting the formula and the book value right is basic reliability.",
+      "example": "Cost $18,000 less salvage $3,000 is a depreciable amount of $15,000, divided by 5 years gives $3,000 a year. After 2 years accumulated depreciation is $6,000, so book value is $18,000 minus $6,000, or $12,000. The yearly entry debits Depreciation Expense and credits Accumulated Depreciation, each for $3,000.",
+      "explain": "Walk through the straight-line formula in your own words and explain what book value tells you and what it does not.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Start",
+            "value": 18000
+          },
+          {
+            "label": "Year 1",
+            "value": 15000
+          },
+          {
+            "label": "Year 2",
+            "value": 12000
+          },
+          {
+            "label": "Year 3",
+            "value": 9000
+          }
+        ],
+        "unit": "dollars of book value"
+      }
+    },
+    {
+      "id": "acct-allowance-doubtful-accounts",
+      "title": "Allowance for doubtful accounts",
+      "body": "Customers do not always pay, so accrual accounting estimates the uncollectible part of receivables and records it in the same period as the related sales. The estimate is held in a contra asset account called the allowance for doubtful accounts, which reduces receivables to the amount expected to be collected. When you set the allowance to a target balance, the bad debt expense is the amount needed to reach that target, after considering any balance already in the allowance.",
+      "check": {
+        "question": "The target allowance is $3,200 and it already has a $500 credit balance. What is the bad debt expense for the adjustment?",
+        "options": [
+          "$3,200",
+          "$2,700",
+          "$3,700"
+        ],
+        "answer": 1
+      },
+      "why": "Receivables are often a large asset, and an honest allowance keeps them from being overstated.",
+      "example": "Receivables are $80,000 and you estimate 4% will not be collected, so the target allowance is $3,200. The allowance already has a $500 credit balance, so the entry debits Bad Debt Expense and credits the allowance for $2,700. Net receivables are then $80,000 minus $3,200, or $76,800.",
+      "explain": "Explain in your own words why an allowance is recorded before a specific customer is known to default, and how the expense amount is found."
+    },
+    {
+      "id": "acct-equation-double-entry",
+      "title": "The accounting equation and double entry",
+      "body": "The accounting equation says assets equal liabilities plus equity, and every transaction keeps it in balance. Double entry means each transaction is recorded with at least one debit and one credit of equal total amounts. Debits increase assets and expenses, while credits increase liabilities, equity and revenue. A trial balance lists all account balances and checks that total debits equal total credits, which finds some errors but not all of them.",
+      "check": {
+        "question": "A business buys $6,000 of equipment on credit. How does the equation change?",
+        "options": [
+          "Assets and liabilities both increase by $6,000",
+          "Assets increase by $6,000 and equity decreases",
+          "Only assets change, and by $6,000"
+        ],
+        "answer": 0
+      },
+      "why": "Every report builds on the equation, and recognizing how a transaction changes it is the basic skill behind every journal entry.",
+      "example": "The owner invests $20,000 cash, so assets are $20,000 and equity is $20,000. The business then buys $6,000 of equipment on credit: assets become $26,000, liabilities $6,000 and equity $20,000, and $26,000 equals $6,000 plus $20,000. The entry debits Equipment and credits Accounts Payable for $6,000.",
+      "explain": "Explain the accounting equation in your own words and describe how one transaction of your choice affects each side.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Transaction occurs",
+          "Debits equal credits",
+          "Post to ledger",
+          "Check trial balance"
+        ],
+        "caption": "Each step keeps the equation in balance."
+      }
+    },
+    {
+      "id": "acct-inventory-fifo-average",
+      "title": "Inventory costing: FIFO versus weighted average",
+      "body": "When identical goods are bought at different prices, you need a rule for which cost leaves inventory when a sale happens. FIFO assumes the oldest costs are sold first, so ending inventory carries the most recent costs. Weighted average divides total cost by total units to get one average unit cost. The two methods split the same total cost between cost of goods sold and ending inventory differently, which changes reported profit when prices are changing.",
+      "check": {
+        "question": "Prices are rising. Compared with weighted average, what does FIFO usually produce?",
+        "options": [
+          "Higher cost of goods sold and lower profit",
+          "Equal cost of goods sold and equal profit",
+          "Lower cost of goods sold and higher profit"
+        ],
+        "answer": 2
+      },
+      "why": "The costing method changes both profit and inventory on the balance sheet, so choosing and applying it consistently matters.",
+      "example": "A shop has 10 units at $5 and buys 10 more at $7, so total cost is $120 for 20 units. It sells 12 units. FIFO cost of goods sold is 10 x $5 + 2 x $7 = $64 and ending inventory is 8 x $7 = $56. Weighted average cost is $120 / 20 = $6 a unit, so cost of goods sold is $72 and ending inventory is $48.",
+      "explain": "Explain in your own words how FIFO and weighted average differ and why the same sales can show different profit under each.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "FIFO COGS",
+            "value": 64
+          },
+          {
+            "label": "Average COGS",
+            "value": 72
+          }
+        ],
+        "unit": "dollars"
+      }
+    },
+    {
+      "id": "acct-current-ratio",
+      "title": "Reading the current ratio",
+      "body": "The current ratio is current assets divided by current liabilities, and it is a quick look at whether a business can cover obligations due within about a year. A ratio above 1 means current assets exceed current liabilities, but the result depends on the industry and on what the assets are. Cash is available right away while slow-moving inventory may not be. Always compare the ratio with prior periods and similar businesses before drawing a conclusion.",
+      "check": {
+        "question": "A company has current assets of $90,000 and current liabilities of $60,000. What does the 1.5 current ratio mean?",
+        "options": [
+          "It holds $1.50 of current assets for each $1.00 of current liabilities",
+          "It earns a 50% profit on its current liabilities",
+          "It can pay all of its liabilities, long term and short term, 1.5 times"
+        ],
+        "answer": 0
+      },
+      "why": "Ratios turn statements into a quick question to ask, and knowing their limits stops you from over-reading a single number.",
+      "example": "Current assets are $90,000 and current liabilities are $60,000, so the ratio is $90,000 / $60,000 = 1.5. If the company pays $10,000 of a payable with cash, current assets become $80,000 and current liabilities $50,000, so the ratio rises to 1.6 even though nothing about the business really improved.",
+      "explain": "Explain the current ratio in your own words and name one reason a ratio above 1 may still hide a liquidity problem."
+    },
+    {
+      "id": "acct-segregation-of-duties",
+      "title": "Internal controls and segregation of duties",
+      "body": "Internal controls are the policies and checks that help protect assets and keep records reliable. Segregation of duties is a core control: no single person should authorize a transaction, record it, and hold the related asset. When these tasks are split, an error or improper act is more likely to be noticed by someone else. In small teams where full separation is not possible, compensating controls such as owner review of bank statements can reduce the risk.",
+      "check": {
+        "question": "Which setup best reflects segregation of duties in paying vendors?",
+        "options": [
+          "The same clerk adds vendors, enters invoices, and prints checks",
+          "Different people set up vendors, enter invoices, and approve payments",
+          "One manager does every step so responsibility is clear"
+        ],
+        "answer": 1
+      },
+      "why": "Weak separation of duties is a common reason small errors and improper payments go unnoticed, and spotting it is part of reviewing any process.",
+      "example": "A clerk can add a vendor, enter a $4,800 invoice for that vendor and print the check, so a fake invoice could pass unseen. The fix is to have one person manage vendor setup, a second enter invoices, and a manager approve payments over a set limit, such as $1,000. Now a $4,800 payment needs at least three separate people.",
+      "explain": "Explain segregation of duties in your own words and describe how you would handle it in a very small business.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Authorize",
+          "Record",
+          "Hold the asset",
+          "Review"
+        ],
+        "caption": "Different people handle each step."
+      }
+    }
+  ]
+}

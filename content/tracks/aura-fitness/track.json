@@ -55,6 +55,222 @@
       "why": "Simple, balanced eating supports energy and recovery, and knowing when to get tailored advice keeps you from relying on generic claims.",
       "example": "A basic plate might be half vegetables, a portion of protein like beans, fish or chicken, a portion of whole grains, and a little healthy fat such as olive oil, with water alongside. Someone with a medical condition, allergy or special goal would ask a registered dietitian or doctor to adjust this. The plate is a general starting idea, not a personal prescription.",
       "explain": "Describe a balanced meal in your own words and explain when you should ask a registered dietitian or doctor."
+    },
+    {
+      "id": "warm-up-mobility",
+      "title": "Warm-up and mobility",
+      "body": "A warm-up raises your heart rate and body temperature and prepares your joints for the movements ahead. A simple version is five to ten minutes of easy cardio followed by gentle, controlled movements that resemble your workout. Mobility work means moving joints through a comfortable range of motion. Hold long static stretches for after training, and stay in a pain free range.",
+      "check": {
+        "question": "What is the purpose of a warm-up?",
+        "options": [
+          "Prepare your body for the work ahead",
+          "Use up all your energy first",
+          "Replace the workout entirely"
+        ],
+        "answer": 0
+      },
+      "why": "A short warm-up helps you move better and feel ready, and it builds a habit that makes every session more comfortable.",
+      "example": "Before a leg workout you walk briskly for 5 minutes, then do 10 bodyweight squats, 10 hip circles per side and 10 gentle leg swings per side. Total time is about 8 minutes. You then start your first working set at a light weight before adding more.",
+      "explain": "Describe a short warm-up you could do before your usual activity and explain what each part prepares.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Easy cardio",
+          "Joint circles",
+          "Light practice reps",
+          "Working sets"
+        ],
+        "caption": "A warm-up builds up gradually."
+      }
+    },
+    {
+      "id": "movement-patterns",
+      "title": "Five basic movement patterns",
+      "body": "Most exercises are variations of a few basic patterns: squat, hinge, push, pull and carry. Squats bend the knees and hips, hinges bend mainly at the hips like a deadlift, pushes press weight away, pulls bring it toward you, and carries involve holding weight while walking. Training each pattern regularly builds balanced strength. You can adapt every pattern to your level, from bodyweight versions to heavier loads.",
+      "check": {
+        "question": "Which pattern is mainly a hip hinge?",
+        "options": [
+          "A push-up",
+          "A deadlift style movement",
+          "A farmer's carry"
+        ],
+        "answer": 1
+      },
+      "why": "Thinking in patterns makes planning simple and balanced, so you train your whole body without needing a long list of exercises.",
+      "example": "A simple full body session could be bodyweight squats for the squat, hip hinges holding a backpack for the hinge, incline push-ups for the push, rows with a band for the pull, and a suitcase carry. That is five exercises covering every pattern. Choose easier or harder versions so the last reps feel challenging but clean.",
+      "explain": "Name the five basic movement patterns and give one exercise you could use for each.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Squat",
+          "Hinge",
+          "Push",
+          "Pull",
+          "Carry"
+        ],
+        "caption": "Cover each pattern across your week."
+      }
+    },
+    {
+      "id": "weekly-volume-count",
+      "title": "Sets, reps and weekly volume",
+      "body": "A set is a group of repetitions, and training volume is often counted as hard sets per muscle group or movement per week. Lower rep ranges like 3 to 6 lean toward strength, moderate ranges like 6 to 12 are common for general fitness and muscle, and higher reps build endurance. A sensible plan spreads sets across the week and increases them slowly. Leave a rep or two in reserve so form stays good.",
+      "check": {
+        "question": "What is a set?",
+        "options": [
+          "One full workout",
+          "A rest day",
+          "A group of repetitions done together"
+        ],
+        "answer": 2
+      },
+      "why": "Counting weekly sets turns vague effort into a plan you can track and adjust gradually, so progress is steady and measurable.",
+      "example": "You train pushing movements on Monday and Thursday, with 2 exercises per day and 3 sets each. That is 2 days x 2 exercises x 3 sets = 12 push sets per week. Next month you might add one set to one exercise, making 14.",
+      "explain": "Explain what a set and weekly volume mean and show how you would count your own weekly sets for one movement.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Mon push sets",
+            "value": 6
+          },
+          {
+            "label": "Thu push sets",
+            "value": 6
+          },
+          {
+            "label": "Weekly total",
+            "value": 12
+          }
+        ],
+        "unit": "sets",
+        "caption": "Two sessions of 6 sets make 12 per week."
+      }
+    },
+    {
+      "id": "heart-rate-zones",
+      "title": "Heart rate zones",
+      "body": "Heart rate zones describe cardio effort as a percentage of your maximum heart rate. A common rough estimate is 220 minus your age, though real maximums vary between people. Easy aerobic effort is often about 60 to 70 percent of the maximum, where you can hold a conversation, and harder zones feel breathless. The talk test is a useful check that needs no device.",
+      "check": {
+        "question": "What does the talk test tell you?",
+        "options": [
+          "Whether your effort is easy enough to hold a conversation",
+          "Your exact heart rate",
+          "How many calories you burned"
+        ],
+        "answer": 0
+      },
+      "why": "Knowing your effort zones helps you mix easy and hard sessions sensibly instead of always going too hard or too easy.",
+      "example": "A 30 year old estimates a maximum of 220 minus 30, which is 190 beats per minute. Easy effort at 60 to 70 percent is about 114 to 133 beats per minute. They check this with the talk test, and ask a doctor first if they have any heart or health concerns.",
+      "explain": "Explain how you could estimate an easy effort heart rate and how the talk test confirms it.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Max (age 30)",
+            "value": 190
+          },
+          {
+            "label": "70 percent",
+            "value": 133
+          },
+          {
+            "label": "60 percent",
+            "value": 114
+          }
+        ],
+        "unit": "bpm",
+        "caption": "Estimated easy zone for a 30 year old."
+      }
+    },
+    {
+      "id": "protein-energy-balance",
+      "title": "Protein, energy balance and hydration",
+      "body": "Energy balance compares the energy you eat with the energy you use, and over time it influences body weight. Protein supports muscle repair, and general adult guidance starts around 0.8 grams per kilogram of body weight, with active people often aiming somewhat higher. Spread protein across meals and drink water regularly through the day. Avoid extreme diets, and ask a registered dietitian or doctor for personal advice.",
+      "check": {
+        "question": "What is a safe approach to a personal food plan?",
+        "options": [
+          "Follow an extreme diet from social media",
+          "Ask a registered dietitian or doctor for tailored advice",
+          "Cut out every food group"
+        ],
+        "answer": 1
+      },
+      "why": "Understanding the basics of protein, energy and hydration helps you ignore hype and make steady, sensible food choices.",
+      "example": "A person weighing 70 kg uses 0.8 g per kg as a general baseline, which is 56 g of protein per day. A more active person might aim for about 1.2 g per kg, which is 84 g, spread over three meals as roughly 28 g each. They also keep a water bottle nearby and sip through the day.",
+      "explain": "Describe energy balance and how you would spread protein through your day, noting when to ask a professional.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "One huge protein meal",
+        "after": "Protein across 3 to 4 meals",
+        "caption": "Spread protein through the day."
+      }
+    },
+    {
+      "id": "walking-neat-habits",
+      "title": "Walking, NEAT and habit building",
+      "body": "NEAT stands for non-exercise activity thermogenesis, which means all the movement in daily life that is not formal exercise, such as walking, chores and taking stairs. Walking is low impact and easy to scale up gradually. Habits stick best when they are small and attached to something you already do. Start with a goal you can almost always meet, then build on it.",
+      "check": {
+        "question": "What does NEAT include?",
+        "options": [
+          "Only sports matches",
+          "Only gym workouts",
+          "Daily movement like walking and chores"
+        ],
+        "answer": 2
+      },
+      "why": "Small daily movement adds up and is easier to keep than intense plans, so it builds a lasting base of fitness.",
+      "example": "You currently walk about 4,000 steps a day. You add a 10 minute walk after lunch, roughly 1,000 steps, and use the stairs once, reaching about 5,200 steps. After two weeks you add a second walk, because the first walk is now automatic.",
+      "explain": "Explain what NEAT is and describe a tiny habit you could attach to something you already do each day.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Pick tiny habit",
+          "Attach to routine",
+          "Repeat daily",
+          "Increase slightly"
+        ],
+        "caption": "Habits grow in small steps."
+      }
+    },
+    {
+      "id": "deloads-and-injury-care",
+      "title": "Deloads and avoiding injury",
+      "body": "A deload is a planned lighter week where you reduce volume or intensity so your body can recover, and many people schedule one every 4 to 8 weeks or when they feel run down. Most overuse problems come from doing too much too soon, poor sleep or ignoring early warning signs. Mild muscle soreness is normal, but sharp, worsening or lingering pain is not something to push through. If something hurts persistently, see a qualified professional such as a doctor or physiotherapist.",
+      "check": {
+        "question": "What should you do about sharp or lingering pain?",
+        "options": [
+          "Stop and see a qualified professional",
+          "Push through to build toughness",
+          "Ignore it and add weight"
+        ],
+        "answer": 0
+      },
+      "why": "Planned recovery and quick attention to warning signs keep you training consistently, which matters more than any single hard week.",
+      "example": "After six weeks of increasing sets, you feel tired and your lifts stall. In week seven you cut your sets in half and keep the weights light. You then return to full training refreshed, and if a sore knee persisted, you would book a physiotherapist.",
+      "explain": "Explain what a deload is, when you might take one, and when you would seek professional help.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Weeks 1 to 3",
+            "what": "Build volume gradually"
+          },
+          {
+            "when": "Week 4",
+            "what": "Peak week, hardest effort"
+          },
+          {
+            "when": "Week 5",
+            "what": "Deload, about half the sets"
+          },
+          {
+            "when": "Week 6",
+            "what": "Resume with fresh energy"
+          }
+        ],
+        "caption": "A sample 6 week cycle with a deload."
+      }
     }
   ]
 }

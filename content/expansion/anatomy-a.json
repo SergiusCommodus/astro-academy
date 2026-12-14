@@ -1,0 +1,166 @@
+{
+ "anatomy": [
+  {
+   "id": "triceps-brachii",
+   "title": "Triceps brachii",
+   "body": "Origin: long head from the infraglenoid tubercle of the scapula; lateral head from the posterior humerus above the radial groove; medial head from the posterior humerus below the radial groove. Insertion: olecranon of the ulna. Actions: elbow extension; the long head also extends and adducts the arm at the shoulder. Nerve: radial (C6 to C8). The radial nerve runs in the radial groove, so a mid-shaft humeral fracture can injure it.",
+   "check": {
+    "question": "Which head of triceps also crosses the shoulder joint?",
+    "options": [
+     "Long head",
+     "Lateral head",
+     "Medial head"
+    ],
+    "answer": 0
+   },
+   "why": "Triceps is the main elbow extensor, and its radial nerve supply and C7 reflex are standard exam points for nerve injury and root testing.",
+   "example": "A patient has a mid-shaft humeral fracture and then cannot straighten the elbow against resistance, with a weak wrist extension too. Triceps inserts on the olecranon and extends the elbow, and it is supplied by the radial nerve, which lies in the radial groove next to the bone. A damaged radial nerve explains the weakness and a reduced triceps reflex.",
+   "explain": "Explain in your own words where the three heads of triceps begin, where they end, and which nerve supplies them.",
+   "diagram": {
+    "type": "flow",
+    "steps": [
+     "Origin: scapula/humerus",
+     "Insertion: olecranon",
+     "Action: extends elbow",
+     "Nerve: radial C6-C8"
+    ],
+    "caption": "Triceps brachii from origin to nerve supply."
+   }
+  },
+  {
+   "id": "trapezius",
+   "title": "Trapezius",
+   "body": "Origin: medial third of the superior nuchal line, external occipital protuberance, nuchal ligament and the spinous processes of C7 to T12. Insertion: lateral third of the clavicle, acromion and spine of the scapula. Actions: upper fibers elevate the scapula, middle fibers retract it, lower fibers depress it; upper and lower fibers together rotate the scapula upward. Nerve: spinal accessory nerve (cranial nerve XI) for motor supply, with C3 and C4 carrying pain and position sense.",
+   "check": {
+    "question": "Which nerve gives the motor supply to trapezius?",
+    "options": [
+     "Long thoracic",
+     "Spinal accessory",
+     "Dorsal scapular"
+    ],
+    "answer": 1
+   },
+   "why": "Trapezius is tested through the spinal accessory nerve, which is vulnerable in posterior neck surgery, and its injury causes a drooping shoulder.",
+   "example": "After a lymph node biopsy in the posterior triangle of the neck, a patient has a drooping shoulder and cannot shrug well. Trapezius elevates the scapula through its upper fibers, and the spinal accessory nerve runs superficially in that triangle. Damage to the nerve explains the weak shrug and the difficulty raising the arm above horizontal.",
+   "explain": "Describe what the upper, middle and lower fibers of trapezius each do, and name the nerve that supplies it.",
+   "diagram": {
+    "type": "flow",
+    "steps": [
+     "Origin: occiput, C7-T12",
+     "Ins: clavicle, acromion",
+     "Action: moves scapula",
+     "Nerve: accessory XI"
+    ],
+    "caption": "Trapezius links the spine to the shoulder girdle."
+   }
+  },
+  {
+   "id": "serratus-anterior",
+   "title": "Serratus anterior",
+   "body": "Origin: outer surfaces of the upper eight ribs. Insertion: costal (anterior) surface of the medial border of the scapula. Actions: protracts the scapula and holds it against the chest wall; the lower fibers rotate it upward so the arm can be raised above horizontal. Nerve: long thoracic (C5 to C7). The long thoracic nerve runs down the lateral chest wall and is at risk in axillary surgery. Injury causes a winged scapula.",
+   "check": {
+    "question": "What sign follows injury to the long thoracic nerve?",
+    "options": [
+     "Wrist drop",
+     "Claw hand",
+     "Winged scapula"
+    ],
+    "answer": 2
+   },
+   "why": "Serratus anterior keeps the scapula on the chest wall, and winged scapula from long thoracic nerve injury is a classic clinical exam point.",
+   "example": "A patient has axillary lymph node surgery, and afterward the medial border of the scapula lifts off the back when pushing against a wall. Serratus anterior normally holds the scapula against the ribs, and its nerve, the long thoracic (C5 to C7), runs along the chest wall. Loss of the nerve also makes raising the arm above horizontal weak.",
+   "explain": "Explain in your own words how serratus anterior holds the scapula to the ribs and what happens when its nerve is injured.",
+   "diagram": {
+    "type": "flow",
+    "steps": [
+     "Origin: ribs 1-8",
+     "Ins: medial scapula",
+     "Action: protraction",
+     "Nerve: long thoracic"
+    ],
+    "caption": "Serratus anterior and the winged scapula."
+   }
+  },
+  {
+   "id": "rhomboids",
+   "title": "Rhomboid major and minor",
+   "body": "Origin: rhomboid minor from the spinous processes of C7 and T1; rhomboid major from the spinous processes of T2 to T5. Insertion: medial border of the scapula, with the minor above the spine and the major below it. Actions: retract the scapula, hold it against the chest wall and rotate it downward. Nerve: dorsal scapular (C4 and C5). The dorsal scapular nerve passes through levator scapulae, which it also supplies.",
+   "check": {
+    "question": "Which movement of the scapula do the rhomboids produce?",
+    "options": [
+     "Retraction",
+     "Protraction",
+     "Upward rotation"
+    ],
+    "answer": 0
+   },
+   "why": "The rhomboids retract the scapula, and their dorsal scapular nerve supply from C4 and C5 is a frequent exam question on back muscles.",
+   "example": "A rower pulls the handle back and squeezes the shoulder blades together at the end of the stroke. The rhomboids, from the spinous processes of C7 to T5, pull the medial border of the scapula toward the spine. If the dorsal scapular nerve (C4 and C5) were damaged, this squeeze would be weak and the scapula would sit slightly away from the midline.",
+   "explain": "Describe in your own words where the rhomboids start and end, what they do to the scapula and which nerve supplies them.",
+   "diagram": {
+    "type": "flow",
+    "steps": [
+     "Origin: C7-T5 spines",
+     "Ins: medial scapula",
+     "Action: retraction",
+     "Nerve: dorsal scapular"
+    ],
+    "caption": "Rhomboids pull the scapula toward the spine."
+   }
+  },
+  {
+   "id": "rectus-abdominis",
+   "title": "Rectus abdominis",
+   "body": "Origin: pubic symphysis and pubic crest. Insertion: xiphoid process and the costal cartilages of ribs 5 to 7. Actions: flexes the trunk, compresses the abdominal contents and stabilizes the pelvis. Nerve: thoracoabdominal nerves (T7 to T11) and the subcostal nerve (T12). The muscle lies within the rectus sheath, is crossed by tendinous intersections that give a segmented look, and its two sides are joined by the linea alba.",
+   "check": {
+    "question": "Which structure joins the right and left rectus abdominis at the midline?",
+    "options": [
+     "Inguinal ligament",
+     "Linea alba",
+     "Rectus sheath"
+    ],
+    "answer": 1
+   },
+   "why": "Rectus abdominis flexes the trunk and sits in the rectus sheath, and the linea alba and tendinous intersections are common anatomy exam landmarks.",
+   "example": "During a sit-up, the chest rises toward the pelvis as the trunk flexes. Rectus abdominis does this by pulling the xiphoid process and lower costal cartilages toward the pubic symphysis, driven by the lower thoracic nerves (T7 to T12). The tendinous intersections divide the muscle into the visible segments seen in a lean person.",
+   "explain": "Explain in your own words how rectus abdominis flexes the trunk and which landmarks mark its two ends.",
+   "diagram": {
+    "type": "flow",
+    "steps": [
+     "Origin: pubic crest",
+     "Ins: xiphoid, ribs 5-7",
+     "Action: flexes trunk",
+     "Nerve: T7-T12"
+    ],
+    "caption": "Rectus abdominis runs from pubis up to the lower ribs."
+   }
+  },
+  {
+   "id": "diaphragm",
+   "title": "Diaphragm",
+   "body": "Origin: sternal part from the back of the xiphoid process; costal part from the inner surface of the lower six costal cartilages and ribs; lumbar part from the arcuate ligaments and the crura, which attach to the upper lumbar vertebrae. Insertion: the central tendon. Action: the main muscle of inspiration; it contracts and flattens, increasing the volume of the thorax. Nerve: phrenic (C3 to C5) for motor supply. Openings: vena cava at T8, esophagus at T10, aorta at T12.",
+   "check": {
+    "question": "At which vertebral level does the esophagus pass through the diaphragm?",
+    "options": [
+     "T8",
+     "T12",
+     "T10"
+    ],
+    "answer": 2
+   },
+   "why": "The diaphragm drives breathing through the phrenic nerve, and the vertebral levels of its three openings are a favorite exam recall question.",
+   "example": "A person breathes in quietly and the abdomen rises slightly as the diaphragm flattens. Its muscle fibers pull on the central tendon, increasing the vertical size of the chest. Because the phrenic nerve arises from C3 to C5, a high neck injury above this level can stop diaphragm movement.",
+   "explain": "Explain in your own words how the diaphragm produces inspiration and name its nerve and three main openings.",
+   "diagram": {
+    "type": "flow",
+    "steps": [
+     "Origin: xiphoid, L1-L3",
+     "Ins: central tendon",
+     "Action: inspiration",
+     "Nerve: phrenic C3-C5"
+    ],
+    "caption": "The diaphragm pulls on its central tendon to draw air in."
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "day22",
+  "day": 22,
+  "theme": "Depth",
+  "word": {
+    "term": "negligible",
+    "pos": "adj.",
+    "definition": "So small or unimportant that it is not worth considering.",
+    "example": "The cost of adding the extra feature was negligible compared with the benefit."
+  },
+  "drill": {
+    "title": "Persuasion drill",
+    "instructions": "Convince a friend to try one small habit, such as a daily walk, giving one reason and one answer to an objection, in 60 seconds.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Percent change",
+    "explanation": "Percent change = (new - old) / old x 100. A price that goes from 80 to 100 rises (100 - 80) / 80 = 25%. Going back from 100 to 80 is a fall of 20 / 100 = 20%, so the same gap of 20 gives different percentages.",
+    "check": {
+      "question": "A price rises from 50 to 60. What is the percent change?",
+      "options": [
+        "10%",
+        "20%",
+        "17%"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Sunk cost",
+    "explanation": "A sunk cost is money or time already spent that you cannot get back. Good decisions look forward: compare the future costs and benefits of each option and ignore what is already gone. Having paid for a ticket you cannot refund should not make you attend a bad event.",
+    "check": {
+      "question": "You paid a non-refundable 100 for a class you now dislike, and continuing costs 50 more. What should drive your choice?",
+      "options": [
+        "The 100 already spent",
+        "Future costs and benefits of continuing",
+        "How long you have waited"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 22 challenge",
+    "instructions": "Persuade a friend that a small cost is negligible compared with a bigger benefit, using a percent change in your argument."
+  }
+}

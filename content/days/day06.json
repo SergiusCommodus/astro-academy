@@ -9,8 +9,8 @@
     "example": "A succinct answer saved everyone time."
   },
   "drill": {
-    "title": "Speaking drill",
-    "instructions": "Describe your favorite app to a friend in 45 seconds. Cut every filler word.",
+    "title": "Pros and cons drill",
+    "instructions": "Name a tool you use every day and give one real benefit and one real drawback, in 45 seconds.",
     "seconds": 45
   },
   "concept": {

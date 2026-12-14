@@ -1,0 +1,48 @@
+{
+  "id": "day12",
+  "day": 12,
+  "theme": "Structure",
+  "word": {
+    "term": "brevity",
+    "pos": "noun",
+    "definition": "The quality of using few words; shortness.",
+    "example": "Her brevity in meetings meant everyone could act on her message quickly."
+  },
+  "drill": {
+    "title": "Elevator pitch",
+    "instructions": "Pitch an idea for a new school club in 30 seconds: who it helps, what it does, and one reason to join.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Photosynthesis",
+    "explanation": "Photosynthesis is how plants make food. Using light energy, they turn water and carbon dioxide into glucose (sugar) and release oxygen. The oxygen we breathe is largely a by product of this process.",
+    "check": {
+      "question": "Which gas do plants release during photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Specifying a format",
+    "explanation": "AI gives better answers when you say the shape you want. Instead of 'tell me about solar power', try 'explain solar power in 3 bullet points, under 50 words, for a 12 year old'. Length, audience and layout all steer the result.",
+    "check": {
+      "question": "Which prompt is most likely to give a usable answer?",
+      "options": [
+        "Solar power",
+        "Explain solar power in 3 bullet points for a 12 year old",
+        "Tell me everything you know"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 12 challenge",
+    "instructions": "Pitch photosynthesis to a skeptical friend in 30 seconds, using the word brevity once and no extra detail."
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "finance": [
+    {
+      "id": "net-worth",
+      "title": "Net worth",
+      "body": "Net worth is everything you own (assets) minus everything you owe (liabilities). Assets include savings, investments and the value of a car or home. Liabilities include loans, credit card balances and other debts. Tracking net worth over time shows your overall progress better than looking at any single account.",
+      "check": {
+        "question": "Someone has assets of 30000 and liabilities of 22000. What is their net worth?",
+        "options": [
+          "8000",
+          "52000",
+          "22000"
+        ],
+        "answer": 0
+      },
+      "why": "Net worth gives one number for your whole financial position, so you can see whether you are moving forward over time.",
+      "example": "Suppose you have 4000 in savings, a car worth 9000 and 6000 in a retirement account, so assets are 19000. You owe 12000 on a student loan and 1500 on a card, so liabilities are 13500. Net worth is 19000 - 13500 = 5500. If you pay 1000 of the card from savings, assets drop to 18000 and debts to 12500, so net worth stays at 5500.",
+      "explain": "Explain in your own words why paying off a debt with savings does not change your net worth right away.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Add up assets",
+          "Add up debts",
+          "Subtract debts"
+        ],
+        "caption": "Net worth equals assets minus liabilities."
+      }
+    },
+    {
+      "id": "risk-and-return",
+      "title": "Risk and return",
+      "body": "In investing, higher possible returns usually come with higher risk, meaning bigger swings and a real chance of losing money. Safer choices tend to grow more slowly. Losses are also harder to undo than they look, because a percentage loss needs a larger percentage gain to get back to even. This is education, not investment advice.",
+      "check": {
+        "question": "An investment falls 50 percent. What gain is needed to get back to its starting value?",
+        "options": [
+          "50 percent",
+          "100 percent",
+          "150 percent"
+        ],
+        "answer": 1
+      },
+      "why": "Understanding that risk and return travel together helps you judge promises and handle price swings without panic.",
+      "example": "Start with 1000 in a risky investment that gains 20 percent in year one, giving 1000 x 1.20 = 1200. In year two it loses 25 percent, giving 1200 x 0.75 = 900. Even though the gain and loss look similar, you end 100 below where you started, a 10 percent overall loss.",
+      "explain": "Explain why a loss of a given percentage needs a bigger percentage gain to recover.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Gain 20 percent: 1000 becomes 1200",
+        "after": "Lose 25 percent: 1200 becomes 900",
+        "caption": "A big loss can erase an earlier gain and more."
+      }
+    },
+    {
+      "id": "asset-allocation",
+      "title": "Asset allocation",
+      "body": "Asset allocation is how you divide money among broad groups such as stocks, bonds and cash. The mix is a major driver of how bumpy your results are, and it often matters more than picking individual investments. Over time, different assets grow at different speeds, so the mix drifts away from the target. Rebalancing means adjusting back toward the target mix. This is education, not investment advice.",
+      "check": {
+        "question": "Stocks rise and now make up more of a portfolio than the target. What does rebalancing involve?",
+        "options": [
+          "Buying even more stocks",
+          "Moving everything into cash",
+          "Selling some stocks and adding to other assets"
+        ],
+        "answer": 2
+      },
+      "why": "Your mix of assets largely sets how much risk you carry, so knowing how it drifts helps you keep it on purpose.",
+      "example": "Take 10000 split 60 percent stocks, 30 percent bonds and 10 percent cash, which is 6000, 3000 and 1000. Stocks rise 20 percent to 7200, so the total is 7200 + 3000 + 1000 = 11200 and stocks are now about 64 percent. To get back to 60 percent you want 0.60 x 11200 = 6720 in stocks, so you shift 7200 - 6720 = 480 out of stocks.",
+      "explain": "Explain in your own words why a portfolio drifts away from its target mix and what rebalancing does about it.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Stocks",
+            "value": 60
+          },
+          {
+            "label": "Bonds",
+            "value": 30
+          },
+          {
+            "label": "Cash",
+            "value": 10
+          }
+        ],
+        "unit": "%",
+        "caption": "A sample target mix of 60/30/10."
+      }
+    },
+    {
+      "id": "bonds-basics",
+      "title": "Bonds basics",
+      "body": "A bond is a loan you make to a government or company. The borrower pays you interest, called the coupon, and returns the face value at maturity. Bond prices move opposite to market interest rates: when new bonds pay more, older bonds with lower rates become less valuable if sold early. Bonds also carry the risk that the borrower fails to pay.",
+      "check": {
+        "question": "Market interest rates rise. What generally happens to the price of an existing bond that pays a lower fixed rate?",
+        "options": [
+          "It falls",
+          "It rises",
+          "It stays exactly the same"
+        ],
+        "answer": 0
+      },
+      "why": "Bonds are a core building block of many portfolios, and knowing how rates affect them avoids surprises when prices move.",
+      "example": "Buy a bond with a face value of 1000 and a 5 percent coupon that matures in 8 years. It pays 1000 x 0.05 = 50 each year, so over 8 years you collect 8 x 50 = 400 in interest. At maturity you also get the 1000 back, for a total of 1400 received.",
+      "explain": "Explain in your own words what you receive from a bond and why its price can fall when interest rates rise.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Year 0",
+            "what": "Buy the bond for 1000"
+          },
+          {
+            "when": "Year 1",
+            "what": "Receive 50 in interest"
+          },
+          {
+            "when": "Years 2 to 7",
+            "what": "Receive 50 each year"
+          },
+          {
+            "when": "Year 8",
+            "what": "Last 50 plus 1000 back"
+          }
+        ],
+        "caption": "A 1000 bond with a 5 percent coupon and 8 year term."
+      }
+    },
+    {
+      "id": "stock-pe-ratio",
+      "title": "Valuing a stock with P/E",
+      "body": "The price to earnings ratio, or P/E, divides a stock's price by its earnings per share. It tells you how much investors pay for each 1 of yearly profit. A high P/E can mean investors expect strong growth, or it can mean the stock is expensive. A low P/E might signal a bargain or a troubled company. P/E is a clue to compare similar companies, not a buy or sell signal.",
+      "check": {
+        "question": "A stock trades at 90 per share and earns 6 per share. What is its P/E?",
+        "options": [
+          "0.07",
+          "15",
+          "96"
+        ],
+        "answer": 1
+      },
+      "why": "P/E gives a quick way to compare what investors are paying for similar companies' profits, though it never tells the whole story.",
+      "example": "Company A trades at 60 per share and earned 3 per share, so its P/E is 60 / 3 = 20. Company B in the same industry trades at 45 per share and also earned 3, so its P/E is 45 / 3 = 15. Investors pay 20 for each 1 of A's earnings but only 15 for B's, so A looks pricier unless it is growing faster.",
+      "explain": "Explain what a P/E ratio measures and why a high P/E alone does not mean a stock is a bad deal.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Share price",
+          "Divide by EPS",
+          "P/E ratio"
+        ],
+        "caption": "P/E equals price divided by earnings per share."
+      }
+    },
+    {
+      "id": "etf-mutual-fund-fees",
+      "title": "ETFs, mutual funds and fees",
+      "body": "Both exchange traded funds (ETFs) and mutual funds pool money to hold many investments. ETFs trade on an exchange throughout the day like stocks, while mutual funds are priced once a day. Every fund charges an expense ratio, a yearly fee shown as a percent of the money you hold. Small fee differences compound into large dollar differences over decades.",
+      "check": {
+        "question": "A fund has a 0.50 percent expense ratio and you hold 20000 in it. About how much is the yearly fee?",
+        "options": [
+          "10",
+          "1000",
+          "100"
+        ],
+        "answer": 2
+      },
+      "why": "Fees come out of your returns every year, so understanding the expense ratio helps you keep more of what your money earns.",
+      "example": "Invest 10000 for 30 years in two funds that both earn 6 percent before fees. With a 0.10 percent fee, net growth is 5.9 percent, so 10000 x 1.059^30 is about 55800. With a 1.00 percent fee, net growth is 5 percent, so 10000 x 1.05^30 is about 43200. The fee gap costs roughly 12600.",
+      "explain": "Explain in your own words why a one percent difference in fees matters so much over 30 years.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "0.10 percent fee: about 55800 after 30 years",
+        "after": "1.00 percent fee: about 43200 after 30 years",
+        "caption": "Same 6 percent gross return on 10000, different fees."
+      }
+    },
+    {
+      "id": "401k-employer-match",
+      "title": "401(k) and employer match",
+      "body": "A 401(k) is a workplace retirement account. You choose a percentage of pay to contribute, often before income tax, and the money is invested for retirement. Many employers add a match, such as a share of what you contribute up to a limit. Matched money is part of your pay, but some employers require you to stay a certain time (vesting) before it is fully yours. Contribution limits and rules change over time, so check current rules.",
+      "check": {
+        "question": "You earn 50000 and your employer matches 100 percent of contributions up to 4 percent of pay. You contribute 6 percent. How much does the employer add?",
+        "options": [
+          "2000",
+          "3000",
+          "1000"
+        ],
+        "answer": 0
+      },
+      "why": "An employer match is extra pay for saving, so understanding how it works helps you avoid leaving part of your compensation unclaimed.",
+      "example": "Suppose you earn 60000 and the employer matches 50 percent of what you contribute, up to 6 percent of pay. You contribute 6 percent, which is 60000 x 0.06 = 3600. The employer adds 0.50 x 3600 = 1800, so 5400 goes in for the year, and the match alone is an immediate 50 percent gain on your 3600.",
+      "explain": "Explain in your own words how an employer match works and why it has a cap.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "You set a percent",
+          "Pay goes to account",
+          "Employer adds match",
+          "Money is invested"
+        ],
+        "caption": "How contributions and a match reach your account."
+      }
+    },
+    {
+      "id": "ira-traditional-roth",
+      "title": "Traditional vs Roth accounts",
+      "body": "An IRA is an individual retirement account you open yourself. With a traditional IRA, contributions may be tax deductible, the money grows tax deferred, and withdrawals in retirement are taxed as income. With a Roth IRA, you contribute money that was already taxed, and qualified withdrawals are tax free. Which suits someone depends on tax rates now versus later, and rules and limits change, so check current rules. Withdrawing early can bring taxes and penalties.",
+      "check": {
+        "question": "Someone expects a higher tax rate in retirement than today. Which statement fits that situation?",
+        "options": [
+          "A traditional account is better because the deduction now is always worth more",
+          "Paying tax now at the lower rate, as with a Roth, may be better",
+          "Tax rates never affect which type is better"
+        ],
+        "answer": 1
+      },
+      "why": "Knowing when you pay tax, now or later, helps you understand why two similar accounts can fit different people.",
+      "example": "Say you set aside 5000 of pre-tax money and your tax rate is 25 percent both now and in retirement, and the money quadruples. In a traditional account 5000 grows to 20000, and tax of 0.25 x 20000 = 5000 leaves 15000. In a Roth you pay tax first, investing 5000 x 0.75 = 3750, which grows to 15000 tax free. The result is the same when the rates are equal.",
+      "explain": "Explain in your own words the difference between paying tax now and paying tax later on retirement savings.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Traditional: tax later, 15000 left",
+        "after": "Roth: tax now, 15000 left",
+        "caption": "With equal tax rates, both paths end at the same amount."
+      }
+    },
+    {
+      "id": "insurance-basics",
+      "title": "Insurance basics",
+      "body": "Insurance moves the risk of a large, unlikely loss from you to an insurer in exchange for regular payments called premiums. Before the insurer pays, you cover a deductible. After that you may share costs through coinsurance, a percentage of the bill, until you reach the out-of-pocket maximum. The goal is to protect against losses you could not afford, not to cover every small expense.",
+      "check": {
+        "question": "A plan has a 500 deductible and 10 percent coinsurance. For a 3000 bill, what do you pay?",
+        "options": [
+          "300",
+          "800",
+          "750"
+        ],
+        "answer": 2
+      },
+      "why": "Understanding how premiums, deductibles and coinsurance work helps you compare plans by their real cost, not just the monthly price.",
+      "example": "Imagine a plan with a 1000 deductible, 20 percent coinsurance and a 4000 out-of-pocket maximum, and you get a 6000 bill. You first pay the 1000 deductible, leaving 5000. You pay 20 percent of that, which is 0.20 x 5000 = 1000, so your total is 2000, below the 4000 maximum, and the insurer pays the other 4000.",
+      "explain": "Explain what a deductible and coinsurance are and how they work together on a bill.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Bill arrives",
+          "You pay deductible",
+          "Share coinsurance",
+          "Insurer pays the rest"
+        ],
+        "caption": "The usual order of costs on an insured bill."
+      }
+    },
+    {
+      "id": "rent-vs-buy",
+      "title": "Renting vs buying",
+      "body": "Buying a home is not just a mortgage payment. Owners also pay property tax, insurance and maintenance, and they tie up a down payment that could have been used elsewhere. Part of each mortgage payment builds equity by paying down the loan, while rent builds none. Owning also costs a lot to buy and sell, so it usually favors people who will stay for several years. Neither choice is always better.",
+      "check": {
+        "question": "A home is worth 400000. Property tax is 1 percent of its value per year and maintenance is another 1 percent. What is the combined yearly cost?",
+        "options": [
+          "8000",
+          "4000",
+          "800"
+        ],
+        "answer": 0
+      },
+      "why": "Comparing total costs instead of just rent versus the mortgage payment helps you see the real price of each choice.",
+      "example": "Take a 300000 home with a 20 percent down payment of 60000, leaving a 240000 loan at 6 percent. First year interest is roughly 240000 x 0.06 = 14400. Add property tax of 1.2 percent (3600), insurance of 1200 and maintenance of 1 percent (3000), for about 22200 a year, or 1850 a month, before counting equity built. If similar rent is 1700 a month, which is 20400 a year, owning costs more each month but builds equity.",
+      "explain": "Explain in your own words why the monthly mortgage payment is not the full cost of owning a home."
+    },
+    {
+      "id": "student-loans",
+      "title": "Student loans",
+      "body": "Student loans let you borrow for education and repay later with interest. Federal loans and private loans have different terms, and federal programs often offer more repayment options, though rules change. On some loans, interest builds while you are still in school. If unpaid interest is added to the balance, called capitalization, you then pay interest on a larger amount. Knowing the rate, balance and terms before you borrow is key.",
+      "check": {
+        "question": "You borrow 10000 at 6 percent. Simple interest builds for 3 years unpaid and is added to the balance at the end. What do you owe then?",
+        "options": [
+          "10600",
+          "11800",
+          "11910"
+        ],
+        "answer": 1
+      },
+      "why": "Knowing how interest builds before repayment starts helps you borrow carefully and see why paying even a little early can help.",
+      "example": "Borrow 20000 at 5 percent, so interest builds at 20000 x 0.05 = 1000 a year. Over 4 years of school that is 4 x 1000 = 4000 of unpaid interest. If it is added to the balance, you start repayment owing 24000, and the first year of interest on that is 24000 x 0.05 = 1200 instead of 1000.",
+      "explain": "Explain in your own words why unpaid interest can make a student loan balance grow before repayment even starts.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Year 1",
+            "what": "Borrow 20000 at 5 percent"
+          },
+          {
+            "when": "Years 1 to 4",
+            "what": "Interest builds 1000 a year"
+          },
+          {
+            "when": "Year 4",
+            "what": "Unpaid interest reaches 4000"
+          },
+          {
+            "when": "Year 5",
+            "what": "Repayment starts on 24000"
+          }
+        ],
+        "caption": "A simplified loan where interest is added at the end."
+      }
+    },
+    {
+      "id": "avoiding-scams",
+      "title": "Spotting financial scams",
+      "body": "Scams often share warning signs: pressure to act fast, promises of guaranteed high returns, requests for unusual payments such as gift cards, crypto or wire transfers, and demands for passwords or one-time codes. Scammers may pretend to be a bank, government agency or someone you know. Real organizations do not ask you to read out verification codes. When in doubt, stop, and contact the organization using an official number you find yourself.",
+      "check": {
+        "question": "A caller says your bank account is locked and asks you to read out a code just texted to your phone. What is the safest response?",
+        "options": [
+          "Read the code so they can verify you",
+          "Call back the number the caller gives you",
+          "Hang up and contact the bank using its official number"
+        ],
+        "answer": 2
+      },
+      "why": "Scams cost people real money every year, and a few habits like pausing and verifying independently stop most of them.",
+      "example": "Someone promises a guaranteed 5 percent return every month on 2000. After one month you would have 2000 x 1.05 = 2100, and after 12 months 2000 x 1.05^12, which is about 3592. That is nearly 80 percent in a year, far beyond what any honest, safe investment can promise, so the guarantee itself is a red flag.",
+      "explain": "Explain in your own words three warning signs of a financial scam and what you should do when you notice them.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Notice the pressure",
+          "Stop and pause",
+          "Verify independently",
+          "Report the scam"
+        ],
+        "caption": "A simple routine for any suspicious request."
+      }
+    }
+  ]
+}

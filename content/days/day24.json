@@ -1,0 +1,48 @@
+{
+  "id": "day24",
+  "day": 24,
+  "theme": "Depth",
+  "word": {
+    "term": "pivotal",
+    "pos": "adj.",
+    "definition": "Extremely important because other things depend on it.",
+    "example": "Her question was pivotal; it changed how the whole team approached the problem."
+  },
+  "drill": {
+    "title": "Three point structure drill",
+    "instructions": "Give three reasons to learn a new skill. Say 'first', 'second' and 'third' aloud and finish with one closing sentence, in 60 seconds.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Order of operations",
+    "explanation": "Do brackets first, then exponents, then multiplication and division left to right, then addition and subtraction. So 2 + 3 x 4 = 2 + 12 = 14, not 20. Brackets change it: (2 + 3) x 4 = 20.",
+    "check": {
+      "question": "What is 6 + 2 x 5?",
+      "options": [
+        "40",
+        "11",
+        "16"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Customer lifetime value",
+    "explanation": "Customer lifetime value is the total a customer is expected to spend over time. If someone pays 20 a month and stays 12 months, their value is 20 x 12 = 240. Knowing this tells you how much you can afford to spend to win one customer.",
+    "check": {
+      "question": "A customer pays 20 a month for 12 months. What is their lifetime value?",
+      "options": [
+        "32",
+        "240",
+        "120"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 24 challenge",
+    "instructions": "Using first, second and third, explain the most pivotal reason a business should care about keeping customers, and include the 240 example."
+  }
+}

@@ -10,7 +10,7 @@ import { playWordMatch, playScenario, playLabel } from './games2.js';
 const app = document.getElementById('app');
 const STEPS = ['word', 'drill', 'concept', 'business', 'game', 'combined'];
 const STEP_LABEL = { word: 'Word of the day', drill: 'Speaking drill', concept: 'Concept', business: 'Business and AI', game: 'Brain game', combined: 'Challenge' };
-const NUM_DAYS = 10;
+const NUM_DAYS = 30;
 const TRACK_IDS = ['space', 'us-history', 'business', 'anatomy', 'finance', 'field-pt', 'field-dentistry', 'field-medicine', 'field-accounting', 'field-business-ops', 'field-gov-defense', 'field-general-office'];
 const AURA_IDS = ['aura-styling', 'aura-fitness', 'aura-presence'];
 const NAV = [['home', 'Home', 'home'], ['daily', 'Daily', 'daily'], ['tracks', 'Tracks', 'tracks'], ['games', 'Games', 'game'], ['aura', 'Aura', 'aura']];
@@ -128,7 +128,8 @@ let wordCache = null;
 async function wordsUpTo(n) {
   wordCache = wordCache || {};
   const out = [];
-  for (let d = 1; d <= n; d++) { wordCache[d] = wordCache[d] || (await getJson(`../content/days/day${String(d).padStart(2, '0')}.json`)).word; out.push(wordCache[d]); }
+  for (let d = Math.max(1, n - 11); d <= n; d++) { // the most recent 12 words keep rounds relevant and fetches few
+    wordCache[d] = wordCache[d] || (await getJson(`../content/days/day${String(d).padStart(2, '0')}.json`)).word; out.push(wordCache[d]); }
   return out;
 }
 async function playGame(name, onDone) {

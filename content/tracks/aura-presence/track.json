@@ -55,6 +55,177 @@
       "why": "A calm response under pressure helps you think clearly and shows composure in interviews, presentations and tense conversations.",
       "example": "Before a presentation your heart is racing, so you breathe in for four counts and out for six, repeating for about a minute. When a tough question arrives, you pause for a breath rather than answer instantly. The pause gives you time to choose your words and signals you are in control.",
       "explain": "Explain how a slower exhale and a short pause help you stay composed, and when you would use them."
+    },
+    {
+      "id": "body-language-signals",
+      "title": "Body language and eye contact",
+      "body": "Body language includes your posture, gestures, facial expressions and eye contact. Relaxed, open gestures and a natural smile tend to make you seem approachable, while crossed arms and a lowered gaze can look closed even when you do not mean it. Aim for comfortable eye contact that lasts a few seconds at a time, and look away naturally. Norms differ between cultures and individuals, so treat these as general guides.",
+      "check": {
+        "question": "What is a good approach to eye contact?",
+        "options": [
+          "Comfortable contact for a few seconds, then look away naturally",
+          "A constant, unbroken stare",
+          "Never look at the person"
+        ],
+        "answer": 0
+      },
+      "why": "Your body language often speaks before you do, so small adjustments help people feel at ease with you.",
+      "example": "You meet a new teammate and notice your arms are folded and you are looking at your phone. You unfold your arms, put your phone away, smile and hold eye contact for a few seconds while they introduce themselves. The change makes the conversation feel warmer within moments.",
+      "explain": "Describe two body language habits that make you more approachable and when you would practice them.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Arms crossed, gaze down",
+        "after": "Open hands, relaxed eye contact",
+        "caption": "Small changes read as more approachable."
+      }
+    },
+    {
+      "id": "first-impressions",
+      "title": "Making a first impression",
+      "body": "People form quick impressions in the first moments, based on how you look, move and greet them. A smile, a clear hello, using their name, and a steady handshake or friendly nod where appropriate all help. Showing genuine interest matters more than trying to seem impressive. If a first meeting goes badly, later interactions can still change how people see you.",
+      "check": {
+        "question": "What helps most in the first moments of meeting someone?",
+        "options": [
+          "Talking about your achievements",
+          "A warm greeting and genuine interest",
+          "Staying silent and distant"
+        ],
+        "answer": 1
+      },
+      "why": "A warm start sets the tone for the whole interaction, and it costs nothing but a little attention and intention.",
+      "example": "You arrive at a networking event and approach a small group. You smile, say your name, and then ask someone, What brought you here today? You use their name once in your reply, which makes the exchange feel personal and relaxed.",
+      "explain": "Describe how you would greet someone new and which small details make the greeting feel warm.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Smile and greet",
+          "Share your name",
+          "Use their name",
+          "Ask a question"
+        ],
+        "caption": "A warm introduction in four steps."
+      }
+    },
+    {
+      "id": "small-talk-bridges",
+      "title": "Small talk that goes somewhere",
+      "body": "Small talk is a way to find common ground and signal friendliness, so the topic matters less than the connection. Ask open questions that need more than yes or no, listen for a detail, and follow up on it. Sharing a little about yourself in return keeps the exchange balanced. Everyday topics such as work, food, hobbies and local events are usually safe and easy.",
+      "check": {
+        "question": "Which question invites a fuller answer?",
+        "options": [
+          "Do you like it here?",
+          "Is it busy?",
+          "What do you enjoy most about working here?"
+        ],
+        "answer": 2
+      },
+      "why": "Comfortable small talk turns strangers into acquaintances and makes bigger conversations and relationships easier to start.",
+      "example": "At a gathering someone mentions they just got back from a trip. Instead of saying nice, you ask, What was the best part? They talk about a food market, so you ask what they ate, then share your own favorite trip in one or two sentences.",
+      "explain": "Explain how an open question differs from a closed one and give an example you could use this week.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Ask open question",
+          "Listen for detail",
+          "Follow up",
+          "Share a little"
+        ],
+        "caption": "Small talk loop."
+      }
+    },
+    {
+      "id": "setting-boundaries",
+      "title": "Setting boundaries calmly",
+      "body": "A boundary is a clear statement of what you will or will not do, and it protects your time and wellbeing. A useful format is to be brief, kind and direct, such as saying you cannot take that on this week and offering an alternative if you wish. You do not need to over-explain or apologize repeatedly. Calm, consistent boundaries are usually respected more than vague ones.",
+      "check": {
+        "question": "What makes a boundary clear?",
+        "options": [
+          "A brief, kind and direct statement",
+          "Hinting and hoping they notice",
+          "A long apology with many excuses"
+        ],
+        "answer": 0
+      },
+      "why": "Clear boundaries prevent overload and resentment, and they show others that your time and limits deserve respect.",
+      "example": "A colleague asks you to take on another task when your week is full. You say, I cannot take this on this week, but I can look at it on Monday. You say it in a calm voice, without a long explanation, and let them decide what works.",
+      "explain": "Write one boundary you could set this week in a brief, kind and direct way.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Notice your limit",
+          "State it kindly",
+          "Offer an option",
+          "Stay consistent"
+        ],
+        "caption": "A simple boundary script."
+      }
+    },
+    {
+      "id": "nerves-grounding",
+      "title": "Handling nerves with grounding",
+      "body": "Nerves are a normal body response, and the aim is to handle them, not to erase them. Grounding means turning your attention to the present moment through your senses, such as noticing five things you see, four you can touch, three you hear, two you smell and one you taste. Feeling your feet on the floor or pressing your palms together also helps. Labeling the feeling as excitement or nerves can make it feel more manageable.",
+      "check": {
+        "question": "What is the aim of grounding?",
+        "options": [
+          "To avoid every nerve-wracking situation",
+          "To bring attention to the present moment",
+          "To eliminate all nerves permanently"
+        ],
+        "answer": 1
+      },
+      "why": "Having a quick tool for nerves helps you stay present and act on purpose rather than reacting to a racing mind.",
+      "example": "Before a social event you feel your thoughts racing. You pause in the hallway, press your feet into the floor, and name five things you can see. After about a minute you feel steadier and walk in.",
+      "explain": "Describe a grounding technique you could use before a nerve-wracking moment and how you would practice it.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Pause",
+          "Feel your feet",
+          "Name 5 things you see",
+          "Walk in"
+        ],
+        "caption": "A one minute grounding routine."
+      }
+    },
+    {
+      "id": "warm-conversational-voice",
+      "title": "A warm conversational voice",
+      "body": "In everyday conversation, warmth comes through tone more than words. Smiling slightly as you speak softens your voice, and relaxed shoulders and a settled jaw let your natural tone come through. Letting your pitch rise and fall with interest sounds engaged, while a flat tone can come across as bored. Speaking from a relaxed breath, rather than a tense one, helps your voice feel calm.",
+      "check": {
+        "question": "What helps a voice sound warmer?",
+        "options": [
+          "A flat, unchanging tone",
+          "A tight jaw",
+          "A slight smile and relaxed shoulders"
+        ],
+        "answer": 2
+      },
+      "why": "People respond to how you sound as much as what you say, so a warm tone makes conversations feel friendly and safe.",
+      "example": "You answer a call from a friend while stressed, and your voice sounds clipped. You drop your shoulders, take a relaxed breath and smile before the next sentence. Your friend says you sound much more like yourself.",
+      "explain": "Explain what you can change in your body to warm up your voice in a casual chat.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Tense jaw, flat tone",
+        "after": "Soft smile, lively tone",
+        "caption": "Relaxing the body warms the voice."
+      }
+    },
+    {
+      "id": "dress-for-confidence",
+      "title": "Dressing for confidence",
+      "body": "Clothes can influence how you feel as well as how others see you, and the most reliable approach is to wear something comfortable that fits well and suits the setting. Choose an outfit you do not need to adjust, and test it by sitting, standing and moving before the day. Confidence comes more from feeling at ease than from looking expensive. Keep one or two go-to outfits ready for days when you want to feel sure of yourself.",
+      "check": {
+        "question": "Which outfit tends to build the most confidence?",
+        "options": [
+          "One that fits well and is comfortable",
+          "One that is brand new and untested",
+          "One that feels tight but looks trendy"
+        ],
+        "answer": 0
+      },
+      "why": "When your clothes feel right, you stop thinking about them and can put your attention on the people and moment in front of you.",
+      "example": "You have an important meeting on Thursday, so on Tuesday you try on your favorite blazer and trousers. You sit, reach and walk in them, and notice the waistband digs in slightly. You switch to a better fitting pair and feel at ease on the day.",
+      "explain": "Describe your go-to confident outfit and explain what makes it work for you."
     }
   ]
 }

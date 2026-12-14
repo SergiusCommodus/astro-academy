@@ -1,0 +1,252 @@
+{
+  "field-gov-defense": [
+    {
+      "id": "gd-records-foia",
+      "title": "Records and FOIA awareness",
+      "body": "The Freedom of Information Act (FOIA), enacted in 1966, gives the public a right to request records held by federal agencies, subject to nine exemptions. Material created in the course of official business, including some AI prompts and outputs, may count as agency records that must be kept under your records schedule. That means you should write prompts and drafts as if a records officer or the public could someday read them. Follow your agency's policy on what to save, where to save it, and for how long.",
+      "check": {
+        "question": "Why should you write AI prompts for official work as if they could later be reviewed?",
+        "options": [
+          "Prompts are always deleted after use",
+          "They may be agency records that could be requested or audited",
+          "Only the final document is ever a record"
+        ],
+        "answer": 1
+      },
+      "why": "Official work leaves a record, and professional, factual prompts protect you and your agency if that record is requested or audited.",
+      "example": "Prompt: 'Role: program analyst. Task: draft a 3 sentence public notice about a routine office closure. Context: generic, no names, no locations. Format: one short paragraph.' Because the prompt is neutral and factual, you would be comfortable if it were released. You then ask your records officer how your agency wants AI drafts saved.",
+      "explain": "Explain in your own words why an AI prompt might be an agency record and what you would ask your records officer."
+    },
+    {
+      "id": "gd-bias-fairness",
+      "title": "Bias and fairness in AI output",
+      "body": "AI tools learn from human-written data, so their output can reflect stereotypes or leave out groups of people. In government work this matters because decisions and communications affect people's access to services, benefits and rights. Review AI drafts for loaded wording, unfair assumptions and missing perspectives. Never let AI alone decide who gets a service or a benefit, because a person with the authority must make and own the decision.",
+      "check": {
+        "question": "A draft eligibility notice written by AI uses wording that assumes all applicants share one background. What is the best step?",
+        "options": [
+          "Send it, since AI is neutral",
+          "Remove the wording only if someone complains",
+          "Revise it for neutral, inclusive wording and have a person review it"
+        ],
+        "answer": 2
+      },
+      "why": "Public communications serve everyone, and biased wording can exclude people or erode trust in the agency.",
+      "example": "Prompt: 'Role: communications specialist. Task: rewrite the pasted public service announcement so it uses neutral, respectful wording for all readers. Context: generic notice, no personal data. Format: same length, then a list of any wording you changed and why.' You read the changes, keep the facts intact and ask a colleague to review before release.",
+      "explain": "Describe one way AI output could be unfair in your work and how you would check for it."
+    },
+    {
+      "id": "gd-procurement-safe",
+      "title": "Procurement safe AI use",
+      "body": "During a federal purchase, some information is protected. The Procurement Integrity Act restricts disclosing contractor bid or proposal information and source selection information before an award. Vendor proposals, pricing and evaluation notes should never be pasted into a public AI tool. If you want help, use generic, public material such as a template for a market research summary, and use only tools your organization has authorized. When in doubt, ask your contracting officer.",
+      "check": {
+        "question": "Which task is safest to do with a public AI tool?",
+        "options": [
+          "Outline a generic template for a market research summary with no vendor data",
+          "Compare two vendors' confidential price proposals",
+          "Summarize internal source selection evaluation notes"
+        ],
+        "answer": 0
+      },
+      "why": "Leaking proposal or evaluation information can compromise a competition and create legal and fairness problems for the agency and vendors.",
+      "example": "Prompt: 'Role: procurement analyst. Task: create a blank outline for a market research summary. Context: generic office software purchase, no vendor names, no prices. Format: 5 headings with one guiding question each.' You fill the real content in the authorized system, never in the public tool.",
+      "explain": "Explain what kinds of purchasing information must stay out of public AI tools and who you would ask if unsure."
+    },
+    {
+      "id": "gd-prompt-patterns",
+      "title": "Reusable prompt patterns",
+      "body": "A prompt pattern is a template you reuse. Useful patterns for government work include audience first (state who will read it), constraints (length, reading level, tone), and ask questions first (tell the AI to list what it needs to know before drafting). Another is draft then critique, where you ask the AI to review its own draft for unclear or unsupported statements. Save patterns that work, keep them free of sensitive details, and still verify the final text yourself.",
+      "check": {
+        "question": "What does the 'ask questions first' pattern do?",
+        "options": [
+          "It makes the answer longer",
+          "It has the AI list missing information before drafting, so you can supply it safely",
+          "It checks facts against official sources"
+        ],
+        "answer": 1
+      },
+      "why": "Reusable patterns save time and make results more consistent, while keeping safe habits like leaving out sensitive detail.",
+      "example": "Pattern: 'Role: policy assistant. Task: draft a one page plain language fact sheet on a public program. Context: audience is the general public, 8th grade reading level, use only the public text I paste below. Before drafting, list any questions you have. Format: heading, 4 bullets, one action line.' You answer the questions, then verify every fact in the draft.",
+      "explain": "Write one reusable prompt pattern for your work and say which part keeps sensitive details out.",
+      "diagram": {
+        "type": "flow",
+        "steps": ["State the audience", "Set constraints", "AI asks questions", "Draft and critique", "You verify"],
+        "caption": "A reusable pattern ends with your own verification."
+      }
+    },
+    {
+      "id": "gd-accountability",
+      "title": "You own the output",
+      "body": "AI is a tool, and the person who uses its output is responsible for it. If an AI draft contains an error, a biased phrase or a made up citation, the signature and the accountability are yours, not the tool's. Review everything line by line before it leaves your desk, and follow your agency's rules on when to note that AI assisted with a draft. Keep the sources you checked so a supervisor or reviewer can retrace your work.",
+      "check": {
+        "question": "An AI draft you sent to a supervisor contains a wrong figure. Who is accountable?",
+        "options": [
+          "The AI vendor",
+          "No one, since a tool produced it",
+          "You, because you reviewed and submitted it"
+        ],
+        "answer": 2
+      },
+      "why": "Public trust depends on named people standing behind official work, so AI assistance never moves responsibility away from the employee.",
+      "example": "You ask AI to tighten a 400 word public summary. Before submitting, you compare each number with the source report, fix one date, and write a one line note: 'Checked against the published report, page 12.' You submit it under your name, with your agency's AI note if its policy requires one.",
+      "explain": "Explain what you would do before submitting an AI assisted draft so you can stand behind it."
+    },
+    {
+      "id": "gd-bill-law",
+      "title": "How a bill becomes law",
+      "body": "A bill is introduced by a member of the House or Senate and referred to a committee. The committee may hold hearings, amend the bill in a markup, and vote on whether to send it to the full chamber. If the chamber passes it, the other chamber takes it up, and both must pass identical text. The President then signs it into law or vetoes it, and Congress can override a veto with a two thirds vote in both chambers.",
+      "check": {
+        "question": "What must happen before a bill can go to the President?",
+        "options": [
+          "Both chambers must pass the same text",
+          "Only the chamber where it began must pass it",
+          "The committee alone must approve it"
+        ],
+        "answer": 0
+      },
+      "why": "Knowing the steps helps you read legislative news and agency documents accurately and see where a bill actually stands.",
+      "example": "A coworker says a bill 'passed' and is now law. You check Congress.gov and see it passed the House and was sent to the Senate committee. So the accurate statement is that it passed one chamber and still needs Senate passage and the President's signature.",
+      "explain": "Walk through the main steps of a bill becoming law in your own words, and say where you would look up a bill's status.",
+      "diagram": {
+        "type": "flow",
+        "steps": ["Bill introduced", "Committee review", "Chamber vote", "Other chamber", "President decides"],
+        "caption": "Both chambers must pass identical text."
+      }
+    },
+    {
+      "id": "gd-budget-cycle",
+      "title": "The federal budget cycle",
+      "body": "The federal fiscal year runs from October 1 to September 30. The President submits a budget request to Congress, and Congress writes and passes appropriations bills that provide the legal authority to spend. If appropriations are not enacted by October 1, Congress may pass a continuing resolution to keep funding at prior levels for a time, and without any funding law, agencies face a lapse in appropriations. Agencies then spend funds within the law, and their spending is reviewed and audited.",
+      "check": {
+        "question": "What does a continuing resolution generally do?",
+        "options": [
+          "Temporarily continues funding while full appropriations are unfinished",
+          "Cancels the President's budget request",
+          "Permanently sets next year's budget"
+        ],
+        "answer": 0
+      },
+      "why": "Funding timelines shape project plans, hiring and purchases, so understanding the cycle helps you plan around deadlines and uncertainty.",
+      "example": "Your office plans a training purchase for late September. Because the fiscal year ends September 30, you ask your budget office which funds are available and by when. If a continuing resolution is in effect, you also ask what spending limits apply.",
+      "explain": "Explain the main stages of the federal budget cycle and why the October 1 date matters.",
+      "diagram": {
+        "type": "cycle",
+        "steps": ["President's request", "Congress appropriates", "Agencies spend", "Audit and review"],
+        "caption": "The fiscal year starts October 1."
+      }
+    },
+    {
+      "id": "gd-rulemaking",
+      "title": "Rulemaking and public comment",
+      "body": "Under the Administrative Procedure Act, agencies usually make rules through notice and comment. The agency publishes a proposed rule in the Federal Register and invites public comment, often for 30 to 60 days. It then reviews and responds to the significant comments and publishes a final rule, which generally takes effect at least 30 days after publication. Anyone can comment, and comments that give facts, data and reasons are the most useful.",
+      "check": {
+        "question": "What happens between a proposed rule and a final rule?",
+        "options": [
+          "Congress votes on the rule",
+          "The agency considers public comments and responds to significant ones",
+          "The rule is automatically adopted unchanged"
+        ],
+        "answer": 1
+      },
+      "why": "Public comment is how people shape federal rules, and knowing the steps helps you track a rule from proposal to effect.",
+      "example": "An agency proposes a rule on a public form. You find it in the Federal Register, note the comment deadline, and write a comment that states your position, gives one fact with its source and suggests a specific change. Later you look for the final rule to see how the agency responded.",
+      "explain": "Describe the steps of notice and comment rulemaking and what makes a public comment useful.",
+      "diagram": {
+        "type": "flow",
+        "steps": ["Proposed rule", "Public comment", "Agency review", "Final rule", "Takes effect"],
+        "caption": "Rules are published in the Federal Register."
+      }
+    },
+    {
+      "id": "gd-civilian-control",
+      "title": "Civilian control of the military",
+      "body": "The U.S. Constitution makes the President the Commander in Chief and gives Congress the powers to declare war, raise and support the armed forces and fund them. The Secretary of Defense is a civilian who leads the Department of Defense. By law, the chain of command for operations runs from the President to the Secretary of Defense to the combatant commanders. The Joint Chiefs of Staff advise the President and the Secretary but are not in that operational chain.",
+      "check": {
+        "question": "Which statement best describes civilian control of the military?",
+        "options": [
+          "Senior military officers alone set national defense policy",
+          "Congress commands forces in the field",
+          "Elected and appointed civilians hold final authority over the armed forces"
+        ],
+        "answer": 2
+      },
+      "why": "Civilian control keeps military power accountable to elected leaders and the public, and it explains who decides what in defense work.",
+      "example": "A reader asks who 'gives orders' to a combatant command. You explain at a general level that operational authority runs from the President through the Secretary of Defense, while Congress funds and oversees and the Joint Chiefs advise. You confirm wording on an official defense website before sharing it.",
+      "explain": "Explain in your own words how civilian control works and the different roles of the President, Congress and the Joint Chiefs.",
+      "diagram": {
+        "type": "flow",
+        "steps": ["President", "Secretary of Defense", "Combatant commanders", "Assigned forces"],
+        "caption": "Operational chain of command, general level."
+      }
+    },
+    {
+      "id": "gd-bluf",
+      "title": "Briefing writing with BLUF",
+      "body": "BLUF stands for Bottom Line Up Front. You open a briefing, memo or email with the conclusion, the decision needed or the action required, and then add the key reasons and supporting facts. This respects the reader's time, because a busy leader can act after reading the first lines. Keep paragraphs short, define acronyms on first use and end with a clear next step. AI can help tighten a draft, but you check that the bottom line is correct.",
+      "check": {
+        "question": "Where does the main conclusion or request belong in a BLUF memo?",
+        "options": [
+          "At the end, after all the background",
+          "In the first lines, before the supporting detail",
+          "In a separate attachment"
+        ],
+        "answer": 1
+      },
+      "why": "Leaders read quickly and decide fast, so putting the point first gets your message understood and acted on.",
+      "example": "Before: three paragraphs of background, then 'so we recommend extending the deadline.' After: 'BLUF: Recommend extending the training deadline two weeks. Reasons: three teams need schedule changes, and the cost is zero. Decision needed by Friday.' You can prompt AI to 'rewrite this memo with a BLUF in the first two sentences,' then confirm the facts.",
+      "explain": "Rewrite a memo opening of your own so the bottom line comes first, and explain what you checked.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Background first, request buried in the last paragraph",
+        "after": "Bottom line and needed decision first, details after"
+      }
+    },
+    {
+      "id": "gd-opsec-general",
+      "title": "OPSEC principles in general terms",
+      "body": "Operations security, or OPSEC, is a process for protecting information that seems harmless alone but could reveal something sensitive when combined with other information. The general steps are to identify critical information, analyze the threats, analyze vulnerabilities, assess risk and apply countermeasures. Everyday habits matter, such as thinking before posting about work, not discussing sensitive topics in public places and following your organization's rules. Your agency's own OPSEC guidance always governs.",
+      "check": {
+        "question": "Why can small, individually harmless details still create an OPSEC concern?",
+        "options": [
+          "They are always classified",
+          "Only large documents matter",
+          "Combined with other pieces, they can reveal something sensitive"
+        ],
+        "answer": 2
+      },
+      "why": "Protecting sensitive work depends on everyone's daily habits, and combined small details can reveal more than any single one.",
+      "example": "A coworker wants to post a photo of a busy office day with several badges and a whiteboard visible. You suggest cropping it or not posting, because small visible details could add up. Following the OPSEC steps, you name what must stay protected, consider who might look and apply a simple countermeasure.",
+      "explain": "List the general OPSEC steps in your own words and give one everyday habit that supports them.",
+      "diagram": {
+        "type": "cycle",
+        "steps": ["Identify critical info", "Analyze threats", "Analyze vulnerabilities", "Assess risk", "Apply countermeasures"],
+        "caption": "General OPSEC process; follow your agency's guidance."
+      }
+    },
+    {
+      "id": "gd-risk-matrix",
+      "title": "Risk matrix with a worked example",
+      "body": "A risk matrix helps compare risks by rating how likely each one is and how serious the impact would be, often on a scale of 1 to 5 each. Multiplying likelihood by impact gives a score that helps you rank which risks to address first. The scores are judgments, so write down your reasoning and revisit them as conditions change. A low likelihood, very high impact risk may still deserve attention even if its score is not the top one.",
+      "check": {
+        "question": "A risk has likelihood 3 and impact 4. What is its score, and what does it mean?",
+        "options": [
+          "12, which helps rank it against other risks",
+          "7, which means it is minor",
+          "34, which means it will happen"
+        ],
+        "answer": 0
+      },
+      "why": "A simple scoring method turns vague worries into a ranked list, making it easier to justify decisions and explain priorities to leaders.",
+      "example": "A project team rates three risks. Late vendor delivery: likelihood 4, impact 2, score 8. Key staff leaving: likelihood 2, impact 5, score 10. Software update delay: likelihood 3, impact 3, score 9. The team addresses staff coverage first, then the update delay, then delivery, and records why.",
+      "explain": "Explain how you would score and rank two risks from your own work, and why the scores are only judgments.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          { "label": "Staff leaving", "value": 10 },
+          { "label": "Software delay", "value": 9 },
+          { "label": "Late delivery", "value": 8 }
+        ],
+        "unit": "risk score"
+      }
+    }
+  ]
+}

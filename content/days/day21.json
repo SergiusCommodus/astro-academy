@@ -1,0 +1,48 @@
+{
+  "id": "day21",
+  "day": 21,
+  "theme": "Depth",
+  "word": {
+    "term": "meticulous",
+    "pos": "adj.",
+    "definition": "Showing great attention to detail; very careful and precise.",
+    "example": "The editor was meticulous, catching every typo in the 200 page report."
+  },
+  "drill": {
+    "title": "Storytelling drill",
+    "instructions": "Tell a true story about a time you learned something the hard way, with a beginning, a turning point and an ending.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Exponents",
+    "explanation": "An exponent says how many times to multiply a number by itself. 2 to the power of 5 means 2 x 2 x 2 x 2 x 2 = 32. Exponents grow very fast, which is why doubling 5 times turns 1 into 32.",
+    "check": {
+      "question": "What is 3 to the power of 3?",
+      "options": [
+        "9",
+        "81",
+        "27"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Showing AI an example",
+    "explanation": "Giving an AI one or two examples of the output you want is often stronger than describing it. If you show a sample product description, the AI copies its length, tone and structure. This is called few-shot prompting.",
+    "check": {
+      "question": "Why include an example in a prompt?",
+      "options": [
+        "The AI copies the style and structure you want",
+        "The AI becomes faster",
+        "The AI forgets other instructions"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 21 challenge",
+    "instructions": "Tell a 60 second story about something you did with meticulous care, and include one exponent, such as 'it doubled 4 times, so 16 times bigger'."
+  }
+}

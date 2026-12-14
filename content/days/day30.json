@@ -1,0 +1,48 @@
+{
+  "id": "day30",
+  "day": 30,
+  "theme": "Mastery",
+  "word": {
+    "term": "warrant",
+    "pos": "verb",
+    "definition": "To justify or deserve; to make something seem necessary.",
+    "example": "The results were strong enough to warrant a second, larger test."
+  },
+  "drill": {
+    "title": "Capstone talk drill",
+    "instructions": "Give a two minute talk on what you have learned in 30 days: a hook, three points using first, second and third, and a closing call to action.",
+    "seconds": 120
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Price to earnings ratio",
+    "explanation": "The price to earnings ratio (P/E) divides a share's price by the company's earnings per share. A share priced at 50 whose company earned 5 per share has a P/E of 50 / 5 = 10. It shows how much investors pay for each 1 of yearly earnings and is one tool for comparing companies. This is general education, not advice.",
+    "check": {
+      "question": "A share costs 50 and earns 5 per share. What is its P/E ratio?",
+      "options": [
+        "5",
+        "250",
+        "10"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Key performance indicators",
+    "explanation": "A key performance indicator, or KPI, is a number that shows whether you are reaching a goal, such as 50 new customers a month or 95% on time delivery. Choose a few that match your goal, and review them regularly. Too many numbers hide what matters.",
+    "check": {
+      "question": "Why choose only a few KPIs?",
+      "options": [
+        "So the important signals stay clear",
+        "So nobody can measure results",
+        "So goals can be ignored"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 30 challenge",
+    "instructions": "In your capstone talk, say which of the 30 days' ideas would warrant more practice, and back it with one number such as a P/E of 10 or a 30% margin."
+  }
+}

@@ -1,0 +1,610 @@
+{
+  "aura-styling": [
+    {
+      "id": "color-contrast-levels",
+      "title": "Contrast level in outfits",
+      "body": "Contrast is the difference in lightness between your skin, hair and eyes, and it can be low, medium or high. Outfits that match your natural contrast, such as soft tones for low contrast or crisp light and dark pairings for high contrast, tend to look harmonious. You can still wear anything you enjoy, since contrast is a guide and not a rule. A simple way to adjust is to choose the lightness of the items closest to your face first.",
+      "check": {
+        "question": "What does contrast level describe?",
+        "options": [
+          "The lightness difference between your skin, hair and eyes",
+          "How shiny a fabric is",
+          "How many colors an outfit has"
+        ],
+        "answer": 0
+      },
+      "why": "Knowing your natural contrast gives you a quick filter for choosing outfits that look balanced instead of washed out or overpowering.",
+      "example": "Someone with light hair and light skin has low contrast, so a charcoal top with a white collar might feel heavy near their face. They try a soft gray top with a cream layer and it feels more balanced. Someone with dark hair and light skin can handle the sharp black and white pairing easily.",
+      "explain": "Explain in your own words what contrast level is and how you would use it when picking a top.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Heavy dark top, low contrast face",
+        "after": "Soft matching tone near face",
+        "caption": "Match the lightness near your face to your natural contrast."
+      }
+    },
+    {
+      "id": "capsule-wardrobe-count",
+      "title": "Building a capsule wardrobe",
+      "body": "A capsule wardrobe is a small set of versatile pieces that all mix and match. Pick two or three base colors, add one or two accent colors, and choose items that suit your real life. The number of outfits grows quickly because each top can pair with each bottom. Fewer, better chosen pieces also make getting dressed faster.",
+      "check": {
+        "question": "Why does a capsule wardrobe work?",
+        "options": [
+          "Every piece only works in one outfit",
+          "Pieces mix and match into many outfits",
+          "It needs a new item each week"
+        ],
+        "answer": 1
+      },
+      "why": "A small, well planned wardrobe saves money and time because every piece earns its place in many outfits.",
+      "example": "Say you own 5 tops, 3 bottoms and 2 layers such as a jacket and a cardigan. That gives 5 x 3 = 15 top and bottom pairs. Each pair can be worn with no layer or either of 2 layers, which is 3 options, so 15 x 3 = 45 outfits from only 10 items.",
+      "explain": "Describe how you would choose pieces for a small wardrobe and why mixing and matching multiplies your outfits.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Tops",
+            "value": 5
+          },
+          {
+            "label": "Bottoms",
+            "value": 3
+          },
+          {
+            "label": "Layers",
+            "value": 2
+          },
+          {
+            "label": "Outfits",
+            "value": 45
+          }
+        ],
+        "unit": "count",
+        "caption": "10 items can combine into 45 outfits."
+      }
+    },
+    {
+      "id": "fabric-and-care",
+      "title": "Fabric and care labels",
+      "body": "Natural fibers such as cotton, linen and wool breathe well, while synthetics such as polyester dry fast and resist wrinkles. Blends mix the strengths of both. The care label tells you the wash temperature, whether to tumble dry, and whether the item is dry clean only. Following it protects the fit and color, and washing less often and in cold water usually helps clothes last.",
+      "check": {
+        "question": "Where do you find correct washing instructions?",
+        "options": [
+          "The shop receipt",
+          "The price tag",
+          "The care label"
+        ],
+        "answer": 2
+      },
+      "why": "Matching fabric to the season and following care labels keeps clothes comfortable and extends their life, which saves money.",
+      "example": "You buy a wool sweater labeled hand wash cold and lay flat to dry. Instead of putting it in a hot dryer, which can shrink wool, you wash it cold in a sink and dry it flat on a towel. It keeps its size, and you wash it only after a few wears.",
+      "explain": "Explain why care labels matter and give one example of how fabric choice changes comfort or care.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Read care label",
+          "Sort by color",
+          "Wash as labeled",
+          "Dry as labeled"
+        ],
+        "caption": "A simple laundry routine."
+      }
+    },
+    {
+      "id": "tailoring-fix-or-skip",
+      "title": "Tailoring: fix or skip",
+      "body": "Some fit problems are cheap and easy to fix, and others are not. Hems, sleeve length and trouser length are usually simple, and waist and side seams can often be taken in. Shoulders, chest structure and a collar that is far too tight are difficult or impossible to alter well. Try an item on, check the hard parts first, and only count on a tailor for the easy ones.",
+      "check": {
+        "question": "Which fix is usually easiest for a tailor?",
+        "options": [
+          "Shortening a hem",
+          "Rebuilding the shoulders",
+          "Changing the fabric"
+        ],
+        "answer": 0
+      },
+      "why": "Knowing which fit issues are fixable lets you buy good items that are slightly off while avoiding costly mistakes.",
+      "example": "A pair of trousers fits well at the waist and hips but pools at the ankle. A hem costs a small fraction of a new pair, so you buy them and book a tailor. A blazer that pulls across the back and shoulders is a pass, because that cannot be fixed cleanly.",
+      "explain": "Describe which fit problems you would pay a tailor to fix and which you would treat as a reason not to buy.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Check shoulders first",
+          "Check waist and hips",
+          "Spot easy fixes",
+          "Buy or pass"
+        ],
+        "caption": "Check hard-to-fix areas before easy ones."
+      }
+    },
+    {
+      "id": "occasion-dress-codes",
+      "title": "Reading dress codes",
+      "body": "Dress codes are shorthand for how formal an event is. Casual means everyday clothes in good condition, business casual means neat separates without a full suit, and formal or black tie means a suit or evening wear. When unsure, ask the host, check the venue, or choose slightly smarter than you expect. Comfort and fit matter at every level.",
+      "check": {
+        "question": "If a dress code is unclear, what is a good first step?",
+        "options": [
+          "Wear whatever is nearest",
+          "Ask the host or check the venue",
+          "Dress as casually as possible"
+        ],
+        "answer": 1
+      },
+      "why": "Reading dress codes correctly helps you feel at ease and show respect for the occasion without overspending on clothes.",
+      "example": "An invitation says smart casual for a dinner. You are not sure, so you message the host, who says no suit needed but no sneakers or shorts. You choose clean dark trousers or a skirt, a collared or knit top, and simple leather shoes.",
+      "explain": "Explain how you would work out what to wear to an event with an unclear dress code.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Casual",
+            "what": "Neat everyday clothes"
+          },
+          {
+            "when": "Smart casual",
+            "what": "Tidy trousers, collared top"
+          },
+          {
+            "when": "Business",
+            "what": "Jacket and structured pieces"
+          },
+          {
+            "when": "Formal",
+            "what": "Suit or evening wear"
+          }
+        ],
+        "caption": "Dress codes from relaxed to formal."
+      }
+    },
+    {
+      "id": "barber-and-stylist-talk",
+      "title": "Talking to your barber or stylist",
+      "body": "A good haircut starts with clear communication. Bring two or three photos of styles you like, and describe length in simple terms or numbers, such as how much to take off. Mention your hair texture, how much time you spend styling, and any partings or cowlicks. If you are unsure, ask for a little less and trim again later, since hair is easy to cut off but slow to regrow.",
+      "check": {
+        "question": "If you feel unsure about length, what is safest?",
+        "options": [
+          "Ask for the shortest cut",
+          "Say nothing and hope",
+          "Ask for a little less and trim again later"
+        ],
+        "answer": 2
+      },
+      "why": "Clear requests reduce haircuts you regret and help your barber or stylist give you something that fits your daily routine.",
+      "example": "You show two photos and say you want about an inch off the sides and a little more on top, and that you only have five minutes to style in the morning. The stylist notes your cowlick and adjusts the layers. Six weeks later you book a trim before it loses shape.",
+      "explain": "Describe what you would say and show at your next haircut so the result matches what you want.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Bring photos",
+          "State length",
+          "Share styling time",
+          "Review before finishing"
+        ],
+        "caption": "Four steps to a better haircut."
+      }
+    },
+    {
+      "id": "cost-per-wear",
+      "title": "Shopping with cost per wear",
+      "body": "Cost per wear is the price of an item divided by the number of times you expect to wear it. A cheap item worn twice can cost more per wear than a pricier item worn often. It helps you compare options honestly and avoid impulse buys. Set a budget before shopping and ask whether you can build at least three outfits around a piece.",
+      "check": {
+        "question": "How do you calculate cost per wear?",
+        "options": [
+          "Price divided by number of wears",
+          "Number of wears minus price",
+          "Price times number of wears"
+        ],
+        "answer": 0
+      },
+      "why": "Cost per wear shows which purchases are actually good value, so you spend on what you use and skip what you will not.",
+      "example": "A coat costs 120 and you expect to wear it 60 times this winter, so it costs 2 per wear. A 30 party top worn twice costs 15 per wear. The coat is the cheaper choice per use, even though it costs four times as much upfront.",
+      "explain": "Explain cost per wear in your own words and use it to compare two items you have considered buying.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Coat 120 / 60 wears",
+            "value": 2
+          },
+          {
+            "label": "Top 30 / 2 wears",
+            "value": 15
+          }
+        ],
+        "unit": "per wear",
+        "caption": "Higher price can mean lower cost per wear."
+      }
+    }
+  ],
+  "aura-fitness": [
+    {
+      "id": "warm-up-mobility",
+      "title": "Warm-up and mobility",
+      "body": "A warm-up raises your heart rate and body temperature and prepares your joints for the movements ahead. A simple version is five to ten minutes of easy cardio followed by gentle, controlled movements that resemble your workout. Mobility work means moving joints through a comfortable range of motion. Hold long static stretches for after training, and stay in a pain free range.",
+      "check": {
+        "question": "What is the purpose of a warm-up?",
+        "options": [
+          "Use up all your energy first",
+          "Prepare your body for the work ahead",
+          "Replace the workout entirely"
+        ],
+        "answer": 1
+      },
+      "why": "A short warm-up helps you move better and feel ready, and it builds a habit that makes every session more comfortable.",
+      "example": "Before a leg workout you walk briskly for 5 minutes, then do 10 bodyweight squats, 10 hip circles per side and 10 gentle leg swings per side. Total time is about 8 minutes. You then start your first working set at a light weight before adding more.",
+      "explain": "Describe a short warm-up you could do before your usual activity and explain what each part prepares.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Easy cardio",
+          "Joint circles",
+          "Light practice reps",
+          "Working sets"
+        ],
+        "caption": "A warm-up builds up gradually."
+      }
+    },
+    {
+      "id": "movement-patterns",
+      "title": "Five basic movement patterns",
+      "body": "Most exercises are variations of a few basic patterns: squat, hinge, push, pull and carry. Squats bend the knees and hips, hinges bend mainly at the hips like a deadlift, pushes press weight away, pulls bring it toward you, and carries involve holding weight while walking. Training each pattern regularly builds balanced strength. You can adapt every pattern to your level, from bodyweight versions to heavier loads.",
+      "check": {
+        "question": "Which pattern is mainly a hip hinge?",
+        "options": [
+          "A push-up",
+          "A farmer's carry",
+          "A deadlift style movement"
+        ],
+        "answer": 2
+      },
+      "why": "Thinking in patterns makes planning simple and balanced, so you train your whole body without needing a long list of exercises.",
+      "example": "A simple full body session could be bodyweight squats for the squat, hip hinges holding a backpack for the hinge, incline push-ups for the push, rows with a band for the pull, and a suitcase carry. That is five exercises covering every pattern. Choose easier or harder versions so the last reps feel challenging but clean.",
+      "explain": "Name the five basic movement patterns and give one exercise you could use for each.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Squat",
+          "Hinge",
+          "Push",
+          "Pull",
+          "Carry"
+        ],
+        "caption": "Cover each pattern across your week."
+      }
+    },
+    {
+      "id": "weekly-volume-count",
+      "title": "Sets, reps and weekly volume",
+      "body": "A set is a group of repetitions, and training volume is often counted as hard sets per muscle group or movement per week. Lower rep ranges like 3 to 6 lean toward strength, moderate ranges like 6 to 12 are common for general fitness and muscle, and higher reps build endurance. A sensible plan spreads sets across the week and increases them slowly. Leave a rep or two in reserve so form stays good.",
+      "check": {
+        "question": "What is a set?",
+        "options": [
+          "A group of repetitions done together",
+          "A rest day",
+          "One full workout"
+        ],
+        "answer": 0
+      },
+      "why": "Counting weekly sets turns vague effort into a plan you can track and adjust gradually, so progress is steady and measurable.",
+      "example": "You train pushing movements on Monday and Thursday, with 2 exercises per day and 3 sets each. That is 2 days x 2 exercises x 3 sets = 12 push sets per week. Next month you might add one set to one exercise, making 14.",
+      "explain": "Explain what a set and weekly volume mean and show how you would count your own weekly sets for one movement.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Mon push sets",
+            "value": 6
+          },
+          {
+            "label": "Thu push sets",
+            "value": 6
+          },
+          {
+            "label": "Weekly total",
+            "value": 12
+          }
+        ],
+        "unit": "sets",
+        "caption": "Two sessions of 6 sets make 12 per week."
+      }
+    },
+    {
+      "id": "heart-rate-zones",
+      "title": "Heart rate zones",
+      "body": "Heart rate zones describe cardio effort as a percentage of your maximum heart rate. A common rough estimate is 220 minus your age, though real maximums vary between people. Easy aerobic effort is often about 60 to 70 percent of the maximum, where you can hold a conversation, and harder zones feel breathless. The talk test is a useful check that needs no device.",
+      "check": {
+        "question": "What does the talk test tell you?",
+        "options": [
+          "Your exact heart rate",
+          "Whether your effort is easy enough to hold a conversation",
+          "How many calories you burned"
+        ],
+        "answer": 1
+      },
+      "why": "Knowing your effort zones helps you mix easy and hard sessions sensibly instead of always going too hard or too easy.",
+      "example": "A 30 year old estimates a maximum of 220 minus 30, which is 190 beats per minute. Easy effort at 60 to 70 percent is about 114 to 133 beats per minute. They check this with the talk test, and ask a doctor first if they have any heart or health concerns.",
+      "explain": "Explain how you could estimate an easy effort heart rate and how the talk test confirms it.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Max (age 30)",
+            "value": 190
+          },
+          {
+            "label": "70 percent",
+            "value": 133
+          },
+          {
+            "label": "60 percent",
+            "value": 114
+          }
+        ],
+        "unit": "bpm",
+        "caption": "Estimated easy zone for a 30 year old."
+      }
+    },
+    {
+      "id": "protein-energy-balance",
+      "title": "Protein, energy balance and hydration",
+      "body": "Energy balance compares the energy you eat with the energy you use, and over time it influences body weight. Protein supports muscle repair, and general adult guidance starts around 0.8 grams per kilogram of body weight, with active people often aiming somewhat higher. Spread protein across meals and drink water regularly through the day. Avoid extreme diets, and ask a registered dietitian or doctor for personal advice.",
+      "check": {
+        "question": "What is a safe approach to a personal food plan?",
+        "options": [
+          "Follow an extreme diet from social media",
+          "Cut out every food group",
+          "Ask a registered dietitian or doctor for tailored advice"
+        ],
+        "answer": 2
+      },
+      "why": "Understanding the basics of protein, energy and hydration helps you ignore hype and make steady, sensible food choices.",
+      "example": "A person weighing 70 kg uses 0.8 g per kg as a general baseline, which is 56 g of protein per day. A more active person might aim for about 1.2 g per kg, which is 84 g, spread over three meals as roughly 28 g each. They also keep a water bottle nearby and sip through the day.",
+      "explain": "Describe energy balance and how you would spread protein through your day, noting when to ask a professional.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "One huge protein meal",
+        "after": "Protein across 3 to 4 meals",
+        "caption": "Spread protein through the day."
+      }
+    },
+    {
+      "id": "walking-neat-habits",
+      "title": "Walking, NEAT and habit building",
+      "body": "NEAT stands for non-exercise activity thermogenesis, which means all the movement in daily life that is not formal exercise, such as walking, chores and taking stairs. Walking is low impact and easy to scale up gradually. Habits stick best when they are small and attached to something you already do. Start with a goal you can almost always meet, then build on it.",
+      "check": {
+        "question": "What does NEAT include?",
+        "options": [
+          "Daily movement like walking and chores",
+          "Only gym workouts",
+          "Only sports matches"
+        ],
+        "answer": 0
+      },
+      "why": "Small daily movement adds up and is easier to keep than intense plans, so it builds a lasting base of fitness.",
+      "example": "You currently walk about 4,000 steps a day. You add a 10 minute walk after lunch, roughly 1,000 steps, and use the stairs once, reaching about 5,200 steps. After two weeks you add a second walk, because the first walk is now automatic.",
+      "explain": "Explain what NEAT is and describe a tiny habit you could attach to something you already do each day.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Pick tiny habit",
+          "Attach to routine",
+          "Repeat daily",
+          "Increase slightly"
+        ],
+        "caption": "Habits grow in small steps."
+      }
+    },
+    {
+      "id": "deloads-and-injury-care",
+      "title": "Deloads and avoiding injury",
+      "body": "A deload is a planned lighter week where you reduce volume or intensity so your body can recover, and many people schedule one every 4 to 8 weeks or when they feel run down. Most overuse problems come from doing too much too soon, poor sleep or ignoring early warning signs. Mild muscle soreness is normal, but sharp, worsening or lingering pain is not something to push through. If something hurts persistently, see a qualified professional such as a doctor or physiotherapist.",
+      "check": {
+        "question": "What should you do about sharp or lingering pain?",
+        "options": [
+          "Push through to build toughness",
+          "Stop and see a qualified professional",
+          "Ignore it and add weight"
+        ],
+        "answer": 1
+      },
+      "why": "Planned recovery and quick attention to warning signs keep you training consistently, which matters more than any single hard week.",
+      "example": "After six weeks of increasing sets, you feel tired and your lifts stall. In week seven you cut your sets in half and keep the weights light. You then return to full training refreshed, and if a sore knee persisted, you would book a physiotherapist.",
+      "explain": "Explain what a deload is, when you might take one, and when you would seek professional help.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Weeks 1 to 3",
+            "what": "Build volume gradually"
+          },
+          {
+            "when": "Week 4",
+            "what": "Peak week, hardest effort"
+          },
+          {
+            "when": "Week 5",
+            "what": "Deload, about half the sets"
+          },
+          {
+            "when": "Week 6",
+            "what": "Resume with fresh energy"
+          }
+        ],
+        "caption": "A sample 6 week cycle with a deload."
+      }
+    }
+  ],
+  "aura-presence": [
+    {
+      "id": "body-language-signals",
+      "title": "Body language and eye contact",
+      "body": "Body language includes your posture, gestures, facial expressions and eye contact. Relaxed, open gestures and a natural smile tend to make you seem approachable, while crossed arms and a lowered gaze can look closed even when you do not mean it. Aim for comfortable eye contact that lasts a few seconds at a time, and look away naturally. Norms differ between cultures and individuals, so treat these as general guides.",
+      "check": {
+        "question": "What is a good approach to eye contact?",
+        "options": [
+          "Never look at the person",
+          "A constant, unbroken stare",
+          "Comfortable contact for a few seconds, then look away naturally"
+        ],
+        "answer": 2
+      },
+      "why": "Your body language often speaks before you do, so small adjustments help people feel at ease with you.",
+      "example": "You meet a new teammate and notice your arms are folded and you are looking at your phone. You unfold your arms, put your phone away, smile and hold eye contact for a few seconds while they introduce themselves. The change makes the conversation feel warmer within moments.",
+      "explain": "Describe two body language habits that make you more approachable and when you would practice them.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Arms crossed, gaze down",
+        "after": "Open hands, relaxed eye contact",
+        "caption": "Small changes read as more approachable."
+      }
+    },
+    {
+      "id": "first-impressions",
+      "title": "Making a first impression",
+      "body": "People form quick impressions in the first moments, based on how you look, move and greet them. A smile, a clear hello, using their name, and a steady handshake or friendly nod where appropriate all help. Showing genuine interest matters more than trying to seem impressive. If a first meeting goes badly, later interactions can still change how people see you.",
+      "check": {
+        "question": "What helps most in the first moments of meeting someone?",
+        "options": [
+          "A warm greeting and genuine interest",
+          "Talking about your achievements",
+          "Staying silent and distant"
+        ],
+        "answer": 0
+      },
+      "why": "A warm start sets the tone for the whole interaction, and it costs nothing but a little attention and intention.",
+      "example": "You arrive at a networking event and approach a small group. You smile, say your name, and then ask someone, What brought you here today? You use their name once in your reply, which makes the exchange feel personal and relaxed.",
+      "explain": "Describe how you would greet someone new and which small details make the greeting feel warm.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Smile and greet",
+          "Share your name",
+          "Use their name",
+          "Ask a question"
+        ],
+        "caption": "A warm introduction in four steps."
+      }
+    },
+    {
+      "id": "small-talk-bridges",
+      "title": "Small talk that goes somewhere",
+      "body": "Small talk is a way to find common ground and signal friendliness, so the topic matters less than the connection. Ask open questions that need more than yes or no, listen for a detail, and follow up on it. Sharing a little about yourself in return keeps the exchange balanced. Everyday topics such as work, food, hobbies and local events are usually safe and easy.",
+      "check": {
+        "question": "Which question invites a fuller answer?",
+        "options": [
+          "Do you like it here?",
+          "What do you enjoy most about working here?",
+          "Is it busy?"
+        ],
+        "answer": 1
+      },
+      "why": "Comfortable small talk turns strangers into acquaintances and makes bigger conversations and relationships easier to start.",
+      "example": "At a gathering someone mentions they just got back from a trip. Instead of saying nice, you ask, What was the best part? They talk about a food market, so you ask what they ate, then share your own favorite trip in one or two sentences.",
+      "explain": "Explain how an open question differs from a closed one and give an example you could use this week.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Ask open question",
+          "Listen for detail",
+          "Follow up",
+          "Share a little"
+        ],
+        "caption": "Small talk loop."
+      }
+    },
+    {
+      "id": "setting-boundaries",
+      "title": "Setting boundaries calmly",
+      "body": "A boundary is a clear statement of what you will or will not do, and it protects your time and wellbeing. A useful format is to be brief, kind and direct, such as saying you cannot take that on this week and offering an alternative if you wish. You do not need to over-explain or apologize repeatedly. Calm, consistent boundaries are usually respected more than vague ones.",
+      "check": {
+        "question": "What makes a boundary clear?",
+        "options": [
+          "A long apology with many excuses",
+          "Hinting and hoping they notice",
+          "A brief, kind and direct statement"
+        ],
+        "answer": 2
+      },
+      "why": "Clear boundaries prevent overload and resentment, and they show others that your time and limits deserve respect.",
+      "example": "A colleague asks you to take on another task when your week is full. You say, I cannot take this on this week, but I can look at it on Monday. You say it in a calm voice, without a long explanation, and let them decide what works.",
+      "explain": "Write one boundary you could set this week in a brief, kind and direct way.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Notice your limit",
+          "State it kindly",
+          "Offer an option",
+          "Stay consistent"
+        ],
+        "caption": "A simple boundary script."
+      }
+    },
+    {
+      "id": "nerves-grounding",
+      "title": "Handling nerves with grounding",
+      "body": "Nerves are a normal body response, and the aim is to handle them, not to erase them. Grounding means turning your attention to the present moment through your senses, such as noticing five things you see, four you can touch, three you hear, two you smell and one you taste. Feeling your feet on the floor or pressing your palms together also helps. Labeling the feeling as excitement or nerves can make it feel more manageable.",
+      "check": {
+        "question": "What is the aim of grounding?",
+        "options": [
+          "To bring attention to the present moment",
+          "To avoid every nerve-wracking situation",
+          "To eliminate all nerves permanently"
+        ],
+        "answer": 0
+      },
+      "why": "Having a quick tool for nerves helps you stay present and act on purpose rather than reacting to a racing mind.",
+      "example": "Before a social event you feel your thoughts racing. You pause in the hallway, press your feet into the floor, and name five things you can see. After about a minute you feel steadier and walk in.",
+      "explain": "Describe a grounding technique you could use before a nerve-wracking moment and how you would practice it.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Pause",
+          "Feel your feet",
+          "Name 5 things you see",
+          "Walk in"
+        ],
+        "caption": "A one minute grounding routine."
+      }
+    },
+    {
+      "id": "warm-conversational-voice",
+      "title": "A warm conversational voice",
+      "body": "In everyday conversation, warmth comes through tone more than words. Smiling slightly as you speak softens your voice, and relaxed shoulders and a settled jaw let your natural tone come through. Letting your pitch rise and fall with interest sounds engaged, while a flat tone can come across as bored. Speaking from a relaxed breath, rather than a tense one, helps your voice feel calm.",
+      "check": {
+        "question": "What helps a voice sound warmer?",
+        "options": [
+          "A flat, unchanging tone",
+          "A slight smile and relaxed shoulders",
+          "A tight jaw"
+        ],
+        "answer": 1
+      },
+      "why": "People respond to how you sound as much as what you say, so a warm tone makes conversations feel friendly and safe.",
+      "example": "You answer a call from a friend while stressed, and your voice sounds clipped. You drop your shoulders, take a relaxed breath and smile before the next sentence. Your friend says you sound much more like yourself.",
+      "explain": "Explain what you can change in your body to warm up your voice in a casual chat.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Tense jaw, flat tone",
+        "after": "Soft smile, lively tone",
+        "caption": "Relaxing the body warms the voice."
+      }
+    },
+    {
+      "id": "dress-for-confidence",
+      "title": "Dressing for confidence",
+      "body": "Clothes can influence how you feel as well as how others see you, and the most reliable approach is to wear something comfortable that fits well and suits the setting. Choose an outfit you do not need to adjust, and test it by sitting, standing and moving before the day. Confidence comes more from feeling at ease than from looking expensive. Keep one or two go-to outfits ready for days when you want to feel sure of yourself.",
+      "check": {
+        "question": "Which outfit tends to build the most confidence?",
+        "options": [
+          "One that feels tight but looks trendy",
+          "One that is brand new and untested",
+          "One that fits well and is comfortable"
+        ],
+        "answer": 2
+      },
+      "why": "When your clothes feel right, you stop thinking about them and can put your attention on the people and moment in front of you.",
+      "example": "You have an important meeting on Thursday, so on Tuesday you try on your favorite blazer and trousers. You sit, reach and walk in them, and notice the waistband digs in slightly. You switch to a better fitting pair and feel at ease on the day.",
+      "explain": "Describe your go-to confident outfit and explain what makes it work for you."
+    }
+  ]
+}

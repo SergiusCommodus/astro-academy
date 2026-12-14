@@ -1,0 +1,482 @@
+[
+  {
+    "id": "day21",
+    "day": 21,
+    "theme": "Depth",
+    "word": {
+      "term": "meticulous",
+      "pos": "adj.",
+      "definition": "Showing great attention to detail; very careful and precise.",
+      "example": "The editor was meticulous, catching every typo in the 200 page report."
+    },
+    "drill": {
+      "title": "Storytelling drill",
+      "instructions": "Tell a true story about a time you learned something the hard way, with a beginning, a turning point and an ending.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Exponents",
+      "explanation": "An exponent says how many times to multiply a number by itself. 2 to the power of 5 means 2 x 2 x 2 x 2 x 2 = 32. Exponents grow very fast, which is why doubling 5 times turns 1 into 32.",
+      "check": {
+        "question": "What is 3 to the power of 3?",
+        "options": [
+          "9",
+          "81",
+          "27"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Showing AI an example",
+      "explanation": "Giving an AI one or two examples of the output you want is often stronger than describing it. If you show a sample product description, the AI copies its length, tone and structure. This is called few-shot prompting.",
+      "check": {
+        "question": "Why include an example in a prompt?",
+        "options": [
+          "The AI copies the style and structure you want",
+          "The AI becomes faster",
+          "The AI forgets other instructions"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 21 challenge",
+      "instructions": "Tell a 60 second story about something you did with meticulous care, and include one exponent, such as 'it doubled 4 times, so 16 times bigger'."
+    }
+  },
+  {
+    "id": "day22",
+    "day": 22,
+    "theme": "Depth",
+    "word": {
+      "term": "negligible",
+      "pos": "adj.",
+      "definition": "So small or unimportant that it is not worth considering.",
+      "example": "The cost of adding the extra feature was negligible compared with the benefit."
+    },
+    "drill": {
+      "title": "Persuasion drill",
+      "instructions": "Convince a friend to try one small habit, such as a daily walk, giving one reason and one answer to an objection, in 60 seconds.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Density",
+      "explanation": "Density is mass divided by volume. An object with a mass of 200 g and a volume of 50 cm3 has a density of 200 / 50 = 4 g/cm3. Water is 1 g/cm3, so denser objects sink in it and less dense objects float.",
+      "check": {
+        "question": "A block has mass 200 g and volume 50 cm3. What is its density?",
+        "options": [
+          "0.25 g/cm3",
+          "4 g/cm3",
+          "10 g/cm3"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Profit margin",
+      "explanation": "Profit margin shows how much of each sale you keep as profit: (price minus cost) divided by price. A mug that sells for 20 and costs 14 to make earns 6, so the margin is 6 / 20 = 30%.",
+      "check": {
+        "question": "A product sells for 20 and costs 14. What is the profit margin?",
+        "options": [
+          "43%",
+          "70%",
+          "30%"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 22 challenge",
+      "instructions": "Persuade a friend that a small cost is negligible compared with a bigger benefit, using a margin or density comparison in your argument."
+    }
+  },
+  {
+    "id": "day23",
+    "day": 23,
+    "theme": "Depth",
+    "word": {
+      "term": "objective",
+      "pos": "adj.",
+      "definition": "Based on facts rather than personal feelings or opinions.",
+      "example": "A good reviewer gives an objective view, not just what she personally likes."
+    },
+    "drill": {
+      "title": "Surprise question drill",
+      "instructions": "Answer this unexpected question out loud: 'Why are manhole covers round?' Think for 5 seconds, then answer calmly in 45 seconds.",
+      "seconds": 45
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Compound interest",
+      "explanation": "With compound interest you earn interest on your earlier interest too. 1000 at 10% a year becomes 1100 after year 1, then 1100 x 1.10 = 1210 after year 2. Simple interest would give only 1200, so compounding grows faster over time.",
+      "check": {
+        "question": "1000 grows at 10% compounded yearly. What is it worth after 2 years?",
+        "options": [
+          "1200",
+          "1210",
+          "1220"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Summarizing with AI",
+      "explanation": "AI can shorten long text quickly, but tell it the length, the audience and what to keep. Then compare the summary with the original, because a summary can drop or distort an important detail.",
+      "check": {
+        "question": "What should you do after an AI summarizes a document?",
+        "options": [
+          "Compare it with the original for missing or wrong details",
+          "Trust it fully",
+          "Ask it to make it longer"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 23 challenge",
+      "instructions": "Give an objective 45 second answer to 'Is compound interest better than simple interest?' using the 1210 versus 1200 numbers."
+    }
+  },
+  {
+    "id": "day24",
+    "day": 24,
+    "theme": "Depth",
+    "word": {
+      "term": "pivotal",
+      "pos": "adj.",
+      "definition": "Extremely important because other things depend on it.",
+      "example": "Her question was pivotal; it changed how the whole team approached the problem."
+    },
+    "drill": {
+      "title": "Three point structure drill",
+      "instructions": "Give three reasons to learn a new skill. Say 'first', 'second' and 'third' aloud and finish with one closing sentence, in 60 seconds.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Probability",
+      "explanation": "Probability is the chance of an event: favorable outcomes divided by total outcomes. A bag has 10 marbles and 3 are red, so the chance of drawing red is 3/10 = 0.3 = 30%. A probability is always between 0 (impossible) and 1 (certain).",
+      "check": {
+        "question": "A bag has 10 marbles, 3 red. What is the chance of drawing red?",
+        "options": [
+          "3%",
+          "70%",
+          "30%"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Customer lifetime value",
+      "explanation": "Customer lifetime value is the total a customer is expected to spend over time. If someone pays 20 a month and stays 12 months, their value is 20 x 12 = 240. Knowing this tells you how much you can afford to spend to win one customer.",
+      "check": {
+        "question": "A customer pays 20 a month for 12 months. What is their lifetime value?",
+        "options": [
+          "32",
+          "240",
+          "120"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 24 challenge",
+      "instructions": "Using first, second and third, explain the most pivotal reason a business should care about keeping customers, and include the 240 example."
+    }
+  },
+  {
+    "id": "day25",
+    "day": 25,
+    "theme": "Depth",
+    "word": {
+      "term": "resilient",
+      "pos": "adj.",
+      "definition": "Able to recover quickly from difficulty or change.",
+      "example": "The small bakery proved resilient and reopened within a week of the flood."
+    },
+    "drill": {
+      "title": "Describe an object drill",
+      "instructions": "Describe an everyday object on your desk without naming it, using shape, size, texture and purpose, so a listener could guess it, in 40 seconds.",
+      "seconds": 40
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Diversification",
+      "explanation": "Diversification means spreading money across many different investments instead of one. If one company in a group of 20 falls sharply, it hurts far less than if everything was in that one company. It does not remove risk, but it can make a portfolio more resilient. This is general education, not advice.",
+      "check": {
+        "question": "Why do people diversify?",
+        "options": [
+          "To reduce the damage if any single investment does badly",
+          "To guarantee a profit",
+          "To avoid ever owning shares"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Protecting private data",
+      "explanation": "Do not paste passwords, private customer details or confidential company files into an AI tool unless you know how the tool stores and uses data. Remove names and numbers first, or use a version approved by your organization.",
+      "check": {
+        "question": "Which is the safest habit with AI tools?",
+        "options": [
+          "Paste everything for better answers",
+          "Share passwords so it can help log in",
+          "Remove private details before sharing text"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 25 challenge",
+      "instructions": "Describe diversification using an everyday object as a comparison, such as eggs and baskets, and use the word resilient."
+    }
+  },
+  {
+    "id": "day26",
+    "day": 26,
+    "theme": "Mastery",
+    "word": {
+      "term": "scrutinize",
+      "pos": "verb",
+      "definition": "To examine something closely and carefully, looking for errors.",
+      "example": "Before signing, she took time to scrutinize every line of the contract."
+    },
+    "drill": {
+      "title": "Elevator pitch drill",
+      "instructions": "Pitch an idea for a product or project to a stranger in a lift: who it helps, what it does and one clear ask, in 30 seconds.",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Force and acceleration",
+      "explanation": "Newton's second law says force equals mass times acceleration, F = m x a. A 10 kg cart accelerating at 3 m/s2 needs a force of 10 x 3 = 30 newtons. The same push on a heavier cart gives a smaller acceleration.",
+      "check": {
+        "question": "What force accelerates a 10 kg cart at 3 m/s2?",
+        "options": [
+          "13 N",
+          "30 N",
+          "3.3 N"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Minimum viable product",
+      "explanation": "A minimum viable product, or MVP, is the simplest version of an idea that lets real customers try it. You scrutinize their reactions before spending months building extras. It saves money by showing early whether people actually want the product.",
+      "check": {
+        "question": "What is the main purpose of an MVP?",
+        "options": [
+          "To test real demand cheaply before building more",
+          "To launch the finished perfect product",
+          "To avoid talking to customers"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 26 challenge",
+      "instructions": "Pitch an MVP in 30 seconds, then name one thing you would scrutinize in customer feedback."
+    }
+  },
+  {
+    "id": "day27",
+    "day": 27,
+    "theme": "Mastery",
+    "word": {
+      "term": "tangible",
+      "pos": "adj.",
+      "definition": "Real and clear enough to be seen, touched or measured.",
+      "example": "The project produced tangible results: 40 new customers in a month."
+    },
+    "drill": {
+      "title": "Interruption drill",
+      "instructions": "Talk about your favorite hobby for 60 seconds while a friend interrupts twice. Pause, answer briefly, then return to where you stopped.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Slope of a line",
+      "explanation": "In y = mx + b, m is the slope (how much y rises for each 1 step in x) and b is where the line crosses the y axis. For y = 2x + 3, when x is 4 then y = 2 x 4 + 3 = 11. Every extra step in x adds 2 to y.",
+      "check": {
+        "question": "For y = 2x + 3, what is y when x = 4?",
+        "options": [
+          "9",
+          "14",
+          "11"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Asking for a format",
+      "explanation": "You can tell an AI exactly how to shape its answer: a table, 3 bullet points or a 50 word paragraph. Clear formats make the result easier to use and check. Say the format, the length and the audience in one sentence.",
+      "check": {
+        "question": "Which prompt is more useful?",
+        "options": [
+          "Explain budgets in 3 bullet points for a teenager",
+          "Tell me about budgets",
+          "Budgets"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 27 challenge",
+      "instructions": "Describe a tangible result from your week, handling one interruption calmly, and mention the line y = 2x + 3 as a growth rule for something you track."
+    }
+  },
+  {
+    "id": "day28",
+    "day": 28,
+    "theme": "Mastery",
+    "word": {
+      "term": "underscore",
+      "pos": "verb",
+      "definition": "To emphasize something and show that it is important.",
+      "example": "The accident underscores why we should always check the brakes."
+    },
+    "drill": {
+      "title": "Summary drill",
+      "instructions": "Summarize a video, article or chapter you know in exactly two sentences: what it was about and the one thing worth remembering, in 30 seconds.",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Inflation",
+      "explanation": "Inflation is the general rise in prices over time, so each unit of money buys less. If a basket of goods costs 100 now and prices rise 3% in a year, it costs 103 next year. Money kept idle loses purchasing power when inflation is higher than the interest it earns.",
+      "check": {
+        "question": "Prices rise 3% in a year. What does a 100 basket cost next year?",
+        "options": [
+          "97",
+          "103",
+          "130"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Cash flow versus profit",
+      "explanation": "Profit is sales minus costs on paper; cash flow is the money actually moving in and out. If you sell 1000 of goods on credit but pay 600 of costs now and customers have not yet paid, you show a profit of 400 but your cash is down 600. Many healthy businesses fail because cash runs out first.",
+      "check": {
+        "question": "A business paid 600 in costs but has not yet been paid. What is its cash position from this deal?",
+        "options": [
+          "Up 400",
+          "Unchanged",
+          "Down 600"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 28 challenge",
+      "instructions": "Summarize in two sentences how inflation or cash flow can underscore why timing of money matters."
+    }
+  },
+  {
+    "id": "day29",
+    "day": 29,
+    "theme": "Mastery",
+    "word": {
+      "term": "viable",
+      "pos": "adj.",
+      "definition": "Capable of working or succeeding in practice.",
+      "example": "After testing the numbers, we decided the plan was financially viable."
+    },
+    "drill": {
+      "title": "Teach a child drill",
+      "instructions": "Explain one idea you learned this month to an imaginary ten year old, using a simple comparison and no jargon, in 90 seconds.",
+      "seconds": 90
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Ohm's law",
+      "explanation": "Ohm's law says voltage equals current times resistance, V = I x R. So current is I = V / R. A 12 volt battery across a 4 ohm resistor drives 12 / 4 = 3 amperes. Higher resistance means less current for the same voltage.",
+      "check": {
+        "question": "A 12 V battery is connected to a 4 ohm resistor. What is the current?",
+        "options": [
+          "8 A",
+          "3 A",
+          "48 A"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Brainstorm then filter",
+      "explanation": "AI is good at generating many ideas fast, such as 20 names or 10 marketing angles. But you must judge them: check whether each is viable, original and true. Treat AI as a brainstorming partner, not the decision maker.",
+      "check": {
+        "question": "What is the best way to use AI for ideas?",
+        "options": [
+          "Generate many, then judge them yourself",
+          "Pick its first idea",
+          "Never use AI for ideas"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 29 challenge",
+      "instructions": "Teach a ten year old what makes an idea viable, using Ohm's law as a comparison, for example voltage as push and resistance as a narrow pipe."
+    }
+  },
+  {
+    "id": "day30",
+    "day": 30,
+    "theme": "Mastery",
+    "word": {
+      "term": "warrant",
+      "pos": "verb",
+      "definition": "To justify or deserve; to make something seem necessary.",
+      "example": "The results were strong enough to warrant a second, larger test."
+    },
+    "drill": {
+      "title": "Capstone talk drill",
+      "instructions": "Give a two minute talk on what you have learned in 30 days: a hook, three points using first, second and third, and a closing call to action.",
+      "seconds": 120
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Price to earnings ratio",
+      "explanation": "The price to earnings ratio (P/E) divides a share's price by the company's earnings per share. A share priced at 50 whose company earned 5 per share has a P/E of 50 / 5 = 10. It shows how much investors pay for each 1 of yearly earnings and is one tool for comparing companies. This is general education, not advice.",
+      "check": {
+        "question": "A share costs 50 and earns 5 per share. What is its P/E ratio?",
+        "options": [
+          "5",
+          "250",
+          "10"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Key performance indicators",
+      "explanation": "A key performance indicator, or KPI, is a number that shows whether you are reaching a goal, such as 50 new customers a month or 95% on time delivery. Choose a few that match your goal, and review them regularly. Too many numbers hide what matters.",
+      "check": {
+        "question": "Why choose only a few KPIs?",
+        "options": [
+          "So the important signals stay clear",
+          "So nobody can measure results",
+          "So goals can be ignored"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 30 challenge",
+      "instructions": "In your capstone talk, say which of the 30 days' ideas would warrant more practice, and back it with one number such as a P/E of 10 or a 30% margin."
+    }
+  }
+]

@@ -174,6 +174,330 @@
       "why": "Iliopsoas is the strongest hip flexor and links the lumbar spine to the thigh, so it features in posture, gait, low back and hip assessments.",
       "example": "A patient sits on the edge of a table and tries to lift the thigh against resistance. Iliopsoas produces that hip flexion by pulling on the lesser trochanter, with psoas major arising from the lumbar vertebrae and iliacus from the iliac fossa. Weakness in this test could involve the femoral nerve, which supplies iliacus, or the L1 to L3 ventral rami that supply psoas major.",
       "explain": "Explain how the two parts of iliopsoas start in different places but share one insertion and one main action."
+    },
+    {
+      "id": "triceps-brachii",
+      "title": "Triceps brachii",
+      "body": "Origin: long head from the infraglenoid tubercle of the scapula; lateral head from the posterior humerus above the radial groove; medial head from the posterior humerus below the radial groove. Insertion: olecranon of the ulna. Actions: elbow extension; the long head also extends and adducts the arm at the shoulder. Nerve: radial (C6 to C8). The radial nerve runs in the radial groove, so a mid-shaft humeral fracture can injure it.",
+      "check": {
+        "question": "Which head of triceps also crosses the shoulder joint?",
+        "options": [
+          "Long head",
+          "Lateral head",
+          "Medial head"
+        ],
+        "answer": 0
+      },
+      "why": "Triceps is the main elbow extensor, and its radial nerve supply and C7 reflex are standard exam points for nerve injury and root testing.",
+      "example": "A patient has a mid-shaft humeral fracture and then cannot straighten the elbow against resistance, with a weak wrist extension too. Triceps inserts on the olecranon and extends the elbow, and it is supplied by the radial nerve, which lies in the radial groove next to the bone. A damaged radial nerve explains the weakness and a reduced triceps reflex.",
+      "explain": "Explain in your own words where the three heads of triceps begin, where they end, and which nerve supplies them.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: scapula/humerus",
+          "Insertion: olecranon",
+          "Action: extends elbow",
+          "Nerve: radial C6-C8"
+        ],
+        "caption": "Triceps brachii from origin to nerve supply."
+      }
+    },
+    {
+      "id": "trapezius",
+      "title": "Trapezius",
+      "body": "Origin: medial third of the superior nuchal line, external occipital protuberance, nuchal ligament and the spinous processes of C7 to T12. Insertion: lateral third of the clavicle, acromion and spine of the scapula. Actions: upper fibers elevate the scapula, middle fibers retract it, lower fibers depress it; upper and lower fibers together rotate the scapula upward. Nerve: spinal accessory nerve (cranial nerve XI) for motor supply, with C3 and C4 carrying pain and position sense.",
+      "check": {
+        "question": "Which nerve gives the motor supply to trapezius?",
+        "options": [
+          "Long thoracic",
+          "Spinal accessory",
+          "Dorsal scapular"
+        ],
+        "answer": 1
+      },
+      "why": "Trapezius is tested through the spinal accessory nerve, which is vulnerable in posterior neck surgery, and its injury causes a drooping shoulder.",
+      "example": "After a lymph node biopsy in the posterior triangle of the neck, a patient has a drooping shoulder and cannot shrug well. Trapezius elevates the scapula through its upper fibers, and the spinal accessory nerve runs superficially in that triangle. Damage to the nerve explains the weak shrug and the difficulty raising the arm above horizontal.",
+      "explain": "Describe what the upper, middle and lower fibers of trapezius each do, and name the nerve that supplies it.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: occiput, C7-T12",
+          "Ins: clavicle, acromion",
+          "Action: moves scapula",
+          "Nerve: accessory XI"
+        ],
+        "caption": "Trapezius links the spine to the shoulder girdle."
+      }
+    },
+    {
+      "id": "serratus-anterior",
+      "title": "Serratus anterior",
+      "body": "Origin: outer surfaces of the upper eight ribs. Insertion: costal (anterior) surface of the medial border of the scapula. Actions: protracts the scapula and holds it against the chest wall; the lower fibers rotate it upward so the arm can be raised above horizontal. Nerve: long thoracic (C5 to C7). The long thoracic nerve runs down the lateral chest wall and is at risk in axillary surgery. Injury causes a winged scapula.",
+      "check": {
+        "question": "What sign follows injury to the long thoracic nerve?",
+        "options": [
+          "Wrist drop",
+          "Claw hand",
+          "Winged scapula"
+        ],
+        "answer": 2
+      },
+      "why": "Serratus anterior keeps the scapula on the chest wall, and winged scapula from long thoracic nerve injury is a classic clinical exam point.",
+      "example": "A patient has axillary lymph node surgery, and afterward the medial border of the scapula lifts off the back when pushing against a wall. Serratus anterior normally holds the scapula against the ribs, and its nerve, the long thoracic (C5 to C7), runs along the chest wall. Loss of the nerve also makes raising the arm above horizontal weak.",
+      "explain": "Explain in your own words how serratus anterior holds the scapula to the ribs and what happens when its nerve is injured.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: ribs 1-8",
+          "Ins: medial scapula",
+          "Action: protraction",
+          "Nerve: long thoracic"
+        ],
+        "caption": "Serratus anterior and the winged scapula."
+      }
+    },
+    {
+      "id": "rhomboids",
+      "title": "Rhomboid major and minor",
+      "body": "Origin: rhomboid minor from the spinous processes of C7 and T1; rhomboid major from the spinous processes of T2 to T5. Insertion: medial border of the scapula, with the minor above the spine and the major below it. Actions: retract the scapula, hold it against the chest wall and rotate it downward. Nerve: dorsal scapular (C4 and C5). The dorsal scapular nerve passes through levator scapulae, which it also supplies.",
+      "check": {
+        "question": "Which movement of the scapula do the rhomboids produce?",
+        "options": [
+          "Retraction",
+          "Protraction",
+          "Upward rotation"
+        ],
+        "answer": 0
+      },
+      "why": "The rhomboids retract the scapula, and their dorsal scapular nerve supply from C4 and C5 is a frequent exam question on back muscles.",
+      "example": "A rower pulls the handle back and squeezes the shoulder blades together at the end of the stroke. The rhomboids, from the spinous processes of C7 to T5, pull the medial border of the scapula toward the spine. If the dorsal scapular nerve (C4 and C5) were damaged, this squeeze would be weak and the scapula would sit slightly away from the midline.",
+      "explain": "Describe in your own words where the rhomboids start and end, what they do to the scapula and which nerve supplies them.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: C7-T5 spines",
+          "Ins: medial scapula",
+          "Action: retraction",
+          "Nerve: dorsal scapular"
+        ],
+        "caption": "Rhomboids pull the scapula toward the spine."
+      }
+    },
+    {
+      "id": "rectus-abdominis",
+      "title": "Rectus abdominis",
+      "body": "Origin: pubic symphysis and pubic crest. Insertion: xiphoid process and the costal cartilages of ribs 5 to 7. Actions: flexes the trunk, compresses the abdominal contents and stabilizes the pelvis. Nerve: thoracoabdominal nerves (T7 to T11) and the subcostal nerve (T12). The muscle lies within the rectus sheath, is crossed by tendinous intersections that give a segmented look, and its two sides are joined by the linea alba.",
+      "check": {
+        "question": "Which structure joins the right and left rectus abdominis at the midline?",
+        "options": [
+          "Inguinal ligament",
+          "Linea alba",
+          "Rectus sheath"
+        ],
+        "answer": 1
+      },
+      "why": "Rectus abdominis flexes the trunk and sits in the rectus sheath, and the linea alba and tendinous intersections are common anatomy exam landmarks.",
+      "example": "During a sit-up, the chest rises toward the pelvis as the trunk flexes. Rectus abdominis does this by pulling the xiphoid process and lower costal cartilages toward the pubic symphysis, driven by the lower thoracic nerves (T7 to T12). The tendinous intersections divide the muscle into the visible segments seen in a lean person.",
+      "explain": "Explain in your own words how rectus abdominis flexes the trunk and which landmarks mark its two ends.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: pubic crest",
+          "Ins: xiphoid, ribs 5-7",
+          "Action: flexes trunk",
+          "Nerve: T7-T12"
+        ],
+        "caption": "Rectus abdominis runs from pubis up to the lower ribs."
+      }
+    },
+    {
+      "id": "diaphragm",
+      "title": "Diaphragm",
+      "body": "Origin: sternal part from the back of the xiphoid process; costal part from the inner surface of the lower six costal cartilages and ribs; lumbar part from the arcuate ligaments and the crura, which attach to the upper lumbar vertebrae. Insertion: the central tendon. Action: the main muscle of inspiration; it contracts and flattens, increasing the volume of the thorax. Nerve: phrenic (C3 to C5) for motor supply. Openings: vena cava at T8, esophagus at T10, aorta at T12.",
+      "check": {
+        "question": "At which vertebral level does the esophagus pass through the diaphragm?",
+        "options": [
+          "T8",
+          "T12",
+          "T10"
+        ],
+        "answer": 2
+      },
+      "why": "The diaphragm drives breathing through the phrenic nerve, and the vertebral levels of its three openings are a favorite exam recall question.",
+      "example": "A person breathes in quietly and the abdomen rises slightly as the diaphragm flattens. Its muscle fibers pull on the central tendon, increasing the vertical size of the chest. Because the phrenic nerve arises from C3 to C5, a high neck injury above this level can stop diaphragm movement.",
+      "explain": "Explain in your own words how the diaphragm produces inspiration and name its nerve and three main openings.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: xiphoid, L1-L3",
+          "Ins: central tendon",
+          "Action: inspiration",
+          "Nerve: phrenic C3-C5"
+        ],
+        "caption": "The diaphragm pulls on its central tendon to draw air in."
+      }
+    },
+    {
+      "id": "gluteus-medius-minimus",
+      "title": "Gluteus medius and minimus",
+      "body": "Origin: gluteus medius arises from the outer surface of the ilium between the anterior and posterior gluteal lines; gluteus minimus arises between the anterior and inferior gluteal lines. Insertion: medius onto the lateral surface of the greater trochanter, minimus onto its anterior surface. Actions: abduct the hip; the anterior fibers also medially rotate it. During single leg stance they hold the pelvis level. Nerve: superior gluteal nerve (L4, L5, S1). Clinical note: in a positive Trendelenburg sign the pelvis drops on the side opposite the weak (stance) leg.",
+      "check": {
+        "question": "In a positive Trendelenburg sign, which side of the pelvis drops?",
+        "options": [
+          "The side opposite the weak stance leg",
+          "The same side as the weak stance leg",
+          "Neither side, the trunk simply rotates"
+        ],
+        "answer": 0
+      },
+      "why": "These two muscles keep the pelvis level when you stand on one leg, so their nerve and the Trendelenburg sign are classic gait exam points.",
+      "example": "A patient stands on the right leg only, and the left side of the pelvis sags downward. The right gluteus medius and minimus, which insert on the greater trochanter, are not holding the pelvis level, pointing to a problem with the right superior gluteal nerve (L4, L5, S1) or the muscles themselves. The sign is named for the side of the sagging pelvis being opposite the weak muscles.",
+      "explain": "Explain in your own words why standing on one leg needs gluteus medius and minimus, and what the Trendelenburg sign shows.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: outer ilium",
+          "Insertion: trochanter",
+          "Action: abducts hip",
+          "Nerve: sup. gluteal"
+        ],
+        "caption": "Gluteus medius and minimus: abduct the hip and level the pelvis."
+      }
+    },
+    {
+      "id": "tibialis-anterior",
+      "title": "Tibialis anterior",
+      "body": "Origin: lateral condyle and upper two thirds of the lateral surface of the tibia, and the interosseous membrane. Insertion: medial cuneiform and the base of the first metatarsal. Actions: dorsiflexes the ankle and inverts the foot. Nerve: deep fibular (peroneal) nerve (L4 and L5). Clinical note: damage to the common fibular nerve, for example at the neck of the fibula, weakens dorsiflexion and causes foot drop.",
+      "check": {
+        "question": "Which movement is the main action of tibialis anterior?",
+        "options": [
+          "Plantar flexion",
+          "Dorsiflexion with inversion",
+          "Eversion with plantar flexion"
+        ],
+        "answer": 1
+      },
+      "why": "Tibialis anterior lifts the foot during the swing phase of walking, so its action and nerve explain foot drop and a high stepping gait.",
+      "example": "A patient catches the toes on the ground while walking and lifts the knee high to clear the foot. The foot cannot be pulled up because tibialis anterior, the main dorsiflexor, is weak. An injury to the common fibular nerve at the neck of the fibula spares the thigh muscles but affects the deep fibular nerve (L4 and L5) that supplies it.",
+      "explain": "Explain how tibialis anterior lifts the foot, and why damage to the fibular nerve produces foot drop.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: lateral tibia",
+          "Insertion: cuneiform",
+          "Action: dorsiflexes",
+          "Nerve: deep fibular"
+        ],
+        "caption": "Tibialis anterior: dorsiflexes and inverts the foot."
+      }
+    },
+    {
+      "id": "sternocleidomastoid",
+      "title": "Sternocleidomastoid",
+      "body": "Origin: the sternal head from the manubrium of the sternum and the clavicular head from the medial third of the clavicle. Insertion: mastoid process of the temporal bone and the lateral half of the superior nuchal line. Actions: one side tilts the head to the same side and rotates the face to the opposite side; both sides together flex the neck. Nerve: motor supply from the spinal accessory nerve (cranial nerve XI). Clinical note: congenital torticollis involves a shortened sternocleidomastoid.",
+      "check": {
+        "question": "When the right sternocleidomastoid contracts alone, the face turns toward the...",
+        "options": [
+          "Front, with no rotation",
+          "Right side",
+          "Left side"
+        ],
+        "answer": 2
+      },
+      "why": "Sternocleidomastoid divides the neck into anterior and posterior triangles and is a key landmark, and its spinal accessory supply is a standard cranial nerve exam question.",
+      "example": "A person turns the head to look over the left shoulder. The right sternocleidomastoid is the main muscle working, since one side rotates the face to the opposite side. If the spinal accessory nerve (cranial nerve XI) were injured on the right, turning the face to the left would be weak and the muscle would look flatter.",
+      "explain": "Explain why the muscle on one side turns the face to the opposite side, and name its nerve.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: manubrium",
+          "Insertion: mastoid",
+          "Action: rotates head",
+          "Nerve: CN XI accessory"
+        ],
+        "caption": "Sternocleidomastoid: tilts the head one way and turns the face the other."
+      }
+    },
+    {
+      "id": "masseter-temporalis",
+      "title": "Masseter and temporalis",
+      "body": "Masseter. Origin: zygomatic arch. Insertion: lateral surface of the ramus and the angle of the mandible. Action: elevates the mandible (closes the jaw). Temporalis. Origin: temporal fossa. Insertion: coronoid process and anterior border of the ramus of the mandible. Actions: elevates the mandible; the posterior fibers retract it. Nerve: both are supplied by the mandibular division of the trigeminal nerve (cranial nerve V3), through the masseteric and deep temporal nerves. Clinical note: you can feel both contract when you clench your teeth.",
+      "check": {
+        "question": "Which nerve supplies the muscles of mastication such as masseter and temporalis?",
+        "options": [
+          "Mandibular nerve (CN V3)",
+          "Maxillary nerve (CN V2)",
+          "Facial nerve (CN VII)"
+        ],
+        "answer": 0
+      },
+      "why": "These are the main jaw closing muscles, and their trigeminal V3 supply separates them from the facial muscles of expression in cranial nerve exams.",
+      "example": "A clinician asks a patient to clench the teeth and feels the muscle bulge over the angle of the jaw (masseter) and above the ear (temporalis). If the mandibular division of the trigeminal nerve were damaged on one side, the bulge there would be weaker and the jaw would clench with less force. The muscles of facial expression would still work because they are supplied by the facial nerve.",
+      "explain": "Explain how masseter and temporalis close the jaw, where each attaches, and which nerve supplies them.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: zygomatic arch",
+          "Insertion: mandible",
+          "Action: closes jaw",
+          "Nerve: CN V3"
+        ],
+        "caption": "Masseter and temporalis: elevate the mandible, supplied by CN V3."
+      }
+    },
+    {
+      "id": "knee-ligaments",
+      "title": "Knee ligaments: ACL, PCL, MCL, LCL",
+      "body": "ACL: from the anterior intercondylar area of the tibia to the medial surface of the lateral femoral condyle; it stops the tibia sliding forward and is torn by sudden pivoting or deceleration; tested by the Lachman or anterior drawer test. PCL: from the posterior intercondylar area of the tibia to the lateral surface of the medial femoral condyle; it stops the tibia sliding backward and is torn by a blow to the front of a bent knee. MCL: from the medial epicondyle of the femur to the medial tibia; it resists valgus force and is injured by a blow to the outer knee. LCL: from the lateral epicondyle of the femur to the head of the fibula; it resists varus force.",
+      "check": {
+        "question": "Which ligament prevents the tibia from sliding forward on the femur?",
+        "options": [
+          "Posterior cruciate ligament",
+          "Anterior cruciate ligament",
+          "Medial collateral ligament"
+        ],
+        "answer": 1
+      },
+      "why": "Knee ligament injuries are among the most common sports injuries, and each ligament is named for the direction of movement it controls.",
+      "example": "A footballer plants the foot, twists and feels the knee give way, and the tibia can be drawn forward on the femur in the Lachman test. That pattern fits an anterior cruciate ligament tear. A tackle to the outer side of the knee would instead strain the medial collateral ligament, which resists valgus force.",
+      "explain": "Explain in your own words what each of the four knee ligaments stops the knee from doing and one way each is injured.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "ACL: stops tibia fwd",
+          "PCL: stops tibia back",
+          "MCL: resists valgus",
+          "LCL: resists varus"
+        ],
+        "caption": "Cruciates control front to back sliding; collaterals control side to side bending."
+      }
+    },
+    {
+      "id": "pelvis-femur-landmarks",
+      "title": "Bony landmarks of the pelvis and femur",
+      "body": "Anterior superior iliac spine (ASIS): attachment of the inguinal ligament, sartorius and tensor fasciae latae; easy to palpate at the front of the pelvis. Ischial tuberosity: the sitting bone, origin of the hamstrings (except the short head of biceps femoris). Greater trochanter: the lateral bump of the upper femur, where gluteus medius and minimus insert. Linea aspera: a ridge on the back of the femoral shaft giving attachment to the adductors, the vasti and the short head of biceps femoris. Clinical note: the highest point of the iliac crest lies at about the level of L4.",
+      "check": {
+        "question": "Which landmark is the origin of most of the hamstrings?",
+        "options": [
+          "Greater trochanter",
+          "Linea aspera",
+          "Ischial tuberosity"
+        ],
+        "answer": 2
+      },
+      "why": "These landmarks are the palpable reference points for muscle attachments and for locating structures in lower limb examination and surface anatomy.",
+      "example": "A therapist asked to find the hamstring origin palpates the sitting bone under the buttock, the ischial tuberosity. To find where gluteus medius inserts, they feel the lateral bump on the upper thigh, the greater trochanter. A strain high at the back of the thigh points toward the origin, while pain at the front of the pelvis near the ASIS suggests sartorius or the inguinal ligament attachments.",
+      "explain": "Explain where you would find each of the four landmarks on a person and name one structure attached to each.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "ASIS: inguinal lig.",
+          "Ischial tub: hamstrings",
+          "Troch: glute med",
+          "Linea aspera: adductors"
+        ],
+        "caption": "Four bony landmarks and a key attachment at each."
+      }
     }
   ],
   "disclaimer": "Study aid only. Not medical advice and not a substitute for your textbook, instructor or clinical judgment."

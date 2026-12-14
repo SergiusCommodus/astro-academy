@@ -1,0 +1,48 @@
+{
+  "id": "day17",
+  "day": 17,
+  "theme": "Persuasion",
+  "word": {
+    "term": "gauge",
+    "pos": "verb",
+    "definition": "To estimate or judge something, such as feelings or interest.",
+    "example": "She paused to gauge how the audience was reacting."
+  },
+  "drill": {
+    "title": "Pace and pause",
+    "instructions": "Say three sentences about your favorite place slowly, with a deliberate two second pause after each, for about 40 seconds.",
+    "seconds": 40
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Inflation",
+    "explanation": "Inflation is the general rise in prices over time, so the same money buys less. If inflation is 10% and an item costs $50 today, it costs about 50 x 1.10 = $55 next year.",
+    "check": {
+      "question": "An item costs $50. After 10% inflation, what is its price?",
+      "options": [
+        "$51",
+        "$55",
+        "$60"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Supply and demand",
+    "explanation": "When many people want something (high demand) and little is available (low supply), prices tend to rise. When supply is large and demand is weak, prices tend to fall.",
+    "check": {
+      "question": "Demand for umbrellas jumps on a rainy day and supply stays the same. What tends to happen to price?",
+      "options": [
+        "It falls",
+        "It stays exactly the same",
+        "It rises"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 17 challenge",
+    "instructions": "Gauge your own pacing: explain supply and demand in 45 seconds using pauses, then say which pause worked best."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "day29",
+  "day": 29,
+  "theme": "Mastery",
+  "word": {
+    "term": "viable",
+    "pos": "adj.",
+    "definition": "Capable of working or succeeding in practice.",
+    "example": "After testing the numbers, we decided the plan was financially viable."
+  },
+  "drill": {
+    "title": "Teach a child drill",
+    "instructions": "Explain one idea you learned this month to an imaginary ten year old, using a simple comparison and no jargon, in 90 seconds.",
+    "seconds": 90
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Ohm's law",
+    "explanation": "Ohm's law says voltage equals current times resistance, V = I x R. So current is I = V / R. A 12 volt battery across a 4 ohm resistor drives 12 / 4 = 3 amperes. Higher resistance means less current for the same voltage.",
+    "check": {
+      "question": "A 12 V battery is connected to a 4 ohm resistor. What is the current?",
+      "options": [
+        "8 A",
+        "3 A",
+        "48 A"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Brainstorm then filter",
+    "explanation": "AI is good at generating many ideas fast, such as 20 names or 10 marketing angles. But you must judge them: check whether each is viable, original and true. Treat AI as a brainstorming partner, not the decision maker.",
+    "check": {
+      "question": "What is the best way to use AI for ideas?",
+      "options": [
+        "Generate many, then judge them yourself",
+        "Pick its first idea",
+        "Never use AI for ideas"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 29 challenge",
+    "instructions": "Teach a ten year old what makes an idea viable, using Ohm's law as a comparison, for example voltage as push and resistance as a narrow pipe."
+  }
+}

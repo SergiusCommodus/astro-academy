@@ -1,0 +1,48 @@
+{
+  "id": "day18",
+  "day": 18,
+  "theme": "Persuasion",
+  "word": {
+    "term": "hypothesis",
+    "pos": "noun",
+    "definition": "A testable explanation or prediction that has not yet been proven.",
+    "example": "Her hypothesis was that plants grow taller with more light."
+  },
+  "drill": {
+    "title": "Both sides",
+    "instructions": "Argue for a topic like 'homework should be shorter' for 30 seconds, then argue against it for 30 seconds.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Speed of sound",
+    "explanation": "Sound travels through air at about 343 m/s. Count the seconds between lightning and thunder: 3 seconds means about 3 x 343 = 1029 m, roughly 1 km away.",
+    "check": {
+      "question": "At 343 m/s, how far does sound travel in 2 seconds?",
+      "options": [
+        "686 m",
+        "172 m",
+        "1372 m"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Privacy and AI",
+    "explanation": "Do not paste passwords, ID numbers or other people's private details into an AI tool. Treat chats as something that could be stored or seen. Remove names and numbers first.",
+    "check": {
+      "question": "Which should you NOT paste into an AI chat?",
+      "options": [
+        "A public poem",
+        "Your bank password",
+        "A general question about recipes"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 18 challenge",
+    "instructions": "State a hypothesis about how sound or privacy works, then argue it for 45 seconds."
+  }
+}

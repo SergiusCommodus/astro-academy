@@ -175,6 +175,322 @@
       "why": "A short written routine makes safe AI use consistent, especially when you are busy or tired and more likely to skip steps.",
       "example": "A physician keeps a short checklist: 1) Role, task, context, format. 2) No identifiable patient data. 3) Is this tool approved? 4) State that the output is a draft for clinician review. 5) Verify facts in a trusted source. Before asking AI to reword an education handout, they run through it in under a minute.",
       "explain": "Write your own AI checklist for medicine in your own words and explain why each item is on it."
+    },
+    {
+      "id": "med-ai-note-drafting",
+      "title": "Drafting notes with approved AI tools",
+      "body": "Approved documentation tools, such as ambient scribes and dictation systems, can turn a conversation or dictation into a draft note. The clinician who signs the note remains responsible for every line. Review each draft for invented findings, missing history, wrong side or laterality, and statements credited to the wrong person. Use only tools your organization has approved for clinical data, and follow local rules about telling patients when a tool is listening.",
+      "check": {
+        "question": "An approved AI scribe drafts a note that includes an exam finding you do not remember performing. What should you do?",
+        "options": [
+          "Correct or remove it before signing, since you are responsible for the final note",
+          "Sign it, because the tool was approved by the organization",
+          "Leave it in and add a disclaimer at the bottom"
+        ],
+        "answer": 0
+      },
+      "why": "The signed note is a legal and clinical record, so any error an AI draft introduces becomes the signer's error.",
+      "example": "Sample prompt for practice with a made-up case: 'Role: documentation assistant. Task: turn this fictional dictation into a SOAP note. Context: adult with 3 days of cough, no fever, lungs clear, all invented for practice. Format: four headed sections, and write not documented for anything the dictation does not state.' The clinician checks every line against what actually happened, deletes one phrase the tool added, and only then signs.",
+      "explain": "Explain what you must check in an AI drafted note before signing, and why approval of the tool does not move responsibility away from you.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "AI drafts note",
+          "Clinician reads all",
+          "Correct errors",
+          "Clinician signs"
+        ],
+        "caption": "The clinician stays between the draft and the record."
+      }
+    },
+    {
+      "id": "med-ai-patient-comms",
+      "title": "Plain language patient communication with AI",
+      "body": "Patient materials are usually most useful when written at roughly a 6th to 8th grade reading level, with short sentences and no unexplained jargon. AI can rewrite clinical text into plain language quickly if you name the audience, reading level and length. It can also oversimplify, change the meaning, or strike the wrong tone, so a clinician must review the result for accuracy and fit before it reaches a patient. Never include identifiable patient details in a tool that is not approved for them.",
+      "check": {
+        "question": "Which request is most likely to give a usable patient handout draft?",
+        "options": [
+          "Make this simpler.",
+          "Rewrite for a 6th grade reading level, in 5 short sentences, no jargon, for adults, and I will review it.",
+          "Write the best handout possible."
+        ],
+        "answer": 1
+      },
+      "why": "Plain language helps patients understand and act on advice, and clinician review keeps the simplified wording accurate.",
+      "example": "Sample prompt: 'Role: patient educator. Task: rewrite the sentence Hypertension increases cardiovascular risk. Context: adults with no medical background. Format: one sentence at a 6th grade reading level.' The tool returns 'High blood pressure raises your chance of a heart attack or stroke.' The clinician confirms the meaning is intact, then adds practice specific advice in their own words.",
+      "explain": "Explain what to include in a prompt for plain language patient material and what you still check before giving it to a patient.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Hypertension increases cardiovascular risk.",
+        "after": "High blood pressure raises your chance of a heart attack or stroke."
+      }
+    },
+    {
+      "id": "med-ai-automation-bias",
+      "title": "Decision support limits and automation bias",
+      "body": "Automation bias is the tendency to favor a suggestion from an automated system, even when other available information disagrees. It causes errors of commission, such as following a wrong alert, and errors of omission, such as missing a problem because no alert fired. Decision support tools may not have been validated in your setting or for your patient population. Treat their output as one input, and compare it with your own assessment and the patient in front of you.",
+      "check": {
+        "question": "What is automation bias?",
+        "options": [
+          "Automating repetitive tasks to save time",
+          "Refusing to look at any computer generated output",
+          "Over-relying on an automated suggestion even when other evidence disagrees"
+        ],
+        "answer": 2
+      },
+      "why": "Accepting tool output without checking lets its errors reach patients, so independent clinical reasoning stays an essential safety layer.",
+      "example": "A risk tool shows a low score of 2 out of 10 for a fictional adult who is newly confused and breathing 28 times per minute. Those bedside findings are abnormal, since a typical adult resting rate is about 12 to 20. The clinician trusts the examination, escalates the evaluation, and notes that the tool may have missed something.",
+      "explain": "Explain automation bias in your own words and describe one habit that keeps you from deferring to a tool when the patient looks different.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Accept the score as it is",
+        "after": "Compare score with bedside findings"
+      }
+    },
+    {
+      "id": "med-ai-deidentify",
+      "title": "De-identification before using AI",
+      "body": "Under the HIPAA Safe Harbor method, de-identification means removing 18 types of identifiers. These include names, geographic units smaller than a state, all date elements except the year that relate to a person, phone numbers, record numbers, full face photos, and ages over 89, which are grouped as 90 or older. Removing only the name is not enough, because dates, small towns and unusual details can point to one person. Even de-identified text should go only into tools your organization allows, and local policy may be stricter.",
+      "check": {
+        "question": "A note drops the patient's name but keeps the admission date, a small town and an exact age of 94. Is it de-identified under Safe Harbor?",
+        "options": [
+          "No, the date, the small geographic unit and the age over 89 must also be removed or generalized",
+          "Yes, the name is the only identifier that matters",
+          "Yes, as long as the tool is private"
+        ],
+        "answer": 0
+      },
+      "why": "A name is only one of 18 identifier types, and leftover details can still point back to one person.",
+      "example": "Instead of pasting a note that says a fictional patient aged 94 from a small town was admitted on a specific date, a clinician writes: 'Role: clinical editor. Task: summarize this teaching case. Context: person aged 90 or older, rural setting, recent admission, fall with hip pain. Format: 4 bullets.' The identifying date, town and exact age are gone, and the tool is one the organization approved.",
+      "explain": "Explain why removing a name alone does not de-identify a note and name three other kinds of identifiers you would remove."
+    },
+    {
+      "id": "med-ai-bias-fairness",
+      "title": "Bias and fairness in medical AI models",
+      "body": "Models learn from past data, so groups that are underrepresented in that data, or that received unequal care in the past, may get worse predictions. An impressive overall accuracy can hide poor performance in a subgroup. Before relying on a tool, ask what populations it was developed and validated in, and whether results are reported by subgroup such as age, sex, race and ethnicity, and care setting. Keep monitoring performance in your own patients after adoption.",
+      "check": {
+        "question": "A vendor says its model has 93% overall accuracy. What is the best next question?",
+        "options": [
+          "Is the vendor large enough to trust?",
+          "How does it perform in each patient subgroup, including the one my patients belong to?",
+          "Can it replace human review for routine cases?"
+        ],
+        "answer": 1
+      },
+      "why": "Averages can hide groups the model serves poorly, which would widen health disparities if no one looks.",
+      "example": "Sample prompt: 'Role: clinical informatics reviewer. Task: list 5 questions to ask a vendor about subgroup performance of a triage model. Context: no patient data, general review. Format: numbered list.' Suppose a model is tested on 1000 people, 900 from group A with 864 correct and 100 from group B with 70 correct. Overall accuracy is 934 out of 1000, or 93.4%, yet group B accuracy is only 70%.",
+      "explain": "Explain how a model can look accurate overall yet still serve one group poorly, and what you would ask before adopting it.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Group A",
+            "value": 96
+          },
+          {
+            "label": "Group B",
+            "value": 70
+          },
+          {
+            "label": "Overall",
+            "value": 93
+          }
+        ],
+        "unit": "% accuracy"
+      }
+    },
+    {
+      "id": "med-sens-spec-ppv",
+      "title": "Sensitivity, specificity and predictive values",
+      "body": "Sensitivity is the proportion of people with the disease who test positive, and specificity is the proportion of people without it who test negative. Positive predictive value (PPV) is the chance of disease given a positive result, and negative predictive value (NPV) is the chance of no disease given a negative result. Sensitivity and specificity are properties of the test, but predictive values change with how common the disease is in the group tested. A 2x2 table of true and false positives and negatives lets you work out all four.",
+      "check": {
+        "question": "A test has 90% sensitivity and 90% specificity, and 10% of the people tested have the disease. About what share of positive results are true positives?",
+        "options": [
+          "90%",
+          "10%",
+          "50%"
+        ],
+        "answer": 2
+      },
+      "why": "Reading a positive result as if sensitivity alone gave the answer causes overestimating the chance of disease.",
+      "example": "Test 1000 people when 10% have the disease: 100 have it and 900 do not. With 90% sensitivity, 90 test positive and 10 are missed. With 90% specificity, 810 of the 900 test negative and 90 are false positives. PPV is 90 out of 180, which is 50%, and NPV is 810 out of 820, about 99%.",
+      "explain": "Explain what a 2x2 table shows and why PPV changes when the disease becomes more or less common.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "True positive",
+            "value": 90
+          },
+          {
+            "label": "False positive",
+            "value": 90
+          },
+          {
+            "label": "False negative",
+            "value": 10
+          },
+          {
+            "label": "True negative",
+            "value": 810
+          }
+        ],
+        "unit": "people out of 1000"
+      }
+    },
+    {
+      "id": "med-nnt-arr",
+      "title": "Absolute risk reduction and number needed to treat",
+      "body": "Absolute risk reduction (ARR) is the event rate in the control group minus the event rate in the treated group. Number needed to treat (NNT) is 1 divided by the ARR, which estimates how many people must be treated over the trial period for one additional person to benefit. Relative risk reduction can sound large even when the absolute benefit is small, because it ignores how common the event was to begin with. NNT depends on the baseline risk and the length of follow up, so it does not transfer unchanged to every patient.",
+      "check": {
+        "question": "An event occurs in 10% of the control group and 8% of the treated group. What is the NNT?",
+        "options": [
+          "50",
+          "20",
+          "5"
+        ],
+        "answer": 0
+      },
+      "why": "NNT shows the real size of a benefit and keeps a large looking relative reduction from overstating it.",
+      "example": "In a 5 year trial, 10 of 100 people in the control group and 6 of 100 in the treated group have an event. The relative risk reduction is 4 out of 10, which is 40%. The ARR is 10% minus 6%, which is 4 percentage points or 0.04, so the NNT is 1 divided by 0.04, which equals 25.",
+      "explain": "Explain the difference between relative and absolute risk reduction and show how you would calculate NNT.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Relative view: 40% fewer events",
+        "after": "Absolute view: 4 fewer per 100, NNT 25"
+      }
+    },
+    {
+      "id": "med-pvalue-ci",
+      "title": "Reading p-values and confidence intervals",
+      "body": "A p-value is the probability of seeing data at least as extreme as those observed if the null hypothesis were true. It is not the probability that the null hypothesis is true, and it says nothing about how large or important an effect is. A 95% confidence interval gives a range of values compatible with the data, and it also shows the precision of the estimate. If an interval for a difference includes 0, or for a ratio includes 1, the result is not statistically significant at the 5% level, which is different from showing that there is no effect.",
+      "check": {
+        "question": "A trial reports a 4 mmHg drop in blood pressure, 95% CI minus 9 to plus 1, p = 0.12. What is the best reading?",
+        "options": [
+          "The treatment has no effect",
+          "The data are compatible with anything from a large drop to a slight rise, so the result is inconclusive rather than proof of no effect",
+          "There is a 12% chance that the treatment does not work"
+        ],
+        "answer": 1
+      },
+      "why": "Misreading these statistics leads to dismissing real effects or overrating trivial ones, both of which change decisions.",
+      "example": "A huge trial of 20,000 people finds a 0.5 mmHg difference with p = 0.001. It is statistically significant but clinically trivial. A small trial of 40 people finds a 6 mmHg drop with p = 0.08 and a wide interval of roughly minus 1 to 13, which is not significant yet leaves a meaningful benefit possible.",
+      "explain": "Explain in your own words what a p-value does not tell you and how a confidence interval adds information."
+    },
+    {
+      "id": "med-sbar-handoff",
+      "title": "SBAR for clear handoffs",
+      "body": "SBAR is a structured way to communicate about a patient: Situation, Background, Assessment and Recommendation. Situation states who you are, who the patient is and the problem right now. Background gives the relevant history, Assessment gives your reading of the problem and how severe it is, and Recommendation states what you need and when. Structure keeps messages short and complete, especially when the listener is busy or the patient is deteriorating.",
+      "check": {
+        "question": "Which statement belongs under Recommendation?",
+        "options": [
+          "The patient was admitted yesterday with pneumonia.",
+          "Systolic blood pressure has fallen from 120 to 88 over three hours.",
+          "Please come and review the patient within 15 minutes and consider repeating the labs."
+        ],
+        "answer": 2
+      },
+      "why": "Handoff failures are a known contributor to patient harm, and a fixed structure reduces missing or buried information.",
+      "example": "Situation: I am calling about the patient in bed 4, whose systolic blood pressure is 88. Background: admitted yesterday with pneumonia, and it was 120 earlier today. Assessment: I am concerned the patient is becoming unstable. Recommendation: please come to see the patient within 15 minutes.",
+      "explain": "Explain what each letter in SBAR stands for and why ending with a clear request matters.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Situation",
+          "Background",
+          "Assessment",
+          "Recommendation"
+        ],
+        "caption": "Say the problem first and end with a clear request."
+      }
+    },
+    {
+      "id": "med-informed-consent",
+      "title": "Elements of informed consent",
+      "body": "Valid informed consent requires that the patient has decision making capacity, receives adequate disclosure, understands it, and decides voluntarily. Disclosure covers the nature and purpose of the proposed care, its material risks and expected benefits, and reasonable alternatives including doing nothing. Consent is an ongoing conversation, not just a signature on a form. Emergencies, minors and patients lacking capacity follow separate legal and institutional rules.",
+      "check": {
+        "question": "A patient signs after a hurried 30 second explanation and cannot describe what the procedure is for. What is missing?",
+        "options": [
+          "Understanding, since consent is a process of disclosure and comprehension rather than a signature alone",
+          "Nothing, because the signature completes consent",
+          "A second signature from the clinician"
+        ],
+        "answer": 0
+      },
+      "why": "Consent protects patient autonomy, and a form signed without understanding does not honor it.",
+      "example": "For a hypothetical elective procedure, a clinician explains its purpose, a 1 in 100 chance of infection, the expected benefit, and the alternatives, including no procedure. They then ask the patient to say it back in their own words, answer questions, and confirm no one is pressuring the patient. Only then do they document the discussion and obtain the signature.",
+      "explain": "Explain the elements of valid informed consent and why a signature alone does not prove it.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Check capacity",
+          "Disclose",
+          "Confirm understanding",
+          "Voluntary decision"
+        ],
+        "caption": "Consent is a conversation with a signature at the end."
+      }
+    },
+    {
+      "id": "med-screening-vs-diagnostic",
+      "title": "Screening versus diagnostic tests",
+      "body": "Screening looks for disease in people without symptoms, while diagnostic testing evaluates people who have symptoms or a positive screen. Screening tests are often chosen for high sensitivity so few cases are missed, and a positive screen needs a confirmatory diagnostic test. Because most people screened are healthy, even a good test can yield many false positives when the disease is uncommon. A screening program is worthwhile only if finding disease earlier actually improves outcomes.",
+      "check": {
+        "question": "Why is a positive result on a good screening test in a low prevalence group often a false positive?",
+        "options": [
+          "Sensitivity falls whenever prevalence falls",
+          "Few people have the disease, so false positives from the many healthy people can outnumber true positives",
+          "Screening tests are generally poorly made"
+        ],
+        "answer": 1
+      },
+      "why": "Knowing why many screen positives are false helps you explain results calmly and order confirmatory tests rather than act on a screen alone.",
+      "example": "Screen 10,000 people when 1% have the disease, so 100 are affected. With 90% sensitivity and 90% specificity, 90 of them test positive, and 990 of the 9,900 healthy people also test positive. Of 1,080 positives, only 90 are real, so PPV is about 8%.",
+      "explain": "Explain how screening differs from diagnostic testing and why most positive screens can be false when the disease is rare.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "1% prevalence",
+            "value": 8
+          },
+          {
+            "label": "10% prevalence",
+            "value": 50
+          },
+          {
+            "label": "30% prevalence",
+            "value": 79
+          }
+        ],
+        "unit": "% PPV, same test"
+      }
+    },
+    {
+      "id": "med-health-literacy-teachback",
+      "title": "Health literacy and teach-back",
+      "body": "Health literacy is the ability to find, understand and use health information, and many adults have difficulty with it regardless of their education. Illness, stress and unfamiliar terms can lower anyone's ability to take in instructions. Teach-back asks patients to explain the plan in their own words, framed as a check on how well you explained it rather than a test of the patient. If they miss something, you explain again in a different way and check again. Questions such as Do you understand? invite a reflex yes and do not confirm anything.",
+      "check": {
+        "question": "Which is a teach-back question?",
+        "options": [
+          "You have no questions, right?",
+          "Do you understand everything I said?",
+          "To make sure I explained this clearly, can you tell me how you will manage this at home?"
+        ],
+        "answer": 2
+      },
+      "why": "Patients forget or misunderstand much of what they hear, and teach-back finds gaps before they cause harm.",
+      "example": "A clinician gives a hypothetical patient 3 follow up instructions. The patient repeats back 2 of them correctly but misses the third, which is when to return sooner. The clinician re-explains that point with a simpler example and asks again, and the patient now states all 3.",
+      "explain": "Explain what teach-back is, why it is phrased as a check on your own explanation, and give one example question.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Explain in plain words",
+          "Patient says it back",
+          "Clarify any gaps",
+          "Check again"
+        ]
+      }
     }
   ]
 }

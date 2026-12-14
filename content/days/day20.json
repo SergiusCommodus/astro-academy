@@ -1,0 +1,48 @@
+{
+  "id": "day20",
+  "day": 20,
+  "theme": "Persuasion",
+  "word": {
+    "term": "leverage",
+    "pos": "noun",
+    "definition": "Using an advantage to get a bigger result.",
+    "example": "He used his writing skill as leverage to win the project."
+  },
+  "drill": {
+    "title": "Two minute talk",
+    "instructions": "Give a 2 minute talk on something you know well, with an opening hook, three points, and a closing ask.",
+    "seconds": 120
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Dividends",
+    "explanation": "A dividend is a share of profit some companies pay to shareholders, usually per share. If a company pays $0.25 per share and you hold 200 shares, you receive 200 x 0.25 = $50. Dividends are not guaranteed. General education only.",
+    "check": {
+      "question": "A company pays $0.25 per share. How much for 200 shares?",
+      "options": [
+        "$25",
+        "$50",
+        "$200"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Ask for sources",
+    "explanation": "AI can invent facts or sources that sound real. Ask it to name where claims come from, then check the sources yourself. If you cannot find a source, treat the claim as unverified.",
+    "check": {
+      "question": "AI cites a study. What should you do before trusting it?",
+      "options": [
+        "Assume it is real",
+        "Ask the AI if it is sure and stop there",
+        "Look up the study yourself"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 20 challenge",
+    "instructions": "Give a 2 minute talk that uses the word leverage, one concept from this week and a call to action."
+  }
+}

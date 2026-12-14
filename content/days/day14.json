@@ -1,0 +1,48 @@
+{
+  "id": "day14",
+  "day": 14,
+  "theme": "Structure",
+  "word": {
+    "term": "diligent",
+    "pos": "adj.",
+    "definition": "Careful and steady in effort; hardworking.",
+    "example": "A diligent student, he reviewed his notes every evening."
+  },
+  "drill": {
+    "title": "Describe an object",
+    "instructions": "Describe a pair of scissors in 45 seconds without saying its name, so a listener could guess it.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Diversification",
+    "explanation": "Diversification means spreading money across many holdings so one poor result matters less. If one company is only 5% of a portfolio and it falls 50%, the whole portfolio drops about 2.5%, not 50%. This is general education, not advice.",
+    "check": {
+      "question": "Why do investors diversify?",
+      "options": [
+        "To guarantee a profit",
+        "To reduce the impact of any one holding doing badly",
+        "To make prices go up"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Few shot examples",
+    "explanation": "Showing AI two or three examples of what you want helps it copy the pattern. For instance, give two product names in your style, then ask for five more. Examples often work better than long descriptions.",
+    "check": {
+      "question": "What is a few shot prompt?",
+      "options": [
+        "A prompt limited to three words",
+        "A prompt sent three times",
+        "A prompt that includes a few examples of the wanted output"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 14 challenge",
+    "instructions": "Describe the idea of diversification using an everyday object, like a basket of eggs, and mention one diligent habit an investor might have."
+  }
+}

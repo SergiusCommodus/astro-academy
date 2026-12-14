@@ -1,0 +1,48 @@
+{
+  "id": "day28",
+  "day": 28,
+  "theme": "Mastery",
+  "word": {
+    "term": "underscore",
+    "pos": "verb",
+    "definition": "To emphasize something and show that it is important.",
+    "example": "The accident underscores why we should always check the brakes."
+  },
+  "drill": {
+    "title": "Summary drill",
+    "instructions": "Summarize a video, article or chapter you know in exactly two sentences: what it was about and the one thing worth remembering, in 30 seconds.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Net worth",
+    "explanation": "Net worth is what you own minus what you owe: assets minus liabilities. With 50,000 in assets and 30,000 in debts, net worth is 20,000. Tracking it over time shows progress better than income alone.",
+    "check": {
+      "question": "Assets are 90,000 and liabilities are 60,000. What is net worth?",
+      "options": [
+        "150,000",
+        "30,000",
+        "60,000"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Cash flow versus profit",
+    "explanation": "Profit is sales minus costs on paper; cash flow is the money actually moving in and out. If you sell 1000 of goods on credit but pay 600 of costs now and customers have not yet paid, you show a profit of 400 but your cash is down 600. Many healthy businesses fail because cash runs out first.",
+    "check": {
+      "question": "A business paid 600 in costs but has not yet been paid. What is its cash position from this deal?",
+      "options": [
+        "Up 400",
+        "Unchanged",
+        "Down 600"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 28 challenge",
+    "instructions": "Summarize in two sentences how net worth or cash flow can underscore why timing of money matters."
+  }
+}

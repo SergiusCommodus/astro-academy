@@ -1,0 +1,314 @@
+{
+  "us-history": [
+    {
+      "id": "jacksonian-era",
+      "title": "The Age of Jackson",
+      "body": "Andrew Jackson won the presidency in 1828 after campaigns that drew far more white male voters than earlier elections, as many states had dropped property requirements for voting. Supporters saw this as a widening of democracy for ordinary citizens. Jackson also signed the Indian Removal Act in 1830, which authorized the government to negotiate the relocation of Native nations east of the Mississippi River to land in the West. The policy led to forced marches such as the Cherokee removal of 1838 and 1839, remembered as the Trail of Tears, in which thousands died. The era shows that expanding rights for some groups happened alongside the loss of rights for others.",
+      "check": {
+        "question": "What did the Indian Removal Act of 1830 authorize?",
+        "options": [
+          "Relocating Native nations from east of the Mississippi to western lands",
+          "Giving Native nations full voting rights",
+          "Ending all treaties with other countries"
+        ],
+        "answer": 0
+      },
+      "why": "Debates about who counts as a full participant in democracy began long before today, and this era shows how expanding rights for some can come at others' expense.",
+      "example": "Compare two results of the same years. In 1828 more white men voted than ever before because states had loosened property rules. In 1838 and 1839 the Cherokee were forced to march west, and thousands died along the way. Both happened under the same political order.",
+      "explain": "In one or two sentences, explain how the Jackson era widened democracy for some people while harming others.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "1828", "what": "Jackson wins the presidency" },
+          { "when": "1830", "what": "Indian Removal Act signed" },
+          { "when": "1838", "what": "Cherokee removal begins" },
+          { "when": "1839", "what": "Trail of Tears march ends" }
+        ],
+        "caption": "Wider voting and forced removal in the same era."
+      }
+    },
+    {
+      "id": "mexican-american-war",
+      "title": "Manifest destiny and the Mexican-American War",
+      "body": "Many Americans in the 1840s believed the country was destined to spread across the continent, an idea called manifest destiny. The United States annexed Texas in 1845, and a dispute over its southern border helped start war with Mexico in 1846. The war ended with the Treaty of Guadalupe Hidalgo in 1848. Mexico gave up a huge region that included California and much of the Southwest, and the United States paid 15 million dollars. The new land also sharpened the national argument over whether slavery would be allowed to spread into it.",
+      "check": {
+        "question": "Why did the new western land deepen conflict inside the United States?",
+        "options": [
+          "It had no settlers and nobody wanted it",
+          "Americans argued over whether slavery could expand into it",
+          "It made the country smaller than before"
+        ],
+        "answer": 1
+      },
+      "why": "The borders and cultures of the American West came out of this war, and the fight over slavery in new lands helped push the country toward civil war.",
+      "example": "Follow the chain from 1845 to 1848. Texas was annexed in 1845, war with Mexico began in 1846, and the Treaty of Guadalupe Hidalgo in 1848 gave the United States California and much of the Southwest for 15 million dollars. The question of slavery in those lands then became a leading political fight.",
+      "explain": "In one or two sentences, explain how the Mexican-American War changed the map and why that mattered for slavery.",
+      "diagram": {
+        "type": "flow",
+        "steps": ["Texas annexed 1845", "War begins 1846", "Treaty signed 1848", "Slavery dispute grows"],
+        "caption": "From annexation to a new national argument."
+      }
+    },
+    {
+      "id": "gilded-age",
+      "title": "The Gilded Age",
+      "body": "From roughly the 1870s to the 1890s, the United States industrialized quickly, with steel, oil and railroads creating huge fortunes. Business leaders such as Andrew Carnegie in steel and John D. Rockefeller in oil built giant companies that dominated their industries. Factory workers often faced long hours, low pay and dangerous conditions, which led to the growth of labor unions and strikes. Many people worried that a few companies controlled too much, so Congress passed the Sherman Antitrust Act in 1890 to outlaw monopolies and restraints of trade. The name Gilded Age suggests a glittering surface over serious social problems.",
+      "check": {
+        "question": "Why did Congress pass the Sherman Antitrust Act in 1890?",
+        "options": [
+          "To help companies merge into larger monopolies",
+          "To end all private business",
+          "To limit the power of monopolies that reduced competition"
+        ],
+        "answer": 2
+      },
+      "why": "Modern debates about big companies, worker protections and competition all trace back to how the country first reacted to industrial giants.",
+      "example": "The Sherman Antitrust Act was passed in 1890, but its real test came later. In 1911 the Supreme Court ruled that Standard Oil, Rockefeller's company, was an illegal monopoly and ordered it broken into 34 separate companies. The law gave the government a tool to act when competition was being squeezed out.",
+      "explain": "In one or two sentences, explain what the Gilded Age was and why people wanted to limit monopolies.",
+      "diagram": {
+        "type": "flow",
+        "steps": ["Industry booms", "Giant monopolies form", "Public demands limits", "Sherman Act 1890"],
+        "caption": "How industrial growth led to antitrust law."
+      }
+    },
+    {
+      "id": "progressive-era",
+      "title": "The Progressive Era",
+      "body": "Between about 1890 and 1920, reformers called Progressives worked to fix problems caused by rapid industrial growth, such as unsafe food, child labor and political corruption. Journalists nicknamed muckrakers exposed these problems to the public. Upton Sinclair's 1906 novel The Jungle described filthy conditions in meatpacking plants, and Congress responded that year with the Meat Inspection Act and the Pure Food and Drug Act. The 17th Amendment, ratified in 1913, let voters elect senators directly instead of state legislatures choosing them. The era shows how public pressure and reporting can lead to new laws.",
+      "check": {
+        "question": "What was a direct result of public outrage over The Jungle?",
+        "options": [
+          "Federal meat inspection and food safety laws in 1906",
+          "A ban on all novels about industry",
+          "The end of the meatpacking industry"
+        ],
+        "answer": 0
+      },
+      "why": "Food labels, workplace safety rules and direct elections all come from this period, and it is a model for how reporting can drive reform.",
+      "example": "Before 1913, state legislatures chose U.S. senators. After the 17th Amendment was ratified that year, voters in each state picked their own senators directly. Reformers argued this would make senators answer to the public and make bribery of legislators less effective.",
+      "explain": "In one or two sentences, explain what Progressive reformers wanted to fix and give one law or amendment that came from them.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "1906", "what": "The Jungle published" },
+          { "when": "1906", "what": "Meat Inspection Act passed" },
+          { "when": "1906", "what": "Pure Food and Drug Act passed" },
+          { "when": "1913", "what": "17th Amendment ratified" }
+        ],
+        "caption": "Key reforms of the Progressive Era."
+      }
+    },
+    {
+      "id": "womens-suffrage",
+      "title": "Women's suffrage",
+      "body": "The organized movement for women's voting rights in the United States began at the Seneca Falls Convention in New York in 1848. Over the following decades, activists such as Susan B. Anthony and Elizabeth Cady Stanton campaigned, lobbied and held marches. Some western states and territories allowed women to vote long before the nation did, starting with Wyoming Territory in 1869. The 19th Amendment, ratified in 1920, barred denying the vote on the basis of sex. It took more than seventy years from the first convention to reach that goal, and many women of color still faced barriers at the polls afterward.",
+      "check": {
+        "question": "What did the 19th Amendment do?",
+        "options": [
+          "Abolished slavery",
+          "Barred denying the vote because of sex",
+          "Allowed voting at age 18"
+        ],
+        "answer": 1
+      },
+      "why": "Voting rights were won through long organized effort, and the story shows how persistent campaigns can change the Constitution.",
+      "example": "Count the timeline. The Seneca Falls Convention met in 1848, Wyoming Territory gave women the vote in 1869, and the 19th Amendment was ratified in 1920. From 1848 to 1920 is 72 years of campaigning before women could vote nationwide.",
+      "explain": "In one or two sentences, explain how the women's suffrage movement achieved the 19th Amendment.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "1848", "what": "Seneca Falls Convention" },
+          { "when": "1869", "what": "Wyoming Territory lets women vote" },
+          { "when": "1920", "what": "19th Amendment ratified" }
+        ],
+        "caption": "Seventy-two years from first convention to amendment."
+      }
+    },
+    {
+      "id": "world-war-one",
+      "title": "The United States in World War I",
+      "body": "World War I began in Europe in 1914, and the United States stayed neutral at first. In early 1917 Germany resumed unrestricted submarine warfare, which put American ships and lives at risk, and the Zimmermann Telegram revealed a German proposal for an alliance with Mexico. President Woodrow Wilson asked Congress for a declaration of war, and the United States entered on April 6, 1917. American troops and supplies helped tip the balance, and the fighting stopped with an armistice on November 11, 1918. After the war, Wilson promoted a League of Nations, but the Senate did not approve the treaty that would have joined it.",
+      "check": {
+        "question": "Which German action in early 1917 helped push the United States toward war?",
+        "options": [
+          "Closing its borders to trade",
+          "Declaring war on Mexico",
+          "Resuming unrestricted submarine warfare"
+        ],
+        "answer": 2
+      },
+      "why": "The war marked the arrival of the United States as a world power, and the debate about joining international groups continues today.",
+      "example": "Look at the final stretch. The United States declared war on April 6, 1917, and the armistice came on November 11, 1918, about 19 months later. During that time American forces joined the fighting in France, and Germany faced fresh troops and supplies from across the Atlantic.",
+      "explain": "In one or two sentences, explain why the United States entered World War I and when the fighting ended.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "1914", "what": "War begins in Europe" },
+          { "when": "Jan 1917", "what": "Zimmermann Telegram revealed" },
+          { "when": "Apr 1917", "what": "U.S. declares war" },
+          { "when": "Nov 1918", "what": "Armistice ends the fighting" }
+        ],
+        "caption": "From neutrality to armistice."
+      }
+    },
+    {
+      "id": "great-depression-new-deal",
+      "title": "The Great Depression and the New Deal",
+      "body": "The stock market crash of October 1929 helped trigger the Great Depression, the worst economic downturn in modern American history. Thousands of banks failed and unemployment reached roughly 25 percent by 1933. President Franklin D. Roosevelt took office that year and launched a set of programs called the New Deal to provide relief, recovery and reform. These included the Federal Deposit Insurance Corporation, which insured bank deposits to stop panics, and the Social Security Act of 1935, which created old-age pensions and unemployment insurance. The New Deal expanded the role of the federal government in daily economic life, and people still debate how much it ended the Depression.",
+      "check": {
+        "question": "Why did the government create federal deposit insurance in 1933?",
+        "options": [
+          "To protect savers and stop people from rushing to pull money out of failing banks",
+          "To lower the price of food",
+          "To raise taxes on all workers"
+        ],
+        "answer": 0
+      },
+      "why": "Bank deposit insurance, Social Security and unemployment benefits all come from this era and still shape the financial safety net in people's lives.",
+      "example": "Imagine a worker in 1935 who loses their job at age 64. Before Social Security, they might have had no pension at all. After the Social Security Act of 1935, workers could look forward to retirement benefits funded through payroll contributions, and the law also set up unemployment insurance.",
+      "explain": "In one or two sentences, explain what caused the Great Depression to deepen and how the New Deal tried to respond.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "1929", "what": "Stock market crash" },
+          { "when": "1933", "what": "Roosevelt takes office" },
+          { "when": "1933", "what": "Bank deposit insurance created" },
+          { "when": "1935", "what": "Social Security Act signed" }
+        ],
+        "caption": "From crash to the New Deal safety net."
+      }
+    },
+    {
+      "id": "world-war-two",
+      "title": "The United States in World War II",
+      "body": "World War II began in Europe in 1939, and the United States stayed out until Japan attacked the naval base at Pearl Harbor, Hawaii, on December 7, 1941. Congress declared war on Japan the next day, and Germany and Italy then declared war on the United States. The country shifted its factories to war production and fought on two fronts, in Europe and in the Pacific. Allied forces landed in Normandy on June 6, 1944, known as D-Day, and Germany surrendered in May 1945. Japan surrendered in August and signed the formal surrender on September 2, 1945.",
+      "check": {
+        "question": "What event brought the United States directly into World War II?",
+        "options": [
+          "The D-Day landings in Normandy",
+          "The Japanese attack on Pearl Harbor",
+          "The end of the Great Depression"
+        ],
+        "answer": 1
+      },
+      "why": "The war reshaped the world order, led to American leadership in global institutions, and still influences how nations think about alliances and security.",
+      "example": "Take D-Day on June 6, 1944. About 156,000 Allied troops landed on the beaches of Normandy in France that day, opening a major front against Germany from the west. Less than a year later, in May 1945, Germany surrendered.",
+      "explain": "In one or two sentences, explain how the United States entered World War II and how the war ended.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "Dec 1941", "what": "Pearl Harbor attacked" },
+          { "when": "Jun 1944", "what": "D-Day landings in Normandy" },
+          { "when": "May 1945", "what": "Germany surrenders" },
+          { "when": "Sep 1945", "what": "Japan signs formal surrender" }
+        ],
+        "caption": "Main turning points for the United States."
+      }
+    },
+    {
+      "id": "cold-war",
+      "title": "The Cold War",
+      "body": "After World War II, the United States and the Soviet Union became rival superpowers with opposing political and economic systems. They never fought each other directly, but they competed through alliances, an arms race and conflicts in other countries. American policy of containment aimed to stop the spread of communism, and it included the Truman Doctrine of 1947 and the Marshall Plan of 1948, which sent aid to rebuild Western Europe. Tension peaked during the Cuban Missile Crisis in October 1962, when the two sides came close to nuclear war. The Cold War ended when the Soviet Union dissolved in December 1991.",
+      "check": {
+        "question": "What was the main goal of the policy of containment?",
+        "options": [
+          "To merge the United States and the Soviet Union",
+          "To end all trade with Europe",
+          "To stop communism from spreading to new countries"
+        ],
+        "answer": 2
+      },
+      "why": "Many modern alliances, nuclear treaties and international tensions come from this long rivalry, so it helps explain today's world politics.",
+      "example": "The Marshall Plan shows containment through aid rather than weapons. Starting in 1948, the United States sent about 13 billion dollars to help rebuild Western European economies. The idea was that countries with strong economies and stable lives would be less likely to turn to communism.",
+      "explain": "In one or two sentences, explain what containment meant during the Cold War and give one example of it.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "1947", "what": "Truman Doctrine announced" },
+          { "when": "1948", "what": "Marshall Plan begins" },
+          { "when": "1961", "what": "Berlin Wall built" },
+          { "when": "1962", "what": "Cuban Missile Crisis" },
+          { "when": "1991", "what": "Soviet Union dissolves" }
+        ],
+        "caption": "Major moments of the Cold War."
+      }
+    },
+    {
+      "id": "civil-rights-movement",
+      "title": "The civil rights movement",
+      "body": "In the mid-twentieth century, African Americans and their allies challenged legal segregation in the United States through court cases, boycotts, marches and civil disobedience. In Brown v. Board of Education in 1954, the Supreme Court ruled unanimously that segregated public schools were unconstitutional, rejecting the idea of separate but equal in education. The Montgomery bus boycott began in December 1955 after Rosa Parks was arrested and lasted 381 days. Congress then passed the Civil Rights Act of 1964, which banned discrimination in public places and employment, and the Voting Rights Act of 1965, which protected the right to vote. Martin Luther King Jr. was one of the movement's best known leaders.",
+      "check": {
+        "question": "What idea did Brown v. Board of Education reject for public schools?",
+        "options": [
+          "Separate but equal",
+          "Equal protection",
+          "Freedom of speech"
+        ],
+        "answer": 0
+      },
+      "why": "Laws about equal treatment in schools, workplaces and voting come from this movement, and its methods still shape how people organize for change.",
+      "example": "Look at the Montgomery bus boycott. Starting in December 1955, thousands of Black residents of Montgomery, Alabama, refused to ride city buses and organized carpools instead. It lasted 381 days, until a Supreme Court decision in late 1956 led to the end of bus segregation in the city.",
+      "explain": "In one or two sentences, explain how the civil rights movement used both courts and public action to change the law.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "1954", "what": "Brown v. Board of Education" },
+          { "when": "1955", "what": "Montgomery bus boycott begins" },
+          { "when": "1964", "what": "Civil Rights Act passed" },
+          { "when": "1965", "what": "Voting Rights Act passed" }
+        ],
+        "caption": "From court ruling to federal laws."
+      }
+    },
+    {
+      "id": "vietnam-watergate",
+      "title": "Vietnam and Watergate",
+      "body": "The United States became deeply involved in the Vietnam War in the 1960s, sending large numbers of combat troops after Congress passed the Gulf of Tonkin Resolution in 1964. The war divided Americans, and U.S. combat troops left after the Paris Peace Accords of January 1973, while the South Vietnamese capital fell to the North in April 1975. Meanwhile, a break-in at the Democratic National Committee offices at the Watergate complex in June 1972 led to an investigation of the Nixon White House. After the Supreme Court ordered President Richard Nixon to turn over recorded tapes, and with impeachment likely, he resigned on August 9, 1974. Many historians say these events lowered public trust in government.",
+      "check": {
+        "question": "Why did Richard Nixon resign in 1974?",
+        "options": [
+          "He lost an election to a rival",
+          "Tapes and evidence linked him to the cover-up and impeachment looked likely",
+          "He had finished his second term"
+        ],
+        "answer": 1
+      },
+      "why": "Questions about presidential power, honesty in government and when to go to war began shaping politics in this period and still come up in news today.",
+      "example": "Watch the Vietnam numbers. U.S. troop levels in Vietnam peaked at about 543,000 in 1969, and the Paris Peace Accords in January 1973 ended direct American combat involvement. Then Saigon fell on April 30, 1975, which showed that the war's outcome had not matched the hopes of earlier years.",
+      "explain": "In one or two sentences, explain how Vietnam and Watergate affected Americans' trust in government.",
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "1964", "what": "Gulf of Tonkin Resolution" },
+          { "when": "1972", "what": "Watergate break-in" },
+          { "when": "1973", "what": "Paris Peace Accords signed" },
+          { "when": "1974", "what": "Nixon resigns" },
+          { "when": "1975", "what": "Saigon falls" }
+        ],
+        "caption": "Two crises that shaped trust in government."
+      }
+    },
+    {
+      "id": "september-11-aftermath",
+      "title": "September 11 and its aftermath",
+      "body": "On September 11, 2001, terrorists hijacked four airplanes and attacked the World Trade Center in New York and the Pentagon near Washington, D.C., killing nearly 3,000 people. A fourth plane crashed in Pennsylvania after passengers tried to retake control. The United States responded by sending forces into Afghanistan in October 2001, where the al-Qaeda group behind the attacks had been based. At home, Congress passed the USA PATRIOT Act and created the Department of Homeland Security in 2002 to coordinate security agencies. Americans have debated since then how to balance safety with civil liberties and how long overseas military action should last.",
+      "check": {
+        "question": "Why was the Department of Homeland Security created in 2002?",
+        "options": [
+          "To manage the national school system",
+          "To collect federal income taxes",
+          "To bring security agencies together after the attacks"
+        ],
+        "answer": 2
+      },
+      "why": "Airport screening, surveillance laws and debates over liberty and security in everyday life all trace back to the response to these attacks.",
+      "example": "Think of air travel. In November 2001, Congress created the Transportation Security Administration, so airport screening became a federal responsibility rather than something handled by private companies hired by airlines. The change shows how one event can alter an everyday routine for millions of travelers.",
+      "explain": "In one or two sentences, explain how the September 11 attacks changed American security policy.",
+      "diagram": {
+        "type": "flow",
+        "steps": ["Attacks Sept 2001", "Afghanistan action", "New security laws", "Homeland Security 2002"],
+        "caption": "How the United States responded."
+      }
+    }
+  ]
+}

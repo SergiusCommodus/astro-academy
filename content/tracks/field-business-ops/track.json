@@ -175,6 +175,339 @@
       "why": "A short written routine makes safe, consistent AI use the default for you and your team instead of a matter of memory.",
       "example": "A sample checklist: 1) State role, task, context and format. 2) Leave out customer lists, pricing and contracts. 3) Use only company-approved tools. 4) Check any data the AI summarizes against the source. 5) Verify facts before they go in a plan or report. Post it in your team's shared notes.",
       "explain": "Write your own AI checklist for operations in 4 to 6 steps and explain which step protects the company most."
+    },
+    {
+      "id": "ops-action-items",
+      "title": "Meeting notes to action items",
+      "body": "Meeting notes often bury decisions and tasks inside long discussion. Ask AI to pull out three things: decisions made, action items, and open questions. Tell it to write 'not stated' when an owner or date is missing, because a guessed owner creates false accountability. Then compare the result with your notes and confirm owners with the attendees.",
+      "check": {
+        "question": "The notes never say who will update the vendor list. What should the AI output show?",
+        "options": [
+          "Owner: not stated",
+          "The person who spoke last as owner",
+          "The most senior attendee as owner"
+        ],
+        "answer": 0
+      },
+      "why": "Action items are where meetings turn into results, and a checked list with owners and dates stops tasks from being forgotten.",
+      "example": "Prompt: 'Role: operations coordinator. Task: list the decisions and action items from the pasted notes. Context: weekly planning meeting, names shortened to initials, no customer data. Format: table with action, owner, due date; write not stated if missing.' If your notes contain 7 commitments and the table shows 6, you re-read the notes and add the missing one before sending.",
+      "explain": "Explain how you would turn a meeting's notes into an action list with AI and what you would check before sharing it.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Paste notes",
+          "Extract actions",
+          "Check against notes",
+          "Confirm owners",
+          "Send the list"
+        ],
+        "caption": "AI extracts, people confirm."
+      }
+    },
+    {
+      "id": "ops-vendor-compare",
+      "title": "Compare vendors, then verify",
+      "body": "AI can quickly build a comparison table and a weighted score for vendors. But vendor prices, terms and capabilities that the AI supplies from memory may be outdated or invented. Give it the quotes or documents you already hold, and check every claim in the final table against the vendor's written quote. Agree the criteria and weights before you look at scores so the result is not shaped by a favorite.",
+      "check": {
+        "question": "The AI table says Vendor B includes free shipping. What is the best next step?",
+        "options": [
+          "Accept it because the table looks neat",
+          "Confirm it in Vendor B's written quote",
+          "Drop shipping from the comparison"
+        ],
+        "answer": 1
+      },
+      "why": "Vendor choices lock in cost and risk for years, so a tidy AI table is only useful once its claims are confirmed in writing.",
+      "example": "Prompt: 'Role: procurement analyst. Task: score three vendors using weights price 50%, delivery 30%, quality 20%, each rated 1 to 5. Context: ratings are mine, no real names. Format: table with the working shown.' Vendor A rated 4, 3, 5 scores 2.0 + 0.9 + 1.0 = 3.9 and Vendor B rated 5, 2, 3 scores 2.5 + 0.6 + 0.6 = 3.7. You recompute each score by hand and confirm every rating against the quotes.",
+      "explain": "Describe how you would use AI to compare vendors and list the facts you would verify before recommending one."
+    },
+    {
+      "id": "ops-data-cleanup",
+      "title": "Data cleanup with AI",
+      "body": "Operations data is often messy: names spelled several ways, mixed date formats, duplicate rows. AI can suggest cleanup rules, spreadsheet formulas or scripts, and you can often ask for the rule instead of pasting the data. Always work on a copy, test the rule on a small sample, and compare row counts before and after. Keep the original untouched so you can undo a mistake.",
+      "check": {
+        "question": "What is the best first step before applying an AI-suggested rule to a 5,000-row sheet?",
+        "options": [
+          "Run it on the original to save time",
+          "Delete all rows that look odd",
+          "Test it on a copy of about 20 rows and compare results"
+        ],
+        "answer": 2
+      },
+      "why": "Reports and decisions are built on this data, and one bad bulk change can quietly corrupt thousands of rows.",
+      "example": "Prompt: 'Role: spreadsheet expert. Task: give a formula that makes company names consistent. Context: names like Acme Co., ACME Co and acme co appear; no real data pasted. Format: formula plus a 3-line explanation.' After running the rule on a copy, 5,000 rows become 4,870, so 130 duplicates were merged. You spot check a sample of those 130 to confirm they were true duplicates.",
+      "explain": "Explain how you would clean a messy data set with AI help while protecting the original and checking the result.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Copy the data",
+          "Test rule on sample",
+          "Run on the copy",
+          "Count and spot check",
+          "Keep the original"
+        ],
+        "caption": "Never clean the only copy."
+      }
+    },
+    {
+      "id": "ops-automation-candidates",
+      "title": "Choosing what to automate",
+      "body": "Not every task is worth automating. Good candidates happen often, follow clear rules, use stable inputs and cause little harm if a mistake is caught. Poor candidates are rare, depend on judgment or carry high stakes. Estimate hours saved against build time, and keep a person checking the output at first. AI can help you list tasks and score them, but you supply the real frequency and time.",
+      "check": {
+        "question": "Which task is the best first automation candidate?",
+        "options": [
+          "Copying weekly order totals from a standard email into a tracking sheet",
+          "A one-off response to an annual audit",
+          "Negotiating contract terms with a key supplier"
+        ],
+        "answer": 0
+      },
+      "why": "Automating the right task frees hours every week, while automating the wrong one wastes build time or spreads errors faster.",
+      "example": "Prompt: 'Role: operations analyst. Task: score these 8 recurring tasks for automation, using frequency, rule clarity and risk if wrong. Context: I list task names and minutes only. Format: table, highest score first.' A task of 20 minutes done 5 times a week is 100 minutes a week, about 87 hours a year. If building it takes 10 hours, it pays back in about 6 weeks.",
+      "explain": "Pick a recurring task from your work and explain whether it is a good automation candidate and why.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "20 minutes by hand, 5 times a week",
+        "after": "Automated, 5 minute weekly check"
+      }
+    },
+    {
+      "id": "ops-ai-governance",
+      "title": "AI risk and governance",
+      "body": "Using AI at work carries risks: leaked confidential data, confident errors, biased output and over-reliance. Simple governance controls reduce them: an approved tool list, rules on what data may be entered, a named owner for each use, human review before anything reaches a customer or touches money, and a record of where AI is used. Controls should match the stakes, with the strictest review for legal, financial and customer-facing work.",
+      "check": {
+        "question": "Which control best reduces the chance that an AI error reaches a customer?",
+        "options": [
+          "A longer prompt",
+          "A named person reviews the output before it is sent",
+          "Using the tool only outside work hours"
+        ],
+        "answer": 1
+      },
+      "why": "Clear rules let your team use AI confidently, and a named reviewer means mistakes are caught before they cost money or trust.",
+      "example": "Prompt: 'Role: operations manager. Task: draft a one-page AI use policy. Context: 40-person company, no real data. Format: sections for approved tools, data rules, review step and owner.' A finished line might read: use case supplier emails, approved tool only, no prices or names, reviewer is the purchasing lead, usage logged monthly. Your legal or compliance lead should approve the final policy.",
+      "explain": "Describe three controls you would put in place for AI use in your team and the risk each one reduces.",
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Approve tools",
+          "Set data rules",
+          "Review outputs",
+          "Log and audit"
+        ],
+        "caption": "Governance is a repeating loop."
+      }
+    },
+    {
+      "id": "ops-littles-law",
+      "title": "Little's Law",
+      "body": "Little's Law links three measures of a stable process: the average number of items in the system equals the average arrival rate times the average time each item spends there. In symbols, L = lambda x W. It works for orders, tickets, patients or parts as long as the units match and the system is steady on average. You can rearrange it to find any one measure from the other two. A longer wait with the same arrivals means more work piling up.",
+      "check": {
+        "question": "A process holds 12 jobs on average and 4 jobs arrive per hour. What is the average time a job spends in the process?",
+        "options": [
+          "8 hours",
+          "48 hours",
+          "3 hours"
+        ],
+        "answer": 2
+      },
+      "why": "It turns a hard-to-see delay into simple arithmetic, so you can estimate lead time or work in progress from numbers you already track.",
+      "example": "A support desk receives 30 tickets a day and each ticket stays open an average of 2 days, so about 30 x 2 = 60 tickets are open at any time. If you count 90 open tickets with the same 30 arrivals a day, the average time open is 90 / 30 = 3 days. The queue grew because tickets are taking longer, not because more arrived.",
+      "explain": "Explain Little's Law in your own words and use it on a process from your work.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Arrival rate",
+          "x Time in system",
+          "= Items in system"
+        ],
+        "caption": "L = arrival rate x time."
+      }
+    },
+    {
+      "id": "ops-reorder-point",
+      "title": "Reorder point and safety stock",
+      "body": "The reorder point is the stock level that triggers a new order. It equals average demand per day times lead time in days, plus safety stock. Safety stock is the extra buffer that covers demand or supplier delays that run higher than average. More variable demand or deliveries call for more safety stock, but extra stock also costs money to hold. Use real sales and delivery history, and review the numbers regularly.",
+      "check": {
+        "question": "An item sells 20 a day, the lead time is 5 days and safety stock is 30. What is the reorder point?",
+        "options": [
+          "130",
+          "150",
+          "100"
+        ],
+        "answer": 0
+      },
+      "why": "Reordering too late causes stockouts and lost sales, while reordering too early ties up cash, so the formula sets a clear trigger.",
+      "example": "An item sells 40 a day and takes 6 days to arrive, so demand during lead time is 40 x 6 = 240 units. With 50 units of safety stock, the reorder point is 240 + 50 = 290. When stock drops to 290, place the order, and expect about 50 units left when it arrives if demand is average.",
+      "explain": "Explain the reorder point formula and why safety stock is added, using an item from your own operation.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Lead time demand",
+            "value": 240
+          },
+          {
+            "label": "Safety stock",
+            "value": 50
+          },
+          {
+            "label": "Reorder point",
+            "value": 290
+          }
+        ],
+        "unit": "units"
+      }
+    },
+    {
+      "id": "ops-raci",
+      "title": "Clear roles with RACI",
+      "body": "A RACI chart assigns each task or decision four possible roles. Responsible people do the work. Accountable is the single person who owns the result and approves it. Consulted people give input before a decision, and Informed people are told afterward. The most common faults are tasks with no Accountable person, or two, which leave no one clearly in charge.",
+      "check": {
+        "question": "How many people should be Accountable for one task?",
+        "options": [
+          "Two, so there is a backup",
+          "Exactly one",
+          "As many as are Responsible"
+        ],
+        "answer": 1
+      },
+      "why": "Unclear ownership causes dropped tasks and endless approval loops, and a short RACI chart settles who does, decides and needs to know.",
+      "example": "For the task 'approve a new supplier', the procurement analyst is Responsible, the procurement manager is Accountable, finance is Consulted and the warehouse lead is Informed. If a draft chart also marks the director as Accountable, you ask which one actually signs off and remove the other. You can ask AI to draft the first chart, then confirm it with the people named.",
+      "explain": "Build a short RACI for one task in your work and explain who is Accountable and why only one person should be.",
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Everyone owns it, so no one does",
+        "after": "One A, clear R, with C and I named"
+      }
+    },
+    {
+      "id": "ops-root-cause",
+      "title": "Root cause: 5 whys and fishbone",
+      "body": "Fixing a symptom lets the problem return, so root cause analysis looks for what produced it. The 5 whys method asks 'why' repeatedly until you reach a cause you can fix; it may take fewer or more than five questions. A fishbone diagram sorts possible causes into groups such as people, process, equipment, materials, environment and measurement. Any suspected cause should be checked with data, and a good root cause points to a missing or weak process step, not to blaming a person.",
+      "check": {
+        "question": "Which is the best place to stop a 5 whys chain about a wrong shipping label?",
+        "options": [
+          "The operator was careless",
+          "Mistakes happen sometimes",
+          "No check exists to catch a wrong label before shipping"
+        ],
+        "answer": 2
+      },
+      "why": "Finding the true cause lets you fix a problem once instead of firefighting it every week.",
+      "example": "A shipment left late because labels were not ready, because the label printer was offline, because a paper jam went unnoticed, because no one checks the printer at shift start. That last link is a process gap you can fix. The fix is a 2 minute start-of-shift printer check added to the opening routine.",
+      "explain": "Take a recurring problem from your work and write a 5 whys chain that ends in a fixable process cause.",
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Late shipment",
+          "Labels not ready",
+          "Printer offline",
+          "No shift-start check"
+        ],
+        "caption": "Stop at a cause you can fix."
+      }
+    },
+    {
+      "id": "ops-critical-path",
+      "title": "Critical path in a project",
+      "body": "The critical path is the longest chain of dependent tasks in a project, and it sets the shortest possible finish time. Tasks on it have no slack, so any delay moves the finish date by the same amount. Tasks off the path have slack, which is how long they can slip without delaying the project. To find it, add up the durations along every path from start to finish and take the longest.",
+      "check": {
+        "question": "A takes 2 days, then B (3 days) and C (5 days) run in parallel, then D takes 2 days. If B takes 2 extra days, what is the project length?",
+        "options": [
+          "9 days",
+          "11 days",
+          "7 days"
+        ],
+        "answer": 0
+      },
+      "why": "Knowing which tasks control the finish date shows where to add resources and where a delay is harmless.",
+      "example": "Task A takes 2 days, B takes 3 and C takes 5 (both after A), and D takes 2 after both finish. Path A, B, D is 2 + 3 + 2 = 7 days and path A, C, D is 2 + 5 + 2 = 9 days. The project takes 9 days, C is critical and B has 2 days of slack.",
+      "explain": "Describe a small project from your work, list its paths and name the critical path and one task with slack.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Path A, B, D",
+            "value": 7
+          },
+          {
+            "label": "Path A, C, D",
+            "value": 9
+          }
+        ],
+        "unit": "days"
+      }
+    },
+    {
+      "id": "ops-queue-utilization",
+      "title": "Utilization and waiting time",
+      "body": "Utilization is the share of time a resource is busy, found by dividing the arrival rate by the service rate. Waiting does not rise in step with it. As utilization approaches 100%, queues and delays grow very fast, especially when arrivals or job lengths vary. Keeping some spare capacity is therefore not waste, since it protects response times. This is why a team that looks fully busy often feels slow.",
+      "check": {
+        "question": "Why plan some spare capacity instead of running a team at 100% utilization?",
+        "options": [
+          "Idle time is always valuable",
+          "Waiting times grow sharply as utilization nears 100%",
+          "Queues disappear below 100%"
+        ],
+        "answer": 1
+      },
+      "why": "Planning around full utilization causes long delays for customers, so leaving room for variation keeps service predictable.",
+      "example": "Under a simple model with random arrivals and one server, average time in system is 1 divided by (service rate minus arrival rate). A desk serves 10 jobs an hour. At 5 arrivals an hour (50% busy) the average is 0.2 hours, or 12 minutes; at 9 arrivals (90%) it is 1 hour; at 9.5 arrivals (95%) it is 2 hours. Going from 50% to 95% busy multiplies the wait by 10.",
+      "explain": "Explain in your own words why a team at 95% utilization gives much slower service than one at 50%.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "50% busy",
+            "value": 12
+          },
+          {
+            "label": "90% busy",
+            "value": 60
+          },
+          {
+            "label": "95% busy",
+            "value": 120
+          }
+        ],
+        "unit": "minutes"
+      }
+    },
+    {
+      "id": "ops-sla-vendors",
+      "title": "Vendor SLAs and uptime math",
+      "body": "A service level agreement states what a vendor promises, how it is measured, how it is reported and what happens when it is missed, such as service credits. A promise without a measurement method or a remedy is only a hope. Percentages sound close but differ a lot in practice: 99% and 99.9% uptime are a tenfold gap in allowed downtime. Review vendor performance against the SLA on a regular schedule, and have legal check the contract wording.",
+      "check": {
+        "question": "A vendor promises 99% uptime over a 30-day month (720 hours). What is the most downtime allowed?",
+        "options": [
+          "0.72 hours",
+          "72 hours",
+          "7.2 hours"
+        ],
+        "answer": 2
+      },
+      "why": "Small differences in a promised percentage can mean hours of lost service, so reading the math protects your operation.",
+      "example": "A 30-day month has 720 hours. At 99% uptime, allowed downtime is 720 x 0.01 = 7.2 hours. At 99.5% it is 3.6 hours, and at 99.9% it is 0.72 hours, about 43 minutes. If a process loses money every hour a system is down, you compare those hours with the price difference between plans.",
+      "explain": "Explain what a good SLA should contain and work out the allowed downtime for one uptime percentage.",
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "99% uptime",
+            "value": 7.2
+          },
+          {
+            "label": "99.5% uptime",
+            "value": 3.6
+          },
+          {
+            "label": "99.9% uptime",
+            "value": 0.72
+          }
+        ],
+        "unit": "hours down"
+      }
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "id": "day13",
+  "day": 13,
+  "theme": "Structure",
+  "word": {
+    "term": "cohesive",
+    "pos": "adj.",
+    "definition": "Well connected so that the parts form a unified whole.",
+    "example": "The speaker gave a cohesive talk where every point built on the last."
+  },
+  "drill": {
+    "title": "Tell a story",
+    "instructions": "Tell a 90 second story about a time something went wrong, with a clear beginning, a turning point, and an ending.",
+    "seconds": 90
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Compound interest",
+    "explanation": "Compound interest means you earn interest on your earlier interest too. Put $100 at 10% a year: after year one you have $110, after year two $110 x 1.10 = $121, while simple interest would give only $120.",
+    "check": {
+      "question": "$200 earns 5% compound interest per year. How much after 2 years?",
+      "options": [
+        "$220.00",
+        "$221.00",
+        "$220.50"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Break even point",
+    "explanation": "The break even point is the number of sales where you stop losing money. Divide fixed costs by the profit on each unit. With $600 fixed costs and $6 profit per unit (price $10, cost $4), you break even at 600 / 6 = 100 units.",
+    "check": {
+      "question": "Fixed costs are $500 and each unit earns $5 profit. How many units to break even?",
+      "options": [
+        "100",
+        "50",
+        "500"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 13 challenge",
+    "instructions": "Tell a short story about a small business that reached its break even point, and use the word cohesive to describe how the team worked."
+  }
+}
