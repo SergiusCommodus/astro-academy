@@ -16,7 +16,6 @@
     "point": "Flexes elbow and supinates forearm",
     "any": [
      "supinat",
-     "flex",
      "palm",
      "elbow",
      "forearm"
@@ -27,17 +26,18 @@
     "any": [
      "musculocutaneous",
      "reflex",
-     "nerve",
-     "innervat"
+     "tendon",
+     "tested"
     ]
    },
    {
     "point": "Injury weakens flexion and reflex",
     "any": [
      "reflex",
-     "weak",
      "injured",
-     "nerve"
+     "flexion",
+     "supination",
+     "reduced"
     ]
    }
   ],
@@ -57,11 +57,9 @@
     "point": "Thirds flex, abduct, extend arm",
     "any": [
      "abduct",
-     "anterior",
      "middle",
      "posterior",
-     "extend",
-     "medial"
+     "extend"
     ]
    },
    {
@@ -69,8 +67,8 @@
     "any": [
      "axillary",
      "numb",
-     "nerve",
-     "suppl"
+     "skin",
+     "circumflex"
     ]
    },
    {
@@ -107,7 +105,6 @@
     "any": [
      "extens",
      "extend",
-     "flex",
      "thigh",
      "kick"
     ]
@@ -140,7 +137,6 @@
     "any": [
      "extens",
      "extend",
-     "rotat",
      "femur",
      "squat",
      "stand"
@@ -152,7 +148,7 @@
      "inferior",
      "superior",
      "medius",
-     "nerve"
+     "minimus"
     ]
    },
    {
@@ -162,8 +158,7 @@
      "stair",
      "climb",
      "struggl",
-     "rise",
-     "weak"
+     "rise"
     ]
    }
   ],
@@ -201,10 +196,10 @@
    {
     "point": "Subscapularis medially rotates arm",
     "any": [
-     "medial",
+     "medially",
      "inward",
-     "rotat",
-     "behind"
+     "behind",
+     "subscapularis"
     ]
    }
   ],
@@ -225,10 +220,8 @@
     "any": [
      "humerus",
      "groove",
-     "lateral",
      "intertubercular",
      "bicipital",
-     "insert",
      "converge"
     ]
    },
@@ -236,8 +229,6 @@
     "point": "Adducts and medially rotates; clavicular flexes",
     "any": [
      "adduct",
-     "medial",
-     "flex",
      "bench",
      "incline",
      "press"
@@ -247,9 +238,9 @@
     "point": "Medial and lateral pectoral nerves",
     "any": [
      "pectoral",
-     "nerve",
-     "suppl",
-     "innervat"
+     "nerves",
+     "supplied",
+     "heads"
     ]
    }
   ],
@@ -272,9 +263,7 @@
     "any": [
      "extend",
      "adduct",
-     "medial",
      "rotat",
-     "pull",
      "climb"
     ]
    },
@@ -282,8 +271,8 @@
     "point": "Thoracodorsal nerve supplies it",
     "any": [
      "thoracodorsal",
-     "nerve",
-     "suppl",
+     "supplies",
+     "damage",
      "weaken"
     ]
    },
@@ -313,7 +302,6 @@
     "point": "Extend hip and flex knee",
     "any": [
      "extend",
-     "flex",
      "cross",
      "both",
      "thigh",
@@ -377,10 +365,9 @@
     "point": "Tibial nerve supplies it",
     "any": [
      "tibial",
-     "reflex",
-     "jerk",
-     "nerve",
-     "root"
+     "supplied",
+     "gastrocnemius",
+     "calf"
     ]
    }
   ],
@@ -422,7 +409,7 @@
      "femoral",
      "ventral",
      "rami",
-     "nerve"
+     "supplied"
     ]
    }
   ],
@@ -434,7 +421,6 @@
      "tubercle",
      "scapula",
      "humerus",
-     "posterior",
      "groove"
     ]
    },
@@ -444,7 +430,7 @@
      "olecranon",
      "ulna",
      "elbow",
-     "insert"
+     "inserts"
     ]
    },
    {
@@ -463,8 +449,7 @@
      "radial",
      "fractur",
      "reflex",
-     "wrist",
-     "nerve"
+     "wrist"
     ]
    }
   ],
@@ -488,7 +473,6 @@
      "depress",
      "shrug",
      "upward",
-     "upper",
      "lower"
     ]
    },
@@ -498,8 +482,7 @@
      "accessory",
      "spinal",
      "cranial",
-     "eleventh",
-     "nerve"
+     "supplies"
     ]
    },
    {
@@ -509,8 +492,7 @@
      "biopsy",
      "triangle",
      "shrug",
-     "superficial",
-     "posterior"
+     "superficial"
     ]
    }
   ],
@@ -521,8 +503,7 @@
      "ribs",
      "scapula",
      "border",
-     "costal",
-     "medial"
+     "costal"
     ]
    },
    {
@@ -542,8 +523,8 @@
     "any": [
      "long",
      "thoracic",
-     "nerve",
-     "lateral"
+     "supplies",
+     "chest"
     ]
    },
    {
@@ -552,8 +533,7 @@
      "wing",
      "surgery",
      "axillary",
-     "lymph",
-     "medial"
+     "lymph"
     ]
    }
   ],
@@ -562,7 +542,6 @@
     "point": "Originate from spinous processes C7-T5",
     "any": [
      "spinous",
-     "process",
      "vertebra",
      "minor",
      "major",
@@ -572,8 +551,6 @@
    {
     "point": "Insert on medial scapular border",
     "any": [
-     "medial",
-     "border",
      "scapula",
      "spine",
      "above",
@@ -587,8 +564,6 @@
      "squeez",
      "together",
      "downward",
-     "rotat",
-     "pull",
      "chest"
     ]
    },
@@ -598,8 +573,7 @@
      "dorsal",
      "scapular",
      "levator",
-     "nerve",
-     "weak"
+     "supplies"
     ]
    }
   ],
@@ -619,7 +593,6 @@
    {
     "point": "Flexes trunk and stabilizes pelvis",
     "any": [
-     "flex",
      "trunk",
      "crunch",
      "compress",
@@ -633,8 +606,7 @@
      "thoracoabdominal",
      "subcostal",
      "thoracic",
-     "lower",
-     "nerve"
+     "lower"
     ]
    },
    {
@@ -680,8 +652,7 @@
      "phrenic",
      "cervical",
      "neck",
-     "injury",
-     "nerve"
+     "injury"
     ]
    },
    {
@@ -723,8 +694,8 @@
     "any": [
      "superior",
      "gluteal",
-     "nerve",
-     "suppl"
+     "supplies",
+     "muscles"
     ]
    },
    {
@@ -734,8 +705,7 @@
      "opposite",
      "positive",
      "sags",
-     "drop",
-     "side"
+     "drop"
     ]
    }
   ],
@@ -757,7 +727,6 @@
      "dorsiflex",
      "invert",
      "lift",
-     "pull",
      "toes"
     ]
    },
@@ -768,8 +737,7 @@
      "peroneal",
      "deep",
      "common",
-     "neck",
-     "nerve"
+     "neck"
     ]
    },
    {
@@ -779,8 +747,7 @@
      "toes",
      "catch",
      "knee",
-     "clear",
-     "weak"
+     "clear"
     ]
    }
   ],
@@ -799,11 +766,9 @@
    {
     "point": "One side turns face opposite way",
     "any": [
-     "rotat",
      "opposite",
      "tilt",
      "turn",
-     "flex",
      "neck"
     ]
    },
@@ -813,7 +778,7 @@
      "accessory",
      "spinal",
      "cranial",
-     "nerve"
+     "supplies"
     ]
    },
    {
@@ -822,8 +787,7 @@
      "torticollis",
      "shorten",
      "congenital",
-     "flatter",
-     "weak"
+     "flatter"
     ]
    }
   ],
@@ -857,8 +821,7 @@
      "trigeminal",
      "mandibular",
      "masseteric",
-     "cranial",
-     "nerve"
+     "cranial"
     ]
    },
    {
@@ -887,7 +850,6 @@
    {
     "point": "PCL stops backward tibial sliding",
     "any": [
-     "posterior",
      "backward",
      "bent",
      "front",
@@ -897,7 +859,6 @@
    {
     "point": "MCL resists valgus force",
     "any": [
-     "medial",
      "valgus",
      "collateral",
      "outer",
@@ -910,7 +871,6 @@
     "any": [
      "varus",
      "fibula",
-     "lateral",
      "epicondyle",
      "head"
     ]
@@ -920,7 +880,6 @@
    {
     "point": "ASIS at front of pelvis",
     "any": [
-     "anterior",
      "superior",
      "inguinal",
      "sartorius",
@@ -944,7 +903,6 @@
     "any": [
      "trochanter",
      "greater",
-     "lateral",
      "medius",
      "minimus",
      "bump"
@@ -960,6 +918,620 @@
      "shaft",
      "ridge",
      "femoral"
+    ]
+   }
+  ],
+  "external-oblique": [
+   {
+    "point": "Ribs to linea alba, pubis, iliac crest",
+    "any": [
+     "ribs",
+     "linea",
+     "alba",
+     "pubic",
+     "tubercle",
+     "iliac",
+     "crest",
+     "aponeurosis"
+    ]
+   },
+   {
+    "point": "Rotates trunk to opposite side",
+    "any": [
+     "opposite",
+     "across",
+     "golfer",
+     "swing",
+     "twist"
+    ]
+   },
+   {
+    "point": "Both sides flex trunk, compress abdomen",
+    "any": [
+     "compress",
+     "brace",
+     "together",
+     "both",
+     "abdomen"
+    ]
+   },
+   {
+    "point": "Thoracoabdominal and subcostal nerves",
+    "any": [
+     "thoracoabdominal",
+     "subcostal",
+     "thoracic",
+     "lower"
+    ]
+   }
+  ],
+  "internal-oblique": [
+   {
+    "point": "Fibers run upward, perpendicular to external",
+    "any": [
+     "upward",
+     "forward",
+     "angles",
+     "perpendicular",
+     "external"
+    ]
+   },
+   {
+    "point": "Rotates trunk to same side",
+    "any": [
+     "same",
+     "pair",
+     "twist",
+     "together"
+    ]
+   },
+   {
+    "point": "Attaches thoracolumbar fascia, iliac crest, ribs",
+    "any": [
+     "thoracolumbar",
+     "iliac",
+     "crest",
+     "inguinal",
+     "ribs",
+     "linea",
+     "conjoint",
+     "pubic"
+    ]
+   },
+   {
+    "point": "Iliohypogastric and ilioinguinal nerves",
+    "any": [
+     "iliohypogastric",
+     "ilioinguinal",
+     "thoracoabdominal",
+     "subcostal"
+    ]
+   }
+  ],
+  "erector-spinae": [
+   {
+    "point": "Three columns lateral to medial",
+    "any": [
+     "iliocostalis",
+     "longissimus",
+     "spinalis",
+     "columns",
+     "three"
+    ]
+   },
+   {
+    "point": "Common origin sacrum, iliac crest, spinous",
+    "any": [
+     "sacrum",
+     "iliac",
+     "crest",
+     "spinous",
+     "tendon",
+     "lumbar",
+     "common"
+    ]
+   },
+   {
+    "point": "Extends spine; controls forward bending",
+    "any": [
+     "extend",
+     "vertebral",
+     "column",
+     "stand",
+     "eccentric",
+     "control",
+     "lengthen"
+    ]
+   },
+   {
+    "point": "Posterior rami of spinal nerves",
+    "any": [
+     "rami",
+     "segmental",
+     "ridges",
+     "spinal"
+    ]
+   }
+  ],
+  "brachialis": [
+   {
+    "point": "Flexes elbow in every forearm position",
+    "any": [
+     "every",
+     "position",
+     "pronat",
+     "rotation",
+     "workhorse",
+     "regardless"
+    ]
+   },
+   {
+    "point": "Attaches humerus to ulna",
+    "any": [
+     "ulna",
+     "ulnar",
+     "coronoid",
+     "tuberosity",
+     "humerus"
+    ]
+   },
+   {
+    "point": "Acts on ulna so not rotation-dependent",
+    "any": [
+     "ulna",
+     "biceps",
+     "depend",
+     "weaker",
+     "deep"
+    ]
+   },
+   {
+    "point": "Musculocutaneous plus small radial supply",
+    "any": [
+     "musculocutaneous",
+     "radial",
+     "dual",
+     "small"
+    ]
+   }
+  ],
+  "brachioradialis": [
+   {
+    "point": "Radial nerve despite flexing elbow",
+    "any": [
+     "radial",
+     "compartment",
+     "musculocutaneous",
+     "although",
+     "unusual"
+    ]
+   },
+   {
+    "point": "Strongest in thumb-up mid-position",
+    "any": [
+     "thumb",
+     "position",
+     "pronation",
+     "supination",
+     "neutral",
+     "hammer",
+     "strongest"
+    ]
+   },
+   {
+    "point": "Humeral ridge to distal radius",
+    "any": [
+     "supracondylar",
+     "ridge",
+     "humerus",
+     "radius",
+     "styloid",
+     "distal"
+    ]
+   },
+   {
+    "point": "Reflex and lateral forearm bulge",
+    "any": [
+     "reflex",
+     "bulge",
+     "tendon",
+     "tested",
+     "firm"
+    ]
+   }
+  ],
+  "teres-major": [
+   {
+    "point": "Adducts, extends, medially rotates arm",
+    "any": [
+     "adduct",
+     "extend",
+     "helper",
+     "latissimus"
+    ]
+   },
+   {
+    "point": "Scapular angle to humeral groove",
+    "any": [
+     "inferior",
+     "angle",
+     "scapula",
+     "intertubercular",
+     "groove",
+     "humerus",
+     "behind"
+    ]
+   },
+   {
+    "point": "Inferior border of quadrangular space",
+    "any": [
+     "quadrangular",
+     "space",
+     "axillary",
+     "circumflex",
+     "artery",
+     "boundary"
+    ]
+   },
+   {
+    "point": "Lower subscapular nerve",
+    "any": [
+     "lower",
+     "subscapular",
+     "supplied",
+     "innervation"
+    ]
+   }
+  ],
+  "pectoralis-minor": [
+   {
+    "point": "Ribs 3-5 to coracoid process",
+    "any": [
+     "ribs",
+     "coracoid",
+     "costal",
+     "cartilage",
+     "scapula",
+     "outer"
+    ]
+   },
+   {
+    "point": "Protracts and depresses scapula",
+    "any": [
+     "protract",
+     "depress",
+     "forward",
+     "downward",
+     "inspiration",
+     "punch"
+    ]
+   },
+   {
+    "point": "Medial pectoral nerve",
+    "any": [
+     "pectoral",
+     "supplied",
+     "innervation",
+     "medial"
+    ]
+   },
+   {
+    "point": "Divides axillary artery into parts",
+    "any": [
+     "axillary",
+     "artery",
+     "parts",
+     "first",
+     "second",
+     "third",
+     "divid",
+     "behind"
+    ]
+   }
+  ],
+  "sartorius": [
+   {
+    "point": "Produces cross-legged sitting",
+    "any": [
+     "cross",
+     "legged",
+     "tailor",
+     "sitting",
+     "ankle",
+     "opposite",
+     "position"
+    ]
+   },
+   {
+    "point": "ASIS to medial tibia, pes anserinus",
+    "any": [
+     "superior",
+     "iliac",
+     "tibia",
+     "anserinus",
+     "gracilis",
+     "semitendinosus"
+    ]
+   },
+   {
+    "point": "Flexes, abducts, laterally rotates hip",
+    "any": [
+     "abduct",
+     "laterally",
+     "rotat",
+     "knee"
+    ]
+   },
+   {
+    "point": "Femoral nerve supplies it",
+    "any": [
+     "femoral",
+     "quadriceps",
+     "shared",
+     "supplied"
+    ]
+   }
+  ],
+  "adductor-longus": [
+   {
+    "point": "Originates from pubis near symphysis",
+    "any": [
+     "pubis",
+     "pubic",
+     "crest",
+     "symphysis",
+     "body",
+     "angle",
+     "groin",
+     "strain"
+    ]
+   },
+   {
+    "point": "Inserts middle third of linea aspera",
+    "any": [
+     "linea",
+     "aspera",
+     "femur",
+     "middle",
+     "third",
+     "shaft"
+    ]
+   },
+   {
+    "point": "Adducts thigh",
+    "any": [
+     "adduct",
+     "thigh",
+     "flexion",
+     "squeez",
+     "together",
+     "inner"
+    ]
+   },
+   {
+    "point": "Anterior division of obturator nerve",
+    "any": [
+     "obturator",
+     "anterior",
+     "division",
+     "supplied"
+    ]
+   }
+  ],
+  "tensor-fasciae-latae": [
+   {
+    "point": "Originates ASIS and iliac crest",
+    "any": [
+     "superior",
+     "iliac",
+     "spine",
+     "crest",
+     "asis",
+     "outer"
+    ]
+   },
+   {
+    "point": "Tenses iliotibial tract to steady knee",
+    "any": [
+     "iliotibial",
+     "tract",
+     "condyle",
+     "tibia",
+     "tenses",
+     "steady"
+    ]
+   },
+   {
+    "point": "Abducts, medially rotates, flexes hip",
+    "any": [
+     "abduct",
+     "medially",
+     "rotat",
+     "tenses"
+    ]
+   },
+   {
+    "point": "Superior gluteal nerve",
+    "any": [
+     "superior",
+     "gluteal",
+     "supplied",
+     "gluteus"
+    ]
+   }
+  ],
+  "soleus": [
+   {
+    "point": "Crosses only ankle, so knee irrelevant",
+    "any": [
+     "knee",
+     "crosses",
+     "only",
+     "bent",
+     "straight",
+     "slackens",
+     "gastrocnemius"
+    ]
+   },
+   {
+    "point": "Fibula and tibia to calcaneus",
+    "any": [
+     "fibula",
+     "tibia",
+     "soleal",
+     "calcaneus",
+     "achilles",
+     "tendon",
+     "calcaneal"
+    ]
+   },
+   {
+    "point": "Plantar flexes; postural and calf pump",
+    "any": [
+     "plantar",
+     "postural",
+     "tipping",
+     "pump",
+     "venous",
+     "calf",
+     "standing"
+    ]
+   },
+   {
+    "point": "Tibial nerve supplies it",
+    "any": [
+     "tibial",
+     "supplied",
+     "gastrocnemius",
+     "calf"
+    ]
+   }
+  ],
+  "fibularis-longus": [
+   {
+    "point": "Everts the foot",
+    "any": [
+     "evert",
+     "outward",
+     "sole",
+     "turn",
+     "eversion"
+    ]
+   },
+   {
+    "point": "Tendon behind malleolus to first metatarsal",
+    "any": [
+     "malleolus",
+     "behind",
+     "under",
+     "cuneiform",
+     "metatarsal",
+     "arches"
+    ]
+   },
+   {
+    "point": "Arises from fibula head and shaft",
+    "any": [
+     "fibula",
+     "head",
+     "upper",
+     "thirds"
+    ]
+   },
+   {
+    "point": "Superficial fibular nerve",
+    "any": [
+     "superficial",
+     "fibular",
+     "common",
+     "branch",
+     "neck"
+    ]
+   }
+  ],
+  "levator-scapulae": [
+   {
+    "point": "Cervical transverse processes origin",
+    "any": [
+     "transverse",
+     "processes",
+     "tubercles",
+     "cervical"
+    ]
+   },
+   {
+    "point": "Inserts superior angle of scapula",
+    "any": [
+     "superior",
+     "angle",
+     "scapula",
+     "upper"
+    ]
+   },
+   {
+    "point": "Elevates and downwardly rotates scapula",
+    "any": [
+     "elevat",
+     "shrug",
+     "downward",
+     "glenoid",
+     "tilt",
+     "lift"
+    ]
+   },
+   {
+    "point": "Dorsal scapular and cervical nerves",
+    "any": [
+     "dorsal",
+     "scapular",
+     "cervical",
+     "stiff"
+    ]
+   }
+  ],
+  "platysma": [
+   {
+    "point": "Fascia over chest to mandible and lip",
+    "any": [
+     "fascia",
+     "pectoralis",
+     "deltoid",
+     "mandible",
+     "skin",
+     "mouth"
+    ]
+   },
+   {
+    "point": "Depresses lip, tenses neck skin",
+    "any": [
+     "depress",
+     "lower",
+     "tenses",
+     "taut",
+     "skin",
+     "downward",
+     "mouth"
+    ]
+   },
+   {
+    "point": "Cervical branch of facial nerve",
+    "any": [
+     "facial",
+     "cranial",
+     "cervical",
+     "branch",
+     "seventh"
+    ]
+   },
+   {
+    "point": "Not trigeminal, accessory or spinal nerve",
+    "any": [
+     "trigeminal",
+     "accessory",
+     "spinal",
+     "superficial",
+     "sheet",
+     "thin"
     ]
    }
   ]
@@ -983,8 +1555,7 @@
      "1210",
      "multipl",
      "second",
-     "each",
-     "year"
+     "each"
     ]
    },
    {
@@ -1095,8 +1666,7 @@
      "index",
      "stocks",
      "hundreds",
-     "basket",
-     "percent"
+     "basket"
     ]
    },
    {
@@ -1126,7 +1696,6 @@
     "any": [
      "yearly",
      "borrow",
-     "cost",
      "rate",
      "percentage"
     ]
@@ -1137,8 +1706,7 @@
      "times",
      "higher",
      "expens",
-     "interest",
-     "percent"
+     "interest"
     ]
    },
    {
@@ -1146,9 +1714,7 @@
     "any": [
      "carry",
      "balance",
-     "month",
      "charg",
-     "time",
      "accrue"
     ]
    },
@@ -1182,8 +1748,7 @@
      "utilis",
      "limit",
      "available",
-     "balances",
-     "percent"
+     "balances"
     ]
    },
    {
@@ -1205,9 +1770,7 @@
      "price",
      "rise",
      "increas",
-     "general",
-     "cost",
-     "time"
+     "general"
     ]
    },
    {
@@ -1367,7 +1930,6 @@
      "drop",
      "fall",
      "reduc",
-     "1000",
      "12500"
     ]
    },
@@ -1552,7 +2114,6 @@
      "ratio",
      "fees",
      "yearly",
-     "percent",
      "charge"
     ]
    },
@@ -1599,8 +2160,7 @@
      "maximum",
      "ceiling",
      "budget",
-     "stops",
-     "percent"
+     "stops"
     ]
    },
    {
@@ -1620,8 +2180,7 @@
      "vesting",
      "stay",
      "yours",
-     "fully",
-     "years"
+     "fully"
     ]
    }
   ],
@@ -1678,7 +2237,6 @@
      "deductible",
      "before",
      "first",
-     "1000",
      "cover",
      "upfront"
     ]
@@ -1780,8 +2338,7 @@
      "1200",
      "owing",
      "start",
-     "repayment",
-     "more"
+     "repayment"
     ]
    }
   ],
@@ -1830,6 +2387,634 @@
      "doubt"
     ]
    }
+  ],
+  "credit-reports-utilization": [
+   {
+    "point": "Report records accounts and payment history",
+    "any": [
+     "record",
+     "accounts",
+     "history",
+     "lenders",
+     "scoring",
+     "report",
+     "balances"
+    ]
+   },
+   {
+    "point": "Utilization is balances over limits",
+    "any": [
+     "utiliz",
+     "utilis",
+     "balances",
+     "divided",
+     "limits",
+     "ratio"
+    ]
+   },
+   {
+    "point": "Lower utilization looks safer",
+    "any": [
+     "lower",
+     "safer",
+     "paying",
+     "down",
+     "reduc",
+     "helps"
+    ]
+   },
+   {
+    "point": "Check report and dispute errors",
+    "any": [
+     "errors",
+     "dispute",
+     "request",
+     "check",
+     "mistake"
+    ]
+   }
+  ],
+  "minimum-payment-trap": [
+   {
+    "point": "Monthly interest nearly equals minimum",
+    "any": [
+     "interest",
+     "monthly",
+     "charged",
+     "slightly",
+     "larger"
+    ]
+   },
+   {
+    "point": "Little reduces the balance",
+    "any": [
+     "balance",
+     "reduc",
+     "toward",
+     "little",
+     "1990",
+     "shrink"
+    ]
+   },
+   {
+    "point": "Takes years and costs far more",
+    "any": [
+     "years",
+     "debt",
+     "borrowed",
+     "longer",
+     "costly",
+     "total"
+    ]
+   },
+   {
+    "point": "Extra above minimum cuts balance",
+    "any": [
+     "above",
+     "extra",
+     "straight",
+     "future",
+     "additional",
+     "reduces"
+    ]
+   }
+  ],
+  "mortgage-amortization": [
+   {
+    "point": "Equal payments split interest and principal",
+    "any": [
+     "equal",
+     "monthly",
+     "interest",
+     "principal",
+     "split",
+     "payments"
+    ]
+   },
+   {
+    "point": "Early payments are mostly interest",
+    "any": [
+     "early",
+     "large",
+     "1200",
+     "most",
+     "interest",
+     "balance"
+    ]
+   },
+   {
+    "point": "As balance falls interest shrinks",
+    "any": [
+     "falls",
+     "shrinks",
+     "lower",
+     "declin",
+     "smaller",
+     "years",
+     "later"
+    ]
+   },
+   {
+    "point": "Amortization schedule grows principal",
+    "any": [
+     "amortization",
+     "schedule",
+     "grows",
+     "later",
+     "principal",
+     "larger"
+    ]
+   }
+  ],
+  "dollar-cost-averaging": [
+   {
+    "point": "Same amount at regular intervals",
+    "any": [
+     "same",
+     "amount",
+     "regular",
+     "intervals",
+     "fixed",
+     "monthly",
+     "steady"
+    ]
+   },
+   {
+    "point": "Buys more shares when prices low",
+    "any": [
+     "shares",
+     "prices",
+     "cheap",
+     "fewer",
+     "drop"
+    ]
+   },
+   {
+    "point": "Average cost below average price",
+    "any": [
+     "average",
+     "below",
+     "simple",
+     "lower",
+     "higher"
+    ]
+   },
+   {
+    "point": "No guarantee, builds habit",
+    "any": [
+     "guarantee",
+     "profit",
+     "protect",
+     "losses",
+     "habit",
+     "guess"
+    ]
+   }
+  ],
+  "capital-gains": [
+   {
+    "point": "Gain is sale above basis",
+    "any": [
+     "profit",
+     "sell",
+     "basis",
+     "paid",
+     "price",
+     "gain"
+    ]
+   },
+   {
+    "point": "Unrealized gain is on paper",
+    "any": [
+     "unrealized",
+     "paper",
+     "rising",
+     "held",
+     "still",
+     "sold"
+    ]
+   },
+   {
+    "point": "Realized when you sell",
+    "any": [
+     "realized",
+     "sell",
+     "sold",
+     "locked",
+     "actual",
+     "taxable"
+    ]
+   },
+   {
+    "point": "Loss, and tax rules vary",
+    "any": [
+     "loss",
+     "taxed",
+     "rates",
+     "vary",
+     "rules",
+     "wages"
+    ]
+   }
+  ],
+  "social-security-idea": [
+   {
+    "point": "Funded by payroll taxes",
+    "any": [
+     "payroll",
+     "taxes",
+     "workers",
+     "funded",
+     "current",
+     "public"
+    ]
+   },
+   {
+    "point": "Claiming later pays larger monthly benefit",
+    "any": [
+     "later",
+     "larger",
+     "bigger",
+     "monthly",
+     "1300",
+     "delay"
+    ]
+   },
+   {
+    "point": "Claiming earlier pays smaller for more years",
+    "any": [
+     "earlier",
+     "smaller",
+     "years",
+     "sooner",
+     "longer"
+    ]
+   },
+   {
+    "point": "Break-even point after years",
+    "any": [
+     "break",
+     "point",
+     "after",
+     "years",
+     "48000",
+     "forgo"
+    ]
+   }
+  ],
+  "hsa-fsa": [
+   {
+    "point": "Set aside before income tax",
+    "any": [
+     "before",
+     "income",
+     "taxed",
+     "medical",
+     "regular",
+     "stretch",
+     "pretax"
+    ]
+   },
+   {
+    "point": "Tax avoided lowers effective cost",
+    "any": [
+     "avoid",
+     "1560",
+     "effectively",
+     "saves",
+     "marginal"
+    ]
+   },
+   {
+    "point": "FSA deadline; HSA balance stays",
+    "any": [
+     "deadline",
+     "forfeit",
+     "stays",
+     "balance",
+     "unspent",
+     "carries"
+    ]
+   },
+   {
+    "point": "HSA needs qualifying plan; limits change",
+    "any": [
+     "qualifying",
+     "health",
+     "plan",
+     "eligib",
+     "limits",
+     "rules"
+    ]
+   }
+  ],
+  "saving-for-college": [
+   {
+    "point": "Deposits plus growth on them",
+    "any": [
+     "deposits",
+     "growth",
+     "earns",
+     "return",
+     "compound",
+     "grows"
+    ]
+   },
+   {
+    "point": "Starting early gives more years",
+    "any": [
+     "early",
+     "young",
+     "years",
+     "longer",
+     "starting"
+    ]
+   },
+   {
+    "point": "Growth supplies a large share",
+    "any": [
+     "43200",
+     "77471",
+     "34271",
+     "supplies",
+     "roughly",
+     "totaling"
+    ]
+   },
+   {
+    "point": "Eases borrowing later",
+    "any": [
+     "borrowing",
+     "ease",
+     "predictable",
+     "expense",
+     "costs",
+     "monthly"
+    ]
+   }
+  ],
+  "budget-from-scratch": [
+   {
+    "point": "Start from take-home income",
+    "any": [
+     "take",
+     "home",
+     "income",
+     "start",
+     "3000"
+    ]
+   },
+   {
+    "point": "Every dollar gets a job; zero-based",
+    "any": [
+     "every",
+     "dollar",
+     "jobs",
+     "zero",
+     "assigned",
+     "planned",
+     "equals"
+    ]
+   },
+   {
+    "point": "Saving and debt payments count",
+    "any": [
+     "saving",
+     "savings",
+     "debt",
+     "payments",
+     "count",
+     "jobs"
+    ]
+   },
+   {
+    "point": "Fixed and variable costs; review monthly",
+    "any": [
+     "fixed",
+     "variable",
+     "rent",
+     "review",
+     "adjust",
+     "categories",
+     "actual"
+    ]
+   }
+  ],
+  "sinking-funds": [
+   {
+    "point": "Saves for known future expense",
+    "any": [
+     "known",
+     "future",
+     "expense",
+     "insurance",
+     "repairs",
+     "gifts",
+     "irregular"
+    ]
+   },
+   {
+    "point": "Divide cost by months until due",
+    "any": [
+     "divid",
+     "months",
+     "1500",
+     "monthly",
+     "small",
+     "separate"
+    ]
+   },
+   {
+    "point": "Emergency fund covers true surprises",
+    "any": [
+     "emergency",
+     "surprise",
+     "true",
+     "different",
+     "unexpected"
+    ]
+   }
+  ],
+  "lifestyle-inflation": [
+   {
+    "point": "Spending rises with income",
+    "any": [
+     "spending",
+     "rises",
+     "creeps",
+     "income",
+     "upgrade",
+     "creep"
+    ]
+   },
+   {
+    "point": "Savings rate can fall",
+    "any": [
+     "savings",
+     "rate",
+     "fall",
+     "saving",
+     "drops"
+    ]
+   },
+   {
+    "point": "Raise absorbed by spending",
+    "any": [
+     "4300",
+     "4600",
+     "raise",
+     "only",
+     "3400"
+    ]
+   },
+   {
+    "point": "Decide raise share in advance",
+    "any": [
+     "advance",
+     "decid",
+     "habits",
+     "counter",
+     "goes",
+     "adjust"
+    ]
+   }
+  ],
+  "real-returns": [
+   {
+    "point": "Nominal return ignores prices",
+    "any": [
+     "nominal",
+     "before",
+     "accounting",
+     "prices",
+     "percentage",
+     "earns"
+    ]
+   },
+   {
+    "point": "Real return subtracts inflation",
+    "any": [
+     "real",
+     "subtract",
+     "inflation",
+     "buying",
+     "power",
+     "after"
+    ]
+   },
+   {
+    "point": "Nominal minus inflation, or divide",
+    "any": [
+     "minus",
+     "divid",
+     "10388",
+     "shortcut",
+     "exact"
+    ]
+   },
+   {
+    "point": "Avoids feeling richer than you are",
+    "any": [
+     "richer",
+     "worth",
+     "grew",
+     "actually",
+     "judging",
+     "feeling"
+    ]
+   }
+  ],
+  "present-value": [
+   {
+    "point": "Money today can earn interest",
+    "any": [
+     "earn",
+     "today",
+     "interest",
+     "growth",
+     "rate"
+    ]
+   },
+   {
+    "point": "Present value is amount needed now",
+    "any": [
+     "present",
+     "amount",
+     "future",
+     "reach",
+     "discount",
+     "need"
+    ]
+   },
+   {
+    "point": "Future value divided by growth factor",
+    "any": [
+     "divid",
+     "formula",
+     "8219",
+     "10000",
+     "periods",
+     "rate"
+    ]
+   },
+   {
+    "point": "Higher rate or wait lowers it",
+    "any": [
+     "higher",
+     "longer",
+     "wait",
+     "smaller",
+     "periods",
+     "rate"
+    ]
+   }
+  ],
+  "identity-theft-prevention": [
+   {
+    "point": "Unique passwords limit breach damage",
+    "any": [
+     "unique",
+     "password",
+     "reuse",
+     "breach",
+     "expose",
+     "accounts"
+    ]
+   },
+   {
+    "point": "Review statements to spot charges early",
+    "any": [
+     "statements",
+     "review",
+     "monthly",
+     "unfamiliar",
+     "unnoticed",
+     "charges",
+     "early"
+    ]
+   },
+   {
+    "point": "Multi-factor authentication, never share codes",
+    "any": [
+     "multi",
+     "factor",
+     "authentication",
+     "codes",
+     "share",
+     "never"
+    ]
+   },
+   {
+    "point": "Freeze credit and act quickly",
+    "any": [
+     "freeze",
+     "credit",
+     "quickly",
+     "damage",
+     "limits",
+     "acting"
+    ]
+   }
   ]
  },
  "field-pt": {
@@ -1872,7 +3057,6 @@
     "point": "Draft handout from a general prompt",
     "any": [
      "draft",
-     "prompt",
      "plain",
      "general",
      "reading",
@@ -1907,7 +3091,6 @@
     "any": [
      "review",
      "clinical",
-     "check",
      "verify",
      "judg",
      "training",
@@ -1969,7 +3152,6 @@
     "point": "Check sources and guidelines yourself",
     "any": [
      "search",
-     "check",
      "guideline",
      "trusted",
      "source",
@@ -1983,8 +3165,7 @@
      "judgment",
      "professional",
      "accountab",
-     "draft",
-     "exam"
+     "draft"
     ]
    }
   ],
@@ -2149,7 +3330,6 @@
      "depend",
      "relevant",
      "goals",
-     "patient",
      "problem"
     ]
    }
@@ -2171,7 +3351,6 @@
     "any": [
      "specific",
      "length",
-     "format",
      "audience",
      "shorter",
      "bullets",
@@ -2195,7 +3374,6 @@
     "point": "Role, task, context, format prompt",
     "any": [
      "role",
-     "task",
      "context",
      "format",
      "prompt"
@@ -2216,7 +3394,6 @@
     "point": "Verify facts with trusted source",
     "any": [
      "verify",
-     "check",
      "facts",
      "source",
      "trusted",
@@ -2240,7 +3417,6 @@
     "point": "Role, task, context, constraints, format",
     "any": [
      "role",
-     "task",
      "context",
      "constraints",
      "format"
@@ -2275,7 +3451,6 @@
      "unsure",
      "remove",
      "swap",
-     "check",
      "uncertain"
     ]
    }
@@ -2311,7 +3486,6 @@
      "original",
      "confirm",
      "match",
-     "check",
      "against"
     ]
    },
@@ -2453,8 +3627,7 @@
      "names",
      "private",
      "privacy",
-     "keep",
-     "patient"
+     "keep"
     ]
    },
    {
@@ -2486,7 +3659,6 @@
    {
     "point": "About 60 and 40 percent",
     "any": [
-     "percent",
      "sixty",
      "forty",
      "about",
@@ -2780,6 +3952,673 @@
      "graded",
      "language",
      "reassur"
+    ]
+   }
+  ],
+  "pt-ai-scribe-consent": [
+   {
+    "point": "Tell patient what the tool does",
+    "any": [
+     "tell",
+     "explain",
+     "tool",
+     "listen",
+     "inform",
+     "recording"
+    ]
+   },
+   {
+    "point": "Get consent; patient may decline",
+    "any": [
+     "consent",
+     "decline",
+     "permission",
+     "policy",
+     "refuse"
+    ]
+   },
+   {
+    "point": "Use only approved tool with agreement",
+    "any": [
+     "approved",
+     "agreement",
+     "protected",
+     "handling",
+     "organiz",
+     "tool"
+    ]
+   },
+   {
+    "point": "Review, correct and sign draft note",
+    "any": [
+     "review",
+     "correct",
+     "errors",
+     "sign",
+     "wrong",
+     "invented"
+    ]
+   }
+  ],
+  "pt-ai-guideline-summary": [
+   {
+    "point": "Extract recommendations with grades",
+    "any": [
+     "recommend",
+     "grade",
+     "strength",
+     "evidence",
+     "quality",
+     "table"
+    ]
+   },
+   {
+    "point": "Ask for population and exclusions",
+    "any": [
+     "population",
+     "exclusion",
+     "covers",
+     "applies",
+     "adults",
+     "limit"
+    ]
+   },
+   {
+    "point": "AI can blur should versus may",
+    "any": [
+     "blur",
+     "should",
+     "drop",
+     "conditions",
+     "limited"
+    ]
+   },
+   {
+    "point": "Confirm in original and check date",
+    "any": [
+     "confirm",
+     "original",
+     "itself",
+     "date",
+     "publication"
+    ]
+   }
+  ],
+  "pt-ai-patient-scripts": [
+   {
+    "point": "Prompt for warm plain-language tone",
+    "any": [
+     "warm",
+     "plain",
+     "tone",
+     "reading",
+     "level",
+     "discourag"
+    ]
+   },
+   {
+    "point": "Include an open question",
+    "any": [
+     "question",
+     "concerns",
+     "share",
+     "invites",
+     "open",
+     "listen"
+    ]
+   },
+   {
+    "point": "Remove promises of outcome",
+    "any": [
+     "promise",
+     "guarantee",
+     "recovered",
+     "remove",
+     "honest",
+     "outcome",
+     "varies"
+    ]
+   },
+   {
+    "point": "Adapt to person; no identifiers",
+    "any": [
+     "adapt",
+     "person",
+     "identifiers",
+     "front",
+     "keep",
+     "tailor"
+    ]
+   }
+  ],
+  "pt-ai-validate-exercises": [
+   {
+    "point": "Check against examination findings",
+    "any": [
+     "examination",
+     "findings",
+     "assess",
+     "individual",
+     "judgment"
+    ]
+   },
+   {
+    "point": "Check precautions and contraindications",
+    "any": [
+     "precaution",
+     "contraindication",
+     "risks",
+     "safe",
+     "concern",
+     "flags"
+    ]
+   },
+   {
+    "point": "Check equipment and setting",
+    "any": [
+     "equipment",
+     "setting",
+     "home",
+     "chair",
+     "environment",
+     "space"
+    ]
+   },
+   {
+    "point": "Check cues are clear and safe",
+    "any": [
+     "instructions",
+     "cues",
+     "clear",
+     "alone",
+     "rewrite",
+     "poorly"
+    ]
+   }
+  ],
+  "pt-balance-vestibular-screen": [
+   {
+    "point": "Vision, vestibular, somatosensory inputs",
+    "any": [
+     "vision",
+     "vestibular",
+     "somatosens",
+     "proprioception",
+     "inner",
+     "joints",
+     "sensation"
+    ]
+   },
+   {
+    "point": "History: falls, vertigo, triggers, medications",
+    "any": [
+     "history",
+     "falls",
+     "vertigo",
+     "triggers",
+     "medications",
+     "episodes",
+     "lightheaded",
+     "spinning"
+    ]
+   },
+   {
+    "point": "Romberg, tandem, single leg tests",
+    "any": [
+     "romberg",
+     "tandem",
+     "stance",
+     "eyes",
+     "closed",
+     "single",
+     "reliance"
+    ]
+   },
+   {
+    "point": "Sudden severe symptoms need urgent referral",
+    "any": [
+     "urgent",
+     "sudden",
+     "severe",
+     "speech",
+     "double",
+     "referral",
+     "weakness"
+    ]
+   }
+  ],
+  "pt-berg-tug-interpretation": [
+   {
+    "point": "Berg: 14 tasks, total out of 56",
+    "any": [
+     "berg",
+     "tasks",
+     "scored",
+     "total",
+     "lower",
+     "poorer",
+     "balance"
+    ]
+   },
+   {
+    "point": "TUG timed in seconds",
+    "any": [
+     "timed",
+     "seconds",
+     "chair",
+     "walk",
+     "meters",
+     "turn",
+     "longer",
+     "stand"
+    ]
+   },
+   {
+    "point": "Cutoffs are guides that vary",
+    "any": [
+     "cutoff",
+     "guides",
+     "vary",
+     "population",
+     "setting",
+     "commonly"
+    ]
+   },
+   {
+    "point": "Single score needs context",
+    "any": [
+     "single",
+     "predict",
+     "history",
+     "examination",
+     "ceiling",
+     "interpret",
+     "conditions"
+    ]
+   }
+  ],
+  "pt-rom-end-feel": [
+   {
+    "point": "Active versus passive range",
+    "any": [
+     "active",
+     "passive",
+     "moves",
+     "record",
+     "limb",
+     "which"
+    ]
+   },
+   {
+    "point": "Bony end feel is hard",
+    "any": [
+     "bony",
+     "hard",
+     "abrupt",
+     "elbow",
+     "stops",
+     "extension"
+    ]
+   },
+   {
+    "point": "Soft tissue approximation is soft stop",
+    "any": [
+     "soft",
+     "tissue",
+     "approximation",
+     "calf",
+     "thigh",
+     "stop"
+    ]
+   },
+   {
+    "point": "Capsular is firm with slight give",
+    "any": [
+     "capsular",
+     "firm",
+     "give",
+     "stretch",
+     "shoulder",
+     "slight"
+    ]
+   }
+  ],
+  "pt-special-tests-reasoning": [
+   {
+    "point": "Sensitivity: true positives among diseased",
+    "any": [
+     "sensitivity",
+     "proportion",
+     "correctly",
+     "positive",
+     "condition"
+    ]
+   },
+   {
+    "point": "Specificity: true negatives among healthy",
+    "any": [
+     "specificity",
+     "without",
+     "negative",
+     "correctly",
+     "condition"
+    ]
+   },
+   {
+    "point": "SnNout and SpPin rule out or in",
+    "any": [
+     "snnout",
+     "sppin",
+     "rule",
+     "helps",
+     "negative",
+     "positive"
+    ]
+   },
+   {
+    "point": "Combine with history; probability shifts",
+    "any": [
+     "probability",
+     "before",
+     "history",
+     "clusters",
+     "combine",
+     "findings",
+     "certain"
+    ]
+   }
+  ],
+  "pt-tendon-healing-phases": [
+   {
+    "point": "Inflammatory phase clears debris",
+    "any": [
+     "inflammatory",
+     "debris",
+     "week",
+     "clears",
+     "first",
+     "repair"
+    ]
+   },
+   {
+    "point": "Proliferative phase lays weak collagen",
+    "any": [
+     "proliferative",
+     "collagen",
+     "disorganized",
+     "weaker",
+     "weeks",
+     "several"
+    ]
+   },
+   {
+    "point": "Remodeling aligns collagen over months",
+    "any": [
+     "remodel",
+     "months",
+     "matures",
+     "aligns",
+     "stress",
+     "align"
+    ]
+   },
+   {
+    "point": "Match load to phase",
+    "any": [
+     "load",
+     "controlled",
+     "loading",
+     "protocol",
+     "heavy",
+     "avoid",
+     "raise",
+     "demand"
+    ]
+   }
+  ],
+  "pt-wound-healing-basics": [
+   {
+    "point": "Hemostasis, inflammation, proliferation, maturation",
+    "any": [
+     "hemostasis",
+     "inflammation",
+     "proliferation",
+     "maturation",
+     "remodel",
+     "phases"
+    ]
+   },
+   {
+    "point": "Factors slowing healing",
+    "any": [
+     "infection",
+     "blood",
+     "diabetes",
+     "smoking",
+     "nutrition",
+     "pressure"
+    ]
+   },
+   {
+    "point": "Signs of infection",
+    "any": [
+     "redness",
+     "warmth",
+     "swelling",
+     "drainage",
+     "odor",
+     "fever",
+     "spreading"
+    ]
+   },
+   {
+    "point": "Measure, document, report",
+    "any": [
+     "measure",
+     "document",
+     "size",
+     "report",
+     "promptly",
+     "smaller",
+     "review"
+    ]
+   }
+  ],
+  "pt-gait-aid-fitting": [
+   {
+    "point": "Handle at wrist crease height",
+    "any": [
+     "height",
+     "wrist",
+     "crease",
+     "trochanter",
+     "upright",
+     "shoes",
+     "handle"
+    ]
+   },
+   {
+    "point": "Elbow bends about 20-30 degrees",
+    "any": [
+     "elbow",
+     "degrees",
+     "bends",
+     "gripping",
+     "range",
+     "angle"
+    ]
+   },
+   {
+    "point": "Hold cane opposite affected leg",
+    "any": [
+     "opposite",
+     "affected",
+     "hand",
+     "painful",
+     "wider",
+     "base",
+     "unloads"
+    ]
+   },
+   {
+    "point": "Crutches below axilla; weight on hands",
+    "any": [
+     "crutches",
+     "axilla",
+     "finger",
+     "widths",
+     "hands",
+     "nerves",
+     "pressure"
+    ]
+   }
+  ],
+  "pt-cardiopulmonary-precautions": [
+   {
+    "point": "Before: history, limits, resting vitals",
+    "any": [
+     "history",
+     "limits",
+     "resting",
+     "heart",
+     "pressure",
+     "oxygen",
+     "saturation",
+     "vital"
+    ]
+   },
+   {
+    "point": "During: symptoms, vitals, talk test",
+    "any": [
+     "monitor",
+     "symptoms",
+     "exertion",
+     "talk",
+     "sentence",
+     "vital",
+     "speak"
+    ]
+   },
+   {
+    "point": "Stop for chest pain, breathlessness, dizziness",
+    "any": [
+     "chest",
+     "breathless",
+     "dizziness",
+     "fainting",
+     "irregular",
+     "stop",
+     "rhythm"
+    ]
+   },
+   {
+    "point": "Beta blockers blunt heart rate",
+    "any": [
+     "beta",
+     "blockers",
+     "blunt",
+     "medicines",
+     "understate",
+     "effort"
+    ]
+   }
+  ],
+  "pt-motor-learning-feedback": [
+   {
+    "point": "Performance differs from learning",
+    "any": [
+     "performance",
+     "learning",
+     "retention",
+     "transfer",
+     "permanent",
+     "session",
+     "judged"
+    ]
+   },
+   {
+    "point": "Varied practice beats blocked practice",
+    "any": [
+     "blocked",
+     "varied",
+     "random",
+     "repeating",
+     "practice",
+     "vary",
+     "retention"
+    ]
+   },
+   {
+    "point": "Fade feedback gradually",
+    "any": [
+     "feedback",
+     "fading",
+     "frequent",
+     "gradually",
+     "attempts",
+     "cues",
+     "constant"
+    ]
+   },
+   {
+    "point": "Use external focus cues",
+    "any": [
+     "external",
+     "focus",
+     "effect",
+     "environment",
+     "attention",
+     "goal",
+     "push"
+    ]
+   }
+  ],
+  "pt-neuroplasticity-principles": [
+   {
+    "point": "Nervous system changes with experience",
+    "any": [
+     "nervous",
+     "change",
+     "structure",
+     "function",
+     "experience",
+     "injury",
+     "learning"
+    ]
+   },
+   {
+    "point": "Repetition, intensity, specific, meaningful, challenge",
+    "any": [
+     "repetition",
+     "intensity",
+     "specific",
+     "meaningful",
+     "challenge",
+     "effort",
+     "practice"
+    ]
+   },
+   {
+    "point": "Active early after stroke but continues",
+    "any": [
+     "stroke",
+     "early",
+     "weeks",
+     "continues",
+     "active",
+     "plasticity",
+     "afterwards"
+    ]
+   },
+   {
+    "point": "Learned nonuse from avoiding weak limb",
+    "any": [
+     "learned",
+     "nonuse",
+     "avoiding",
+     "limb",
+     "stops",
+     "stronger"
     ]
    }
   ]

@@ -874,6 +874,595 @@
      "record"
     ]
    }
+  ],
+  "dent-ai-recall-messages": [
+   {
+    "point": "Generic template, no clinical details",
+    "any": [
+     "generic",
+     "template",
+     "clinical",
+     "details",
+     "merge",
+     "placeholder"
+    ]
+   },
+   {
+    "point": "Set tone, length, reading level",
+    "any": [
+     "tone",
+     "warm",
+     "reading",
+     "level",
+     "length",
+     "short"
+    ]
+   },
+   {
+    "point": "Staff review and check consent rules",
+    "any": [
+     "review",
+     "consent",
+     "rules",
+     "accuracy",
+     "check",
+     "staff"
+    ]
+   },
+   {
+    "point": "No pressure, shame or prices",
+    "any": [
+     "pressure",
+     "shame",
+     "guilt",
+     "prices",
+     "claims"
+    ]
+   }
+  ],
+  "dent-ai-prior-auth": [
+   {
+    "point": "AI structures the letter template",
+    "any": [
+     "template",
+     "structure",
+     "letter",
+     "blanks",
+     "clear",
+     "complete"
+    ]
+   },
+   {
+    "point": "Clinical facts come from the chart",
+    "any": [
+     "chart",
+     "facts",
+     "clinician",
+     "diagnosis",
+     "findings",
+     "documented"
+    ]
+   },
+   {
+    "point": "Clinician verifies every statement",
+    "any": [
+     "verifies",
+     "verify",
+     "signs",
+     "checking",
+     "statement"
+    ]
+   },
+   {
+    "point": "Never invent findings or promise approval",
+    "any": [
+     "invent",
+     "invented",
+     "guaranteed",
+     "promise",
+     "approval",
+     "outcomes"
+    ]
+   }
+  ],
+  "dent-ai-transparency": [
+   {
+    "point": "Tell patients plainly about AI use",
+    "any": [
+     "plain",
+     "language",
+     "honest",
+     "tell",
+     "patients",
+     "notice"
+    ]
+   },
+   {
+    "point": "Clinician still reviews and decides",
+    "any": [
+     "clinician",
+     "reviews",
+     "review",
+     "decisions",
+     "signs"
+    ]
+   },
+   {
+    "point": "Patients can ask questions or decline",
+    "any": [
+     "questions",
+     "decline",
+     "request",
+     "possible"
+    ]
+   },
+   {
+    "point": "Check privacy policy and vendor agreement",
+    "any": [
+     "privacy",
+     "policy",
+     "vendor",
+     "agreement",
+     "consent"
+    ]
+   }
+  ],
+  "dent-ai-chart-audit": [
+   {
+    "point": "AI builds checklist or scoring sheet",
+    "any": [
+     "checklist",
+     "scoring",
+     "sheet",
+     "design",
+     "table",
+     "items"
+    ]
+   },
+   {
+    "point": "De-identify before sharing data",
+    "any": [
+     "identifiers",
+     "remove",
+     "names",
+     "birth",
+     "record",
+     "numbers"
+    ]
+   },
+   {
+    "point": "Use approved tool or private system",
+    "any": [
+     "approved",
+     "agreement",
+     "private",
+     "public",
+     "tool"
+    ]
+   },
+   {
+    "point": "Findings are leads for human review",
+    "any": [
+     "leads",
+     "human",
+     "reviewer",
+     "misread",
+     "review"
+    ]
+   }
+  ],
+  "dent-eruption-patterns": [
+   {
+    "point": "20 primary teeth, 32 permanent",
+    "any": [
+     "primary",
+     "permanent",
+     "baby",
+     "twenty",
+     "adults"
+    ]
+   },
+   {
+    "point": "First tooth around 6 months",
+    "any": [
+     "months",
+     "lower",
+     "central",
+     "incisor",
+     "first",
+     "appears"
+    ]
+   },
+   {
+    "point": "First permanent molars around age 6",
+    "any": [
+     "molar",
+     "molars",
+     "behind",
+     "predecessor"
+    ]
+   },
+   {
+    "point": "Timing varies, so assess delays",
+    "any": [
+     "varies",
+     "delay",
+     "assessment",
+     "widely",
+     "deadline"
+    ]
+   }
+  ],
+  "dent-gingivitis-periodontitis": [
+   {
+    "point": "Gingivitis: plaque inflammation, reversible",
+    "any": [
+     "gingivitis",
+     "inflammation",
+     "reversible",
+     "plaque",
+     "bleeding"
+    ]
+   },
+   {
+    "point": "Periodontitis: attachment and bone loss",
+    "any": [
+     "periodontitis",
+     "attachment",
+     "bone",
+     "loss",
+     "supporting"
+    ]
+   },
+   {
+    "point": "Radiographs and attachment tell them apart",
+    "any": [
+     "radiograph",
+     "attachment",
+     "pockets",
+     "probing",
+     "depths"
+    ]
+   },
+   {
+    "point": "Risk modifiers and dentist diagnoses",
+    "any": [
+     "smoking",
+     "diabetes",
+     "genetics",
+     "dentist",
+     "stages"
+    ]
+   }
+  ],
+  "dent-pulpal-diagnosis": [
+   {
+    "point": "Reversible: brief sensitivity that fades",
+    "any": [
+     "reversible",
+     "brief",
+     "sensitivity",
+     "fades",
+     "twinge",
+     "cold"
+    ]
+   },
+   {
+    "point": "Irreversible: lingering or spontaneous pain",
+    "any": [
+     "irreversible",
+     "lingering",
+     "spontaneous",
+     "night",
+     "pain"
+    ]
+   },
+   {
+    "point": "Tests: cold, percussion, palpation",
+    "any": [
+     "cold",
+     "percussion",
+     "palpation",
+     "tests"
+    ]
+   },
+   {
+    "point": "Combine history and radiographs",
+    "any": [
+     "history",
+     "radiographs",
+     "combine",
+     "definitive",
+     "single"
+    ]
+   }
+  ],
+  "dent-restorative-choice": [
+   {
+    "point": "Weigh load, size, moisture, appearance",
+    "any": [
+     "load",
+     "size",
+     "moisture",
+     "appearance",
+     "esthetic"
+    ]
+   },
+   {
+    "point": "Consider caries risk and patient",
+    "any": [
+     "caries",
+     "risk",
+     "patient",
+     "tooth"
+    ]
+   },
+   {
+    "point": "Composite: tooth colored, technique sensitive",
+    "any": [
+     "composite",
+     "colored",
+     "technique",
+     "sensitive",
+     "resin"
+    ]
+   },
+   {
+    "point": "Glass ionomer: fluoride, weaker",
+    "any": [
+     "glass",
+     "ionomer",
+     "fluoride",
+     "weaker"
+    ]
+   }
+  ],
+  "dent-crown-bridge": [
+   {
+    "point": "Crown caps and restores a tooth",
+    "any": [
+     "crown",
+     "cover",
+     "restore",
+     "strength",
+     "fracture"
+    ]
+   },
+   {
+    "point": "Pontic is the false tooth",
+    "any": [
+     "pontic",
+     "false",
+     "replaces",
+     "missing"
+    ]
+   },
+   {
+    "point": "Abutments are the supporting neighbors",
+    "any": [
+     "abutment",
+     "abutments",
+     "neighboring",
+     "prepared"
+    ]
+   },
+   {
+    "point": "Implant crown spares neighbors",
+    "any": [
+     "implant",
+     "spares",
+     "neighbors",
+     "alternative"
+    ]
+   }
+  ],
+  "dent-biofilm": [
+   {
+    "point": "Plaque is a structured bacterial community",
+    "any": [
+     "biofilm",
+     "bacteria",
+     "community",
+     "matrix",
+     "structured"
+    ]
+   },
+   {
+    "point": "Pellicle forms first, bacteria attach",
+    "any": [
+     "pellicle",
+     "salivary",
+     "attach",
+     "early"
+    ]
+   },
+   {
+    "point": "Matures over days, protected from rinses",
+    "any": [
+     "matures",
+     "days",
+     "thicker",
+     "protects",
+     "rinse",
+     "rinses"
+    ]
+   },
+   {
+    "point": "Brushing and interdental cleaning disrupt it",
+    "any": [
+     "brushing",
+     "interdental",
+     "mechanical",
+     "disruption",
+     "disrupt"
+    ]
+   }
+  ],
+  "dent-anxiety-communication": [
+   {
+    "point": "Listen to patient worries",
+    "any": [
+     "listening",
+     "listen",
+     "worries",
+     "asks",
+     "hardest"
+    ]
+   },
+   {
+    "point": "Agree a stop signal for control",
+    "any": [
+     "stop",
+     "signal",
+     "hand",
+     "control",
+     "raise"
+    ]
+   },
+   {
+    "point": "Explain steps before they happen",
+    "any": [
+     "explain",
+     "steps",
+     "narrate",
+     "plain",
+     "language"
+    ]
+   },
+   {
+    "point": "Offer breaks and build trust",
+    "any": [
+     "breaks",
+     "pause",
+     "trust",
+     "check"
+    ]
+   }
+  ],
+  "dent-radiation-alara": [
+   {
+    "point": "ALARA: as low as reasonably achievable",
+    "any": [
+     "alara",
+     "reasonably",
+     "achievable",
+     "possible"
+    ]
+   },
+   {
+    "point": "Choose images by patient need and risk",
+    "any": [
+     "needs",
+     "risk",
+     "individual",
+     "justified",
+     "images"
+    ]
+   },
+   {
+    "point": "Collimation and digital receptors cut dose",
+    "any": [
+     "collimation",
+     "collimator",
+     "digital",
+     "receptors",
+     "film"
+    ]
+   },
+   {
+    "point": "Positioning avoids retakes and staff exposure",
+    "any": [
+     "positioning",
+     "retakes",
+     "retake",
+     "beam",
+     "barriers",
+     "distance"
+    ]
+   }
+  ],
+  "dent-medical-emergencies": [
+   {
+    "point": "Plan, roles and regular drills",
+    "any": [
+     "plan",
+     "roles",
+     "drill",
+     "drills",
+     "assigned"
+    ]
+   },
+   {
+    "point": "Stock oxygen, AED and emergency kit",
+    "any": [
+     "oxygen",
+     "defibrillator",
+     "automated",
+     "checked"
+    ]
+   },
+   {
+    "point": "Trained in basic life support",
+    "any": [
+     "trained",
+     "basic",
+     "life",
+     "support",
+     "staff"
+    ]
+   },
+   {
+    "point": "Recognize, call help, support, document",
+    "any": [
+     "recognizes",
+     "help",
+     "emergency",
+     "document",
+     "positioned"
+    ]
+   }
+  ],
+  "dent-record-keeping": [
+   {
+    "point": "Records are legal and accurate",
+    "any": [
+     "legal",
+     "accurate",
+     "complete",
+     "legible",
+     "record"
+    ]
+   },
+   {
+    "point": "Include history, findings, consent, treatment",
+    "any": [
+     "history",
+     "exam",
+     "findings",
+     "diagnosis",
+     "consent",
+     "procedure"
+    ]
+   },
+   {
+    "point": "Entries signed by clinician",
+    "any": [
+     "signed",
+     "authenticated",
+     "clinician",
+     "timed"
+    ]
+   },
+   {
+    "point": "Correct errors by dated addendum",
+    "any": [
+     "addendum",
+     "correction",
+     "erasing",
+     "overwriting",
+     "dated"
+    ]
+   }
   ]
  },
  "field-medicine": {
@@ -1738,6 +2327,561 @@
      "simpler"
     ]
    }
+  ],
+  "med-ai-pico-question": [
+   {
+    "point": "PICO: population, intervention, comparison, outcome",
+    "any": [
+     "population",
+     "intervention",
+     "comparison",
+     "outcome"
+    ]
+   },
+   {
+    "point": "Focused question gives better search",
+    "any": [
+     "focused",
+     "vague",
+     "searchable",
+     "answer",
+     "specific"
+    ]
+   },
+   {
+    "point": "AI suggests search terms",
+    "any": [
+     "terms",
+     "suggest",
+     "search",
+     "scenario"
+    ]
+   },
+   {
+    "point": "You run search and read studies",
+    "any": [
+     "database",
+     "trusted",
+     "read",
+     "studies",
+     "literature"
+    ]
+   }
+  ],
+  "med-ai-check-trial-numbers": [
+   {
+    "point": "Ask AI to quote source for numbers",
+    "any": [
+     "quote",
+     "sentence",
+     "table",
+     "behind"
+    ]
+   },
+   {
+    "point": "Recompute risk difference yourself",
+    "any": [
+     "recompute",
+     "absolute",
+     "difference",
+     "counts"
+    ]
+   },
+   {
+    "point": "Match population, follow-up, outcome",
+    "any": [
+     "population",
+     "follow",
+     "outcome",
+     "match"
+    ]
+   },
+   {
+    "point": "Unfound claim is unverified",
+    "any": [
+     "unverified",
+     "cannot",
+     "source",
+     "paper"
+    ]
+   }
+  ],
+  "med-ai-prompt-injection": [
+   {
+    "point": "Pasted text can hide instructions",
+    "any": [
+     "hidden",
+     "instructions",
+     "follow",
+     "pasted",
+     "text"
+    ]
+   },
+   {
+    "point": "Treat pasted or fetched text as untrusted",
+    "any": [
+     "untrusted",
+     "data",
+     "fetched",
+     "pasted"
+    ]
+   },
+   {
+    "point": "Separate your instructions from the text",
+    "any": [
+     "separate",
+     "triple",
+     "quotes",
+     "data",
+     "instructions"
+    ]
+   },
+   {
+    "point": "Limit access and review output",
+    "any": [
+     "access",
+     "review",
+     "report",
+     "security",
+     "output"
+    ]
+   }
+  ],
+  "med-ai-audit-trail": [
+   {
+    "point": "Record who used which tool and when",
+    "any": [
+     "tool",
+     "version",
+     "date",
+     "reviewed"
+    ]
+   },
+   {
+    "point": "Record task and changes before use",
+    "any": [
+     "task",
+     "purpose",
+     "changed",
+     "output",
+     "corrected"
+    ]
+   },
+   {
+    "point": "Supports accountability and investigation",
+    "any": [
+     "accountability",
+     "investigation",
+     "quality",
+     "improve"
+    ]
+   },
+   {
+    "point": "Keep patient data out; follow retention",
+    "any": [
+     "identifiable",
+     "retention",
+     "rules",
+     "entries",
+     "organization"
+    ]
+   }
+  ],
+  "med-likelihood-ratios": [
+   {
+    "point": "Positive LR is sensitivity over 1 minus specificity",
+    "any": [
+     "sensitivity",
+     "specificity",
+     "divided",
+     "positive"
+    ]
+   },
+   {
+    "point": "Convert pretest probability to odds",
+    "any": [
+     "odds",
+     "pretest",
+     "convert",
+     "probability"
+    ]
+   },
+   {
+    "point": "Multiply odds by LR, convert back",
+    "any": [
+     "multiply",
+     "back",
+     "probability",
+     "post"
+    ]
+   },
+   {
+    "point": "LRs do not depend on prevalence",
+    "any": [
+     "common",
+     "predictive",
+     "prevalence",
+     "depend"
+    ]
+   }
+  ],
+  "med-pretest-probability": [
+   {
+    "point": "Pretest probability is chance before the test",
+    "any": [
+     "pretest",
+     "before",
+     "estimate",
+     "likely",
+     "disease"
+    ]
+   },
+   {
+    "point": "Same positive means different things",
+    "any": [
+     "same",
+     "positive",
+     "different",
+     "starting"
+    ]
+   },
+   {
+    "point": "Low-risk groups yield false alarms",
+    "any": [
+     "risk",
+     "false",
+     "alarms",
+     "group"
+    ]
+   },
+   {
+    "point": "Tests help most at intermediate probability",
+    "any": [
+     "intermediate",
+     "threshold",
+     "decision",
+     "changes"
+    ]
+   }
+  ],
+  "med-study-designs": [
+   {
+    "point": "RCT randomly assigns treatment",
+    "any": [
+     "randomized",
+     "randomly",
+     "assigned",
+     "balances"
+    ]
+   },
+   {
+    "point": "Cohort follows exposure forward",
+    "any": [
+     "cohort",
+     "forward",
+     "exposure",
+     "follows",
+     "risk"
+    ]
+   },
+   {
+    "point": "Case control starts from outcome",
+    "any": [
+     "case",
+     "control",
+     "outcome",
+     "looks",
+     "back",
+     "odds"
+    ]
+   },
+   {
+    "point": "Observational designs allow bias, confounding",
+    "any": [
+     "observational",
+     "bias",
+     "confounding",
+     "association"
+    ]
+   }
+  ],
+  "med-bias-types": [
+   {
+    "point": "Bias is systematic; random error averages out",
+    "any": [
+     "systematic",
+     "random",
+     "averages",
+     "direction",
+     "error"
+    ]
+   },
+   {
+    "point": "Selection and information bias",
+    "any": [
+     "selection",
+     "information",
+     "recall",
+     "measured"
+    ]
+   },
+   {
+    "point": "Lead time bias: earlier diagnosis, no benefit",
+    "any": [
+     "lead",
+     "earlier",
+     "screening",
+     "survival"
+    ]
+   },
+   {
+    "point": "Bigger samples do not fix bias",
+    "any": [
+     "bigger",
+     "sample",
+     "design",
+     "larger"
+    ]
+   }
+  ],
+  "med-confounding": [
+   {
+    "point": "Confounder links to exposure and outcome",
+    "any": [
+     "exposure",
+     "outcome",
+     "linked",
+     "factor",
+     "confounder"
+    ]
+   },
+   {
+    "point": "Can create or hide an association",
+    "any": [
+     "create",
+     "hide",
+     "association",
+     "apparent"
+    ]
+   },
+   {
+    "point": "Randomization balances confounders",
+    "any": [
+     "randomization",
+     "balances",
+     "trial",
+     "randomized"
+    ]
+   },
+   {
+    "point": "Restriction, stratification, adjustment",
+    "any": [
+     "restriction",
+     "stratifying",
+     "adjustment",
+     "unmeasured"
+    ]
+   }
+  ],
+  "med-intention-to-treat": [
+   {
+    "point": "Analyze as randomized, regardless of adherence",
+    "any": [
+     "randomized",
+     "group",
+     "assigned",
+     "analysis"
+    ]
+   },
+   {
+    "point": "Preserves randomization balance",
+    "any": [
+     "balance",
+     "preserves",
+     "randomization",
+     "randomized"
+    ]
+   },
+   {
+    "point": "Per protocol drops non-completers, biasing",
+    "any": [
+     "protocol",
+     "completers",
+     "stopped",
+     "biased"
+    ]
+   },
+   {
+    "point": "Per protocol exaggerates benefit",
+    "any": [
+     "exaggerates",
+     "benefit",
+     "exaggerate",
+     "differ"
+    ]
+   }
+  ],
+  "med-vitals-hr-bp": [
+   {
+    "point": "Read vitals in context and over time",
+    "any": [
+     "context",
+     "trends",
+     "time",
+     "single",
+     "deterioration"
+    ]
+   },
+   {
+    "point": "Rising heart rate, falling pressure is a warning",
+    "any": [
+     "rising",
+     "falling",
+     "deterioration",
+     "heart",
+     "rate"
+    ]
+   },
+   {
+    "point": "Shock index is heart rate over systolic",
+    "any": [
+     "shock",
+     "index",
+     "divided",
+     "systolic"
+    ]
+   },
+   {
+    "point": "MAP below 65 suggests poor perfusion",
+    "any": [
+     "mean",
+     "arterial",
+     "perfusion",
+     "pressure",
+     "organ"
+    ]
+   }
+  ],
+  "med-fluid-balance": [
+   {
+    "point": "Compare intake with output over 24 hours",
+    "any": [
+     "intake",
+     "output",
+     "compares",
+     "hours",
+     "period"
+    ]
+   },
+   {
+    "point": "Include IV, oral, urine, drains",
+    "any": [
+     "intravenous",
+     "oral",
+     "urine",
+     "drain"
+    ]
+   },
+   {
+    "point": "Insensible losses are unmeasured",
+    "any": [
+     "insensible",
+     "skin",
+     "breathing",
+     "unmeasured",
+     "fever"
+    ]
+   },
+   {
+    "point": "Daily weights cross-check balance",
+    "any": [
+     "weights",
+     "weight",
+     "scale",
+     "kilogram",
+     "liter"
+    ]
+   }
+  ],
+  "med-ipass-handoff": [
+   {
+    "point": "I-PASS five-part structured handoff",
+    "any": [
+     "illness",
+     "patient",
+     "action",
+     "situation",
+     "synthesis"
+    ]
+   },
+   {
+    "point": "Label illness severity",
+    "any": [
+     "severity",
+     "stable",
+     "watcher",
+     "unstable"
+    ]
+   },
+   {
+    "point": "Action list and contingency plans",
+    "any": [
+     "action",
+     "contingency",
+     "owners",
+     "timing"
+    ]
+   },
+   {
+    "point": "Receiver repeats back to close loop",
+    "any": [
+     "repeats",
+     "synthesis",
+     "receiver",
+     "loop",
+     "questions"
+    ]
+   }
+  ],
+  "med-just-culture": [
+   {
+    "point": "Three behaviors: error, at-risk, reckless",
+    "any": [
+     "error",
+     "reckless",
+     "behavior",
+     "drift",
+     "shortcut"
+    ]
+   },
+   {
+    "point": "Error: console and fix the system",
+    "any": [
+     "console",
+     "system",
+     "slip",
+     "human"
+    ]
+   },
+   {
+    "point": "At-risk: coach and remove shortcuts",
+    "any": [
+     "coaching",
+     "coach",
+     "shortcut",
+     "remove"
+    ]
+   },
+   {
+    "point": "Blame discourages reporting and learning",
+    "any": [
+     "reporting",
+     "blaming",
+     "speaking",
+     "learning",
+     "near"
+    ]
+   }
   ]
  },
  "field-accounting": {
@@ -2025,7 +3169,8 @@
     "any": [
      "conclusion",
      "conclude",
-     "result"
+     "reasoning",
+     "follow"
     ]
    },
    {
@@ -2623,6 +3768,551 @@
      "payment",
      "check",
      "manager"
+    ]
+   }
+  ],
+  "acct-materiality": [
+   {
+    "point": "Misstatement that changes user decisions",
+    "any": [
+     "misstatement",
+     "decisions",
+     "users",
+     "statements"
+    ]
+   },
+   {
+    "point": "Set threshold using a benchmark",
+    "any": [
+     "benchmark",
+     "percentage",
+     "threshold",
+     "profit",
+     "revenue"
+    ]
+   },
+   {
+    "point": "Qualitative factors can make small errors material",
+    "any": [
+     "qualitative",
+     "covenant",
+     "nature",
+     "loss",
+     "profit"
+    ]
+   },
+   {
+    "point": "Guides audit work and corrections",
+    "any": [
+     "guides",
+     "work",
+     "correct",
+     "report",
+     "misclassification"
+    ]
+   }
+  ],
+  "acct-trial-balance-errors": [
+   {
+    "point": "Debits must equal credits",
+    "any": [
+     "debits",
+     "credits",
+     "totals",
+     "equal"
+    ]
+   },
+   {
+    "point": "Divisible by 9 suggests transposition",
+    "any": [
+     "transposition",
+     "divisible",
+     "digits",
+     "swapped"
+    ]
+   },
+   {
+    "point": "One-sided entry or posting slip",
+    "any": [
+     "one-sided",
+     "posted",
+     "slip",
+     "addition"
+    ]
+   },
+   {
+    "point": "Balanced does not prove accuracy",
+    "any": [
+     "wrong",
+     "omitting",
+     "prove",
+     "entirely",
+     "account"
+    ]
+   }
+  ],
+  "acct-revenue-five-steps": [
+   {
+    "point": "Identify contract and promises",
+    "any": [
+     "contract",
+     "promises",
+     "performance",
+     "obligations"
+    ]
+   },
+   {
+    "point": "Determine and allocate transaction price",
+    "any": [
+     "transaction",
+     "price",
+     "allocate",
+     "standalone"
+    ]
+   },
+   {
+    "point": "Recognize as each promise is satisfied",
+    "any": [
+     "recognize",
+     "satisfied",
+     "delivery",
+     "delivered"
+    ]
+   },
+   {
+    "point": "Revenue follows transfer, not cash",
+    "any": [
+     "transfer",
+     "cash",
+     "customer",
+     "follows"
+    ]
+   }
+  ],
+  "acct-bank-rec-adjusted": [
+   {
+    "point": "Explain bank versus book balance",
+    "any": [
+     "bank",
+     "statement",
+     "book",
+     "ledger",
+     "difference"
+    ]
+   },
+   {
+    "point": "Bank side: deposits in transit, outstanding checks",
+    "any": [
+     "transit",
+     "outstanding",
+     "checks",
+     "deposits"
+    ]
+   },
+   {
+    "point": "Book side: fees, NSF, interest",
+    "any": [
+     "fees",
+     "interest",
+     "returned",
+     "books"
+    ]
+   },
+   {
+    "point": "Only book items need journal entries",
+    "any": [
+     "journal",
+     "entries",
+     "timing",
+     "clear"
+    ]
+   }
+  ],
+  "acct-prepaid-accrued": [
+   {
+    "point": "Prepaid: paid first, asset then expense",
+    "any": [
+     "prepaid",
+     "asset",
+     "paid",
+     "benefit"
+    ]
+   },
+   {
+    "point": "Accrued: incurred but unpaid, liability",
+    "any": [
+     "accrued",
+     "incurred",
+     "unpaid",
+     "liability"
+    ]
+   },
+   {
+    "point": "Month end entries move amounts",
+    "any": [
+     "expense",
+     "payable",
+     "entry",
+     "month"
+    ]
+   },
+   {
+    "point": "Matches costs to the right period",
+    "any": [
+     "period",
+     "accrual",
+     "cash",
+     "costs"
+    ]
+   }
+  ],
+  "acct-cash-flow-methods": [
+   {
+    "point": "Operating, investing, financing categories",
+    "any": [
+     "operating",
+     "investing",
+     "financing",
+     "categories"
+    ]
+   },
+   {
+    "point": "Direct lists cash received and paid",
+    "any": [
+     "direct",
+     "customers",
+     "suppliers",
+     "employees"
+    ]
+   },
+   {
+    "point": "Indirect starts with net income",
+    "any": [
+     "indirect",
+     "income",
+     "depreciation",
+     "adjusts"
+    ]
+   },
+   {
+    "point": "Both reach same operating cash flow",
+    "any": [
+     "same",
+     "operating",
+     "cash",
+     "profit"
+    ]
+   }
+  ],
+  "acct-margins": [
+   {
+    "point": "Gross margin is gross profit over revenue",
+    "any": [
+     "gross",
+     "profit",
+     "revenue",
+     "divided"
+    ]
+   },
+   {
+    "point": "Operating margin after operating expenses",
+    "any": [
+     "operating",
+     "expenses",
+     "income",
+     "margin"
+    ]
+   },
+   {
+    "point": "Falling gross margin signals pricing or direct costs",
+    "any": [
+     "pricing",
+     "direct",
+     "falling",
+     "costs"
+    ]
+   },
+   {
+    "point": "Falling operating margin signals overhead",
+    "any": [
+     "overhead",
+     "steady",
+     "wages",
+     "rent"
+    ]
+   }
+  ],
+  "acct-quick-ratio": [
+   {
+    "point": "Working capital is assets minus liabilities",
+    "any": [
+     "working",
+     "capital",
+     "minus",
+     "current"
+    ]
+   },
+   {
+    "point": "Quick ratio uses cash and receivables",
+    "any": [
+     "cash",
+     "receivables",
+     "liquid",
+     "ratio"
+    ]
+   },
+   {
+    "point": "Inventory excluded: slow or below cost",
+    "any": [
+     "inventory",
+     "slow",
+     "below",
+     "sell"
+    ]
+   },
+   {
+    "point": "Below 1 means liquid assets fall short",
+    "any": [
+     "below",
+     "cover",
+     "liquid",
+     "industry"
+    ]
+   }
+  ],
+  "acct-declining-balance": [
+   {
+    "point": "Accelerated: more expense early",
+    "any": [
+     "accelerated",
+     "early",
+     "later",
+     "expense"
+    ]
+   },
+   {
+    "point": "Rate applied to opening book value",
+    "any": [
+     "opening",
+     "book",
+     "value",
+     "rate"
+    ]
+   },
+   {
+    "point": "Double rate is twice straight-line",
+    "any": [
+     "double",
+     "twice",
+     "straight",
+     "rate"
+    ]
+   },
+   {
+    "point": "Never below salvage value",
+    "any": [
+     "salvage",
+     "below",
+     "capped",
+     "final"
+    ]
+   }
+  ],
+  "acct-skepticism-evidence": [
+   {
+    "point": "Questioning mindset, alert to misstatement",
+    "any": [
+     "questioning",
+     "mindset",
+     "alert",
+     "misstatement",
+     "skeptic"
+    ]
+   },
+   {
+    "point": "External evidence more reliable than internal",
+    "any": [
+     "outside",
+     "external",
+     "confirmation",
+     "reliable",
+     "internal"
+    ]
+   },
+   {
+    "point": "Inquiry alone is not enough",
+    "any": [
+     "inquiry",
+     "corroborate",
+     "alone",
+     "enough"
+    ]
+   },
+   {
+    "point": "Investigate discrepancies found",
+    "any": [
+     "investigate",
+     "confirmations",
+     "recalculate",
+     "ledger"
+    ]
+   }
+  ],
+  "acct-ai-variance-narrative": [
+   {
+    "point": "Give AI numbers and confirmed drivers",
+    "any": [
+     "numbers",
+     "drivers",
+     "confirmed",
+     "supply"
+    ]
+   },
+   {
+    "point": "Tell it to use only those drivers",
+    "any": [
+     "only",
+     "invent",
+     "explanations",
+     "driver"
+    ]
+   },
+   {
+    "point": "Check every number against schedule",
+    "any": [
+     "check",
+     "schedule",
+     "number",
+     "recompute"
+    ]
+   },
+   {
+    "point": "Say what is unexplained",
+    "any": [
+     "unexplained",
+     "support",
+     "remove",
+     "claim"
+    ]
+   }
+  ],
+  "acct-ai-formula-audit": [
+   {
+    "point": "Check ranges cover every row",
+    "any": [
+     "range",
+     "stops",
+     "short",
+     "last"
+    ]
+   },
+   {
+    "point": "Check reference shifts, blanks, text",
+    "any": [
+     "relative",
+     "references",
+     "blanks",
+     "text",
+     "copied"
+    ]
+   },
+   {
+    "point": "Add independent check total",
+    "any": [
+     "check",
+     "total",
+     "manual",
+     "calculate"
+    ]
+   },
+   {
+    "point": "Test an edge case",
+    "any": [
+     "edge",
+     "zero",
+     "empty",
+     "test"
+    ]
+   }
+  ],
+  "acct-ai-anonymize-sample": [
+   {
+    "point": "Replace names with labels",
+    "any": [
+     "replace",
+     "labels",
+     "names",
+     "client",
+     "vendor"
+    ]
+   },
+   {
+    "point": "Change identifiers and amounts",
+    "any": [
+     "identifiers",
+     "amounts",
+     "alter",
+     "invented",
+     "change"
+    ]
+   },
+   {
+    "point": "Keep structure of the problem",
+    "any": [
+     "structure",
+     "issue",
+     "sample",
+     "rows"
+    ]
+   },
+   {
+    "point": "Real file stays in approved systems",
+    "any": [
+     "approved",
+     "systems",
+     "real",
+     "policy",
+     "file"
+    ]
+   }
+  ],
+  "acct-ai-second-reviewer": [
+   {
+    "point": "Prompt AI as critical reviewer",
+    "any": [
+     "critical",
+     "reviewer",
+     "skeptical",
+     "challenge",
+     "role"
+    ]
+   },
+   {
+    "point": "Ask for assumptions and gaps",
+    "any": [
+     "assumptions",
+     "missing",
+     "steps",
+     "questions"
+    ]
+   },
+   {
+    "point": "Its list is questions, not findings",
+    "any": [
+     "questions",
+     "findings",
+     "irrelevant",
+     "wrong",
+     "consider"
+    ]
+   },
+   {
+    "point": "You decide and stay responsible",
+    "any": [
+     "decide",
+     "responsible",
+     "conclusion",
+     "remain"
     ]
    }
   ]

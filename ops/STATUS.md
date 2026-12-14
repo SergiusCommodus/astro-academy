@@ -1,4 +1,4 @@
-DONE: Phase 10 complete, all LOCAL commits, nothing pushed: 30 daily days (unique words, drills, topics); 12 Knowledge/Field tracks at 22 lessons (264) + 3 Aura at 10 (30) = 294 lessons, each with Learn (body, worked example, why, explain-it-back) then Check; 143 lessons have animated diagrams; npm test 21 pass; browser-verified all 12 tracks + 3 Aura, day 30, games, 375px.
-NEXT: waiting for George to say when to push everything in one batch
-BLOCKED: none
-NEEDS GEORGE: say when to push, and spot check AI-written facts (anatomy, medicine, dentistry, accounting first). Rough edges: explain-it-back is self-check only; non-visual lessons have no diagram; Label-the-body game still covers only the original 10 muscles; scenario/word games draw from recent days.
+DONE: Phase 11 built, tested (43 tests green) and committed locally, NOT pushed. 90 days; 12 tracks at 36 lessons and 3 Aura tracks at 20 (492 lessons, 371 with diagrams); rubric on every lesson; review quiz every 10 lessons; 34-muscle Label the body map; graded explain-it-back. Browser-verified: full anatomy and Aura styling tracks, day 90, 375px.
+NEXT: wait for George's go to push everything in one batch.
+BLOCKED: nothing. Rough edges: new medicine/dentistry/PT/accounting figures and anatomy nerve roots deserve a human fact check; rubric grading is keyword based (about 3% of unrelated 30-word answers pass); review quizzes do not gate certificates.
+NEEDS GEORGE: say when to push (standing no-push order still in force).
