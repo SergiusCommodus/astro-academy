@@ -85,7 +85,7 @@ const afterShow = view => {
 
 // ---- screens
 function home() {
-  const mode = state.mode || 'habit', n = currentStreak(state), done = (state.completed || []).length;
+  const mode = state.mode, n = currentStreak(state), done = (state.completed || []).length;
   show(`<div class="card hero"><div class="step">Welcome back</div><h2>How do you want to learn?</h2><p class="muted">Your call, you can switch any time.</p>
     <button class="opt ${mode === 'habit' ? 'good' : ''}" data-mode="habit">${icon('daily', 'sm')} Daily habit<span class="meta">One short session a day, with a streak.</span></button>
     <button class="opt ${mode === 'deep' ? 'good' : ''}" data-mode="deep">${icon('tracks', 'sm')} Dive in<span class="meta">Browse tracks and go deep.</span></button></div>
