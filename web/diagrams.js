@@ -2,23 +2,21 @@
 // animation is added by CSS classes (.dg-*) only when the user has not asked for reduced motion.
 import { REGIONS, regionByLesson } from '../src/anatomy-map.mjs';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const wrap = (inner, label, vb = '0 0 300 180') => `<figure class="diagram"><svg viewBox="${vb}" role="img" aria-label="${esc(label)}">${inner}</svg><figcaption class="muted">${esc(label)}</figcaption></figure>`;
+const wrap = (inner, label, vb = '0 0 300 180') => `<figure class="diagram"><svg class="wide" viewBox="${vb}" role="img" aria-label="${esc(label)}">${inner}</svg><figcaption class="muted">${esc(label)}</figcaption></figure>`;
 const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" fill="var(--muted)" font-size="11" text-anchor="middle" ${o}>${esc(s)}</text>`;
 
 export const orbit = () => wrap(`<circle cx="150" cy="90" r="16" fill="var(--amber)"/>
-  ${[[34, 'var(--cyan)', 6, 's1'], [56, 'var(--free)', 8, 's2'], [78, 'var(--logo-ring-mid)', 11, 's3']].map(([r, c, pr, k]) => `<circle cx="150" cy="90" r="${r}" fill="none" stroke="var(--line2)" stroke-dasharray="2 4"/><g class="dg-spin ${k}"><circle cx="${150 + r}" cy="90" r="${pr / 2 + 2}" fill="${c}"/></g>`).join('')}
-  ${T(150, 174, 'Planets orbit the Sun; closer planets move faster')}`, 'Planets orbiting the Sun');
+  ${[[34, 'var(--cyan)', 6, 's1'], [56, 'var(--free)', 8, 's2'], [78, 'var(--logo-ring-mid)', 11, 's3']].map(([r, c, pr, k]) => `<circle cx="150" cy="90" r="${r}" fill="none" stroke="var(--line2)" stroke-dasharray="2 4"/><g class="dg-spin ${k}"><circle cx="${150 + r}" cy="90" r="${pr / 2 + 2}" fill="${c}"/></g>`).join('')}`, 'Planets orbit the Sun; closer planets move faster');
 
 export const moon = () => wrap(`<circle cx="150" cy="90" r="18" fill="var(--violet)"/>${T(150, 94, 'Earth', 'fill="#fff"')}
   <circle cx="150" cy="90" r="58" fill="none" stroke="var(--line2)" stroke-dasharray="2 4"/>
   <g class="dg-spin s3"><circle cx="208" cy="90" r="9" fill="var(--ink)"/><path d="M208 81a9 9 0 0 0 0 18z" fill="#2b2f45"/></g>
-  <path d="M10 70h40M10 90h40M10 110h40" stroke="var(--amber)" stroke-width="2"/>${T(30, 56, 'Sunlight')}
-  ${T(150, 172, 'Half the Moon is always lit; phases come from our viewing angle')}`, 'The Moon orbiting Earth with half always lit by the Sun');
+  <path d="M10 70h40M10 90h40M10 110h40" stroke="var(--amber)" stroke-width="2"/>${T(30, 56, 'Sunlight')}`, 'Half the Moon is always lit; phases come from our viewing angle');
 
 export const transit = () => wrap(`<circle cx="70" cy="62" r="26" fill="var(--amber)"/><g class="dg-cross"><circle cx="70" cy="62" r="7" fill="#000"/></g>
   <path d="M130 140h20" stroke="var(--line2)"/>
   <path class="dg-draw" pathLength="1" d="M20 130H110L125 148H175L190 130H280" fill="none" stroke="var(--cyan)" stroke-width="2.5"/>
-  ${T(150, 172, 'Brightness dips while a planet crosses its star')}${T(235, 122, 'brightness', 'font-size="10"')}`, 'Transit method: a planet passing in front of a star dims its light');
+  ${T(235, 122, 'brightness', 'font-size="10"')}`, 'Transit method: the star dims while a planet crosses in front of it');
 
 export const flow = (steps, label) => {
   const n = steps.length, w = Math.min(96, (280 - (n - 1) * 14) / n), x0 = (300 - (n * w + (n - 1) * 14)) / 2;
@@ -49,7 +47,7 @@ export const compound = () => {
   const pts = vals.map(([t, v]) => `${30 + t * 8} ${150 - (v / mx) * 120}`).join(' L');
   return wrap(`<path d="M30 150H270M30 30V150" stroke="var(--line2)"/><path class="dg-draw" pathLength="1" d="M${pts}" fill="none" stroke="var(--free)" stroke-width="3"/>
     <path d="M30 ${150 - (1000 / mx) * 120} L270 ${150 - (1000 / mx) * 120}" stroke="var(--dim)" stroke-dasharray="4 4"/>
-    ${T(30, 168, 'Year 0')}${T(270, 168, 'Year 30')}${T(240, 40, '$7,612', 'fill="var(--free)" font-weight="700"')}${T(60, 136, '$1,000 start')}`, '$1,000 growing at 7 percent a year for 30 years becomes about $7,612');
+    ${T(30, 168, 'Year 0')}${T(270, 168, 'Year 30')}${T(240, 40, '$7,612', 'fill="var(--free)" font-weight="700"')}${T(205, 126, 'dashed line: $1,000 start')}`, '$1,000 growing at 7 percent a year for 30 years becomes about $7,612');
 };
 export const budget = () => wrap(`${[['Needs 50%', 50, 'var(--violet-deep)'], ['Wants 30%', 30, 'var(--cyan)'], ['Savings 20%', 20, 'var(--free)']].map(([l, p, c], i, a) => { const x = 20 + a.slice(0, i).reduce((s, q) => s + q[1], 0) * 2.6; return `<g class="dg-grow" style="--i:${i}"><rect x="${x}" y="60" width="${p * 2.6}" height="50" fill="${c}"/><text x="${x + p * 1.3}" y="90" fill="#000" font-size="11" font-weight="700" text-anchor="middle">${l}</text></g>`; }).join('')}${T(150, 140, 'Of after-tax income')}`, '50/30/20 budget split of after-tax income');
 export const inflation = () => wrap(`<g class="dg-grow" style="--i:0"><rect x="60" y="30" width="60" height="100" fill="var(--accent)"/></g><g class="dg-grow" style="--i:1"><rect x="180" y="${130 - 74.4}" width="60" height="74.4" fill="var(--amber)"/></g>
@@ -60,18 +58,21 @@ export const breakEven = () => wrap(`<path d="M30 150H270M30 30V150" stroke="var
   <circle cx="150" cy="80" r="5" fill="var(--amber)"/>${T(150, 70, 'break-even', 'fill="var(--amber)"')}${T(150, 168, 'Units sold')}${T(262, 112, 'fixed cost', 'fill="var(--danger)" font-size="9"')}${T(250, 36, 'revenue', 'fill="var(--free)" font-size="9"')}`, 'Break-even: where revenue crosses total cost');
 
 // Labeled body diagram (front and back silhouettes) with the region for this lesson highlighted.
-const FIG = x => `<g transform="translate(${x} 0)" fill="var(--surface2)" stroke="var(--line2)"><circle cx="100" cy="28" r="18"/><path d="M62 56h76l6 60-12 4-6 40H74l-6-40-12-4z"/><path d="M58 60l-20 60 12 4 16-50zM142 60l20 60-12 4-16-50z"/><path d="M74 160h26v150H80zM100 160h26l-6 150h-20z"/></g>`;
+const LIMBS = [['M58 62L44 140', 16], ['M142 62L156 140', 16], ['M86 160L82 305', 26], ['M114 160L118 305', 26]];
+const FIG = x => `<g transform="translate(${x} 0)" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="28" r="18" fill="var(--surface2)" stroke="var(--line2)" stroke-width="2"/>
+  <path d="M64 60h72l-8 100H72z" fill="var(--surface2)" stroke="var(--line2)" stroke-width="2"/>
+  ${LIMBS.map(([d, w]) => `<path d="${d}" stroke="var(--line2)" stroke-width="${w + 3}"/>`).join('')}${LIMBS.map(([d, w]) => `<path d="${d}" stroke="var(--surface2)" stroke-width="${w}"/>`).join('')}</g>`;
 export function body(regionId, highlightAll = false) {
   const r = regionByLesson(regionId); if (!r) return '';
   const view = r.view, off = view === 'front' ? 0 : 0;
   const shapes = (reg, on) => reg.shapes.map(([cx, cy, rx, ry]) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" class="${on ? 'dg-pulse' : ''}" fill="${on ? 'var(--cyan)' : 'var(--line2)'}" opacity="${on ? 0.85 : 0.25}" stroke="${on ? 'var(--ink)' : 'none'}"/>`).join('');
   const all = REGIONS.filter(x => x.view === view);
-  return `<figure class="diagram"><svg viewBox="0 0 200 320" role="img" aria-label="${esc(r.label)} highlighted on the ${view} of the body" style="max-height:300px">${FIG(0)}${all.filter(x => x.id !== r.id).map(x => shapes(x, false)).join('')}${shapes(r, true)}
+  return `<figure class="diagram"><svg class="tall" viewBox="0 0 200 320" role="img" aria-label="${esc(r.label)} highlighted on the ${view} of the body">${FIG(0)}${all.filter(x => x.id !== r.id).map(x => shapes(x, false)).join('')}${shapes(r, true)}
     <text x="100" y="316" fill="var(--muted)" font-size="10" text-anchor="middle">${view === 'front' ? 'Front view' : 'Back view'}</text></svg><figcaption class="muted">${esc(r.label)} (${view} view)</figcaption></figure>`;
 }
 export const bodyPlain = (view, highlightId) => {
   const all = REGIONS.filter(x => x.view === view);
-  return `<svg viewBox="0 0 200 320" role="img" aria-label="Body ${view} view" style="max-height:320px">${FIG(0)}${all.map(x => x.shapes.map(([cx, cy, rx, ry]) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" class="${x.id === highlightId ? 'dg-pulse' : ''}" fill="${x.id === highlightId ? 'var(--cyan)' : 'var(--line2)'}" opacity="${x.id === highlightId ? 0.9 : 0.3}" stroke="${x.id === highlightId ? 'var(--ink)' : 'none'}"/>`).join('')).join('')}</svg>`;
+  return `<svg class="tall" viewBox="0 0 200 320" role="img" aria-label="Body ${view} view">${FIG(0)}${all.map(x => x.shapes.map(([cx, cy, rx, ry]) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" class="${x.id === highlightId ? 'dg-pulse' : ''}" fill="${x.id === highlightId ? 'var(--cyan)' : 'var(--line2)'}" opacity="${x.id === highlightId ? 0.9 : 0.3}" stroke="${x.id === highlightId ? 'var(--ink)' : 'none'}"/>`).join('')).join('')}</svg>`;
 };
 
 const PROMPT = () => flow(['Role', 'Task', 'Context', 'Format', 'Check'], 'A strong prompt: role, task, context, format, then check the result');

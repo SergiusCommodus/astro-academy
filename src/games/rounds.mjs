@@ -22,7 +22,9 @@ export function scenarioRound(lessons, rng = Math.random) {
 // Label the diagram: regions [{ id, label, view }]. Ask to identify the highlighted region among 3 labels.
 export function labelRound(regions, rng = Math.random) {
   if (regions.length < 3) return null;
-  const [target, ...others] = shuffle(regions, rng);
+  const [target] = shuffle(regions, rng);
+  const sameView = regions.filter(r => r.view === target.view && r.id !== target.id);
+  const others = shuffle(sameView.length >= 2 ? sameView : regions.filter(r => r.id !== target.id), rng);
   const options = shuffle([target, ...others.slice(0, 2)], rng);
   return { regionId: target.id, view: target.view, options: options.map(o => o.label), answer: options.indexOf(target) };
 }

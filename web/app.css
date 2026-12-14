@@ -172,7 +172,8 @@ canvas { display: block; max-width: 100%; height: auto; border-radius: var(--rad
 
 /* Diagrams (Phase 9). Static by default; animated only when motion is allowed. */
 .diagram { margin: var(--sp-4) 0; padding: var(--sp-3); background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); text-align: center; }
-.diagram svg { width: 100%; height: auto; max-height: 300px; display: block; margin: 0 auto; }
+.diagram svg.wide { width: 100%; height: auto; display: block; }
+.diagram svg.tall { height: 300px; width: auto; max-width: 100%; display: inline-block; }
 .diagram figcaption { font-size: .85rem; margin-top: var(--sp-2); }
 @media (prefers-reduced-motion: no-preference) {
   @keyframes dg-rot { to { transform: rotate(360deg); } }

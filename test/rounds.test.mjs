@@ -18,7 +18,7 @@ test('scenario round points at the right concept', () => {
   assert.equal(scenarioRound([{ id: 'a', title: 'A' }, ...ls.slice(0, 2)]), null);
 });
 test('label round answer matches target region', () => {
-  for (let k = 0; k < 20; k++) { const r = labelRound(REGIONS); assert.equal(r.options[r.answer], REGIONS.find(x => x.id === r.regionId).label); assert.equal(new Set(r.options).size, 3); }
+  for (let k = 0; k < 20; k++) { const r = labelRound(REGIONS); assert.equal(r.options[r.answer], REGIONS.find(x => x.id === r.regionId).label); assert.equal(new Set(r.options).size, 3); const view = r.view; assert.ok(r.options.every(o => REGIONS.find(x => x.label === o).view === view), 'distractors share the view'); }
 });
 test('every anatomy lesson has a body diagram region', () => {
   const t = JSON.parse(readFileSync(new URL('../content/tracks/anatomy/track.json', import.meta.url), 'utf8'));

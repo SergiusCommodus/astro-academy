@@ -4,6 +4,8 @@ import { certificateSvg, canIssueCertificate } from '../src/certificate.mjs';
 import { checkCode } from '../src/aura.mjs';
 import { GAMES } from './game.js';
 import { icon } from './icons.js';
+import { diagramFor } from './diagrams.js';
+import { playWordMatch, playScenario, playLabel } from './games2.js';
 
 const app = document.getElementById('app');
 const STEPS = ['word', 'drill', 'concept', 'business', 'game', 'combined'];
@@ -23,7 +25,7 @@ const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const safe = fn => { try { fn(); } catch { /* animation is optional, never block the app */ } };
 
 async function getJson(path) {
-  const r = await fetch(path);
+  const r = await fetch(path, { cache: "no-cache" }); // revalidate so content edits show up
   if (!r.ok) throw new Error(`${path}: ${r.status}`);
   return r.json();
 }
@@ -80,7 +82,7 @@ async function go(view, arg) {
 }
 const afterShow = view => {
   if (view === 'tracks') app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => go('track', b.dataset.t));
-  if (view === 'games') app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => go('game', b.dataset.g));
+  if (view === 'games') { app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => go('game', b.dataset.g)); const sg = document.getElementById('scen-go'); if (sg) sg.onclick = () => go('game', 'scenario:' + document.getElementById('scen-track').value); }
 };
 
 // ---- screens
@@ -109,15 +111,35 @@ async function tracks() {
   return `<div class="step">Knowledge tracks</div>${group('knowledge')}<div class="step">Field tracks ${icon('award', 'sm')} certificate at the end</div>${group('field')}`;
 }
 
+const SCEN_TRACKS = TRACK_IDS;
 function gamesHub() {
-  return `<div class="card hero"><div class="step">Brain games</div><h2>Train your memory and focus</h2><p class="muted">Quick rounds you can play any time.</p>
-    <button class="opt" data-g="memory"><strong>Sequence memory</strong><span class="meta">Watch the tiles light up, then repeat the order. Best so far: ${state.gameBest || 0}</span></button>
-    <button class="opt" data-g="focus"><strong>Focus tap</strong><span class="meta">Tap cyan, ignore amber. Trains attention and self control. Best so far: ${state.focusBest || 0}</span></button></div>`;
+  const best = k => state[k] || 0;
+  return `<div class="card hero"><div class="step">Brain training</div><h2>Memory and focus</h2><p class="muted">Quick rounds you can play any time.</p>
+    <button class="opt" data-g="memory"><strong>Sequence memory</strong><span class="meta">Watch the tiles light up, then repeat the order. Best: ${best('gameBest')}</span></button>
+    <button class="opt" data-g="focus"><strong>Focus tap</strong><span class="meta">Tap cyan, ignore amber. Trains attention and self control. Best: ${best('focusBest')}</span></button></div>
+    <div class="card"><div class="step">Practice what you learn</div>
+    <button class="opt" data-g="words"><strong>Word match</strong><span class="meta">Match the vocabulary words from your daily sessions to their meanings. Best: ${best('wordBest')}</span></button>
+    <button class="opt" data-g="label"><strong>Label the body</strong><span class="meta">Identify the highlighted muscle on a body diagram (anatomy track). Best: ${best('labelBest')}</span></button>
+    <div class="opt" style="cursor:default"><strong>Scenario pick</strong><span class="meta">Read a real situation and pick the idea it shows. Best: ${best('scenarioBest')}</span>
+    <div class="row" style="margin-top:8px"><select id="scen-track" aria-label="Track for scenario pick">${SCEN_TRACKS.map(id => `<option value="${id}">${esc(id.replace(/^field-/, 'field: ').replace(/-/g, ' '))}</option>`).join('')}</select><button id="scen-go">Play</button></div></div></div>`;
 }
-function playGame(name, onDone) {
-  const play = GAMES[name] || GAMES.memory;
+const BEST_KEY = { memory: 'gameBest', focus: 'focusBest', words: 'wordBest', label: 'labelBest', scenario: 'scenarioBest' };
+let wordCache = null;
+async function wordsUpTo(n) {
+  wordCache = wordCache || {};
+  const out = [];
+  for (let d = 1; d <= n; d++) { wordCache[d] = wordCache[d] || (await getJson(`../content/days/day${String(d).padStart(2, '0')}.json`)).word; out.push(wordCache[d]); }
+  return out;
+}
+async function playGame(name, onDone) {
+  const my = token, [kind, arg] = name.split(':'), finish = sc => { const k = BEST_KEY[kind] || 'gameBest'; setState({ [k]: Math.max(state[k] || 0, sc) }); onDone(); };
   app.innerHTML = '';
-  play(app, sc => { const key = name === 'focus' ? 'focusBest' : 'gameBest'; setState({ [key]: Math.max(state[key] || 0, sc) }); onDone(); });
+  try {
+    if (kind === 'words') { const w = await wordsUpTo(next()); if (my === token) playWordMatch(app, w, finish); return; }
+    if (kind === 'label') return playLabel(app, finish);
+    if (kind === 'scenario') { const t = await getTrack(arg || 'space'); if (my === token) playScenario(app, t.lessons, finish); return; }
+    (GAMES[kind] || GAMES.memory)(app, finish);
+  } catch { if (my === token) errorState(() => go('game', name), 'this game'); }
 }
 
 // Quiz feedback shared by lessons and daily steps: animated state on buttons plus a feedback line.
@@ -149,16 +171,40 @@ async function trackView(id, my, celebrate) {
     };
     return;
   }
+  learnScreen(t, l, p);
+}
+
+// Phase 9: every lesson is taught first (explanation, diagram, worked example, why it matters), then checked.
+const noteKey = (t, l) => `${t.id}/${l.id}`;
+function stepper(n) { return `<div class="stepper" aria-hidden="true"><span class="on"></span><span class="${n > 1 ? 'on' : ''}"></span></div>`; }
+function learnScreen(t, l, p) {
+  const notes = state.notes || {}, dg = safeStr(() => diagramFor(t.id, l.id));
   show(`<div class="bar" aria-hidden="true"><i style="width:${(p.done / p.total) * 100}%"></i></div>
-    <div class="card"><div class="step">${esc(t.title)} · lesson ${p.done + 1} of ${p.total}</div><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${t.disclaimer ? `<p class="muted"><em>${esc(t.disclaimer)}</em></p>` : ''}
+    <div class="card">${stepper(1)}<div class="step">Step 1 of 2 · Learn · ${esc(t.title)} · lesson ${p.done + 1} of ${p.total}</div><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${dg}
+    ${l.example ? `<div class="learn-block ex"><div class="step">Worked example</div>${esc(l.example)}</div>` : ''}
+    ${l.why ? `<div class="learn-block why"><div class="step">Why it matters</div>${esc(l.why)}</div>` : ''}
+    ${t.disclaimer ? `<p class="muted"><em>${esc(t.disclaimer)}</em></p>` : ''}
+    ${l.explain ? `<div class="learn-block"><div class="step">Explain it back</div><label for="ex" class="muted" style="display:block">${esc(l.explain)} (optional, saved on this device)</label><textarea id="ex" rows="3">${esc(notes[noteKey(t, l)] || '')}</textarea></div>` : ''}
+    <button id="tocheck">Check my understanding ${icon('arrow', 'sm')}</button>
+    <button class="ghost" id="practice">${icon('game', 'sm')} Practice with a game</button></div>`);
+  const ta = document.getElementById('ex');
+  const saveNote = () => { if (ta) setState({ notes: { ...(state.notes || {}), [noteKey(t, l)]: ta.value } }); };
+  document.getElementById('tocheck').onclick = () => { saveNote(); checkScreen(t, l, p); };
+  document.getElementById('practice').onclick = () => { saveNote(); go('game', t.id === 'anatomy' ? 'label' : `scenario:${t.id}`); };
+}
+const safeStr = fn => { try { return fn() || ''; } catch { return ''; } };
+function checkScreen(t, l, p) {
+  show(`<div class="bar" aria-hidden="true"><i style="width:${(p.done / p.total) * 100}%"></i></div>
+    <div class="card">${stepper(2)}<div class="step">Step 2 of 2 · Check · ${esc(l.title)}</div>
     <p><strong>${esc(l.check.question)}</strong></p><div id="opts">${l.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>
-    <button class="ghost" data-go="game" data-arg="memory">${icon('game', 'sm')} Quick brain game break</button></div>`);
+    <button class="ghost" id="review">Back to the lesson</button></div>`);
+  document.getElementById('review').onclick = () => learnScreen(t, l, p);
   const box = app.querySelector('.card');
-  box.querySelectorAll('.opt').forEach(b => b.onclick = () => answer(box, l.check, +b.dataset.k, () => {
+  box.querySelectorAll('.opt').forEach(b => b.onclick = () => { const r = document.getElementById('review'); if (r) r.remove(); answer(box, l.check, +b.dataset.k, () => {
     setState(completeLesson(state, t.id, l.id));
     const done = trackProgress(state, t).complete, my2 = ++token;
-    trackView(id, my2, done).catch(() => errorState(() => go('track', id)));
-  }, 'Next'));
+    trackView(t.id, my2, done).catch(() => errorState(() => go('track', t.id)));
+  }, 'Next lesson'); });
 }
 
 async function aura(my, justUnlocked) {
@@ -202,7 +248,7 @@ function run(day, i, answers) {
   const step = STEPS[i];
   drawNav('daily');
   if (!step) return done(day, answers);
-  if (step === 'game') return playGame(day.day % 2 ? 'memory' : 'focus', () => run(day, i + 1, answers));
+  if (step === 'game') return playGame(day.day >= 3 && day.day % 3 === 0 ? 'words' : day.day % 3 === 1 ? 'focus' : 'memory', () => run(day, i + 1, answers));
   const pct = (i / STEPS.length) * 100;
   let body = '';
   if (step === 'word') body = `<h2>${esc(day.word.term)} <small class="muted">${esc(day.word.pos)}</small></h2><p>${esc(day.word.definition)}</p><p class="muted">"${esc(day.word.example)}"</p>`;
