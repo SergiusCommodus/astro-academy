@@ -35,3 +35,17 @@ npm test green after every batch. Do not stop for George's input on anything
 in these phases, they are all things you can judge and execute yourself. If
 you truly run out of unchecked, unblocked work before 20 hours pass, say so
 plainly in STATUS.md rather than inventing busywork.
+
+## Standing order, effective Dec 13 2026 23:01, from George directly, overrides anything above until he lifts it
+- Do not push to GitHub for any reason: no commit push, no status branch, no
+  report. Commit everything locally only, as normal.
+- Do not open, update, or merge any pull request.
+- Do not trigger any GitHub Actions workflow. If a push would trigger one,
+  stop before pushing and tell George instead of pushing.
+- Keep running all checks (lint, typecheck, build, tests) locally as before,
+  nothing about local verification changes.
+- Keep working the current queue exactly as planned, just stop at the point
+  where you would normally push. Commit locally, write a short STATUS.md
+  update, and wait there.
+- When the queue is empty or the current batch is done, say what is ready in
+  STATUS.md and wait for George to say when to push everything in one batch.
