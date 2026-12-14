@@ -140,3 +140,28 @@ essentials. Kept fully separate from the Daily Core speaking pillar.
       content or UI changes, do not let it go red
 - [x] Final STATUS.md update summarizing total lesson count, tracks, and any
       remaining rough edges for George to look at when he is back
+
+## Phase 9: Actual teaching, not guess-the-answer (George priority, Dec 13 2026)
+Every lesson must teach before it tests. A check question with no real
+teaching step before it is not acceptable, no matter how good the question is.
+- [ ] Audit every lesson across all 15 tracks: each needs a real "learn" step
+      (clear explanation, a worked example, and why it matters in practice)
+      shown before the check question, not definition-then-quiz
+- [ ] Separate the UI into a distinct Learn step and Check step per lesson,
+      user moves through Learn first, Check second, not both at once
+- [ ] Add a short "why this matters" / real world context line to every
+      lesson that does not already have one
+- [ ] Build small animated diagrams where the subject is visual: anatomy gets
+      a labeled body diagram, space gets an orbit animation, finance gets an
+      animated chart, business/field tracks get a simple animated flow or
+      before/after example
+- [ ] Mini games must teach the material, not be generic filler: tie each
+      game mechanic to practicing that day's or track's actual content
+      (matching for vocabulary, label-the-diagram for anatomy, scenario pick
+      for business/field tracks, etc), add 1 to 2 more game types along these
+      lines beyond the existing 2
+- [ ] Worked examples for Field and Knowledge tracks: a user should be able
+      to explain the concept afterward, not just recognize the right answer
+      from three options
+- [ ] Keep the animation and motion standards from Phase 6 for every new
+      Learn/Check/game screen this phase adds

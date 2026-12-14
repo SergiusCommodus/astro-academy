@@ -49,3 +49,9 @@ plainly in STATUS.md rather than inventing busywork.
   update, and wait there.
 - When the queue is empty or the current batch is done, say what is ready in
   STATUS.md and wait for George to say when to push everything in one batch.
+
+## Priority addition, Dec 13 2026 23:07, from George directly
+George wants real teaching, not guess-the-answer: see Phase 9 in
+ops/QUEUE.md. This is a priority, work it alongside or right after the
+current task list, do not treat it as optional polish. The standing no-push
+order from earlier tonight still applies, commit locally only.
