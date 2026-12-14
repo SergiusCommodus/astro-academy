@@ -1,0 +1,48 @@
+{
+  "id": "day46",
+  "day": 46,
+  "theme": "Impact",
+  "word": {
+    "term": "eloquent",
+    "pos": "adj.",
+    "definition": "Able to speak or write clearly, smoothly and convincingly.",
+    "example": "The mayor gave an eloquent speech that moved the whole room."
+  },
+  "drill": {
+    "title": "Because, so, therefore",
+    "instructions": "Explain a cause and effect chain in 60 seconds. For example, why a late night leads to a slow morning. Use the words because, so and therefore at least once each, with at least three links in the chain.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "science",
+    "title": "States of matter",
+    "explanation": "Matter is commonly found as a solid, liquid or gas. In a solid the particles are packed tightly, in a liquid they slide past each other, and in a gas they are far apart and move freely. Heating adds energy, so water at normal pressure melts at 0 degrees C and boils at 100 degrees C.",
+    "check": {
+      "question": "What happens to water particles as water boils into steam?",
+      "options": [
+        "They stop moving",
+        "They move faster and spread far apart",
+        "They turn into a different element"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Spotting made up citations",
+    "explanation": "AI tools can invent references that look real, with believable titles, authors and even page numbers. Always search for the exact title or identifier in a library or trusted site and confirm the source exists and says what AI claims.",
+    "check": {
+      "question": "AI gives you a study with an ID number. What should you do?",
+      "options": [
+        "Trust it because it has an ID",
+        "Search for it to confirm it exists and says that",
+        "Ask the AI if it is real and accept the reply"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 46 challenge",
+    "instructions": "Give a cause and effect explanation of what happens when ice becomes water and then steam. Use the word eloquent once, and make your chain as smooth and clear as an eloquent speaker would."
+  }
+}

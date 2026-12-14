@@ -20,7 +20,48 @@
       },
       "why": "Biceps brachii crosses two joints, and its nerve and C5 and C6 root values underpin the biceps reflex used in clinical testing.",
       "example": "A client lifts a bar with palms facing up (a supinated curl) and then with palms facing down. The supinated curl feels stronger because biceps inserts on the radial tuberosity, so it both flexes the elbow and supinates the forearm. If the musculocutaneous nerve (C5 and C6) were injured, both elbow flexion and supination would be weak, and the biceps tendon reflex, which tests C5 and C6, would be reduced.",
-      "explain": "Explain in your own words how biceps brachii can both bend the elbow and turn the palm up, and name its nerve."
+      "explain": "Explain in your own words how biceps brachii can both bend the elbow and turn the palm up, and name its nerve.",
+      "rubric": [
+        {
+          "point": "Attaches to radius and scapula",
+          "any": [
+            "radial",
+            "tuberosity",
+            "coracoid",
+            "supraglenoid",
+            "scapula",
+            "aponeurosis"
+          ]
+        },
+        {
+          "point": "Flexes elbow and supinates forearm",
+          "any": [
+            "supinat",
+            "flex",
+            "palm",
+            "elbow",
+            "forearm"
+          ]
+        },
+        {
+          "point": "Supplied by musculocutaneous nerve",
+          "any": [
+            "musculocutaneous",
+            "reflex",
+            "nerve",
+            "innervat"
+          ]
+        },
+        {
+          "point": "Injury weakens flexion and reflex",
+          "any": [
+            "reflex",
+            "weak",
+            "injured",
+            "nerve"
+          ]
+        }
+      ]
     },
     {
       "id": "deltoid",
@@ -37,7 +78,49 @@
       },
       "why": "The deltoid powers arm elevation, and its axillary nerve is at risk in shoulder dislocations and humeral neck fractures, a common clinical exam point.",
       "example": "A patient has a dislocated shoulder and, afterward, cannot lift the arm out to the side beyond the first few degrees and has numb skin over the lateral upper arm. The deltoid inserts on the deltoid tuberosity and its middle fibers abduct the arm, so losing the axillary nerve (C5 and C6) removes most of that action. Supraspinatus can still start abduction, which is why only the first few degrees remain.",
-      "explain": "Describe what each third of the deltoid does to the arm and which nerve supplies the whole muscle."
+      "explain": "Describe what each third of the deltoid does to the arm and which nerve supplies the whole muscle.",
+      "rubric": [
+        {
+          "point": "Attaches clavicle, acromion, scapular spine",
+          "any": [
+            "clavicle",
+            "acromion",
+            "spine",
+            "scapula",
+            "tuberosity",
+            "humerus"
+          ]
+        },
+        {
+          "point": "Thirds flex, abduct, extend arm",
+          "any": [
+            "abduct",
+            "anterior",
+            "middle",
+            "posterior",
+            "extend",
+            "medial"
+          ]
+        },
+        {
+          "point": "Axillary nerve supplies whole muscle",
+          "any": [
+            "axillary",
+            "numb",
+            "nerve",
+            "suppl"
+          ]
+        },
+        {
+          "point": "Injury loses abduction beyond start",
+          "any": [
+            "dislocat",
+            "degrees",
+            "supraspinatus",
+            "lift"
+          ]
+        }
+      ]
     },
     {
       "id": "quadriceps",
@@ -54,7 +137,45 @@
       },
       "why": "The quadriceps is the main knee extensor for stairs, standing up and sport, and knee extension strength is a core outcome in lower limb rehabilitation and assessment.",
       "example": "A person with a femoral nerve (L2 to L4) injury finds the knee buckles when they walk down stairs, because the quadriceps can no longer extend the knee against gravity. In a kick, rectus femoris is the part that also flexes the hip, since it alone arises from the anterior inferior iliac spine. The patellar tendon reflex, which tests L3 and L4, would be weak or absent.",
-      "explain": "Explain why rectus femoris acts at both the hip and the knee while the three vasti act only at the knee."
+      "explain": "Explain why rectus femoris acts at both the hip and the knee while the three vasti act only at the knee.",
+      "rubric": [
+        {
+          "point": "Rectus femoris arises from iliac spine",
+          "any": [
+            "rectus",
+            "iliac",
+            "spine",
+            "anterior"
+          ]
+        },
+        {
+          "point": "Vasti originate from femur",
+          "any": [
+            "vasti",
+            "femur",
+            "tibial",
+            "tuberosity"
+          ]
+        },
+        {
+          "point": "Extends knee; rectus also flexes hip",
+          "any": [
+            "extens",
+            "extend",
+            "flex",
+            "kick"
+          ]
+        },
+        {
+          "point": "Femoral nerve; buckling and reflex",
+          "any": [
+            "femoral",
+            "reflex",
+            "patellar",
+            "buckle"
+          ]
+        }
+      ]
     },
     {
       "id": "gluteus-maximus",
@@ -71,7 +192,51 @@
       },
       "why": "Gluteus maximus is the key hip extensor for climbing, rising from a chair and sprinting, so weakness here explains many gait and lifting problems that therapists assess.",
       "example": "A patient with an inferior gluteal nerve (L5 to S2) injury can walk on level ground but struggles to rise from a low chair or climb stairs, because hip extension from a flexed position is weak. When you stand from a deep squat, gluteus maximus pulls the femur back through its gluteal tuberosity and iliotibial tract attachments, extending the hip. Do not confuse this with the superior gluteal nerve, which supplies gluteus medius and minimus.",
-      "explain": "Explain in your own words what gluteus maximus does when you stand up from a squat and which nerve makes it work."
+      "explain": "Explain in your own words what gluteus maximus does when you stand up from a squat and which nerve makes it work.",
+      "rubric": [
+        {
+          "point": "Attaches ilium, sacrum, femur, iliotibial tract",
+          "any": [
+            "ilium",
+            "sacrum",
+            "coccyx",
+            "femur",
+            "gluteal",
+            "iliotibial",
+            "tuberosity"
+          ]
+        },
+        {
+          "point": "Extends and laterally rotates hip",
+          "any": [
+            "extens",
+            "extend",
+            "rotat",
+            "squat",
+            "stand"
+          ]
+        },
+        {
+          "point": "Inferior gluteal nerve supplies it",
+          "any": [
+            "inferior",
+            "superior",
+            "medius",
+            "nerve"
+          ]
+        },
+        {
+          "point": "Weak rising from chair or stairs",
+          "any": [
+            "chair",
+            "stair",
+            "climb",
+            "struggl",
+            "rise",
+            "weak"
+          ]
+        }
+      ]
     },
     {
       "id": "rotator-cuff",
@@ -88,7 +253,48 @@
       },
       "why": "Rotator cuff tears and tendinopathy are among the most common shoulder problems, so knowing each muscle and its job helps with both exams and movement assessment.",
       "example": "A patient cannot start lifting the arm out to the side, but once a helper raises it a little, the deltoid can carry on. That pattern points to supraspinatus, which initiates abduction and is supplied by the suprascapular nerve. If the same patient cannot rotate the arm inward behind the back, subscapularis is a suspect, since it medially rotates the arm.",
-      "explain": "Name the four SITS muscles and explain in your own words how together they keep the humeral head centered in the glenoid."
+      "explain": "Name the four SITS muscles and explain in your own words how together they keep the humeral head centered in the glenoid.",
+      "rubric": [
+        {
+          "point": "Names the four SITS muscles",
+          "any": [
+            "supraspinatus",
+            "infraspinatus",
+            "teres",
+            "subscapularis",
+            "sits"
+          ]
+        },
+        {
+          "point": "Stabilizes humeral head in glenoid",
+          "any": [
+            "stabil",
+            "glenohumeral",
+            "humeral",
+            "glenoid",
+            "center"
+          ]
+        },
+        {
+          "point": "Supraspinatus initiates abduction",
+          "any": [
+            "abduct",
+            "initiat",
+            "start",
+            "suprascapular",
+            "lift"
+          ]
+        },
+        {
+          "point": "Subscapularis medially rotates arm",
+          "any": [
+            "medial",
+            "inward",
+            "rotat",
+            "behind"
+          ]
+        }
+      ]
     },
     {
       "id": "pectoralis-major",
@@ -105,7 +311,51 @@
       },
       "why": "Pectoralis major drives pushing, throwing and hugging movements, and its tendon insertion matters for understanding strength training injuries and surface anatomy of the chest and armpit.",
       "example": "In a flat bench press the sternocostal head pulls the humerus across the chest, adducting and medially rotating the arm. Switching to an incline press brings the clavicular head in more, because it also flexes the arm. Both heads converge on the lateral lip of the intertubercular groove, and the medial and lateral pectoral nerves supply them.",
-      "explain": "Explain how the two heads of pectoralis major differ in origin and action while sharing a single insertion."
+      "explain": "Explain how the two heads of pectoralis major differ in origin and action while sharing a single insertion.",
+      "rubric": [
+        {
+          "point": "Two heads originate clavicle and sternum",
+          "any": [
+            "clavicle",
+            "clavicular",
+            "sternum",
+            "sternocostal",
+            "costal",
+            "cartilage"
+          ]
+        },
+        {
+          "point": "Shared insertion on humeral groove",
+          "any": [
+            "humerus",
+            "groove",
+            "lateral",
+            "intertubercular",
+            "bicipital",
+            "converge"
+          ]
+        },
+        {
+          "point": "Adducts and medially rotates; clavicular flexes",
+          "any": [
+            "adduct",
+            "medial",
+            "flex",
+            "bench",
+            "incline",
+            "press"
+          ]
+        },
+        {
+          "point": "Medial and lateral pectoral nerves",
+          "any": [
+            "pectoral",
+            "nerve",
+            "suppl",
+            "innervat"
+          ]
+        }
+      ]
     },
     {
       "id": "latissimus-dorsi",
@@ -122,7 +372,51 @@
       },
       "why": "Latissimus dorsi powers pull-ups, rowing and swimming, and its broad attachments link arm, spine and pelvis, making it a common exam topic.",
       "example": "During a pull-up from a dead hang, the arms start overhead and are pulled down toward the sides. Latissimus dorsi does this by extending and adducting the humerus through its insertion on the floor of the intertubercular groove, assisted by medial rotation. The thoracodorsal nerve (C6 to C8) supplies it, so damage to that nerve would weaken the pull-down movement but leave the long thoracic nerve territory, serratus anterior, unaffected.",
-      "explain": "Explain which arm movements latissimus dorsi produces and how you would tell its nerve apart from the long thoracic and axillary nerves."
+      "explain": "Explain which arm movements latissimus dorsi produces and how you would tell its nerve apart from the long thoracic and axillary nerves.",
+      "rubric": [
+        {
+          "point": "Attaches spine, iliac crest to humerus",
+          "any": [
+            "spinous",
+            "thoracolumbar",
+            "iliac",
+            "crest",
+            "ribs",
+            "humerus",
+            "groove",
+            "intertubercular"
+          ]
+        },
+        {
+          "point": "Extends, adducts, medially rotates arm",
+          "any": [
+            "extend",
+            "adduct",
+            "medial",
+            "rotat",
+            "pull",
+            "climb"
+          ]
+        },
+        {
+          "point": "Thoracodorsal nerve supplies it",
+          "any": [
+            "thoracodorsal",
+            "nerve",
+            "suppl",
+            "weaken"
+          ]
+        },
+        {
+          "point": "Distinct from long thoracic and axillary",
+          "any": [
+            "long",
+            "thoracic",
+            "serratus",
+            "axillary"
+          ]
+        }
+      ]
     },
     {
       "id": "hamstrings",
@@ -139,7 +433,49 @@
       },
       "why": "Hamstring strains are very common in sprinting and kicking sports, so knowing the shared origin, actions and split nerve supply helps with injury assessment and exam answers.",
       "example": "A sprinter feels a sudden pull at the back of the thigh near the buttock fold. The hamstrings arise from the ischial tuberosity, cross both the hip and knee, and extend the hip while flexing the knee, so they work hard as the leg swings forward and the foot lands. The tibial division of the sciatic nerve supplies most of them, while the short head of biceps femoris, which arises from the linea aspera, is supplied by the common fibular division.",
-      "explain": "Explain why most of the hamstrings act at both the hip and the knee, and which part is the exception."
+      "explain": "Explain why most of the hamstrings act at both the hip and the knee, and which part is the exception.",
+      "rubric": [
+        {
+          "point": "Arise from ischial tuberosity",
+          "any": [
+            "ischial",
+            "tuberosity",
+            "sitting",
+            "linea",
+            "aspera",
+            "buttock"
+          ]
+        },
+        {
+          "point": "Extend hip and flex knee",
+          "any": [
+            "extend",
+            "flex",
+            "cross",
+            "both",
+            "knee"
+          ]
+        },
+        {
+          "point": "Short head of biceps is exception",
+          "any": [
+            "short",
+            "exception",
+            "head",
+            "linea",
+            "aspera"
+          ]
+        },
+        {
+          "point": "Sciatic nerve divisions supply them",
+          "any": [
+            "sciatic",
+            "tibial",
+            "fibular",
+            "division"
+          ]
+        }
+      ]
     },
     {
       "id": "gastrocnemius",
@@ -156,7 +492,51 @@
       },
       "why": "Gastrocnemius powers walking, running and jumping through the Achilles tendon, and Achilles injuries and calf testing are routine in physical therapy and sports medicine.",
       "example": "A person does calf raises with a straight knee and then with a bent knee. The straight knee version is dominated by gastrocnemius, which arises from the femoral condyles and plantar flexes the ankle through the calcaneal tendon. Bending the knee shortens the gastrocnemius so the deeper soleus has to do more of the work. The tibial nerve (S1 and S2) supplies it, and the ankle jerk reflex tests those roots.",
-      "explain": "Explain why gastrocnemius acts at the knee as well as the ankle, and how bending the knee changes its role."
+      "explain": "Explain why gastrocnemius acts at the knee as well as the ankle, and how bending the knee changes its role.",
+      "rubric": [
+        {
+          "point": "Attaches femoral condyles to calcaneus",
+          "any": [
+            "femur",
+            "condyle",
+            "calcaneus",
+            "calcaneal",
+            "achilles",
+            "tendon",
+            "heel"
+          ]
+        },
+        {
+          "point": "Plantar flexes ankle",
+          "any": [
+            "plantar",
+            "ankle",
+            "calf",
+            "raise"
+          ]
+        },
+        {
+          "point": "Crosses knee; bent knee shifts to soleus",
+          "any": [
+            "knee",
+            "bend",
+            "bent",
+            "soleus",
+            "shorten",
+            "deeper"
+          ]
+        },
+        {
+          "point": "Tibial nerve supplies it",
+          "any": [
+            "tibial",
+            "reflex",
+            "jerk",
+            "nerve",
+            "root"
+          ]
+        }
+      ]
     },
     {
       "id": "iliopsoas",
@@ -173,7 +553,48 @@
       },
       "why": "Iliopsoas is the strongest hip flexor and links the lumbar spine to the thigh, so it features in posture, gait, low back and hip assessments.",
       "example": "A patient sits on the edge of a table and tries to lift the thigh against resistance. Iliopsoas produces that hip flexion by pulling on the lesser trochanter, with psoas major arising from the lumbar vertebrae and iliacus from the iliac fossa. Weakness in this test could involve the femoral nerve, which supplies iliacus, or the L1 to L3 ventral rami that supply psoas major.",
-      "explain": "Explain how the two parts of iliopsoas start in different places but share one insertion and one main action."
+      "explain": "Explain how the two parts of iliopsoas start in different places but share one insertion and one main action.",
+      "rubric": [
+        {
+          "point": "Psoas from lumbar, iliacus from iliac fossa",
+          "any": [
+            "psoas",
+            "lumbar",
+            "vertebra",
+            "iliacus",
+            "fossa",
+            "iliac"
+          ]
+        },
+        {
+          "point": "Shared insertion lesser trochanter",
+          "any": [
+            "lesser",
+            "trochanter",
+            "femur",
+            "join",
+            "share",
+            "converge"
+          ]
+        },
+        {
+          "point": "Hip flexion main action",
+          "any": [
+            "flex",
+            "lift",
+            "thigh"
+          ]
+        },
+        {
+          "point": "Femoral nerve and L1-L3 rami",
+          "any": [
+            "femoral",
+            "ventral",
+            "rami",
+            "nerve"
+          ]
+        }
+      ]
     },
     {
       "id": "triceps-brachii",
@@ -200,7 +621,49 @@
           "Nerve: radial C6-C8"
         ],
         "caption": "Triceps brachii from origin to nerve supply."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Three heads arise scapula and humerus",
+          "any": [
+            "infraglenoid",
+            "tubercle",
+            "scapula",
+            "humerus",
+            "posterior",
+            "groove"
+          ]
+        },
+        {
+          "point": "Inserts on olecranon of ulna",
+          "any": [
+            "olecranon",
+            "ulna",
+            "elbow",
+            "insert"
+          ]
+        },
+        {
+          "point": "Extends elbow; long head acts at shoulder",
+          "any": [
+            "extens",
+            "extend",
+            "straighten",
+            "shoulder",
+            "adduct"
+          ]
+        },
+        {
+          "point": "Radial nerve; humeral fracture risk",
+          "any": [
+            "radial",
+            "fractur",
+            "reflex",
+            "wrist",
+            "nerve"
+          ]
+        }
+      ]
     },
     {
       "id": "trapezius",
@@ -227,7 +690,53 @@
           "Nerve: accessory XI"
         ],
         "caption": "Trapezius links the spine to the shoulder girdle."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Attaches skull and spine to clavicle, scapula",
+          "any": [
+            "occipital",
+            "nuchal",
+            "spinous",
+            "clavicle",
+            "acromion",
+            "scapula"
+          ]
+        },
+        {
+          "point": "Upper elevates, middle retracts, lower depresses",
+          "any": [
+            "elevat",
+            "retract",
+            "depress",
+            "shrug",
+            "upward",
+            "upper",
+            "lower"
+          ]
+        },
+        {
+          "point": "Spinal accessory nerve supplies it",
+          "any": [
+            "accessory",
+            "spinal",
+            "cranial",
+            "eleventh",
+            "nerve"
+          ]
+        },
+        {
+          "point": "Nerve injury causes weak shrug",
+          "any": [
+            "droop",
+            "biopsy",
+            "triangle",
+            "shrug",
+            "superficial",
+            "posterior"
+          ]
+        }
+      ]
     },
     {
       "id": "serratus-anterior",
@@ -254,7 +763,49 @@
           "Nerve: long thoracic"
         ],
         "caption": "Serratus anterior and the winged scapula."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Attaches ribs to medial scapular border",
+          "any": [
+            "scapula",
+            "border",
+            "costal",
+            "medial"
+          ]
+        },
+        {
+          "point": "Protracts and holds scapula to chest",
+          "any": [
+            "protract",
+            "hold",
+            "against",
+            "wall",
+            "upward",
+            "horizontal",
+            "punch"
+          ]
+        },
+        {
+          "point": "Long thoracic nerve supplies it",
+          "any": [
+            "long",
+            "thoracic",
+            "nerve",
+            "lateral"
+          ]
+        },
+        {
+          "point": "Injury causes winged scapula",
+          "any": [
+            "wing",
+            "surgery",
+            "axillary",
+            "lymph",
+            "medial"
+          ]
+        }
+      ]
     },
     {
       "id": "rhomboids",
@@ -281,7 +832,53 @@
           "Nerve: dorsal scapular"
         ],
         "caption": "Rhomboids pull the scapula toward the spine."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Originate from spinous processes C7-T5",
+          "any": [
+            "spinous",
+            "process",
+            "vertebra",
+            "minor",
+            "major",
+            "spine"
+          ]
+        },
+        {
+          "point": "Insert on medial scapular border",
+          "any": [
+            "medial",
+            "border",
+            "scapula",
+            "spine",
+            "above",
+            "below"
+          ]
+        },
+        {
+          "point": "Retract scapula toward spine",
+          "any": [
+            "retract",
+            "squeez",
+            "together",
+            "downward",
+            "rotat",
+            "pull",
+            "chest"
+          ]
+        },
+        {
+          "point": "Dorsal scapular nerve supplies them",
+          "any": [
+            "dorsal",
+            "scapular",
+            "levator",
+            "nerve",
+            "weak"
+          ]
+        }
+      ]
     },
     {
       "id": "rectus-abdominis",
@@ -308,7 +905,51 @@
           "Nerve: T7-T12"
         ],
         "caption": "Rectus abdominis runs from pubis up to the lower ribs."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Pubic symphysis to xiphoid and ribs",
+          "any": [
+            "pubic",
+            "symphysis",
+            "xiphoid",
+            "costal",
+            "cartilage",
+            "crest"
+          ]
+        },
+        {
+          "point": "Flexes trunk and stabilizes pelvis",
+          "any": [
+            "flex",
+            "trunk",
+            "compress",
+            "stabil",
+            "pelvis"
+          ]
+        },
+        {
+          "point": "Thoracoabdominal and subcostal nerves",
+          "any": [
+            "thoracoabdominal",
+            "subcostal",
+            "thoracic",
+            "lower",
+            "nerve"
+          ]
+        },
+        {
+          "point": "Tendinous intersections, rectus sheath, linea alba",
+          "any": [
+            "tendinous",
+            "intersection",
+            "segment",
+            "linea",
+            "alba",
+            "sheath"
+          ]
+        }
+      ]
     },
     {
       "id": "diaphragm",
@@ -335,7 +976,54 @@
           "Nerve: phrenic C3-C5"
         ],
         "caption": "The diaphragm pulls on its central tendon to draw air in."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Contracts, flattens, enlarges thorax",
+          "any": [
+            "inspir",
+            "flatten",
+            "contract",
+            "volume",
+            "breath",
+            "thorax",
+            "central"
+          ]
+        },
+        {
+          "point": "Attaches xiphoid, ribs, lumbar to central tendon",
+          "any": [
+            "xiphoid",
+            "costal",
+            "lumbar",
+            "crura",
+            "arcuate",
+            "central",
+            "tendon"
+          ]
+        },
+        {
+          "point": "Phrenic nerve from cervical roots",
+          "any": [
+            "phrenic",
+            "cervical",
+            "neck",
+            "injury",
+            "nerve"
+          ]
+        },
+        {
+          "point": "Openings for vena cava, esophagus, aorta",
+          "any": [
+            "vena",
+            "cava",
+            "esophag",
+            "aorta",
+            "hiatus",
+            "opening"
+          ]
+        }
+      ]
     },
     {
       "id": "gluteus-medius-minimus",
@@ -362,7 +1050,49 @@
           "Nerve: sup. gluteal"
         ],
         "caption": "Gluteus medius and minimus: abduct the hip and level the pelvis."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Attach ilium to greater trochanter",
+          "any": [
+            "ilium",
+            "trochanter",
+            "greater",
+            "gluteal",
+            "outer"
+          ]
+        },
+        {
+          "point": "Abduct hip, level pelvis in single stance",
+          "any": [
+            "abduct",
+            "level",
+            "pelvis",
+            "stance",
+            "single",
+            "hold"
+          ]
+        },
+        {
+          "point": "Superior gluteal nerve supplies them",
+          "any": [
+            "superior",
+            "gluteal",
+            "nerve",
+            "suppl"
+          ]
+        },
+        {
+          "point": "Trendelenburg: pelvis drops opposite side",
+          "any": [
+            "trendelenburg",
+            "opposite",
+            "positive",
+            "drop",
+            "side"
+          ]
+        }
+      ]
     },
     {
       "id": "tibialis-anterior",
@@ -389,7 +1119,52 @@
           "Nerve: deep fibular"
         ],
         "caption": "Tibialis anterior: dorsiflexes and inverts the foot."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Attaches tibia to cuneiform and metatarsal",
+          "any": [
+            "tibia",
+            "cuneiform",
+            "metatarsal",
+            "interosseous",
+            "condyle",
+            "membrane"
+          ]
+        },
+        {
+          "point": "Dorsiflexes and inverts foot",
+          "any": [
+            "dorsiflex",
+            "invert",
+            "lift",
+            "pull",
+            "toes"
+          ]
+        },
+        {
+          "point": "Deep fibular nerve supplies it",
+          "any": [
+            "fibular",
+            "peroneal",
+            "deep",
+            "common",
+            "neck",
+            "nerve"
+          ]
+        },
+        {
+          "point": "Nerve damage causes foot drop",
+          "any": [
+            "drop",
+            "toes",
+            "catch",
+            "knee",
+            "clear",
+            "weak"
+          ]
+        }
+      ]
     },
     {
       "id": "sternocleidomastoid",
@@ -416,7 +1191,50 @@
           "Nerve: CN XI accessory"
         ],
         "caption": "Sternocleidomastoid: tilts the head one way and turns the face the other."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Sternum and clavicle to mastoid",
+          "any": [
+            "manubrium",
+            "clavicle",
+            "mastoid",
+            "temporal",
+            "sternal",
+            "nuchal"
+          ]
+        },
+        {
+          "point": "One side turns face opposite way",
+          "any": [
+            "rotat",
+            "opposite",
+            "tilt",
+            "turn",
+            "flex",
+            "neck"
+          ]
+        },
+        {
+          "point": "Spinal accessory nerve supplies it",
+          "any": [
+            "accessory",
+            "spinal",
+            "cranial",
+            "nerve"
+          ]
+        },
+        {
+          "point": "Torticollis from shortened muscle",
+          "any": [
+            "torticollis",
+            "shorten",
+            "congenital",
+            "flatter",
+            "weak"
+          ]
+        }
+      ]
     },
     {
       "id": "masseter-temporalis",
@@ -443,7 +1261,51 @@
           "Nerve: CN V3"
         ],
         "caption": "Masseter and temporalis: elevate the mandible, supplied by CN V3."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Attach zygomatic arch and fossa to mandible",
+          "any": [
+            "zygomatic",
+            "ramus",
+            "angle",
+            "temporal",
+            "fossa",
+            "coronoid",
+            "mandible"
+          ]
+        },
+        {
+          "point": "Elevate mandible to close jaw",
+          "any": [
+            "elevat",
+            "close",
+            "clench",
+            "retract",
+            "teeth"
+          ]
+        },
+        {
+          "point": "Mandibular division of trigeminal supplies",
+          "any": [
+            "trigeminal",
+            "mandibular",
+            "masseteric",
+            "cranial",
+            "nerve"
+          ]
+        },
+        {
+          "point": "Feel bulge when clenching teeth",
+          "any": [
+            "bulge",
+            "feel",
+            "palpat",
+            "weaker",
+            "clench"
+          ]
+        }
+      ]
     },
     {
       "id": "knee-ligaments",
@@ -470,7 +1332,51 @@
           "LCL: resists varus"
         ],
         "caption": "Cruciates control front to back sliding; collaterals control side to side bending."
-      }
+      },
+      "rubric": [
+        {
+          "point": "ACL stops forward tibial sliding",
+          "any": [
+            "cruciate",
+            "forward",
+            "pivot",
+            "lachman",
+            "drawer",
+            "twist"
+          ]
+        },
+        {
+          "point": "PCL stops backward tibial sliding",
+          "any": [
+            "posterior",
+            "backward",
+            "bent",
+            "front",
+            "blow"
+          ]
+        },
+        {
+          "point": "MCL resists valgus force",
+          "any": [
+            "medial",
+            "valgus",
+            "collateral",
+            "outer",
+            "tackle",
+            "strain"
+          ]
+        },
+        {
+          "point": "LCL resists varus force",
+          "any": [
+            "varus",
+            "fibula",
+            "lateral",
+            "epicondyle",
+            "head"
+          ]
+        }
+      ]
     },
     {
       "id": "pelvis-femur-landmarks",
@@ -497,6 +1403,975 @@
           "Linea aspera: adductors"
         ],
         "caption": "Four bony landmarks and a key attachment at each."
+      },
+      "rubric": [
+        {
+          "point": "ASIS at front of pelvis",
+          "any": [
+            "anterior",
+            "superior",
+            "inguinal",
+            "sartorius",
+            "tensor",
+            "front",
+            "iliac"
+          ]
+        },
+        {
+          "point": "Ischial tuberosity is sitting bone",
+          "any": [
+            "ischial",
+            "sitting",
+            "hamstring",
+            "buttock",
+            "tuberosity"
+          ]
+        },
+        {
+          "point": "Greater trochanter is lateral femur bump",
+          "any": [
+            "trochanter",
+            "greater",
+            "lateral",
+            "medius",
+            "minimus",
+            "bump"
+          ]
+        },
+        {
+          "point": "Linea aspera ridge on femoral shaft",
+          "any": [
+            "linea",
+            "aspera",
+            "adductor",
+            "vasti",
+            "shaft",
+            "ridge",
+            "femoral"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "external-oblique",
+      "title": "External oblique",
+      "body": "Origin: external surfaces of ribs 5 to 12. Insertion: linea alba, pubic tubercle and the anterior half of the iliac crest, mostly through a broad aponeurosis. Actions: acting together both sides flex the trunk and compress the abdominal contents; acting alone one side laterally flexes the trunk and rotates it to the opposite side. Nerve: thoracoabdominal nerves (T7 to T11) and the subcostal nerve (T12). Its fibers run downward and forward, like the direction of hands slipping into pockets. The lower free border of its aponeurosis forms the inguinal ligament, and a gap in the aponeurosis forms the superficial inguinal ring.",
+      "check": {
+        "question": "Which structure is formed by the lower border of the external oblique aponeurosis?",
+        "options": [
+          "Linea alba",
+          "Inguinal ligament",
+          "Conjoint tendon"
+        ],
+        "answer": 1
+      },
+      "why": "External oblique forms the inguinal ligament and superficial inguinal ring, so it is central to groin anatomy and hernia questions in exams.",
+      "example": "A golfer swings the right shoulder forward and across the body. The left external oblique contracts, rotating the trunk to the right, which is the opposite side, while the right and left muscles together brace and compress the abdomen. The muscle arises from the lower ribs and inserts on the linea alba, pubic tubercle and iliac crest, and it is supplied by T7 to T12.",
+      "explain": "Explain how one external oblique rotates the trunk and which landmarks mark its attachments.",
+      "rubric": [
+        {
+          "point": "Origin on lower ribs",
+          "any": [
+            "ribs",
+            "costal",
+            "extern",
+            "lower",
+            "inferior"
+          ]
+        },
+        {
+          "point": "Inserts on linea alba and pubis",
+          "any": [
+            "linea",
+            "pubic",
+            "pubis",
+            "iliac",
+            "aponeu"
+          ]
+        },
+        {
+          "point": "Rotates trunk to opposite side",
+          "any": [
+            "rotat",
+            "opposite",
+            "contral",
+            "twist"
+          ]
+        },
+        {
+          "point": "Thoracoabdominal and subcostal nerves",
+          "any": [
+            "thoraco",
+            "subcost",
+            "nerve",
+            "thoracic",
+            "spinal"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: ribs 5-12",
+          "Ins: linea alba, pubis",
+          "Action: flex, rotate",
+          "Nerve: T7-T12"
+        ],
+        "caption": "External oblique runs from lower ribs down to the midline and pelvis."
+      }
+    },
+    {
+      "id": "internal-oblique",
+      "title": "Internal oblique",
+      "body": "Origin: thoracolumbar fascia, the anterior two thirds of the iliac crest and the lateral two thirds of the inguinal ligament. Insertion: inferior borders of ribs 10 to 12, the linea alba, and the pubic crest through the conjoint tendon. Actions: acting together both sides flex the trunk and compress the abdomen; acting alone one side laterally flexes the trunk and rotates it to the same side. Nerve: thoracoabdominal nerves (T7 to T11), the subcostal nerve (T12), and the iliohypogastric and ilioinguinal nerves (L1). Its fibers run upward and forward, at right angles to the external oblique. It lies between the external oblique and transversus abdominis, and it contributes to the cremaster muscle in males.",
+      "check": {
+        "question": "In which direction do the fibers of internal oblique mainly run?",
+        "options": [
+          "Downward and forward",
+          "Horizontally",
+          "Upward and forward"
+        ],
+        "answer": 2
+      },
+      "why": "Internal oblique shares the conjoint tendon with transversus abdominis, a key landmark for inguinal hernia anatomy and abdominal wall layers.",
+      "example": "A person twists the trunk to look over the right shoulder. The right internal oblique and the left external oblique work together as a pair, because internal oblique rotates to the same side. The internal oblique arises from the iliac crest and thoracolumbar fascia and inserts on the lower ribs and linea alba, and a lower abdominal wall injury involving L1 would involve the iliohypogastric and ilioinguinal nerves.",
+      "explain": "Explain how internal oblique differs from external oblique in fiber direction and in the side it rotates the trunk to.",
+      "rubric": [
+        {
+          "point": "Origin on iliac crest and fascia",
+          "any": [
+            "iliac",
+            "thoracolumbar",
+            "fascia",
+            "inguinal",
+            "crest"
+          ]
+        },
+        {
+          "point": "Inserts on lower ribs and linea alba",
+          "any": [
+            "ribs",
+            "linea",
+            "conjoint",
+            "pubic",
+            "alba"
+          ]
+        },
+        {
+          "point": "Rotates trunk to the same side",
+          "any": [
+            "same",
+            "ipsilat",
+            "rotat",
+            "twist"
+          ]
+        },
+        {
+          "point": "Supplied by lower thoracic and L1 nerves",
+          "any": [
+            "thoraco",
+            "subcost",
+            "iliohypo",
+            "ilioing",
+            "nerve"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: iliac crest",
+          "Ins: ribs 10-12, linea",
+          "Action: flex, rotate",
+          "Nerve: T7-L1"
+        ],
+        "caption": "Internal oblique fibers run up and forward, crossing those of external oblique."
+      }
+    },
+    {
+      "id": "erector-spinae",
+      "title": "Erector spinae",
+      "body": "Origin: a common tendon from the posterior sacrum, the iliac crest, and the spinous processes of the lumbar and lower thoracic vertebrae. The group has three columns from lateral to medial: iliocostalis, longissimus and spinalis. Insertion: iliocostalis to the angles of the ribs and cervical transverse processes; longissimus to ribs, transverse processes and the mastoid process; spinalis to spinous processes. Actions: acting together both sides extend the vertebral column and head; acting alone one side laterally flexes the column. They also control forward bending by eccentric contraction. Nerve: posterior rami of spinal nerves (segmental). They lie lateral to the spinous processes, deep to the thoracolumbar fascia.",
+      "check": {
+        "question": "Which column of erector spinae is the most lateral?",
+        "options": [
+          "Iliocostalis",
+          "Longissimus",
+          "Spinalis"
+        ],
+        "answer": 0
+      },
+      "why": "Erector spinae is the main back extensor and is used for posture and lifting, and its columns and nerve supply are common anatomy exam points.",
+      "example": "A person bends forward to pick up a box and then stands up straight. As they bend, erector spinae lengthens while contracting to control the movement, and on standing both sides shorten and extend the vertebral column. The muscles arise from the sacrum, iliac crest and spinous processes and are supplied by posterior rami of the spinal nerves, so they are felt as two ridges lateral to the spinous processes.",
+      "explain": "Name the three columns of erector spinae and explain how the group extends the spine.",
+      "rubric": [
+        {
+          "point": "Three columns named",
+          "any": [
+            "iliocostalis",
+            "longissimus",
+            "spinalis",
+            "column"
+          ]
+        },
+        {
+          "point": "Origin from sacrum and iliac crest",
+          "any": [
+            "sacrum",
+            "iliac",
+            "spinous",
+            "common"
+          ]
+        },
+        {
+          "point": "Extends the vertebral column",
+          "any": [
+            "extend",
+            "extension",
+            "straight",
+            "erect"
+          ]
+        },
+        {
+          "point": "Posterior rami nerve supply",
+          "any": [
+            "posterior",
+            "rami",
+            "segment",
+            "spinal"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: sacrum, iliac",
+          "Ins: ribs, mastoid",
+          "Action: extend spine",
+          "Nerve: posterior rami"
+        ],
+        "caption": "Erector spinae has three columns that extend and laterally flex the spine."
+      }
+    },
+    {
+      "id": "brachialis",
+      "title": "Brachialis",
+      "body": "Origin: distal half of the anterior surface of the humerus. Insertion: ulnar tuberosity and the coronoid process of the ulna. Action: flexes the elbow in every position of the forearm, so it is called the workhorse of elbow flexion. Nerve: musculocutaneous nerve (C5 and C6), with a small lateral part also supplied by the radial nerve (C7). It lies deep to biceps brachii and attaches to the ulna, so unlike biceps it does not depend on forearm rotation.",
+      "check": {
+        "question": "Where does brachialis insert?",
+        "options": [
+          "Radial tuberosity",
+          "Ulnar tuberosity and coronoid process",
+          "Lateral surface of the radius"
+        ],
+        "answer": 1
+      },
+      "why": "Brachialis is the strongest pure elbow flexor and lies under biceps, so it explains why elbow flexion survives when biceps is weak.",
+      "example": "A person carries a bag by bending the elbow with the forearm pronated, a position in which biceps is weaker. Brachialis still flexes the elbow because it pulls on the ulna through the ulnar tuberosity and coronoid process, and the ulna does not rotate. The musculocutaneous nerve (C5 and C6) drives it, so a musculocutaneous injury weakens elbow flexion even though the small lateral part stays active through the radial nerve.",
+      "explain": "Explain why brachialis flexes the elbow in any forearm position and name its nerve.",
+      "rubric": [
+        {
+          "point": "Origin on anterior humerus",
+          "any": [
+            "anterior",
+            "humerus",
+            "distal",
+            "humeral"
+          ]
+        },
+        {
+          "point": "Inserts on ulna",
+          "any": [
+            "ulna",
+            "ulnar",
+            "coronoid",
+            "tuberosity"
+          ]
+        },
+        {
+          "point": "Flexes elbow in any forearm position",
+          "any": [
+            "flex",
+            "elbow",
+            "pronat",
+            "supinat",
+            "position"
+          ]
+        },
+        {
+          "point": "Musculocutaneous nerve C5 and C6",
+          "any": [
+            "musculocut",
+            "nerve",
+            "radial",
+            "cutaneous"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: distal humerus",
+          "Ins: ulnar tuberosity",
+          "Action: flexes elbow",
+          "Nerve: musculocut."
+        ],
+        "caption": "Brachialis pulls the ulna directly, so it always flexes the elbow."
+      }
+    },
+    {
+      "id": "brachioradialis",
+      "title": "Brachioradialis",
+      "body": "Origin: proximal two thirds of the lateral supracondylar ridge of the humerus. Insertion: lateral surface of the distal radius, just above the styloid process. Action: flexes the elbow, and is strongest when the forearm is in the mid-position between pronation and supination (thumb up). Nerve: radial nerve (C5 and C6). Although it flexes the elbow, it lies in the posterior compartment group supplied by the radial nerve, and it forms the lateral border of the cubital fossa. Its tendon is tested in the brachioradialis reflex (C5 and C6).",
+      "check": {
+        "question": "Which nerve supplies brachioradialis?",
+        "options": [
+          "Musculocutaneous",
+          "Median",
+          "Radial"
+        ],
+        "answer": 2
+      },
+      "why": "Brachioradialis is an elbow flexor supplied by the radial nerve, a classic exception that examiners use to test compartment rules.",
+      "example": "A person holds a hammer with the thumb pointing up and flexes the elbow against resistance. Brachioradialis stands out as a firm bulge on the lateral forearm, because it pulls the distal radius toward the lateral supracondylar ridge in the thumb-up position. A radial nerve injury at the humeral shaft (C5 and C6) weakens it, even though it flexes the elbow like the musculocutaneous muscles.",
+      "explain": "Explain why brachioradialis is unusual among elbow flexors and in which forearm position it works best.",
+      "rubric": [
+        {
+          "point": "Origin on lateral supracondylar ridge",
+          "any": [
+            "lateral",
+            "supracondylar",
+            "ridge",
+            "humerus",
+            "humeral"
+          ]
+        },
+        {
+          "point": "Inserts on distal radius",
+          "any": [
+            "radius",
+            "radial",
+            "styloid",
+            "distal"
+          ]
+        },
+        {
+          "point": "Flexes elbow with thumb up",
+          "any": [
+            "flexes",
+            "elbow",
+            "thumb",
+            "neutral",
+            "position"
+          ]
+        },
+        {
+          "point": "Radial nerve supply",
+          "any": [
+            "radial",
+            "nerve",
+            "compartment",
+            "supplied"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: lat. humerus",
+          "Ins: distal radius",
+          "Action: flexes elbow",
+          "Nerve: radial C5-C6"
+        ],
+        "caption": "Brachioradialis flexes the elbow but is supplied by the radial nerve."
+      }
+    },
+    {
+      "id": "teres-major",
+      "title": "Teres major",
+      "body": "Origin: dorsal surface of the inferior angle of the scapula. Insertion: medial lip of the intertubercular groove of the humerus, just behind the latissimus dorsi tendon. Actions: adducts, medially rotates and extends the arm. Nerve: lower subscapular nerve (C5 and C6). It is sometimes called the little helper of latissimus dorsi. Teres major forms the inferior border of the quadrangular space, which transmits the axillary nerve and posterior circumflex humeral artery, and it forms the lower border of the triangular space.",
+      "check": {
+        "question": "Which nerve passes through the quadrangular space above teres major?",
+        "options": [
+          "Axillary nerve",
+          "Radial nerve",
+          "Suprascapular nerve"
+        ],
+        "answer": 0
+      },
+      "why": "Teres major forms the lower border of the quadrangular space, so it helps examiners test axillary nerve injury and posterior shoulder anatomy.",
+      "example": "A climber pulls the body up on a rope, drawing the raised arm down and in toward the side. Teres major assists latissimus dorsi by pulling the humerus from the inferior angle of the scapula, adducting, extending and medially rotating the arm, and it is supplied by the lower subscapular nerve (C5 and C6). The axillary nerve runs just above it in the quadrangular space and is at risk in humeral neck fractures.",
+      "explain": "Explain how teres major moves the arm and why it matters as a boundary of the quadrangular space.",
+      "rubric": [
+        {
+          "point": "Origin on scapula inferior angle",
+          "any": [
+            "scapula",
+            "inferior",
+            "angle",
+            "dorsal"
+          ]
+        },
+        {
+          "point": "Inserts on medial lip of groove",
+          "any": [
+            "medial",
+            "groove",
+            "intertubercular",
+            "humerus"
+          ]
+        },
+        {
+          "point": "Adducts and medially rotates arm",
+          "any": [
+            "adduct",
+            "rotat",
+            "extend",
+            "extension"
+          ]
+        },
+        {
+          "point": "Lower subscapular nerve",
+          "any": [
+            "subscapular",
+            "nerve",
+            "lower",
+            "supplied"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: scapula angle",
+          "Ins: medial groove lip",
+          "Action: adduct, rotate",
+          "Nerve: low subscap."
+        ],
+        "caption": "Teres major runs from the scapula to the humerus under latissimus dorsi."
+      }
+    },
+    {
+      "id": "pectoralis-minor",
+      "title": "Pectoralis minor",
+      "body": "Origin: outer surfaces of ribs 3 to 5, near their costal cartilages. Insertion: coracoid process of the scapula. Actions: pulls the scapula forward and downward (protraction and depression), and when the scapula is fixed it can lift ribs 3 to 5 in forced inspiration. Nerve: medial pectoral nerve (C8 and T1). It lies deep to pectoralis major. It crosses the axillary artery, which is divided into three parts by the muscle: the first part is medial to it, the second lies behind it and the third is lateral to it.",
+      "check": {
+        "question": "Where does pectoralis minor insert?",
+        "options": [
+          "Acromion",
+          "Coracoid process",
+          "Lesser tubercle of the humerus"
+        ],
+        "answer": 1
+      },
+      "why": "Pectoralis minor divides the axillary artery into three parts and can compress the brachial plexus, a favorite landmark in exams.",
+      "example": "A person pushes forward at the end of a punch and the shoulder blade slides forward and down. Pectoralis minor does this by pulling the coracoid process toward ribs 3 to 5, and it is supplied by the medial pectoral nerve (C8 and T1). When a surgeon follows the axillary artery under the muscle, the part behind it is called the second part.",
+      "explain": "Explain how pectoralis minor moves the scapula and how it is used to divide the axillary artery.",
+      "rubric": [
+        {
+          "point": "Origin on ribs 3 to 5",
+          "any": [
+            "ribs",
+            "costal",
+            "cartilage",
+            "thoracic"
+          ]
+        },
+        {
+          "point": "Inserts on coracoid process",
+          "any": [
+            "coracoid",
+            "scapula",
+            "process",
+            "pulling"
+          ]
+        },
+        {
+          "point": "Pulls scapula forward and down",
+          "any": [
+            "scapula",
+            "forward",
+            "protract",
+            "depress",
+            "downward"
+          ]
+        },
+        {
+          "point": "Medial pectoral nerve",
+          "any": [
+            "medial",
+            "pectoral",
+            "nerve",
+            "supplied"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: ribs 3-5",
+          "Ins: coracoid process",
+          "Action: scapula down",
+          "Nerve: medial pectoral"
+        ],
+        "caption": "Pectoralis minor crosses the axillary artery and divides it into three parts."
+      }
+    },
+    {
+      "id": "sartorius",
+      "title": "Sartorius",
+      "body": "Origin: anterior superior iliac spine (ASIS). Insertion: upper medial surface of the tibia, where its tendon joins gracilis and semitendinosus as the pes anserinus. Actions: flexes, abducts and laterally rotates the hip; flexes the knee and medially rotates the flexed leg. Nerve: femoral nerve (L2 and L3). Clinical note: it is the longest muscle in the body, forms the lateral border of the femoral triangle and produces the cross legged (tailor's) sitting position.",
+      "check": {
+        "question": "Which nerve supplies sartorius?",
+        "options": [
+          "Obturator",
+          "Superior gluteal",
+          "Femoral"
+        ],
+        "answer": 2
+      },
+      "why": "Sartorius is the longest muscle and a femoral triangle landmark, and its pes anserinus insertion is a common exam and knee pain topic.",
+      "example": "A person sits with one ankle resting on the opposite knee. Sartorius arises from the ASIS and crosses the thigh to the medial tibia, so it flexes, abducts and laterally rotates the hip while flexing the knee. Its femoral nerve supply (L2 and L3) is shared with the quadriceps, and its tendon joins gracilis and semitendinosus at the pes anserinus.",
+      "explain": "Explain how sartorius produces the cross legged sitting position, where it attaches, and which nerve supplies it.",
+      "rubric": [
+        {
+          "point": "Starts at the ASIS",
+          "any": [
+            "anter",
+            "superior",
+            "iliac",
+            "asis"
+          ]
+        },
+        {
+          "point": "Ends on the medial tibia",
+          "any": [
+            "tibia",
+            "medial",
+            "anserinus",
+            "gracilis",
+            "semitend"
+          ]
+        },
+        {
+          "point": "Flexes and rotates the hip and knee",
+          "any": [
+            "flex",
+            "abduct",
+            "rotat",
+            "bend"
+          ]
+        },
+        {
+          "point": "Femoral nerve L2 and L3",
+          "any": [
+            "femoral",
+            "nerve",
+            "supplie",
+            "quadric"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: ASIS",
+          "Ins: medial tibia",
+          "Action: flexes hip/knee",
+          "Nerve: femoral L2-L3"
+        ],
+        "caption": "Sartorius crosses the thigh from the pelvis to the medial tibia."
+      }
+    },
+    {
+      "id": "adductor-longus",
+      "title": "Adductor longus",
+      "body": "Origin: the body of the pubis, below the pubic crest, in the angle between the crest and the symphysis. Insertion: the middle third of the linea aspera of the femur. Actions: adducts the thigh and assists hip flexion. Nerve: anterior division of the obturator nerve (L2 to L4). Clinical note: it forms part of the medial border of the femoral triangle, and a strain of its origin is a common groin injury in kicking and sprinting sports.",
+      "check": {
+        "question": "Which nerve supplies adductor longus?",
+        "options": [
+          "Obturator nerve",
+          "Tibial nerve",
+          "Femoral nerve"
+        ],
+        "answer": 0
+      },
+      "why": "Adductor longus is the classic obturator nerve muscle and the usual site of groin strain, so origin, insertion and nerve are frequent exam points.",
+      "example": "A footballer feels sudden pain high on the inner thigh when sidestepping and kicking across the body. Adductor longus arises from the pubis and inserts on the middle third of the linea aspera, so it adducts the thigh and a strain at its origin hurts near the groin. The obturator nerve (L2 to L4) supplies it, so an obturator nerve injury would weaken squeezing the thighs together.",
+      "explain": "Explain where adductor longus starts and ends, what it does to the thigh, and which nerve supplies it.",
+      "rubric": [
+        {
+          "point": "Starts on the pubis",
+          "any": [
+            "pubi",
+            "symphysis",
+            "crest",
+            "groin"
+          ]
+        },
+        {
+          "point": "Ends on the linea aspera",
+          "any": [
+            "linea",
+            "aspera",
+            "femur",
+            "middle"
+          ]
+        },
+        {
+          "point": "Adducts the thigh",
+          "any": [
+            "adduct",
+            "inner",
+            "squeez",
+            "medial"
+          ]
+        },
+        {
+          "point": "Obturator nerve L2 to L4",
+          "any": [
+            "obturator",
+            "nerve",
+            "supplie",
+            "weaken"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: body of pubis",
+          "Ins: linea aspera",
+          "Action: adducts thigh",
+          "Nerve: obturator"
+        ],
+        "caption": "Adductor longus runs from the pubis to the back of the femur."
+      }
+    },
+    {
+      "id": "tensor-fasciae-latae",
+      "title": "Tensor fasciae latae",
+      "body": "Origin: the anterior superior iliac spine and the anterior part of the outer lip of the iliac crest. Insertion: the iliotibial tract, which runs down to the lateral condyle of the tibia. Actions: abducts, medially rotates and flexes the hip, and tenses the iliotibial tract to steady the knee when standing. Nerve: superior gluteal nerve (L4, L5 and S1). Clinical note: it lies at the front of the hip beside sartorius, and a tight iliotibial tract is linked to lateral knee pain in runners.",
+      "check": {
+        "question": "Which nerve supplies tensor fasciae latae?",
+        "options": [
+          "Inferior gluteal",
+          "Superior gluteal",
+          "Femoral"
+        ],
+        "answer": 1
+      },
+      "why": "Tensor fasciae latae shares its nerve with gluteus medius and minimus and tensions the iliotibial tract, so it features in hip abduction and runner's knee questions.",
+      "example": "A runner develops pain on the outer side of the knee. Tensor fasciae latae arises from the ASIS and iliac crest and pulls on the iliotibial tract, which attaches below the knee on the lateral tibia, so a tight tract can rub at the knee. The muscle abducts, medially rotates and flexes the hip and is supplied by the superior gluteal nerve (L4, L5 and S1).",
+      "explain": "Explain how tensor fasciae latae acts on the hip and the knee through the iliotibial tract, and name its nerve.",
+      "rubric": [
+        {
+          "point": "Starts at ASIS and iliac crest",
+          "any": [
+            "anter",
+            "iliac",
+            "crest",
+            "asis"
+          ]
+        },
+        {
+          "point": "Pulls on the iliotibial tract",
+          "any": [
+            "iliotibial",
+            "tract",
+            "tibia",
+            "lateral"
+          ]
+        },
+        {
+          "point": "Abducts and flexes the hip",
+          "any": [
+            "abduct",
+            "flex",
+            "rotat",
+            "medially"
+          ]
+        },
+        {
+          "point": "Superior gluteal nerve L4 to S1",
+          "any": [
+            "superior",
+            "gluteal",
+            "nerve",
+            "supplie"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: ASIS, crest",
+          "Ins: iliotibial tract",
+          "Action: abducts hip",
+          "Nerve: sup. gluteal"
+        ],
+        "caption": "Tensor fasciae latae tightens the iliotibial tract."
+      }
+    },
+    {
+      "id": "soleus",
+      "title": "Soleus",
+      "body": "Origin: the posterior surface of the head and upper shaft of the fibula, and the soleal line and medial border of the tibia, with a tendinous arch between them. Insertion: the posterior calcaneus through the calcaneal (Achilles) tendon, joining the gastrocnemius tendon. Action: plantar flexes the ankle; it crosses only the ankle joint, so it works with the knee bent or straight. Nerve: tibial nerve (S1 and S2). Clinical note: it is a postural muscle that stops the body tipping forward in standing, and it acts as a calf muscle pump returning venous blood to the heart.",
+      "check": {
+        "question": "What makes soleus different from gastrocnemius?",
+        "options": [
+          "It flexes the knee strongly",
+          "It is supplied by the femoral nerve",
+          "It acts only at the ankle"
+        ],
+        "answer": 2
+      },
+      "why": "Soleus is the postural plantar flexor and calf venous pump, and its tibial nerve supply and knee bent testing are standard exam points.",
+      "example": "A person does calf raises with the knee bent, which slackens gastrocnemius and leaves soleus to do most of the work. Soleus arises from the fibula and tibia and pulls on the calcaneus through the Achilles tendon, so it plantar flexes the ankle. The tibial nerve (S1 and S2) supplies it, and standing still relies on it to hold the body from tipping forward.",
+      "explain": "Explain why soleus plantar flexes the ankle with the knee bent or straight, where it attaches, and which nerve supplies it.",
+      "rubric": [
+        {
+          "point": "Starts on fibula and tibia",
+          "any": [
+            "fibula",
+            "tibia",
+            "soleal",
+            "shaft"
+          ]
+        },
+        {
+          "point": "Ends on the calcaneus",
+          "any": [
+            "calcane",
+            "achilles",
+            "tendon",
+            "heel"
+          ]
+        },
+        {
+          "point": "Plantar flexes the ankle",
+          "any": [
+            "plantar",
+            "flex",
+            "ankle",
+            "calf"
+          ]
+        },
+        {
+          "point": "Tibial nerve S1 and S2",
+          "any": [
+            "tibial",
+            "nerve",
+            "supplie",
+            "posterior"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: fibula, tibia",
+          "Ins: calcaneus",
+          "Action: plantar flexes",
+          "Nerve: tibial S1-S2"
+        ],
+        "caption": "Soleus lies deep to gastrocnemius and acts only at the ankle."
+      }
+    },
+    {
+      "id": "fibularis-longus",
+      "title": "Fibularis (peroneus) longus",
+      "body": "Origin: the head and upper two thirds of the lateral surface of the fibula. Insertion: the medial cuneiform and the base of the first metatarsal, reached by a tendon that passes behind the lateral malleolus and under the foot. Actions: everts the foot, weakly plantar flexes the ankle and supports the arches of the foot. Nerve: superficial fibular nerve (L5, S1 and S2). Clinical note: damage to the common fibular nerve at the neck of the fibula weakens eversion as well as dorsiflexion.",
+      "check": {
+        "question": "What is the main action of fibularis longus?",
+        "options": [
+          "Eversion of the foot",
+          "Dorsiflexion",
+          "Inversion of the foot"
+        ],
+        "answer": 0
+      },
+      "why": "Fibularis longus everts the foot and supports its arches, and its superficial fibular nerve supply helps localize lateral leg nerve injuries in exams.",
+      "example": "A patient with an injury to the common fibular nerve at the neck of the fibula cannot turn the sole of the foot outward. Fibularis longus arises from the lateral fibula and its tendon runs behind the lateral malleolus to the medial cuneiform and first metatarsal, so it everts the foot. Its nerve, the superficial fibular (L5, S1 and S2), is a branch of the common fibular nerve.",
+      "explain": "Explain how fibularis longus everts the foot, where its tendon runs and ends, and which nerve supplies it.",
+      "rubric": [
+        {
+          "point": "Starts on the lateral fibula",
+          "any": [
+            "fibula",
+            "lateral",
+            "head",
+            "shaft"
+          ]
+        },
+        {
+          "point": "Ends on cuneiform and first metatarsal",
+          "any": [
+            "cuneiform",
+            "metatarsal",
+            "medial",
+            "foot"
+          ]
+        },
+        {
+          "point": "Everts the foot",
+          "any": [
+            "evert",
+            "evers",
+            "outward",
+            "plantar"
+          ]
+        },
+        {
+          "point": "Superficial fibular nerve",
+          "any": [
+            "superficial",
+            "fibular",
+            "nerve",
+            "supplie",
+            "branch"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: lateral fibula",
+          "Ins: cuneiform, MT1",
+          "Action: everts foot",
+          "Nerve: superf. fibular"
+        ],
+        "caption": "Fibularis longus loops under the foot to evert it."
+      }
+    },
+    {
+      "id": "levator-scapulae",
+      "title": "Levator scapulae",
+      "body": "Origin: the transverse processes of C1 to C4 (posterior tubercles). Insertion: the superior angle and upper part of the medial border of the scapula. Actions: elevates the scapula and rotates it downward, so the glenoid faces down; it also helps tilt the neck to the same side. Nerve: the cervical nerves C3 and C4 together with the dorsal scapular nerve (C5). Clinical note: it lies deep to sternocleidomastoid and trapezius, and tightness here is a common cause of a stiff neck.",
+      "check": {
+        "question": "Which part of the scapula does levator scapulae insert onto?",
+        "options": [
+          "Inferior angle",
+          "Superior angle",
+          "Acromion"
+        ],
+        "answer": 1
+      },
+      "why": "Levator scapulae links the cervical spine to the scapula, and its dorsal scapular nerve supply is a common exam question on back and neck muscles.",
+      "example": "A person shrugs the shoulders toward the ears while carrying a heavy bag. Levator scapulae, from the transverse processes of C1 to C4 to the superior angle of the scapula, helps lift the scapula, and it also rotates it downward. Its supply from C3 and C4 and the dorsal scapular nerve (C5) means a neck injury can weaken this muscle and cause a stiff, sore neck.",
+      "explain": "Explain how levator scapulae moves the scapula, where it starts and ends, and which nerves supply it.",
+      "rubric": [
+        {
+          "point": "Starts on cervical transverse processes",
+          "any": [
+            "transverse",
+            "cervical",
+            "neck",
+            "vertebra"
+          ]
+        },
+        {
+          "point": "Ends on the superior angle",
+          "any": [
+            "superior",
+            "angle",
+            "scapula",
+            "medial"
+          ]
+        },
+        {
+          "point": "Elevates the scapula",
+          "any": [
+            "elevat",
+            "shrug",
+            "lift",
+            "rotat"
+          ]
+        },
+        {
+          "point": "Dorsal scapular nerve and C3 C4",
+          "any": [
+            "dorsal",
+            "nerve",
+            "cervical",
+            "supply"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: C1-C4 TPs",
+          "Ins: superior angle",
+          "Action: elevates",
+          "Nerve: C3-C4, dorsal"
+        ],
+        "caption": "Levator scapulae lifts the scapula from the upper neck."
+      }
+    },
+    {
+      "id": "platysma",
+      "title": "Platysma",
+      "body": "Origin: the fascia over the upper parts of pectoralis major and deltoid. Insertion: the inferior border of the mandible, and the skin and muscles around the lower lip and angle of the mouth. Actions: depresses the mandible and lower lip and tenses the skin of the neck, which makes the neck skin look taut when the jaw is opened against resistance. Nerve: the cervical branch of the facial nerve (cranial nerve VII). Clinical note: it is a thin sheet in the superficial fascia, so it is cut during surgical neck incisions and its nerve is a facial nerve branch, not a cervical spinal nerve.",
+      "check": {
+        "question": "Which nerve supplies platysma?",
+        "options": [
+          "Spinal accessory nerve",
+          "Mandibular nerve",
+          "Cervical branch of the facial nerve"
+        ],
+        "answer": 2
+      },
+      "why": "Platysma is a facial expression muscle in the neck, and its facial nerve supply separates it from the muscles of mastication and the neck muscles.",
+      "example": "A patient is asked to clench the teeth and pull the corners of the mouth downward. Platysma contracts, tightening the skin of the neck and drawing the lower lip down because it runs from the fascia over pectoralis major and deltoid up to the mandible. Because its cervical branch of the facial nerve is cranial nerve VII, weakness there points to the facial nerve rather than the trigeminal or accessory nerves.",
+      "explain": "Explain what platysma does to the neck and lower face, where it attaches, and why its nerve is the facial nerve.",
+      "rubric": [
+        {
+          "point": "Starts in fascia over chest and shoulder",
+          "any": [
+            "fascia",
+            "pectoral",
+            "deltoid",
+            "chest"
+          ]
+        },
+        {
+          "point": "Ends on the mandible and lower lip",
+          "any": [
+            "mandible",
+            "border",
+            "lower",
+            "mouth"
+          ]
+        },
+        {
+          "point": "Tenses neck skin and depresses lip",
+          "any": [
+            "tense",
+            "tight",
+            "skin",
+            "depress"
+          ]
+        },
+        {
+          "point": "Cervical branch of facial nerve",
+          "any": [
+            "facial",
+            "cervical",
+            "nerve",
+            "cranial"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: chest fascia",
+          "Ins: mandible, lip",
+          "Action: tenses neck",
+          "Nerve: facial CN VII"
+        ],
+        "caption": "Platysma is a thin neck sheet supplied by the facial nerve."
       }
     }
   ],

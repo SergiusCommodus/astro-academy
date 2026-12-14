@@ -1,0 +1,48 @@
+{
+  "id": "day36",
+  "day": 36,
+  "theme": "Delivery",
+  "word": {
+    "term": "broach",
+    "pos": "verb",
+    "definition": "To bring up a subject, often a delicate one, for discussion.",
+    "example": "He found a polite moment to broach the budget."
+  },
+  "drill": {
+    "title": "Speed gears",
+    "instructions": "Read or recite a 4 sentence description of your room in three gears: slow (about 2 words per second less than usual), normal, then slightly fast. 15 seconds each. Then choose the gear that is easiest to follow and use it for a 30 second talk.",
+    "seconds": 75
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Digestion",
+    "explanation": "Digestion breaks food into small nutrients the blood can carry. It starts in the mouth with chewing and saliva, continues in the stomach with acid, and most nutrient absorption happens in the small intestine, about 6 meters long. The large intestine mostly absorbs water.",
+    "check": {
+      "question": "Where is most nutrient absorption done?",
+      "options": [
+        "Stomach",
+        "Large intestine",
+        "Small intestine"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Cross checking AI claims",
+    "explanation": "AI can state made up facts in a confident tone. For any name, date, number or quote that matters, check it against a second trusted source. If two independent sources agree, trust rises; if you cannot find it, treat it as unverified.",
+    "check": {
+      "question": "What should you do with an AI statistic you plan to use?",
+      "options": [
+        "Look it up in a trusted second source",
+        "Trust it because it sounds exact",
+        "Ask the AI to repeat it until it agrees"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 36 challenge",
+    "instructions": "Use broach in a 45 second talk that politely brings up one question you would double check from an AI answer about digestion. Deliver the key fact in your slowest gear."
+  }
+}

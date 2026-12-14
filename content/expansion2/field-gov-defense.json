@@ -1,0 +1,384 @@
+{
+  "field-gov-defense": [
+    {
+      "id": "gd2-ai-approved-tools",
+      "title": "Approved and secure AI tools",
+      "body": "Many agencies keep a list of approved AI tools that have passed security, privacy and legal review, often tied to a formal authorization process such as FedRAMP for cloud services. Using an unapproved tool, even on a personal device, can expose protected data and break policy. Approved tools still have limits, so you match the sensitivity of your content to what the tool is cleared to handle. If a tool is not on the list, request a review through your IT or security office instead of working around it.",
+      "check": {
+        "question": "A free AI app would save time, but it is not on your agency's approved list. What should you do?",
+        "options": [
+          "Use it on a personal phone so it stays off the network",
+          "Request a review through your IT or security office",
+          "Use it only for text that seems low risk"
+        ],
+        "answer": 1
+      },
+      "why": "Approved tools have been reviewed for security and privacy, so using them keeps agency data inside protected boundaries and keeps you within policy.",
+      "example": "Prompt for an approved tool: 'Role: administrative assistant. Task: draft a 100 word reminder about annual training. Context: generic, unclassified, no names or locations. Format: a subject line and one short paragraph.' Before sending it, you check the approved list and confirm the tool is cleared for the data level of the task.",
+      "explain": "Explain how you decide whether an AI tool is allowed for a task and what you do if it is not on the list.",
+      "rubric": [
+        { "point": "Use only approved tools", "any": ["approv", "author", "list", "clear", "permit", "allow"] },
+        { "point": "Match data sensitivity to the tool", "any": ["sensit", "content", "data", "level", "protect", "classif"] },
+        { "point": "Request a review, no workarounds", "any": ["review", "request", "secur", "office", "ask", "polic"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": ["Check approved list", "Match data level", "Use or request review"],
+        "caption": "If the tool is not approved, ask for a review."
+      }
+    },
+    {
+      "id": "gd2-ai-explainability",
+      "title": "Transparency and explainability",
+      "body": "Transparency means people can learn when AI was used and why a result came out as it did. Explainability is the ability to describe, in plain terms, the main factors behind an AI supported recommendation. In government this matters because people affected by a decision may have a right to understand it and to challenge it. If you cannot explain how a result was reached, you should not rely on it as the sole basis for an official action. Document the tool, the inputs you provided and the human review you performed.",
+      "check": {
+        "question": "Why does explainability matter when AI supports a government decision?",
+        "options": [
+          "It lets affected people and reviewers understand and challenge the result",
+          "It makes the model run faster",
+          "It removes the need for human review"
+        ],
+        "answer": 0
+      },
+      "why": "People affected by official decisions deserve reasons they can understand, and a reviewer cannot check a result that nobody can explain.",
+      "example": "A records office uses AI to sort incoming letters by topic. Sample prompt: 'Role: records analyst. Task: list the three most likely topics of this sample letter and the phrases that support each. Context: fictional text, no personal data. Format: table with topic and quoted evidence.' Asking for supporting evidence gives a reviewer something to check, and you record the tool and your review in the file.",
+      "explain": "Describe what a reviewer would need to understand and challenge an AI supported result, and what you would record.",
+      "rubric": [
+        { "point": "Say when and how AI was used", "any": ["transpar", "disclos", "inform", "learn", "note", "document"] },
+        { "point": "Explain main factors in plain terms", "any": ["explain", "factor", "reason", "plain", "evidence", "support"] },
+        { "point": "Allow challenge and review", "any": ["challeng", "review", "appeal", "contest", "check", "right"] },
+        { "point": "Record tool, inputs and review", "any": ["record", "document", "track", "log", "input", "tool"] }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "AI result with no reasons and no record of review",
+        "after": "Result with factors, quoted evidence and a documented human review"
+      }
+    },
+    {
+      "id": "gd2-ai-risk-framework",
+      "title": "AI risk management framework",
+      "body": "The NIST AI Risk Management Framework, released in 2023, is a voluntary guide that helps organizations manage risks from AI systems. It organizes the work into four functions: Govern, which sets policies and accountability; Map, which identifies the context and who could be affected; Measure, which tests and tracks the risks; and Manage, which prioritizes and responds to them. Govern applies across the whole cycle, while the others repeat as a system changes. Agencies often adapt the framework to their own rules, so your organization's policy still comes first.",
+      "check": {
+        "question": "Which function sets policies, roles and accountability for AI risk?",
+        "options": [
+          "Measure",
+          "Map",
+          "Govern"
+        ],
+        "answer": 2
+      },
+      "why": "A shared framework gives teams a common language for AI risk, so concerns get raised, tested and handled in a consistent way.",
+      "example": "A team plans to use AI to draft public FAQs. Govern: the supervisor is named as owner of the policy. Map: the readers are the general public, and errors could mislead them. Measure: staff test 20 sample answers against the official source. Manage: any category with wrong answers gets a human review step before release.",
+      "explain": "Name the four functions and describe how you would apply one of them to a small AI use in your work.",
+      "rubric": [
+        { "point": "Govern sets policy and ownership", "any": ["govern", "polic", "account", "owner", "role"] },
+        { "point": "Map context and affected people", "any": ["map", "context", "affect", "identif", "reader", "public"] },
+        { "point": "Measure by testing and tracking", "any": ["measur", "test", "track", "sampl", "evaluat"] },
+        { "point": "Manage by prioritizing and responding", "any": ["manag", "priorit", "respond", "mitig", "review"] }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": ["Govern", "Map", "Measure", "Manage"],
+        "caption": "Govern applies across all four stages."
+      }
+    },
+    {
+      "id": "gd2-ai-human-oversight",
+      "title": "Human oversight and due process",
+      "body": "Human in the loop means a trained person reviews and owns an AI supported result before it affects anyone. In government, due process protections and agency rules often require notice, a reason and a chance to respond before benefits or rights are affected. AI can help sort, summarize or draft, but it should not be the only basis for a decision about a person. Decide in advance what the reviewer will check, and make sure that person has the time and authority to disagree with the tool.",
+      "check": {
+        "question": "Which use of AI best keeps a person accountable for a decision about an applicant?",
+        "options": [
+          "AI issues the final denial to save time",
+          "AI drafts a summary and a trained reviewer decides after checking the file",
+          "A person signs the AI result without reading it"
+        ],
+        "answer": 1
+      },
+      "why": "Decisions that affect rights and benefits need a responsible person who can explain them, so AI should assist that judgment rather than replace it.",
+      "example": "A licensing office uses AI to summarize long application narratives. Sample prompt: 'Role: licensing assistant. Task: summarize this fictional application in 5 bullets and flag any missing required items. Context: sample text, no real names. Format: bullets, then a missing items list.' The reviewer reads the original, decides and records the reason, so the person decides, not the tool.",
+      "explain": "Explain what a human reviewer must be able to do for AI assistance to be acceptable in a decision about a person.",
+      "rubric": [
+        { "point": "Trained person reviews and owns result", "any": ["review", "person", "human", "owns", "accountab", "responsib"] },
+        { "point": "Notice, reason and chance to respond", "any": ["notice", "reason", "process", "respond", "chance", "right"] },
+        { "point": "AI assists but is not sole basis", "any": ["assist", "help", "sole", "only", "draft", "summar"] },
+        { "point": "Reviewer needs time and authority", "any": ["time", "authori", "disagree", "overrid", "empower"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": ["AI drafts summary", "Person reviews file", "Person decides", "Reason recorded"],
+        "caption": "The person decides, and the reason is recorded."
+      }
+    },
+    {
+      "id": "gd2-separation-powers",
+      "title": "Separation of powers and checks",
+      "body": "The Constitution divides federal power among three branches. Congress, in Article I, makes laws; the President, in Article II, carries them out; and the courts, in Article III, interpret them and decide cases. Each branch can check the others: the President can veto bills, Congress can override a veto with a two thirds vote in both chambers, the Senate confirms many appointments, and courts can strike down laws or actions that violate the Constitution. This design spreads power so that no single branch can act without limits.",
+      "check": {
+        "question": "Which is an example of the judicial branch checking another branch?",
+        "options": [
+          "The President vetoes a bill",
+          "The Senate confirms a nominee",
+          "A court rules that an executive action is unconstitutional"
+        ],
+        "answer": 2
+      },
+      "why": "Knowing which branch does what helps you read policy news accurately and understand why major decisions pass through several hands.",
+      "example": "A news story says a court 'blocked a law.' You note that Congress made the law, the executive branch enforces it, and the court is using its power to review whether it fits the Constitution. You then restate it in one sentence: a court ruled on a law that Congress passed and the executive enforces.",
+      "explain": "Describe what each of the three branches does and give one example of a check one branch has on another.",
+      "rubric": [
+        { "point": "Congress makes laws", "any": ["congress", "legislat", "law", "bill", "pass"] },
+        { "point": "President carries out laws", "any": ["president", "execut", "enforc", "carr", "admin"] },
+        { "point": "Courts interpret laws and cases", "any": ["court", "judici", "interpr", "review", "decid"] },
+        { "point": "Each branch checks the others", "any": ["check", "veto", "limit", "balanc", "overrid"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": ["Congress makes laws", "President carries out", "Courts interpret"],
+        "caption": "Each branch can check the others."
+      }
+    },
+    {
+      "id": "gd2-federalism",
+      "title": "Federalism and the Constitution",
+      "body": "Federalism divides power between the national government and the states. The Constitution lists specific powers for Congress, and the Tenth Amendment says powers not given to the federal government nor denied to the states are reserved to the states or the people. The Supremacy Clause in Article VI makes the Constitution, federal laws and treaties made under it the supreme law of the land, so a valid federal law overrides a conflicting state law. In practice the levels often share work, such as when federal grants fund programs that states run.",
+      "check": {
+        "question": "A valid federal law conflicts with a state law on the same point. Which generally controls?",
+        "options": [
+          "The state law, because states are closer to the people",
+          "Whichever law was passed more recently",
+          "The federal law, under the Supremacy Clause"
+        ],
+        "answer": 2
+      },
+      "why": "Many public programs involve both federal and state rules, and knowing which level holds authority helps you find the right law and the right office.",
+      "example": "A highway safety program is paid for by a federal grant but run by a state agency. To answer a question about a requirement, you check whether it comes from the federal grant terms, from state law or from both. You then point the person to the correct source and office.",
+      "explain": "Explain how power is divided between the federal government and the states and what happens when their laws conflict.",
+      "rubric": [
+        { "point": "Power divided between nation and states", "any": ["feder", "nation", "state", "divid", "level", "shar"] },
+        { "point": "Tenth Amendment reserves other powers", "any": ["tenth", "reserv", "amend", "power", "peopl"] },
+        { "point": "Supremacy Clause makes federal law supreme", "any": ["suprem", "overrid", "conflict", "clause", "law"] },
+        { "point": "Levels often share program work", "any": ["share", "grant", "program", "fund", "run"] }
+      ]
+    },
+    {
+      "id": "gd2-authorization-appropriation",
+      "title": "Authorization versus appropriation",
+      "body": "An authorization law creates or continues a program and may set policy and a spending ceiling, but it does not by itself provide money. An appropriation law provides the legal authority for agencies to obligate and spend funds, usually for a stated purpose and period. Congress handles these in different committees, so a program can be authorized but underfunded, or funded without a fresh authorization. Agencies must spend only for the purpose, within the time and up to the amount Congress provided.",
+      "check": {
+        "question": "A law authorizes a program up to a certain amount, but no appropriation follows. What is the result?",
+        "options": [
+          "The agency may spend up to that amount anyway",
+          "The program is authorized but has no legal funding to spend",
+          "The program is automatically cancelled"
+        ],
+        "answer": 1
+      },
+      "why": "Permission and funding are separate steps, so knowing the difference explains why a popular program can still run short of money.",
+      "example": "A news story says Congress 'approved' a new grant program. You check whether the law was an authorization, an appropriation or both. If it was only an authorization, you tell your team that planning may proceed but spending must wait until funds are appropriated.",
+      "explain": "Explain the difference between authorization and appropriation and why a program might have one without the other.",
+      "rubric": [
+        { "point": "Authorization creates program and sets policy", "any": ["authori", "creat", "program", "polic", "continu", "ceil"] },
+        { "point": "Appropriation provides spending authority", "any": ["appropri", "fund", "spend", "legal", "obligat"] },
+        { "point": "They are separate steps", "any": ["separat", "differ", "underfund", "alone", "step", "itself"] },
+        { "point": "Spend only for purpose, time, amount", "any": ["purpose", "time", "period", "amount", "limit", "within"] }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Authorized: the program exists but has no money yet",
+        "after": "Appropriated: the agency may obligate funds for a stated purpose"
+      }
+    },
+    {
+      "id": "gd2-civil-service",
+      "title": "Civil service and merit principles",
+      "body": "The federal civil service is built on the merit system, which means hiring and promotion are based on ability, fair competition and open opportunity rather than political connections. The Civil Service Reform Act of 1978 set out merit system principles and prohibited personnel practices, such as discrimination and retaliation against whistleblowers. The Hatch Act limits certain political activity by federal employees, for example using an official position to influence an election. Rules differ by role, so employees check with their agency ethics or human resources office.",
+      "check": {
+        "question": "What is the main idea of the merit system?",
+        "options": [
+          "Positions go to supporters of the current administration",
+          "Employees can never be removed from their jobs",
+          "Selection and promotion are based on ability and fair competition"
+        ],
+        "answer": 2
+      },
+      "why": "Merit rules protect fair treatment and public trust, and they tell employees which personnel actions and political activities are off limits.",
+      "example": "A new employee wants to forward a candidate's campaign message from a work email account. You tell them to check the Hatch Act guidance and ask the agency ethics office first, because political activity rules depend on the person's role and setting.",
+      "explain": "Describe what the merit system is and name one limit that applies to federal employees.",
+      "rubric": [
+        { "point": "Merit based hiring and promotion", "any": ["merit", "abil", "compet", "hire", "promot", "fair"] },
+        { "point": "Prohibited personnel practices exist", "any": ["prohibit", "discrimin", "retali", "whistle", "practic"] },
+        { "point": "Hatch Act limits political activity", "any": ["hatch", "politic", "elect", "limit", "campaign", "activi"] },
+        { "point": "Ask the ethics or HR office", "any": ["ethic", "human", "office", "check", "ask", "agency"] }
+      ]
+    },
+    {
+      "id": "gd2-ethics-conflicts",
+      "title": "Ethics and conflicts of interest",
+      "body": "Federal ethics rules aim to keep official decisions free from private influence and the appearance of it. A conflict of interest arises when your personal finances or close relationships could be affected by your official work, and a criminal law generally bars participating in matters where you have a financial interest. Employees also face limits on accepting gifts from outside sources and on using public office for private gain. When in doubt, ask your agency ethics official before acting, and consider recusal, which means stepping away from the matter.",
+      "check": {
+        "question": "You learn that a company you own stock in is bidding on a contract you help evaluate. What is the best step?",
+        "options": [
+          "Sell the stock after the award is made",
+          "Quietly score it fairly and say nothing",
+          "Tell your ethics official and step back from the matter"
+        ],
+        "answer": 2
+      },
+      "why": "Public trust depends on decisions that are free from private interest, and early disclosure protects both the employee and the agency.",
+      "example": "A vendor offers you free tickets to an event after a meeting about their product. You do not accept, you note the offer, and you ask your ethics official whether any gift exception applies. Raising it early also shows that the agency acted properly.",
+      "explain": "Explain what a conflict of interest is and what steps you would take if you spotted one in your work.",
+      "rubric": [
+        { "point": "Conflict comes from personal interests", "any": ["conflict", "financ", "personal", "interest", "relation"] },
+        { "point": "Gift and office use limits", "any": ["gift", "outside", "limit", "office", "private", "accept"] },
+        { "point": "Ask the ethics official", "any": ["ethic", "ask", "official", "doubt", "disclos", "tell"] },
+        { "point": "Recusal means stepping away", "any": ["recus", "step", "away", "withdraw", "matter"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": ["Spot possible conflict", "Ask ethics official", "Recuse if advised"],
+        "caption": "Raise a possible conflict early."
+      }
+    },
+    {
+      "id": "gd2-oversight-ig",
+      "title": "Oversight and inspectors general",
+      "body": "Congress oversees the executive branch through hearings, investigations, budget decisions and requests for information. Within agencies, Offices of Inspector General, created by the Inspector General Act of 1978, independently audit programs and investigate fraud, waste and abuse. The Government Accountability Office, which works for Congress, also reviews how federal money is spent. Employees are expected to cooperate truthfully with oversight, and federal law protects employees who report wrongdoing through proper channels.",
+      "check": {
+        "question": "What is a main role of an agency Inspector General?",
+        "options": [
+          "Independently auditing and investigating programs for fraud, waste and abuse",
+          "Setting the agency's budget request",
+          "Writing the laws the agency follows"
+        ],
+        "answer": 0
+      },
+      "why": "Oversight is how Congress and the public check that agencies use funds and authority properly, and it shapes how carefully you keep records.",
+      "example": "An auditor requests documents about a grant program. You tell your supervisor, gather only the records requested, answer accurately and do not alter anything. You also keep the request in writing so there is a clear record of what was provided.",
+      "explain": "Describe who checks federal agencies and how an employee should respond when an auditor asks for records.",
+      "rubric": [
+        { "point": "Congress oversees through hearings and funding", "any": ["congress", "hearing", "investig", "budget", "oversee", "oversight"] },
+        { "point": "Inspectors general audit independently", "any": ["inspector", "general", "audit", "independ", "fraud", "waste"] },
+        { "point": "GAO reviews spending for Congress", "any": ["gao", "account", "review", "spend", "money", "govern"] },
+        { "point": "Cooperate truthfully and protect reporters", "any": ["cooperat", "truth", "protect", "report", "whistle", "wrongdo"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": ["Agency runs program", "IG or GAO reviews", "Congress responds"],
+        "caption": "Findings feed back into funding and law."
+      }
+    },
+    {
+      "id": "gd2-privacy-act",
+      "title": "Privacy Act concepts",
+      "body": "The Privacy Act of 1974 governs how federal agencies collect, maintain, use and share personal information about individuals kept in a system of records, meaning a group of records retrieved by a person's name or other identifier. Agencies must publish a notice describing each system, collect only what is relevant and necessary, and generally get written consent before disclosing a record, with listed exceptions. Individuals can usually request access to their own records and ask for corrections. Employees who handle such records should share them only with those who have an official need to know.",
+      "check": {
+        "question": "Under the Privacy Act, which statement is most accurate?",
+        "options": [
+          "Agencies generally need consent to disclose a record about a person, with defined exceptions",
+          "Agencies may freely share personal records with anyone",
+          "Individuals have no right to see records about themselves"
+        ],
+        "answer": 0
+      },
+      "why": "People trust government with personal details only if it handles them carefully, so correct handling protects individuals and the agency.",
+      "example": "A coworker asks you to email a spreadsheet of applicant names and addresses to a friend in another office who is not working on the case. You decline, explain the need to know rule, and offer a version with no personal identifiers if the other office has an official purpose.",
+      "explain": "Explain what the Privacy Act protects and what you would do when someone asks you to share a record about a person.",
+      "rubric": [
+        { "point": "Covers records retrieved by identifier", "any": ["system", "record", "identif", "name", "personal", "inform"] },
+        { "point": "Collect only relevant, necessary data", "any": ["collect", "relevan", "necess", "minim", "only"] },
+        { "point": "Consent needed to disclose", "any": ["consent", "disclos", "share", "exception", "permiss"] },
+        { "point": "Access and correction rights", "any": ["access", "correct", "request", "individ", "right"] }
+      ]
+    },
+    {
+      "id": "gd2-competition-principles",
+      "title": "Competition in federal purchasing",
+      "body": "Federal purchasing law favors full and open competition, which means all responsible sources are allowed to compete for a contract. The Competition in Contracting Act of 1984 and the Federal Acquisition Regulation set this rule, along with limited exceptions such as unusual urgency or only one available source, which must be justified in writing. Competition tends to improve price and quality, and it supports fairness and public confidence. Buyers describe their needs, publish the opportunity, evaluate offers against stated criteria and document the award decision.",
+      "check": {
+        "question": "Which best describes full and open competition?",
+        "options": [
+          "All responsible sources may compete, and exceptions are limited and justified",
+          "Only vendors the agency already knows may bid",
+          "The lowest price always wins regardless of other criteria"
+        ],
+        "answer": 0
+      },
+      "why": "Competition rules protect fairness and value for taxpayers, and following them keeps awards from being challenged later.",
+      "example": "A team needs office software. Instead of calling one favorite vendor, they publish the need, state evaluation criteria such as capability and price, and evaluate every offer by those same criteria. If only one source could truly meet the need, the contracting officer writes a justification explaining why.",
+      "explain": "Explain why competition is the default in federal purchasing and what is needed when an exception is used.",
+      "rubric": [
+        { "point": "All responsible sources may compete", "any": ["compet", "source", "open", "vendor", "bidd", "offer"] },
+        { "point": "Exceptions need written justification", "any": ["except", "justif", "urgen", "writ", "document", "single"] },
+        { "point": "Evaluate using stated criteria", "any": ["criteri", "evaluat", "stated", "price", "qualit", "fair"] },
+        { "point": "Document the award decision", "any": ["document", "award", "decis", "record", "publish"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": ["Define the need", "Publish opportunity", "Evaluate by criteria", "Document award"],
+        "caption": "Same criteria for every offer."
+      }
+    },
+    {
+      "id": "gd2-after-action-review",
+      "title": "After action review method",
+      "body": "An after action review, or AAR, is a short structured discussion held soon after an event or project to learn from it. Participants answer four plain questions: what was supposed to happen, what actually happened, why was there a difference, and what will we sustain or improve. The focus is on the process and the lessons, not on blaming individuals, so people feel safe speaking openly. Good reviews end with specific actions, each with an owner and a date, and the lessons are shared with others who may face the same task.",
+      "check": {
+        "question": "What is the main focus of a good after action review?",
+        "options": [
+          "Finding out who to blame",
+          "Learning what to sustain or improve, with owned actions",
+          "Writing a long report for the file"
+        ],
+        "answer": 1
+      },
+      "why": "Teams repeat mistakes when lessons are never captured, and a simple review turns experience into better planning next time.",
+      "example": "After a public training event, the team meets for 20 minutes. Planned: 100 attendees and a 9 a.m. start. Actual: 70 attendees and a 9:25 start because the room was locked. They agree to confirm the room two days ahead, assign one person to do it and add the item to the checklist.",
+      "explain": "Walk through the four after action review questions using a recent event from your work, and name the follow up action.",
+      "rubric": [
+        { "point": "Compare planned with actual results", "any": ["plan", "suppos", "actual", "happen", "expect", "differ"] },
+        { "point": "Find why the difference occurred", "any": ["why", "cause", "differ", "reason", "because"] },
+        { "point": "Focus on process, not blame", "any": ["blame", "process", "safe", "open", "individual", "lesson"] },
+        { "point": "Assign owners and dates", "any": ["owner", "date", "action", "assign", "specific", "follow"] }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": ["What was planned", "What happened", "Why it differed", "Sustain or improve"],
+        "caption": "Improvements feed the next plan."
+      }
+    },
+    {
+      "id": "gd2-crisis-communication",
+      "title": "Crisis communication basics",
+      "body": "In a crisis, the public wants quick, honest and useful information. Good crisis communication follows a few principles: be first with what you know, be accurate and say what you do not yet know, express concern for those affected, give clear actions people can take, and commit to updates. Use one approved spokesperson and consistent messages across channels so people are not confused. Avoid speculation, and correct mistakes quickly when you learn new facts. Always follow your agency's public affairs process.",
+      "check": {
+        "question": "Early in a fast moving incident, which approach is best practice?",
+        "options": [
+          "Say nothing until every fact is confirmed",
+          "Share what is known, say what is not yet known and promise updates",
+          "Offer your best guess about the cause to calm people"
+        ],
+        "answer": 1
+      },
+      "why": "Fast, honest communication builds trust when stakes are high, while silence or guesses leave room for rumors and harm.",
+      "example": "A water main break closes a public building. The first update says: 'A pipe broke at 8 a.m. The building is closed today. No injuries have been reported. We do not yet know the cause. Use the annex entrance for services. Next update at noon.' The message states facts, unknowns, an action and the time of the next update.",
+      "explain": "Draft the opening of a short public update for a minor incident and explain which crisis communication principles it follows.",
+      "rubric": [
+        { "point": "Share what is known, quickly", "any": ["quick", "first", "know", "fast", "honest", "timely"] },
+        { "point": "Admit unknowns, avoid speculation", "any": ["unknown", "speculat", "guess", "accura", "admit", "know"] },
+        { "point": "Give clear actions to take", "any": ["action", "clear", "instruct", "steps", "safe", "guid"] },
+        { "point": "One spokesperson, committed updates", "any": ["spokes", "updat", "consist", "approv", "channel", "one"] }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          { "when": "First hour", "what": "Share facts, unknowns, actions" },
+          { "when": "Same day", "what": "Update on a promised schedule" },
+          { "when": "As facts change", "what": "Correct errors quickly" },
+          { "when": "Afterward", "what": "Review what worked" }
+        ]
+      }
+    }
+  ]
+}

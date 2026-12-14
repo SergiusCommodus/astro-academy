@@ -1,0 +1,625 @@
+{
+  "aura-presence": [
+    {
+      "id": "reading-the-room",
+      "title": "Reading the room",
+      "body": "Reading a room means noticing the mood and energy of a group before you decide how to act. Look at the pace of conversation, the volume, and whether people are leaning in or pulling back. Match your tone to the setting, so a joke that works at lunch may not suit a tense meeting. If you are unsure, watch for a minute and ask a gentle question before you jump in.",
+      "check": {
+        "question": "Reading a room helps you to...",
+        "options": [
+          "Choose a tone that fits the mood",
+          "Ignore what others feel",
+          "Stay silent in every setting"
+        ],
+        "answer": 0
+      },
+      "why": "People trust those who respond to the moment, so noticing the mood first helps your words land well instead of clashing with the setting.",
+      "example": "You walk into a team meeting and notice people speaking quietly and looking at their laptops. You hold back your usual joke, sit down, and ask, Is everything okay with the launch? A coworker explains a client complaint arrived, and you offer to help instead of lightening the mood.",
+      "explain": "Describe what you would notice when you enter a room and how it would change your behavior.",
+      "rubric": [
+        {
+          "point": "Notice mood and energy",
+          "any": [
+            "mood",
+            "energ",
+            "notic",
+            "watch"
+          ]
+        },
+        {
+          "point": "Match your tone to the setting",
+          "any": [
+            "tone",
+            "match",
+            "setting",
+            "fits"
+          ]
+        },
+        {
+          "point": "Ask gently before jumping in",
+          "any": [
+            "unsure",
+            "gentl",
+            "question",
+            "watch"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Pause at the door",
+          "Scan mood and pace",
+          "Match your tone",
+          "Join in gently"
+        ],
+        "caption": "Read first, then act."
+      }
+    },
+    {
+      "id": "remembering-names",
+      "title": "Remembering names",
+      "body": "Remembering names shows people that they matter. Pay full attention when you hear the name, repeat it back right away, and use it once or twice in the conversation. Linking the name to a detail such as a job, a feature or a rhyme gives your memory something to hold. If you forget, it is fine to say so and ask again, which most people appreciate more than a guess.",
+      "check": {
+        "question": "What is a good way to remember a new name?",
+        "options": [
+          "Hope you never need it",
+          "Repeat it back and use it soon",
+          "Avoid using names at all"
+        ],
+        "answer": 1
+      },
+      "why": "Hearing their own name used correctly makes people feel seen, and a small memory habit gives every first meeting a stronger start.",
+      "example": "At a workshop a woman says, I am Priya. You answer, Nice to meet you, Priya, and note that she works in design like your cousin. Later you say, Priya, what did you think of that last session? When another name slips away, you say, I am sorry, tell me your name again.",
+      "explain": "Explain your own method for remembering a name and what you would do if you forgot one.",
+      "rubric": [
+        {
+          "point": "Pay attention when you hear it",
+          "any": [
+            "atten",
+            "hear",
+            "listen",
+            "focus"
+          ]
+        },
+        {
+          "point": "Repeat and use the name",
+          "any": [
+            "repea",
+            "answer",
+            "again",
+            "conversation"
+          ]
+        },
+        {
+          "point": "Link it to a detail",
+          "any": [
+            "link",
+            "detail",
+            "feature",
+            "rhyme"
+          ]
+        },
+        {
+          "point": "Admit it and ask again",
+          "any": [
+            "forg",
+            "tell",
+            "sorry",
+            "slips"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Hear it clearly",
+          "Repeat it back",
+          "Link to a detail",
+          "Use it again"
+        ],
+        "caption": "Four steps to keep a name."
+      }
+    },
+    {
+      "id": "giving-taking-compliments",
+      "title": "Giving and accepting compliments",
+      "body": "A good compliment is specific, sincere and about something the person chose or worked on, such as their clear explanation rather than a vague great job. When you receive one, a simple thank you is enough. Brushing it off or arguing with it can make the giver feel awkward, and piling on praise in return can feel forced. Some cultures prefer more modest responses, so read the setting.",
+      "check": {
+        "question": "What is a gracious way to receive a compliment?",
+        "options": [
+          "Deflect it and say it was nothing",
+          "Return a bigger compliment at once",
+          "Say thank you and let it land"
+        ],
+        "answer": 2
+      },
+      "why": "Specific praise strengthens relationships, and accepting it warmly shows quiet confidence without arrogance.",
+      "example": "A teammate says, Your summary made the budget easy to follow. Instead of saying it was nothing, you reply, Thank you, I spent extra time on the chart. Later you tell another colleague, I liked how you stayed calm with that customer, because you noticed the effort.",
+      "explain": "Describe how you would respond to a compliment and how you would give a specific one.",
+      "rubric": [
+        {
+          "point": "Make praise specific",
+          "any": [
+            "specif",
+            "clear",
+            "chart",
+            "calm"
+          ]
+        },
+        {
+          "point": "Keep it sincere",
+          "any": [
+            "sincer",
+            "effort",
+            "noticed",
+            "genuin"
+          ]
+        },
+        {
+          "point": "Accept with a thank you",
+          "any": [
+            "thank",
+            "simple",
+            "receiv",
+            "reply"
+          ]
+        },
+        {
+          "point": "Avoid brushing it off",
+          "any": [
+            "brush",
+            "argu",
+            "nothing",
+            "awkward"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "It was nothing, really",
+        "after": "Thank you, that helps",
+        "caption": "A simple thank you lets praise land."
+      }
+    },
+    {
+      "id": "assertive-not-aggressive",
+      "title": "Passive, aggressive and assertive",
+      "body": "Passive communication puts others' needs first and hides your own, aggressive communication pushes your needs over others, and assertive communication states your needs clearly while respecting theirs. Assertive speech often uses I statements, such as I need more time to finish this. Keep your voice steady and your request specific. Assertiveness is a skill, so it can feel awkward at first and improves with practice.",
+      "check": {
+        "question": "Which sentence is assertive?",
+        "options": [
+          "You never listen to me",
+          "I need quiet to finish this, can we talk at three?",
+          "Oh, it is fine, whatever you want"
+        ],
+        "answer": 1
+      },
+      "why": "Assertive speech gets needs met while keeping relationships intact, unlike silence that builds resentment or force that damages trust.",
+      "example": "A roommate plays loud music while you study. Passive would be saying nothing, and aggressive would be shouting that they are selfish. Assertive is saying, I need quiet to study until nine, could you use headphones? You stay calm and offer to talk about it afterward.",
+      "explain": "Describe the three styles and rewrite one passive or aggressive sentence in an assertive way.",
+      "rubric": [
+        {
+          "point": "Passive hides your needs",
+          "any": [
+            "passiv",
+            "hide",
+            "nothing",
+            "first"
+          ]
+        },
+        {
+          "point": "Aggressive pushes over others",
+          "any": [
+            "aggres",
+            "push",
+            "shout",
+            "selfish"
+          ]
+        },
+        {
+          "point": "Assertive is clear and respectful",
+          "any": [
+            "asser",
+            "clear",
+            "respect",
+            "statement"
+          ]
+        },
+        {
+          "point": "Use I statements, stay calm",
+          "any": [
+            "need",
+            "statement",
+            "calm",
+            "steady"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recovering-awkward-moments",
+      "title": "Recovering from awkward moments",
+      "body": "Awkward moments happen to everyone, and most people forget them faster than you expect. When one happens, pause, breathe, and name it lightly if that helps, such as saying that came out wrong. Then correct course and move on instead of replaying it. A calm recovery often leaves a better impression than a flawless performance would have. Save any replaying for a quick note about what to try next time.",
+      "check": {
+        "question": "What is the best response to a small slip?",
+        "options": [
+          "Acknowledge it lightly and move on",
+          "Apologize over and over",
+          "Leave the conversation"
+        ],
+        "answer": 0
+      },
+      "why": "How you recover shows more about you than the slip itself, and a relaxed reset puts others at ease too.",
+      "example": "You call a new colleague by the wrong name. You say, Sorry, I meant Dana, and then continue with your question. Dana smiles and the talk carries on. That evening you jot down a trick for remembering her name and let the moment go.",
+      "explain": "Explain how you would handle an embarrassing slip in the moment and afterward.",
+      "rubric": [
+        {
+          "point": "Pause and breathe",
+          "any": [
+            "paus",
+            "breath",
+            "calm",
+            "slow"
+          ]
+        },
+        {
+          "point": "Acknowledge it lightly",
+          "any": [
+            "name",
+            "light",
+            "sorry",
+            "wrong"
+          ]
+        },
+        {
+          "point": "Correct course and move on",
+          "any": [
+            "move",
+            "correct",
+            "continu",
+            "carri"
+          ]
+        },
+        {
+          "point": "Do not replay it",
+          "any": [
+            "repla",
+            "forg",
+            "note",
+            "moment"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Pause and breathe",
+          "Name it lightly",
+          "Correct course",
+          "Move on"
+        ],
+        "caption": "A quick reset after a slip."
+      }
+    },
+    {
+      "id": "self-talk-reframing",
+      "title": "Self-talk and reframing",
+      "body": "Self-talk is the running commentary in your head, and harsh commentary can drain confidence. Reframing means replacing an unhelpful thought with a more accurate and kind one, such as changing I always mess up into I made one mistake and can learn from it. Try talking to yourself as you would to a friend. Cognitive behavioral approaches support this skill, though it takes repetition and is not a cure for serious anxiety.",
+      "check": {
+        "question": "What is reframing?",
+        "options": [
+          "Pretending nothing went wrong",
+          "Criticizing yourself first",
+          "Swapping a harsh thought for an accurate, kind one"
+        ],
+        "answer": 2
+      },
+      "why": "The thoughts you rehearse shape how steady you feel, so a fairer inner voice supports presence when pressure rises.",
+      "example": "Before a job interview you think, I am going to fail. You notice the thought, pause, and rewrite it as, I am nervous because this matters, and I have prepared. You say it quietly while walking in. The nerves are still there, but the thought no longer adds to them.",
+      "explain": "Take one harsh thought you have had and reframe it, then say how you would practice.",
+      "rubric": [
+        {
+          "point": "Notice the harsh thought",
+          "any": [
+            "harsh",
+            "commentary",
+            "unhelp",
+            "notice"
+          ]
+        },
+        {
+          "point": "Replace it with something accurate",
+          "any": [
+            "replac",
+            "accur",
+            "rewrite",
+            "swap"
+          ]
+        },
+        {
+          "point": "Speak as to a friend",
+          "any": [
+            "frien",
+            "kind",
+            "quietly",
+            "fair"
+          ]
+        },
+        {
+          "point": "Practice with repetition",
+          "any": [
+            "repet",
+            "practic",
+            "rehears",
+            "skill"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Notice the thought",
+          "Question it",
+          "Reframe it",
+          "Try again"
+        ],
+        "caption": "A loop you can repeat daily."
+      }
+    },
+    {
+      "id": "power-posing-evidence",
+      "title": "Power posing: evidence and limits",
+      "body": "Some early studies suggested that holding an expansive pose for two minutes raises confidence and hormone levels. Later, larger replications did not find hormone or behavior changes, though people sometimes reported feeling a little more powerful. The honest takeaway is that posture is not magic. Standing open can help you feel at ease and appear approachable, but preparation and calm breathing matter more.",
+      "check": {
+        "question": "What do larger studies suggest about power poses?",
+        "options": [
+          "They reliably boost hormones",
+          "They may change how you feel, but not much else",
+          "They always harm performance"
+        ],
+        "answer": 1
+      },
+      "why": "Knowing which claims hold up lets you use helpful habits without relying on tricks that science has not confirmed.",
+      "example": "Before a salary conversation you stand with your shoulders back for a minute and feel slightly steadier. You do not expect it to change the outcome, so you also rehearse your main points and breathe slowly. In the room you sit upright and speak clearly.",
+      "explain": "Explain what research says about power poses and what you would rely on instead.",
+      "rubric": [
+        {
+          "point": "Early studies were promising",
+          "any": [
+            "early",
+            "studies",
+            "suggest",
+            "expansive"
+          ]
+        },
+        {
+          "point": "Replications found little change",
+          "any": [
+            "replic",
+            "hormon",
+            "behavior",
+            "larger"
+          ]
+        },
+        {
+          "point": "Posture is not magic",
+          "any": [
+            "magic",
+            "honest",
+            "feel",
+            "approach"
+          ]
+        },
+        {
+          "point": "Preparation matters more",
+          "any": [
+            "prepar",
+            "rehears",
+            "breath",
+            "calm"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "2010",
+            "what": "Early power pose study"
+          },
+          {
+            "when": "2015",
+            "what": "Larger replications"
+          },
+          {
+            "when": "Today",
+            "what": "Feelings may shift, hormones do not"
+          }
+        ],
+        "caption": "How the evidence developed."
+      }
+    },
+    {
+      "id": "video-call-presence",
+      "title": "Presence on video calls",
+      "body": "On video calls, camera framing and lighting do much of the work of presence. Place the camera at eye level, show your head and shoulders, and sit about an arm's length away. Face a window or lamp so light falls on your face rather than behind you. Look at the camera lens when you speak so others feel you are looking at them, and mute when you are not talking.",
+      "check": {
+        "question": "Where should the main light source be?",
+        "options": [
+          "In front of you, facing your face",
+          "Behind you, such as a bright window",
+          "Directly above you only"
+        ],
+        "answer": 0
+      },
+      "why": "On a screen people judge you by a small frame, so simple setup choices make you look engaged and easy to talk to.",
+      "example": "Your laptop sits low, so you stack books under it until the camera is at eye level. You move your desk so the window is in front of you, not behind. In the call you glance at the lens when you make your key point, and your manager says you look much more engaged.",
+      "explain": "Describe how you would set up your camera, light and habits for an important video call.",
+      "rubric": [
+        {
+          "point": "Frame at eye level",
+          "any": [
+            "frame",
+            "framing",
+            "level",
+            "shoulder"
+          ]
+        },
+        {
+          "point": "Light your face from the front",
+          "any": [
+            "light",
+            "lamp",
+            "window",
+            "front"
+          ]
+        },
+        {
+          "point": "Look at the lens",
+          "any": [
+            "lens",
+            "camera",
+            "glance",
+            "looking"
+          ]
+        },
+        {
+          "point": "Mute when not speaking",
+          "any": [
+            "mute",
+            "talking",
+            "engaged",
+            "habit"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Low camera, window behind",
+        "after": "Eye level, light in front",
+        "caption": "Two small changes, a big difference."
+      }
+    },
+    {
+      "id": "owning-mistakes",
+      "title": "Owning your mistakes",
+      "body": "Owning a mistake means saying plainly what happened, without blaming others or hiding it. A good pattern is to acknowledge it, apologize briefly, fix what you can, and explain what you will do differently. Speak up early, since problems usually grow when hidden. Owning mistakes tends to build trust because people see you as reliable and honest, although a sincere apology is not a way to avoid consequences.",
+      "check": {
+        "question": "Which is the best way to own a mistake?",
+        "options": [
+          "It was not really my fault",
+          "I will stay quiet unless asked",
+          "I missed the deadline, I am sorry, here is my plan"
+        ],
+        "answer": 2
+      },
+      "why": "Admitting errors early limits damage and builds a reputation for honesty, which matters more over time than never slipping.",
+      "example": "You sent a client the wrong price list. You message your manager at once: I sent the old prices this morning. I have emailed the right ones and I will double check files before sending from now on. Your manager thanks you for raising it early.",
+      "explain": "Describe a past mistake and how you would own it using the four steps.",
+      "rubric": [
+        {
+          "point": "Say plainly what happened",
+          "any": [
+            "acknowledg",
+            "plain",
+            "happen",
+            "blaming"
+          ]
+        },
+        {
+          "point": "Apologize briefly",
+          "any": [
+            "apolog",
+            "sorry",
+            "brief",
+            "sincere"
+          ]
+        },
+        {
+          "point": "Fix what you can",
+          "any": [
+            "double",
+            "emailed",
+            "right",
+            "consequ"
+          ]
+        },
+        {
+          "point": "Plan a change and speak early",
+          "any": [
+            "differ",
+            "early",
+            "speak",
+            "from now"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Say what happened",
+          "Apologize briefly",
+          "Fix what you can",
+          "Plan a change"
+        ],
+        "caption": "Four steps to own an error."
+      }
+    },
+    {
+      "id": "handling-criticism",
+      "title": "Handling criticism",
+      "body": "Criticism can sting, but it is useful information when you handle it calmly. Listen to the whole comment without interrupting, breathe, and ask a question to understand, such as what better would look like. Separate the useful part from the delivery, and thank the person even if you disagree with some of it. You can take time to think before responding, and you are allowed to push back respectfully on unfair or vague feedback.",
+      "check": {
+        "question": "What is the best first move when you receive criticism?",
+        "options": [
+          "Defend yourself right away",
+          "Listen fully and ask a clarifying question",
+          "Stop speaking to the person"
+        ],
+        "answer": 1
+      },
+      "why": "Staying open under criticism turns it into a tool for growth and shows others you are secure enough to learn.",
+      "example": "Your lead says your report was hard to follow. You feel defensive, so you breathe and ask, Which section lost you? She points to the third page. You thank her, say you will restructure it, and send a revised version two days later.",
+      "explain": "Describe how you would respond to harsh feedback while staying calm and still learning from it.",
+      "rubric": [
+        {
+          "point": "Listen without interrupting",
+          "any": [
+            "listen",
+            "interrupt",
+            "whole",
+            "calm"
+          ]
+        },
+        {
+          "point": "Ask a question to understand",
+          "any": [
+            "breath",
+            "question",
+            "understand",
+            "section"
+          ]
+        },
+        {
+          "point": "Separate useful part from delivery",
+          "any": [
+            "separat",
+            "useful",
+            "delivery",
+            "restructur"
+          ]
+        },
+        {
+          "point": "Thank them and take time",
+          "any": [
+            "thank",
+            "time",
+            "think",
+            "push"
+          ]
+        }
+      ]
+    }
+  ]
+}

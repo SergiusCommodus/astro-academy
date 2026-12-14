@@ -1,0 +1,981 @@
+{
+  "field-business-ops": [
+    {
+      "id": "bo-eight-wastes",
+      "title": "Lean: the eight wastes",
+      "body": "Lean thinking sorts waste into eight kinds, often remembered as DOWNTIME: defects, overproduction, waiting, non-utilized talent, transportation, inventory, motion and extra processing. Waste is any activity the customer would not pay for. Most of it hides in handoffs, queues and rework rather than in the work itself. Naming the type of waste points to a fix, such as better checks for defects or smaller batches for waiting. The aim is to remove waste from the process, not effort from people.",
+      "check": {
+        "question": "Orders sit for two days waiting for a signature before anything else happens. Which waste is this?",
+        "options": [
+          "Waiting",
+          "Defects",
+          "Motion"
+        ],
+        "answer": 0
+      },
+      "why": "Most operations time goes to steps customers do not value, so naming the waste shows where improvement is cheapest.",
+      "example": "An order takes 10 working days from entry to dispatch, but hands-on work totals only 2 days. The other 8 days are spent waiting in queues, which is 80% of the elapsed time. Cutting a 2 day approval queue to 1 day saves more than shaving 10 minutes off a data entry step.",
+      "explain": "Pick a process you know and name two of the eight wastes in it, then say what you would change first.",
+      "rubric": [
+        {
+          "point": "Waste means no customer value",
+          "any": [
+            "custom",
+            "activit",
+            "value",
+            "wast"
+          ]
+        },
+        {
+          "point": "Eight kinds of waste",
+          "any": [
+            "eight",
+            "kinds",
+            "types",
+            "defect",
+            "downtime"
+          ]
+        },
+        {
+          "point": "Waiting fills elapsed time",
+          "any": [
+            "wait",
+            "queue",
+            "elapsed",
+            "hands"
+          ]
+        },
+        {
+          "point": "Name the type to pick a fix",
+          "any": [
+            "remov",
+            "type",
+            "name",
+            "batch",
+            "check"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Hands-on work",
+            "value": 2
+          },
+          {
+            "label": "Waiting",
+            "value": 8
+          }
+        ],
+        "unit": "days",
+        "caption": "Most of the 10 days is waiting."
+      }
+    },
+    {
+      "id": "bo-value-stream-map",
+      "title": "Value stream mapping",
+      "body": "A value stream map follows one product or request from customer order to delivery, recording each step with its process time (hands-on work) and the waiting time between steps. Adding the times gives the total lead time, and dividing process time by lead time gives the share of time that adds value. The map usually shows that waiting, not work, fills most of the lead time. Walk the real process and time it yourself rather than asking people to estimate.",
+      "check": {
+        "question": "A request has 3 hours of hands-on work inside a 48 hour lead time. What does this suggest?",
+        "options": [
+          "People are working far too slowly",
+          "Most of the time is waiting between steps, so look there first",
+          "The process is already efficient"
+        ],
+        "answer": 1
+      },
+      "why": "Mapping real times replaces opinion with evidence, so teams fix the long waits instead of speeding up steps that barely matter.",
+      "example": "A purchase request has entry 0.5 hours, approval 1 hour and ordering 1.5 hours, so process time is 3 hours. Waiting between steps adds 45 hours, so lead time is 48 hours, or 6 working days of 8 hours. Process time divided by lead time is 3 / 48 = 6.25%, so about 94% of the time is waiting.",
+      "explain": "Describe how you would build a value stream map for one request in your work and what you expect it to show.",
+      "rubric": [
+        {
+          "point": "Maps order to delivery",
+          "any": [
+            "order",
+            "deliver",
+            "follow",
+            "request"
+          ]
+        },
+        {
+          "point": "Process time versus waiting",
+          "any": [
+            "process",
+            "wait",
+            "hands",
+            "work"
+          ]
+        },
+        {
+          "point": "Lead time is the total",
+          "any": [
+            "lead",
+            "total",
+            "adding",
+            "elapsed"
+          ]
+        },
+        {
+          "point": "Share that adds value",
+          "any": [
+            "share",
+            "divid",
+            "value",
+            "percent"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Process time",
+            "value": 3
+          },
+          {
+            "label": "Waiting time",
+            "value": 45
+          }
+        ],
+        "unit": "hours",
+        "caption": "Lead time is 48 hours."
+      }
+    },
+    {
+      "id": "bo-kanban-wip",
+      "title": "Kanban and WIP limits",
+      "body": "Kanban shows work as cards on a board with columns such as To do, Doing and Done. A work in progress (WIP) limit caps how many cards a column may hold, so the team finishes items before starting new ones. Too much WIP spreads attention, hides blockages and lengthens waiting. When a column is full, people help clear the next step rather than start something new. Little's Law shows why: with the same completion rate, less WIP means a shorter average time per item.",
+      "check": {
+        "question": "A board column has reached its WIP limit. What should the team do?",
+        "options": [
+          "Start new cards in another column",
+          "Raise the limit immediately",
+          "Help finish the cards already in progress"
+        ],
+        "answer": 2
+      },
+      "why": "Limiting work in progress shortens the time items take to finish and exposes the blockages that overloaded teams never see.",
+      "example": "A team finishes 5 items a week and has 20 in progress, so the average item takes 20 / 5 = 4 weeks. With a WIP limit of 10 and the same 5 a week, the average falls to 10 / 5 = 2 weeks. Nothing was sped up; the team simply stopped starting work it could not finish.",
+      "explain": "Explain how a WIP limit can make a team faster even though nobody works harder.",
+      "rubric": [
+        {
+          "point": "Cards show work on a board",
+          "any": [
+            "card",
+            "board",
+            "column",
+            "stage"
+          ]
+        },
+        {
+          "point": "Limit caps started work",
+          "any": [
+            "limit",
+            "caps",
+            "hold",
+            "progress"
+          ]
+        },
+        {
+          "point": "Finish before starting",
+          "any": [
+            "finish",
+            "start",
+            "clear",
+            "complet"
+          ]
+        },
+        {
+          "point": "Less WIP means shorter time",
+          "any": [
+            "shorter",
+            "averag",
+            "littl",
+            "falls"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "To do",
+          "Doing (limit 3)",
+          "Review (limit 2)",
+          "Done"
+        ],
+        "caption": "Full column? Finish before starting."
+      }
+    },
+    {
+      "id": "bo-theory-constraints",
+      "title": "Theory of constraints: five steps",
+      "body": "The theory of constraints says every system has one constraint that limits its output, so improving anywhere else gains little. Its five focusing steps are: identify the constraint, exploit it (make sure it never idles or works on poor input), subordinate everything else to it, elevate it by adding capacity, and then repeat, because the constraint moves. Time lost at the constraint is lost for the whole system, while time lost elsewhere often is not. Look at where work queues up to find it.",
+      "check": {
+        "question": "You have just raised the capacity of the constraint. What is the next step?",
+        "options": [
+          "Stop, the system is now fixed",
+          "Look again, because the constraint may have moved",
+          "Cut capacity at the other stations"
+        ],
+        "answer": 1
+      },
+      "why": "Improving anywhere but the constraint wastes money, and a repeatable method keeps effort pointed at the one step that limits output.",
+      "example": "A line has three stations making 60, 40 and 50 units an hour, so the 40 station is the constraint and output is 40. You exploit it by keeping it running through breaks and feeding it only good parts. Elevating it to 55 with a second shift lifts output to 50, because the 50 station is now the constraint.",
+      "explain": "Walk through the five focusing steps for a process in your work and say which step you would do first.",
+      "rubric": [
+        {
+          "point": "One constraint limits output",
+          "any": [
+            "constraint",
+            "limit",
+            "output",
+            "queue"
+          ]
+        },
+        {
+          "point": "Exploit before adding capacity",
+          "any": [
+            "exploit",
+            "idle",
+            "poor",
+            "good"
+          ]
+        },
+        {
+          "point": "Other steps support the constraint",
+          "any": [
+            "subordinate",
+            "else",
+            "other",
+            "elsewhere"
+          ]
+        },
+        {
+          "point": "Constraint moves, so repeat",
+          "any": [
+            "repeat",
+            "moves",
+            "again",
+            "next"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Identify",
+          "Exploit",
+          "Subordinate",
+          "Elevate",
+          "Repeat"
+        ],
+        "caption": "The constraint moves, so loop."
+      }
+    },
+    {
+      "id": "bo-oee",
+      "title": "OEE in plain terms",
+      "body": "Overall equipment effectiveness (OEE) shows how much of planned production time a machine is truly productive. It multiplies three ratios: availability (the share of planned time it runs), performance (actual speed against ideal speed) and quality (good units out of all units). A result of 100% means perfect production, and many plants sit well below it. Multiplying exposes losses that a single figure hides, and it points to which loss to attack first. Compare it with your own past results, since definitions of ideal speed vary.",
+      "check": {
+        "question": "A machine runs 90% of planned time, at 80% of ideal speed, with 95% good units. What is its OEE?",
+        "options": [
+          "About 88%, the average",
+          "About 90%",
+          "About 68%, the product"
+        ],
+        "answer": 2
+      },
+      "why": "OEE splits lost output into stoppages, slow running and defects, so you can see which loss costs the most.",
+      "example": "A machine is planned for 480 minutes and runs 432, so availability is 432 / 480 = 90%. It makes 3,456 units against an ideal 4,320 in that run time, so performance is 80%. Of those, 3,283 are good, so quality is about 95%. OEE is 0.90 x 0.80 x 0.95 = 0.684, about 68%.",
+      "explain": "Explain what the three parts of OEE measure and why you multiply them instead of averaging them.",
+      "rubric": [
+        {
+          "point": "Three ratios multiplied",
+          "any": [
+            "multipl",
+            "three",
+            "product",
+            "ratios"
+          ]
+        },
+        {
+          "point": "Availability is run time",
+          "any": [
+            "availab",
+            "runs",
+            "planned",
+            "share"
+          ]
+        },
+        {
+          "point": "Performance is speed",
+          "any": [
+            "perform",
+            "speed",
+            "ideal",
+            "actual"
+          ]
+        },
+        {
+          "point": "Quality is good units",
+          "any": [
+            "quality",
+            "good",
+            "units",
+            "defect"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Availability",
+            "value": 90
+          },
+          {
+            "label": "Performance",
+            "value": 80
+          },
+          {
+            "label": "Quality",
+            "value": 95
+          },
+          {
+            "label": "OEE",
+            "value": 68
+          }
+        ],
+        "unit": "percent",
+        "caption": "OEE is the product, not the average."
+      }
+    },
+    {
+      "id": "bo-abc-inventory",
+      "title": "ABC inventory analysis",
+      "body": "ABC analysis ranks inventory items by annual usage value, which is yearly units used times unit cost. A items are the few at the top that make up most of the value, often about 80% of it from roughly 20% of items. B items are the middle group, and C items are the many low value items. A items get tight control, frequent counts and careful forecasting, while C items get simple rules and larger buffers. The cut-offs are a judgment, so set them with your own data.",
+      "check": {
+        "question": "Which item is most likely an A item?",
+        "options": [
+          "Used 500 times a year at $40 each",
+          "Used 20,000 times a year at $0.05 each",
+          "Used 2,000 times a year at $0.25 each"
+        ],
+        "answer": 0
+      },
+      "why": "A few items drive most of the inventory value, so focusing counting and forecasting effort there protects money without drowning staff in detail.",
+      "example": "A store stocks 200 items with a total annual usage value of $500,000. The top 30 items (15% of items) are worth $400,000, which is 80% of value, so they are A items and counted monthly. The next 70 items are worth $80,000 and the last 100 items, half the range, are worth only $20,000 (4%), so they are C items counted once a year.",
+      "explain": "Explain how you would rank a stock list into A, B and C items and how you would treat each group differently.",
+      "rubric": [
+        {
+          "point": "Rank by annual usage value",
+          "any": [
+            "rank",
+            "usage",
+            "annual",
+            "yearly"
+          ]
+        },
+        {
+          "point": "A items are few but valuable",
+          "any": [
+            "roughly",
+            "often",
+            "most",
+            "value"
+          ]
+        },
+        {
+          "point": "C items get simple rules",
+          "any": [
+            "simple",
+            "many",
+            "buffer",
+            "once"
+          ]
+        },
+        {
+          "point": "Control effort matches class",
+          "any": [
+            "tight",
+            "count",
+            "frequent",
+            "forecast"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "A: 30 items",
+            "value": 400
+          },
+          {
+            "label": "B: 70 items",
+            "value": 80
+          },
+          {
+            "label": "C: 100 items",
+            "value": 20
+          }
+        ],
+        "unit": "$ thousands",
+        "caption": "Few items hold most value."
+      }
+    },
+    {
+      "id": "bo-eoq",
+      "title": "Economic order quantity",
+      "body": "Economic order quantity (EOQ) is the order size that minimizes the total of ordering cost and holding cost for steady demand. The formula is EOQ = square root of (2 x D x S / H), where D is annual demand, S is the cost of placing one order and H is the holding cost per unit per year. Bigger orders mean fewer orders but more stock to hold, and smaller orders do the opposite. It assumes steady demand and constant costs, so treat it as a starting point and round to practical pack sizes.",
+      "check": {
+        "question": "If the cost of placing each order rises, what happens to the EOQ?",
+        "options": [
+          "It falls",
+          "It rises, because fewer larger orders spread the fixed cost",
+          "It stays the same"
+        ],
+        "answer": 1
+      },
+      "why": "Ordering too often wastes effort and ordering too rarely ties up cash in stock, and EOQ finds the balance point.",
+      "example": "Annual demand is 4,800 units, each order costs $50 to place and holding costs $6 per unit per year. EOQ = square root of (2 x 4,800 x 50 / 6) = square root of 80,000, about 283 units. That means about 4,800 / 283 = 17 orders a year, with ordering cost near $850 and holding cost near (283 / 2) x 6 = $849, which are almost equal at the best size.",
+      "explain": "Explain the trade-off behind EOQ and how a higher holding cost would change the best order size.",
+      "rubric": [
+        {
+          "point": "Balances ordering and holding cost",
+          "any": [
+            "ordering",
+            "holding",
+            "minimiz",
+            "total"
+          ]
+        },
+        {
+          "point": "Formula uses demand and costs",
+          "any": [
+            "demand",
+            "formula",
+            "square",
+            "cost"
+          ]
+        },
+        {
+          "point": "Larger orders mean fewer orders",
+          "any": [
+            "bigger",
+            "fewer",
+            "larger",
+            "smaller"
+          ]
+        },
+        {
+          "point": "Assumes steady demand",
+          "any": [
+            "steady",
+            "assumes",
+            "constant",
+            "starting"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Ordering cost",
+            "value": 850
+          },
+          {
+            "label": "Holding cost",
+            "value": 849
+          }
+        ],
+        "unit": "$ a year",
+        "caption": "At the EOQ the two costs balance."
+      }
+    },
+    {
+      "id": "bo-moving-average",
+      "title": "Forecasting with a moving average",
+      "body": "A moving average forecast predicts the next period as the average of the last few periods, such as the last three months. It smooths random ups and downs and is easy to explain and check. It lags behind real trends and seasonal peaks, so it under-predicts when demand is rising and over-predicts when it is falling. A longer window is smoother but slower to react. Measure its error, for example the average gap between forecast and actual, before relying on it.",
+      "check": {
+        "question": "Demand has risen every month. A moving average forecast will tend to be...",
+        "options": [
+          "Too high",
+          "Exactly right",
+          "Too low"
+        ],
+        "answer": 2
+      },
+      "why": "A simple forecast you can explain and check beats a complicated one nobody trusts, and knowing its lag tells you when to doubt it.",
+      "example": "Sales for the last four months were 100, 120, 110 and 130. The 3-month moving average forecast for month 5 is (120 + 110 + 130) / 3 = 120. If actual sales turn out to be 140, the error is 20, which shows how the average lagged behind the rising trend.",
+      "explain": "Explain how a moving average works, why it lags a rising trend and how you would measure whether it is good enough.",
+      "rubric": [
+        {
+          "point": "Average of recent periods",
+          "any": [
+            "averag",
+            "last",
+            "recent",
+            "window"
+          ]
+        },
+        {
+          "point": "Smooths random swings",
+          "any": [
+            "smooth",
+            "random",
+            "explain",
+            "easy"
+          ]
+        },
+        {
+          "point": "Lags behind trends",
+          "any": [
+            "lags",
+            "trend",
+            "rising",
+            "behind"
+          ]
+        },
+        {
+          "point": "Measure the forecast error",
+          "any": [
+            "error",
+            "before",
+            "measure",
+            "actual"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Month 1",
+            "what": "Sales 100"
+          },
+          {
+            "when": "Month 2",
+            "what": "Sales 120"
+          },
+          {
+            "when": "Month 3",
+            "what": "Sales 110"
+          },
+          {
+            "when": "Month 4",
+            "what": "Sales 130"
+          },
+          {
+            "when": "Month 5",
+            "what": "Forecast 120, actual 140"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo-risk-register",
+      "title": "Risk registers",
+      "body": "A risk register is a living list of things that could go wrong, with one row per risk. Each row records a description, likelihood, impact, an owner, a planned response and a status. A simple score multiplies likelihood by impact on 1 to 5 scales, so the highest scores get attention first. Responses include avoid, reduce, transfer (such as insurance) and accept. Review the register on a schedule, because scores change and unreviewed lists go stale.",
+      "check": {
+        "question": "On 1 to 5 scales, which risk should be reviewed first?",
+        "options": [
+          "Likelihood 2, impact 5",
+          "Likelihood 3, impact 3",
+          "Likelihood 4, impact 2"
+        ],
+        "answer": 0
+      },
+      "why": "Writing risks down with owners and scores turns vague worry into a ranked list that people can act on and review.",
+      "example": "Risk A, a key supplier fails, has likelihood 2 and impact 5, so the score is 10. Risk B, a printer breaks, has likelihood 4 and impact 2, so the score is 8. Risk A ranks higher despite being less likely, so you assign an owner and a response such as qualifying a second supplier.",
+      "explain": "List two risks in your work, score each by likelihood and impact, and say who should own the response.",
+      "rubric": [
+        {
+          "point": "One row per risk",
+          "any": [
+            "each",
+            "list",
+            "records",
+            "describ"
+          ]
+        },
+        {
+          "point": "Score is likelihood times impact",
+          "any": [
+            "likelihood",
+            "impact",
+            "multipl",
+            "score"
+          ]
+        },
+        {
+          "point": "Owner and response",
+          "any": [
+            "owner",
+            "respons",
+            "assign",
+            "planned"
+          ]
+        },
+        {
+          "point": "Review on a schedule",
+          "any": [
+            "review",
+            "schedule",
+            "stale",
+            "status"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Supplier fails",
+            "value": 10
+          },
+          {
+            "label": "Printer breaks",
+            "value": 8
+          }
+        ],
+        "unit": "score",
+        "caption": "Impact can outweigh likelihood."
+      }
+    },
+    {
+      "id": "bo-adkar",
+      "title": "Change management: ADKAR",
+      "body": "ADKAR is a model for the people side of change. It names five steps each person goes through: Awareness of why change is needed, Desire to take part, Knowledge of how to change, Ability to do it in practice and Reinforcement to make it stick. Change often fails at one missing step, not all five. If staff know the reason but still do not act, the gap is likely Desire or Ability, and a training session alone will not fix it. Ask people where they are stuck instead of assuming.",
+      "check": {
+        "question": "Staff understand why a change is needed but refuse to try it. Which step is most likely missing?",
+        "options": [
+          "Awareness",
+          "Desire",
+          "Knowledge"
+        ],
+        "answer": 1
+      },
+      "why": "Projects fail more often because people do not adopt a change than because the plan was wrong, so finding the stuck step saves effort.",
+      "example": "A new ordering system launches and 30 of 50 staff still use the old spreadsheet. A quick survey shows 48 understand the reason and 47 know the steps, but only 20 feel able to use the system quickly. The gap is Ability, so you add hands-on practice with a coach rather than another announcement.",
+      "explain": "Describe how you would use ADKAR to find out why a team is not adopting a new tool.",
+      "rubric": [
+        {
+          "point": "Five steps for each person",
+          "any": [
+            "five",
+            "steps",
+            "person",
+            "each"
+          ]
+        },
+        {
+          "point": "Change fails at a missing step",
+          "any": [
+            "missing",
+            "fails",
+            "stuck",
+            "reason"
+          ]
+        },
+        {
+          "point": "Desire and ability gaps",
+          "any": [
+            "desire",
+            "knowledge",
+            "ability",
+            "training"
+          ]
+        },
+        {
+          "point": "Diagnose by asking people",
+          "any": [
+            "where",
+            "survey",
+            "assuming",
+            "announcement"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Awareness",
+          "Desire",
+          "Knowledge",
+          "Ability",
+          "Reinforcement"
+        ],
+        "caption": "Find the first step that is missing."
+      }
+    },
+    {
+      "id": "bo-ai-forecast-check",
+      "title": "AI as a forecast sanity check",
+      "body": "AI can help sanity check a forecast, but it should challenge your numbers rather than create them. Give it your own historical figures and ask for the growth between periods, outliers, a simple benchmark such as the trend or last year's same month, and the assumptions the forecast needs. A forecast that jumps far above recent growth needs a stated reason. Recalculate any figure the AI reports, because language tools can make arithmetic mistakes, and do not paste confidential data into unapproved tools.",
+      "check": {
+        "question": "The AI says your forecast is within 5% of trend. What is the best next step?",
+        "options": [
+          "Accept it, because the AI checked it",
+          "Ignore AI checks entirely",
+          "Recalculate the gap yourself from your own figures"
+        ],
+        "answer": 2
+      },
+      "why": "Forecasts drive staffing and stock, and a quick structured challenge catches wild jumps before they become expensive decisions.",
+      "example": "Prompt: 'Role: operations analyst. Task: sanity check this forecast and list anything unrealistic. Context: fictional monthly units 1,000, 1,050, 1,100 and 1,150, forecast next month 1,600. Format: 3 bullets plus questions for the planner.' The AI should flag that growth is about 50 units a month, so the trend is 1,200 and 1,600 is a 450 unit jump of 39%. You recalculate it yourself and ask the planner what justifies the difference.",
+      "explain": "Explain how you would use AI to challenge a forecast without letting it replace your own checking.",
+      "rubric": [
+        {
+          "point": "AI challenges, does not create",
+          "any": [
+            "challenge",
+            "check",
+            "sanity",
+            "review"
+          ]
+        },
+        {
+          "point": "Compare with trend or benchmark",
+          "any": [
+            "trend",
+            "benchmark",
+            "growth",
+            "historical"
+          ]
+        },
+        {
+          "point": "Recalculate the figures",
+          "any": [
+            "recalculate",
+            "arithmetic",
+            "mistakes",
+            "figures"
+          ]
+        },
+        {
+          "point": "Ask what justifies the jump",
+          "any": [
+            "justif",
+            "reason",
+            "assumptions",
+            "planner"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Give your own data",
+          "Ask for outliers",
+          "Recalculate figures",
+          "Ask planner why"
+        ],
+        "caption": "AI challenges; you verify."
+      }
+    },
+    {
+      "id": "bo-ai-process-map",
+      "title": "AI-drafted process maps",
+      "body": "AI can turn a plain description of a process into a draft map, such as a numbered step list, a swimlane table by role or text that a diagramming tool can read. It only knows what you tell it, so it fills gaps with typical steps that may not exist in your business. Ask it to mark each assumed step and to list questions for the people who do the work. Walk the real process with them, add the times and handoffs, then correct the map.",
+      "check": {
+        "question": "What should you do with an AI-drafted process map?",
+        "options": [
+          "Walk the real process with the people who do it and correct the map",
+          "Publish it, because it follows best practice",
+          "Use it only if it has more than five steps"
+        ],
+        "answer": 0
+      },
+      "why": "A draft map solves the blank page problem, but only people doing the work know the real steps, delays and workarounds.",
+      "example": "Prompt: 'Role: process analyst. Task: draft a swimlane table for handling a customer return. Context: small online shop, general description, no customer data. Format: table with step, role and questions, marking any step you assumed.' The draft has 8 steps, and in a walk-through you find 2 do not exist and one real step, a manual refund check, is missing, so the corrected map has 7 steps.",
+      "explain": "Describe how you would use AI to draft a process map and how you would make sure the final map shows what really happens.",
+      "rubric": [
+        {
+          "point": "AI drafts from a description",
+          "any": [
+            "draft",
+            "description",
+            "plain",
+            "swimlane"
+          ]
+        },
+        {
+          "point": "AI fills gaps with assumptions",
+          "any": [
+            "assumed",
+            "gaps",
+            "typical",
+            "fills"
+          ]
+        },
+        {
+          "point": "Mark assumptions and ask questions",
+          "any": [
+            "mark",
+            "questions",
+            "list",
+            "assumed"
+          ]
+        },
+        {
+          "point": "Walk the real process",
+          "any": [
+            "walk",
+            "real",
+            "correct",
+            "people"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Describe the process",
+          "AI drafts a map",
+          "Mark assumed steps",
+          "Walk it with staff",
+          "Correct the map"
+        ],
+        "caption": "People confirm what is real."
+      }
+    },
+    {
+      "id": "bo-human-in-loop",
+      "title": "Human-in-the-loop design",
+      "body": "Human-in-the-loop design decides where a person must review or approve an AI output before it takes effect. Set the level of review by the stakes and the cost of an error: low stakes tasks may be sampled, while payments, legal wording and customer commitments need approval of every item. The reviewer needs the source data and enough time, otherwise approval becomes a rubber stamp. Track how often reviewers change the output, since that rate shows whether the AI is improving or the check is being skipped.",
+      "check": {
+        "question": "Which output most needs review of every item before it is sent?",
+        "options": [
+          "A meeting reminder",
+          "A reply that commits the company to a new price",
+          "An internal lunch poll"
+        ],
+        "answer": 1
+      },
+      "why": "AI errors are cheap to catch before they act and costly after, so review effort should follow the cost of being wrong.",
+      "example": "Prompt: 'Role: operations manager. Task: propose which AI outputs need review. Context: supplier replies, no real data. Format: table of output type, risk and review level.' An AI drafts 200 supplier replies a week; delivery date replies are low stakes, so you review a 10% sample of 20, and the 15 or so that change prices or terms are all reviewed. If reviewers fix 6 of the 20 sampled drafts, a 30% change rate, you tighten the check instead of trusting it.",
+      "explain": "Explain how you would decide which AI outputs in your work need full review and which only need sampling.",
+      "rubric": [
+        {
+          "point": "Review level matches stakes",
+          "any": [
+            "stakes",
+            "level",
+            "cost",
+            "error"
+          ]
+        },
+        {
+          "point": "High stakes need every item",
+          "any": [
+            "every",
+            "approval",
+            "payments",
+            "legal"
+          ]
+        },
+        {
+          "point": "Reviewers need data and time",
+          "any": [
+            "source",
+            "enough",
+            "rubber",
+            "stamp"
+          ]
+        },
+        {
+          "point": "Track how often reviewers change output",
+          "any": [
+            "track",
+            "rate",
+            "change",
+            "tighten"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "AI drafts",
+          "Rate the risk",
+          "Human review",
+          "Send or fix"
+        ],
+        "caption": "Review effort follows the stakes."
+      }
+    },
+    {
+      "id": "bo-ai-tool-eval",
+      "title": "Evaluating an AI tool before you buy",
+      "body": "When a vendor offers an AI tool, test it on your own tasks before buying. Define the task, collect 20 to 50 realistic examples with known good answers, and score the tool on accuracy, time saved and how it fails. Ask the vendor where data is stored, whether your inputs train its models, who can see them and what happens at contract end. A demo on the vendor's chosen examples proves little, and legal and security teams should review the terms.",
+      "check": {
+        "question": "A vendor demo shows 95% accuracy. What is the best way to check the claim?",
+        "options": [
+          "Test it on your own examples with known answers",
+          "Trust it, because the demo was impressive",
+          "Ask only other customers for opinions"
+        ],
+        "answer": 0
+      },
+      "why": "Vendor demos show the best cases, so your own tests and data questions reveal what the tool will really do in your work.",
+      "example": "Prompt: 'Role: procurement analyst. Task: list 10 questions to ask an AI vendor about data handling and accuracy. Context: we classify invoices, no company data in this request. Format: numbered list grouped by topic.' A vendor claims 95% accuracy, but on 40 of your own approved test invoices the tool gets 34 right, so accuracy is 34 / 40 = 85%. It fails mostly on handwritten invoices, which are 25% of your volume, so you report this before any purchase.",
+      "explain": "Describe how you would test an AI tool from a vendor on your own work and what questions you would ask about data.",
+      "rubric": [
+        {
+          "point": "Test on your own examples",
+          "any": [
+            "test",
+            "define",
+            "examples",
+            "realistic"
+          ]
+        },
+        {
+          "point": "Score accuracy and failures",
+          "any": [
+            "accuracy",
+            "score",
+            "fails",
+            "saved"
+          ]
+        },
+        {
+          "point": "Ask data handling questions",
+          "any": [
+            "data",
+            "stored",
+            "train",
+            "contract"
+          ]
+        },
+        {
+          "point": "A demo proves little",
+          "any": [
+            "demo",
+            "claims",
+            "vendor",
+            "chosen"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Vendor claim",
+            "value": 95
+          },
+          {
+            "label": "Your test",
+            "value": 85
+          }
+        ],
+        "unit": "% accuracy",
+        "caption": "Own data tells the truth."
+      }
+    }
+  ]
+}

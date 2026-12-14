@@ -1,0 +1,48 @@
+{
+  "id": "day64",
+  "day": 64,
+  "theme": "Vivid Description",
+  "word": {
+    "term": "prudent",
+    "pos": "adj.",
+    "definition": "Careful and sensible, especially about risk or money.",
+    "example": "It is prudent to save a little each month before a big purchase."
+  },
+  "drill": {
+    "title": "Story with a lesson",
+    "instructions": "Tell a short story from your life that ends with a clear lesson. Spend most of the time on what happened, then state the lesson in one sentence.",
+    "seconds": 75
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Fermi estimation",
+    "explanation": "A Fermi estimate breaks a big unknown into small guesses you can multiply. If 1 in 50 people in a town of 10,000 owns a boat, then 10,000 / 50 = 200 boats is a sensible rough answer.",
+    "check": {
+      "question": "In a town of 10,000 people, 1 in 50 owns a boat. About how many boats is that?",
+      "options": [
+        "20",
+        "200",
+        "2,000"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Consent before sharing others' data",
+    "explanation": "Before you paste a friend's or coworker's messages, photos or details into an AI tool, ask whether they would agree. Their information is theirs, and the tool may store it.",
+    "check": {
+      "question": "What should you do before pasting a coworker's private email into an AI tool?",
+      "options": [
+        "Ask permission or remove identifying details",
+        "Paste it, they will never know",
+        "Post it publicly first"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 64 challenge",
+    "instructions": "Tell a story whose lesson is to be prudent. Use the word prudent, and include one rough Fermi style estimate, such as how many hours or dollars the mistake cost you, and show the small steps behind your guess."
+  }
+}

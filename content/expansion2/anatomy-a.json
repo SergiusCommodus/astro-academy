@@ -1,0 +1,469 @@
+{
+  "anatomy": [
+    {
+      "id": "external-oblique",
+      "title": "External oblique",
+      "body": "Origin: external surfaces of ribs 5 to 12. Insertion: linea alba, pubic tubercle and the anterior half of the iliac crest, mostly through a broad aponeurosis. Actions: acting together both sides flex the trunk and compress the abdominal contents; acting alone one side laterally flexes the trunk and rotates it to the opposite side. Nerve: thoracoabdominal nerves (T7 to T11) and the subcostal nerve (T12). Its fibers run downward and forward, like the direction of hands slipping into pockets. The lower free border of its aponeurosis forms the inguinal ligament, and a gap in the aponeurosis forms the superficial inguinal ring.",
+      "check": {
+        "question": "Which structure is formed by the lower border of the external oblique aponeurosis?",
+        "options": [
+          "Linea alba",
+          "Inguinal ligament",
+          "Conjoint tendon"
+        ],
+        "answer": 1
+      },
+      "why": "External oblique forms the inguinal ligament and superficial inguinal ring, so it is central to groin anatomy and hernia questions in exams.",
+      "example": "A golfer swings the right shoulder forward and across the body. The left external oblique contracts, rotating the trunk to the right, which is the opposite side, while the right and left muscles together brace and compress the abdomen. The muscle arises from the lower ribs and inserts on the linea alba, pubic tubercle and iliac crest, and it is supplied by T7 to T12.",
+      "explain": "Explain how one external oblique rotates the trunk and which landmarks mark its attachments.",
+      "rubric": [
+        {
+          "point": "Origin on lower ribs",
+          "any": [
+            "ribs",
+            "costal",
+            "extern",
+            "lower",
+            "inferior"
+          ]
+        },
+        {
+          "point": "Inserts on linea alba and pubis",
+          "any": [
+            "linea",
+            "pubic",
+            "pubis",
+            "iliac",
+            "aponeu"
+          ]
+        },
+        {
+          "point": "Rotates trunk to opposite side",
+          "any": [
+            "rotat",
+            "opposite",
+            "contral",
+            "twist"
+          ]
+        },
+        {
+          "point": "Thoracoabdominal and subcostal nerves",
+          "any": [
+            "thoraco",
+            "subcost",
+            "nerve",
+            "thoracic",
+            "spinal"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: ribs 5-12",
+          "Ins: linea alba, pubis",
+          "Action: flex, rotate",
+          "Nerve: T7-T12"
+        ],
+        "caption": "External oblique runs from lower ribs down to the midline and pelvis."
+      }
+    },
+    {
+      "id": "internal-oblique",
+      "title": "Internal oblique",
+      "body": "Origin: thoracolumbar fascia, the anterior two thirds of the iliac crest and the lateral two thirds of the inguinal ligament. Insertion: inferior borders of ribs 10 to 12, the linea alba, and the pubic crest through the conjoint tendon. Actions: acting together both sides flex the trunk and compress the abdomen; acting alone one side laterally flexes the trunk and rotates it to the same side. Nerve: thoracoabdominal nerves (T7 to T11), the subcostal nerve (T12), and the iliohypogastric and ilioinguinal nerves (L1). Its fibers run upward and forward, at right angles to the external oblique. It lies between the external oblique and transversus abdominis, and it contributes to the cremaster muscle in males.",
+      "check": {
+        "question": "In which direction do the fibers of internal oblique mainly run?",
+        "options": [
+          "Downward and forward",
+          "Horizontally",
+          "Upward and forward"
+        ],
+        "answer": 2
+      },
+      "why": "Internal oblique shares the conjoint tendon with transversus abdominis, a key landmark for inguinal hernia anatomy and abdominal wall layers.",
+      "example": "A person twists the trunk to look over the right shoulder. The right internal oblique and the left external oblique work together as a pair, because internal oblique rotates to the same side. The internal oblique arises from the iliac crest and thoracolumbar fascia and inserts on the lower ribs and linea alba, and a lower abdominal wall injury involving L1 would involve the iliohypogastric and ilioinguinal nerves.",
+      "explain": "Explain how internal oblique differs from external oblique in fiber direction and in the side it rotates the trunk to.",
+      "rubric": [
+        {
+          "point": "Origin on iliac crest and fascia",
+          "any": [
+            "iliac",
+            "thoracolumbar",
+            "fascia",
+            "inguinal",
+            "crest"
+          ]
+        },
+        {
+          "point": "Inserts on lower ribs and linea alba",
+          "any": [
+            "ribs",
+            "linea",
+            "conjoint",
+            "pubic",
+            "alba"
+          ]
+        },
+        {
+          "point": "Rotates trunk to the same side",
+          "any": [
+            "same",
+            "ipsilat",
+            "rotat",
+            "twist"
+          ]
+        },
+        {
+          "point": "Supplied by lower thoracic and L1 nerves",
+          "any": [
+            "thoraco",
+            "subcost",
+            "iliohypo",
+            "ilioing",
+            "nerve"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: iliac crest",
+          "Ins: ribs 10-12, linea",
+          "Action: flex, rotate",
+          "Nerve: T7-L1"
+        ],
+        "caption": "Internal oblique fibers run up and forward, crossing those of external oblique."
+      }
+    },
+    {
+      "id": "erector-spinae",
+      "title": "Erector spinae",
+      "body": "Origin: a common tendon from the posterior sacrum, the iliac crest, and the spinous processes of the lumbar and lower thoracic vertebrae. The group has three columns from lateral to medial: iliocostalis, longissimus and spinalis. Insertion: iliocostalis to the angles of the ribs and cervical transverse processes; longissimus to ribs, transverse processes and the mastoid process; spinalis to spinous processes. Actions: acting together both sides extend the vertebral column and head; acting alone one side laterally flexes the column. They also control forward bending by eccentric contraction. Nerve: posterior rami of spinal nerves (segmental). They lie lateral to the spinous processes, deep to the thoracolumbar fascia.",
+      "check": {
+        "question": "Which column of erector spinae is the most lateral?",
+        "options": [
+          "Iliocostalis",
+          "Longissimus",
+          "Spinalis"
+        ],
+        "answer": 0
+      },
+      "why": "Erector spinae is the main back extensor and is used for posture and lifting, and its columns and nerve supply are common anatomy exam points.",
+      "example": "A person bends forward to pick up a box and then stands up straight. As they bend, erector spinae lengthens while contracting to control the movement, and on standing both sides shorten and extend the vertebral column. The muscles arise from the sacrum, iliac crest and spinous processes and are supplied by posterior rami of the spinal nerves, so they are felt as two ridges lateral to the spinous processes.",
+      "explain": "Name the three columns of erector spinae and explain how the group extends the spine.",
+      "rubric": [
+        {
+          "point": "Three columns named",
+          "any": [
+            "iliocostalis",
+            "longissimus",
+            "spinalis",
+            "column"
+          ]
+        },
+        {
+          "point": "Origin from sacrum and iliac crest",
+          "any": [
+            "sacrum",
+            "iliac",
+            "spinous",
+            "common"
+          ]
+        },
+        {
+          "point": "Extends the vertebral column",
+          "any": [
+            "extend",
+            "extension",
+            "straight",
+            "erect"
+          ]
+        },
+        {
+          "point": "Posterior rami nerve supply",
+          "any": [
+            "posterior",
+            "rami",
+            "segment",
+            "spinal"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: sacrum, iliac",
+          "Ins: ribs, mastoid",
+          "Action: extend spine",
+          "Nerve: posterior rami"
+        ],
+        "caption": "Erector spinae has three columns that extend and laterally flex the spine."
+      }
+    },
+    {
+      "id": "brachialis",
+      "title": "Brachialis",
+      "body": "Origin: distal half of the anterior surface of the humerus. Insertion: ulnar tuberosity and the coronoid process of the ulna. Action: flexes the elbow in every position of the forearm, so it is called the workhorse of elbow flexion. Nerve: musculocutaneous nerve (C5 and C6), with a small lateral part also supplied by the radial nerve (C7). It lies deep to biceps brachii and attaches to the ulna, so unlike biceps it does not depend on forearm rotation.",
+      "check": {
+        "question": "Where does brachialis insert?",
+        "options": [
+          "Radial tuberosity",
+          "Ulnar tuberosity and coronoid process",
+          "Lateral surface of the radius"
+        ],
+        "answer": 1
+      },
+      "why": "Brachialis is the strongest pure elbow flexor and lies under biceps, so it explains why elbow flexion survives when biceps is weak.",
+      "example": "A person carries a bag by bending the elbow with the forearm pronated, a position in which biceps is weaker. Brachialis still flexes the elbow because it pulls on the ulna through the ulnar tuberosity and coronoid process, and the ulna does not rotate. The musculocutaneous nerve (C5 and C6) drives it, so a musculocutaneous injury weakens elbow flexion even though the small lateral part stays active through the radial nerve.",
+      "explain": "Explain why brachialis flexes the elbow in any forearm position and name its nerve.",
+      "rubric": [
+        {
+          "point": "Origin on anterior humerus",
+          "any": [
+            "anterior",
+            "humerus",
+            "distal",
+            "humeral"
+          ]
+        },
+        {
+          "point": "Inserts on ulna",
+          "any": [
+            "ulna",
+            "ulnar",
+            "coronoid",
+            "tuberosity"
+          ]
+        },
+        {
+          "point": "Flexes elbow in any forearm position",
+          "any": [
+            "flex",
+            "elbow",
+            "pronat",
+            "supinat",
+            "position"
+          ]
+        },
+        {
+          "point": "Musculocutaneous nerve C5 and C6",
+          "any": [
+            "musculocut",
+            "nerve",
+            "radial",
+            "cutaneous"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: distal humerus",
+          "Ins: ulnar tuberosity",
+          "Action: flexes elbow",
+          "Nerve: musculocut."
+        ],
+        "caption": "Brachialis pulls the ulna directly, so it always flexes the elbow."
+      }
+    },
+    {
+      "id": "brachioradialis",
+      "title": "Brachioradialis",
+      "body": "Origin: proximal two thirds of the lateral supracondylar ridge of the humerus. Insertion: lateral surface of the distal radius, just above the styloid process. Action: flexes the elbow, and is strongest when the forearm is in the mid-position between pronation and supination (thumb up). Nerve: radial nerve (C5 and C6). Although it flexes the elbow, it lies in the posterior compartment group supplied by the radial nerve, and it forms the lateral border of the cubital fossa. Its tendon is tested in the brachioradialis reflex (C5 and C6).",
+      "check": {
+        "question": "Which nerve supplies brachioradialis?",
+        "options": [
+          "Musculocutaneous",
+          "Median",
+          "Radial"
+        ],
+        "answer": 2
+      },
+      "why": "Brachioradialis is an elbow flexor supplied by the radial nerve, a classic exception that examiners use to test compartment rules.",
+      "example": "A person holds a hammer with the thumb pointing up and flexes the elbow against resistance. Brachioradialis stands out as a firm bulge on the lateral forearm, because it pulls the distal radius toward the lateral supracondylar ridge in the thumb-up position. A radial nerve injury at the humeral shaft (C5 and C6) weakens it, even though it flexes the elbow like the musculocutaneous muscles.",
+      "explain": "Explain why brachioradialis is unusual among elbow flexors and in which forearm position it works best.",
+      "rubric": [
+        {
+          "point": "Origin on lateral supracondylar ridge",
+          "any": [
+            "lateral",
+            "supracondylar",
+            "ridge",
+            "humerus",
+            "humeral"
+          ]
+        },
+        {
+          "point": "Inserts on distal radius",
+          "any": [
+            "radius",
+            "radial",
+            "styloid",
+            "distal"
+          ]
+        },
+        {
+          "point": "Flexes elbow with thumb up",
+          "any": [
+            "flexes",
+            "elbow",
+            "thumb",
+            "neutral",
+            "position"
+          ]
+        },
+        {
+          "point": "Radial nerve supply",
+          "any": [
+            "radial",
+            "nerve",
+            "compartment",
+            "supplied"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: lat. humerus",
+          "Ins: distal radius",
+          "Action: flexes elbow",
+          "Nerve: radial C5-C6"
+        ],
+        "caption": "Brachioradialis flexes the elbow but is supplied by the radial nerve."
+      }
+    },
+    {
+      "id": "teres-major",
+      "title": "Teres major",
+      "body": "Origin: dorsal surface of the inferior angle of the scapula. Insertion: medial lip of the intertubercular groove of the humerus, just behind the latissimus dorsi tendon. Actions: adducts, medially rotates and extends the arm. Nerve: lower subscapular nerve (C5 and C6). It is sometimes called the little helper of latissimus dorsi. Teres major forms the inferior border of the quadrangular space, which transmits the axillary nerve and posterior circumflex humeral artery, and it forms the lower border of the triangular space.",
+      "check": {
+        "question": "Which nerve passes through the quadrangular space above teres major?",
+        "options": [
+          "Axillary nerve",
+          "Radial nerve",
+          "Suprascapular nerve"
+        ],
+        "answer": 0
+      },
+      "why": "Teres major forms the lower border of the quadrangular space, so it helps examiners test axillary nerve injury and posterior shoulder anatomy.",
+      "example": "A climber pulls the body up on a rope, drawing the raised arm down and in toward the side. Teres major assists latissimus dorsi by pulling the humerus from the inferior angle of the scapula, adducting, extending and medially rotating the arm, and it is supplied by the lower subscapular nerve (C5 and C6). The axillary nerve runs just above it in the quadrangular space and is at risk in humeral neck fractures.",
+      "explain": "Explain how teres major moves the arm and why it matters as a boundary of the quadrangular space.",
+      "rubric": [
+        {
+          "point": "Origin on scapula inferior angle",
+          "any": [
+            "scapula",
+            "inferior",
+            "angle",
+            "dorsal"
+          ]
+        },
+        {
+          "point": "Inserts on medial lip of groove",
+          "any": [
+            "medial",
+            "groove",
+            "intertubercular",
+            "humerus"
+          ]
+        },
+        {
+          "point": "Adducts and medially rotates arm",
+          "any": [
+            "adduct",
+            "rotat",
+            "extend",
+            "extension"
+          ]
+        },
+        {
+          "point": "Lower subscapular nerve",
+          "any": [
+            "subscapular",
+            "nerve",
+            "lower",
+            "supplied"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: scapula angle",
+          "Ins: medial groove lip",
+          "Action: adduct, rotate",
+          "Nerve: low subscap."
+        ],
+        "caption": "Teres major runs from the scapula to the humerus under latissimus dorsi."
+      }
+    },
+    {
+      "id": "pectoralis-minor",
+      "title": "Pectoralis minor",
+      "body": "Origin: outer surfaces of ribs 3 to 5, near their costal cartilages. Insertion: coracoid process of the scapula. Actions: pulls the scapula forward and downward (protraction and depression), and when the scapula is fixed it can lift ribs 3 to 5 in forced inspiration. Nerve: medial pectoral nerve (C8 and T1). It lies deep to pectoralis major. It crosses the axillary artery, which is divided into three parts by the muscle: the first part is medial to it, the second lies behind it and the third is lateral to it.",
+      "check": {
+        "question": "Where does pectoralis minor insert?",
+        "options": [
+          "Acromion",
+          "Lesser tubercle of the humerus",
+          "Coracoid process"
+        ],
+        "answer": 2
+      },
+      "why": "Pectoralis minor divides the axillary artery into three parts and can compress the brachial plexus, a favorite landmark in exams.",
+      "example": "A person pushes forward at the end of a punch and the shoulder blade slides forward and down. Pectoralis minor does this by pulling the coracoid process toward ribs 3 to 5, and it is supplied by the medial pectoral nerve (C8 and T1). When a surgeon follows the axillary artery under the muscle, the part behind it is called the second part.",
+      "explain": "Explain how pectoralis minor moves the scapula and how it is used to divide the axillary artery.",
+      "rubric": [
+        {
+          "point": "Origin on ribs 3 to 5",
+          "any": [
+            "ribs",
+            "costal",
+            "cartilage",
+            "thoracic"
+          ]
+        },
+        {
+          "point": "Inserts on coracoid process",
+          "any": [
+            "coracoid",
+            "scapula",
+            "process",
+            "pulling"
+          ]
+        },
+        {
+          "point": "Pulls scapula forward and down",
+          "any": [
+            "scapula",
+            "forward",
+            "protract",
+            "depress",
+            "downward"
+          ]
+        },
+        {
+          "point": "Medial pectoral nerve",
+          "any": [
+            "medial",
+            "pectoral",
+            "nerve",
+            "supplied"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: ribs 3-5",
+          "Ins: coracoid process",
+          "Action: scapula down",
+          "Nerve: medial pectoral"
+        ],
+        "caption": "Pectoralis minor crosses the axillary artery and divides it into three parts."
+      }
+    }
+  ]
+}

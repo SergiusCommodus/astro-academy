@@ -1,0 +1,48 @@
+{
+  "id": "day74",
+  "day": 74,
+  "theme": "Explaining",
+  "word": {
+    "term": "rigorous",
+    "pos": "adj.",
+    "definition": "Done with great care and attention to detail.",
+    "example": "The lab ran a rigorous test before approving the design."
+  },
+  "drill": {
+    "title": "Why it matters talk",
+    "instructions": "Explain why sleep matters to a friend who stays up late. Give one clear reason and one example.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Market versus limit order",
+    "explanation": "A market order buys or sells right away at the best price available. A limit order sets the worst price you will accept, so it may never fill. A limit buy at $50 will not pay $51, but the price may never fall to $50.",
+    "check": {
+      "question": "A limit buy order at $50 can fill at which price?",
+      "options": [
+        "Any price",
+        "$50 or lower",
+        "Only above $50"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Sorting messages",
+    "explanation": "Give AI a short list of rules, such as invoices go to Finance, questions go to Support, and everything else gets flagged. It can then label each message so you read only what needs you. Test the rules on 20 old messages first.",
+    "check": {
+      "question": "What is the best first step before trusting the sorting?",
+      "options": [
+        "Let it delete mail",
+        "Skip the rules",
+        "Test it on old messages"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 74 challenge: Rigorous order choice",
+    "instructions": "In 60 seconds, explain why a rigorous trader might pick a limit order, using the $50 example, and say why it matters."
+  }
+}

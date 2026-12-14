@@ -1,0 +1,482 @@
+[
+  {
+    "id": "day31",
+    "day": 31,
+    "theme": "Presence",
+    "word": {
+      "term": "astute",
+      "pos": "adj.",
+      "definition": "Quick to notice and understand things; shrewd.",
+      "example": "The astute manager spotted the problem before anyone complained."
+    },
+    "drill": {
+      "title": "Open hand gestures",
+      "instructions": "Talk for 40 seconds about your favorite meal. Use an open palm gesture on each key point, and drop your hands to your sides between points. No pointing and no fidgeting.",
+      "seconds": 40
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Area of rectangles and triangles",
+      "explanation": "Area is the space inside a flat shape, measured in square units. A rectangle has area length x width, so 8 by 5 is 40 square units. A triangle is half of a rectangle with the same base and height, so base 6 and height 4 gives 6 x 4 / 2 = 12.",
+      "check": {
+        "question": "What is the area of a triangle with base 10 and height 6?",
+        "options": [
+          "30",
+          "60",
+          "16"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Brand awareness",
+      "explanation": "Brand awareness is how many people in your target market recognize your business. People rarely buy from a name they have never seen, so steady and consistent visibility comes first. If 150 of 1,000 people surveyed know your shop, awareness is 15%.",
+      "check": {
+        "question": "If 150 of 1,000 people surveyed know your shop, what is your awareness?",
+        "options": [
+          "10%",
+          "15%",
+          "150%"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 31 challenge",
+      "instructions": "Use the word astute in a 40 second talk that explains how to find the area of a triangle with base 8 and height 5. Use an open hand gesture for each of the three steps."
+    }
+  },
+  {
+    "id": "day32",
+    "day": 32,
+    "theme": "Presence",
+    "word": {
+      "term": "bolster",
+      "pos": "verb",
+      "definition": "To support or strengthen something.",
+      "example": "She brought extra data to bolster her argument."
+    },
+    "drill": {
+      "title": "Eye contact triangle",
+      "instructions": "Pick three spots on a wall or three objects in the room. Tell a 45 second story and move your eyes between the spots every sentence or two, holding each for about 3 seconds, as if speaking to three people.",
+      "seconds": 45
+    },
+    "concept": {
+      "subject": "science",
+      "title": "The heart and pulse",
+      "explanation": "The heart is a muscle pump with four chambers. It sends blood to the lungs to pick up oxygen and to the body to deliver it. A resting adult heart beats about 60 to 100 times per minute, so counting 18 beats in 15 seconds means 18 x 4 = 72 beats per minute.",
+      "check": {
+        "question": "You count 20 heartbeats in 15 seconds. What is the rate per minute?",
+        "options": [
+          "60",
+          "80",
+          "95"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Role prompting",
+      "explanation": "Telling AI to take a role, such as a patient math tutor, shapes its tone, vocabulary and depth. Combine the role with the task and the audience. A role does not make facts more accurate, so you still need to check them.",
+      "check": {
+        "question": "What does giving AI a role mainly change?",
+        "options": [
+          "Whether facts are guaranteed correct",
+          "The speed of the computer",
+          "The tone and depth of the answer"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 32 challenge",
+      "instructions": "Give a 45 second talk that uses the word bolster to explain why a steady pulse matters. Ask AI for a tutor style version first, then deliver it using your eye contact triangle."
+    }
+  },
+  {
+    "id": "day33",
+    "day": 33,
+    "theme": "Presence",
+    "word": {
+      "term": "convey",
+      "pos": "verb",
+      "definition": "To communicate an idea or feeling clearly to someone.",
+      "example": "A calm voice can convey confidence even when the news is hard."
+    },
+    "drill": {
+      "title": "Grounded stance",
+      "instructions": "Stand with feet shoulder width apart, weight even on both feet, shoulders relaxed, and arms loose. Speak for 30 seconds about your weekend plans without shifting your weight or crossing your arms.",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Emergency fund",
+      "explanation": "An emergency fund is cash kept for surprises like a car repair or lost income. A common goal is 3 to 6 months of essential expenses. If essentials cost 1,500 a month, then 3 months is 4,500.",
+      "check": {
+        "question": "Essentials cost 2,000 a month. How much is a 3 month emergency fund?",
+        "options": [
+          "2,003",
+          "5,000",
+          "6,000"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Call to action",
+      "explanation": "A call to action tells the audience the one next step to take, such as Book your free trial today. Without one, interested people drift away. Use a clear verb and one main action per message.",
+      "check": {
+        "question": "Which is the strongest call to action?",
+        "options": [
+          "Reserve your seat before Friday",
+          "We have been open for years",
+          "Our team is friendly"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 33 challenge",
+      "instructions": "Standing in your grounded stance, use the word convey in a 30 second call to action that asks listeners to start an emergency fund. Include the number for 3 months of 1,200 in essentials."
+    }
+  },
+  {
+    "id": "day34",
+    "day": 34,
+    "theme": "Presence",
+    "word": {
+      "term": "cogent",
+      "pos": "adj.",
+      "definition": "Clear, logical and convincing.",
+      "example": "Her cogent reply settled the debate."
+    },
+    "drill": {
+      "title": "Volume ladder",
+      "instructions": "Say the sentence Thank you for your time at five volumes, from a whisper to a strong room filling voice, 5 seconds each. Then give a 30 second talk about a goal at the middle volume, rising one step on the most important sentence.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Pythagorean theorem",
+      "explanation": "In a right triangle, a squared plus b squared equals c squared, where c is the longest side, opposite the right angle. With short sides 3 and 4, 9 + 16 = 25, so the long side is 5.",
+      "check": {
+        "question": "A right triangle has short sides 6 and 8. How long is the longest side?",
+        "options": [
+          "10",
+          "14",
+          "12"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Asking AI to show steps",
+      "explanation": "Asking AI to show each step, such as solve this and explain every step, makes errors easier to spot, especially in math. You can then check each step yourself. Showing steps does not make the answer correct, so verify the final number too.",
+      "check": {
+        "question": "Why ask AI to show its steps?",
+        "options": [
+          "To make the AI always right",
+          "To make mistakes easier for you to find",
+          "To shorten the answer"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 34 challenge",
+      "instructions": "Give a cogent 60 second explanation of the 3, 4, 5 triangle. Use your volume ladder, and say the final answer at the loudest step. Mention that you would ask AI to show steps."
+    }
+  },
+  {
+    "id": "day35",
+    "day": 35,
+    "theme": "Presence",
+    "word": {
+      "term": "adept",
+      "pos": "adj.",
+      "definition": "Very skilled at something.",
+      "example": "He became adept at turning complex ideas into simple stories."
+    },
+    "drill": {
+      "title": "Tone swing",
+      "instructions": "Say the sentence We are ready to begin in four tones: warm, serious, excited and calm, 10 seconds each. Then retell a short event in the tone that fits it best, for 40 seconds.",
+      "seconds": 80
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Stock exchange",
+      "explanation": "A stock exchange is an organized marketplace where buyers and sellers trade shares under set rules, with public prices. Well known examples are the NYSE and Nasdaq. The exchange matches buy and sell orders; it is the trading that sets prices. This is general education, not advice.",
+      "check": {
+        "question": "What does a stock exchange do?",
+        "options": [
+          "Decides how much every company is worth",
+          "Matches buyers and sellers under set rules",
+          "Guarantees prices go up"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Market segmentation",
+      "explanation": "Market segmentation splits a broad market into groups with shared needs, such as age, location or habits. Each group can get a message that fits. A bike shop might separate daily commuters from weekend racers.",
+      "check": {
+        "question": "Which is an example of segmentation?",
+        "options": [
+          "Lowering every price by 10%",
+          "Using one ad for everyone",
+          "Writing different messages for commuters and racers"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 35 challenge",
+      "instructions": "Be adept with tone. In 50 seconds, explain what a stock exchange is in a calm tone, then pitch a bike shop message to commuters in a warm tone."
+    }
+  },
+  {
+    "id": "day36",
+    "day": 36,
+    "theme": "Delivery",
+    "word": {
+      "term": "broach",
+      "pos": "verb",
+      "definition": "To bring up a subject, often a delicate one, for discussion.",
+      "example": "He found a polite moment to broach the budget."
+    },
+    "drill": {
+      "title": "Speed gears",
+      "instructions": "Read or recite a 4 sentence description of your room in three gears: slow (about 2 words per second less than usual), normal, then slightly fast. 15 seconds each. Then choose the gear that is easiest to follow and use it for a 30 second talk.",
+      "seconds": 75
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Digestion",
+      "explanation": "Digestion breaks food into small nutrients the blood can carry. It starts in the mouth with chewing and saliva, continues in the stomach with acid, and most nutrient absorption happens in the small intestine, about 6 meters long. The large intestine mostly absorbs water.",
+      "check": {
+        "question": "Where is most nutrient absorption done?",
+        "options": [
+          "Stomach",
+          "Large intestine",
+          "Small intestine"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Cross checking AI claims",
+      "explanation": "AI can state made up facts in a confident tone. For any name, date, number or quote that matters, check it against a second trusted source. If two independent sources agree, trust rises; if you cannot find it, treat it as unverified.",
+      "check": {
+        "question": "What should you do with an AI statistic you plan to use?",
+        "options": [
+          "Look it up in a trusted second source",
+          "Trust it because it sounds exact",
+          "Ask the AI to repeat it until it agrees"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 36 challenge",
+      "instructions": "Use broach in a 45 second talk that politely brings up one question you would double check from an AI answer about digestion. Deliver the key fact in your slowest gear."
+    }
+  },
+  {
+    "id": "day37",
+    "day": 37,
+    "theme": "Delivery",
+    "word": {
+      "term": "compelling",
+      "pos": "adj.",
+      "definition": "Strongly holding attention or convincing.",
+      "example": "The founder gave a compelling reason to try the product."
+    },
+    "drill": {
+      "title": "Pause before the point",
+      "instructions": "Give a 40 second talk on why people should sleep more. Before your two most important sentences, stop for a full 2 seconds of silence, look at your audience, then say them. Count the pause silently.",
+      "seconds": 40
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Volume of a box",
+      "explanation": "Volume is the space inside a 3D object, in cubic units. For a box, multiply length x width x height. A box 4 by 3 by 2 meters holds 4 x 3 x 2 = 24 cubic meters.",
+      "check": {
+        "question": "What is the volume of a box 5 by 2 by 3?",
+        "options": [
+          "30",
+          "10",
+          "25"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Word of mouth",
+      "explanation": "Word of mouth is when customers recommend you to others without being paid. It is trusted because it comes from people they know. You earn it with great service and by asking happy customers to share.",
+      "check": {
+        "question": "Which is word of mouth?",
+        "options": [
+          "A paid billboard",
+          "A happy customer telling a friend",
+          "A coupon in the mail"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 37 challenge",
+      "instructions": "Give a compelling 50 second talk about a box shaped product, such as a 5 by 4 by 3 centimeter gift box. State its volume after a 2 second pause, and say how word of mouth would help sell it."
+    }
+  },
+  {
+    "id": "day38",
+    "day": 38,
+    "theme": "Delivery",
+    "word": {
+      "term": "cultivate",
+      "pos": "verb",
+      "definition": "To develop and care for something, such as a skill, habit or relationship.",
+      "example": "You cultivate trust by keeping small promises."
+    },
+    "drill": {
+      "title": "Smile in the voice",
+      "instructions": "Say Good morning, I am glad you are here three times: flat, with a small smile, and with a big smile. Hear the warmth change. Then greet an imaginary group and say what you hope to teach them, smiling, for 30 seconds.",
+      "seconds": 50
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Checking and savings accounts",
+      "explanation": "A checking account is for daily spending, with easy access by card and transfer. A savings account is for money you keep and usually earns interest, often with limits on withdrawals. If 1,000 in savings earns 3% a year, it adds 30 in interest after one year.",
+      "check": {
+        "question": "2,000 in savings earns 2% for one year. How much interest is that?",
+        "options": [
+          "20",
+          "40",
+          "400"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Setting constraints in prompts",
+      "explanation": "Constraints such as word limit, reading level or things to avoid keep an answer focused. Explain tides in under 80 words for a ten year old works better than explain tides. Limits reduce rambling and make output easier to check.",
+      "check": {
+        "question": "Which prompt includes constraints?",
+        "options": [
+          "Tell me about tides",
+          "Write something about tides",
+          "Explain tides in 80 words for a ten year old"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 38 challenge",
+      "instructions": "Use cultivate in a 40 second smiling talk that explains why people should cultivate a savings habit. Include the interest on 500 at 4% for a year, which is 20."
+    }
+  },
+  {
+    "id": "day39",
+    "day": 39,
+    "theme": "Delivery",
+    "word": {
+      "term": "concede",
+      "pos": "verb",
+      "definition": "To admit that something is true or that the other side has a point.",
+      "example": "I concede that the first draft was too long."
+    },
+    "drill": {
+      "title": "Belly breath opening",
+      "instructions": "Before speaking, breathe in through your nose for 4 seconds with your belly expanding, then out through your mouth for 6 seconds. Repeat three times, then speak for 30 seconds on a topic you know well, taking a quiet breath at each pause.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Lungs and breathing",
+      "explanation": "Air travels through the windpipe to tiny air sacs called alveoli. There oxygen passes into the blood and carbon dioxide passes out to be exhaled. The diaphragm, a dome shaped muscle under the lungs, pulls down to draw air in. A resting adult breathes about 12 to 20 times a minute.",
+      "check": {
+        "question": "Where does oxygen pass into the blood?",
+        "options": [
+          "Windpipe",
+          "Stomach",
+          "Alveoli"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Prompt templates",
+      "explanation": "A prompt template is a reusable prompt with blanks, like Summarize [text] in [number] bullets for [audience]. It saves time and gives consistent results. Fill the blanks fresh each time and still check the output.",
+      "check": {
+        "question": "What is the main benefit of a prompt template?",
+        "options": [
+          "Reusable structure that gives consistent results",
+          "It guarantees no errors",
+          "It removes the need to read the output"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 39 challenge",
+      "instructions": "After your belly breath routine, give a 45 second talk where you concede one fair weakness of an AI summary. Explain how the diaphragm helps your voice carry, and breathe quietly at each pause."
+    }
+  },
+  {
+    "id": "day40",
+    "day": 40,
+    "theme": "Delivery",
+    "word": {
+      "term": "anecdote",
+      "pos": "noun",
+      "definition": "A short, interesting story about a real event or person.",
+      "example": "He opened the talk with an anecdote about his first job."
+    },
+    "drill": {
+      "title": "Walk and talk",
+      "instructions": "Stand, then take two or three slow steps on each main point, stopping completely when you make it. Give a 60 second talk with three points, moving only between points and keeping your hands visible.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Bid and ask",
+      "explanation": "The bid is the highest price a buyer currently offers; the ask is the lowest price a seller will accept. The gap between them is the spread. If the bid is 49.90 and the ask is 50.00, the spread is 0.10. A trade happens when the two meet. General education only.",
+      "check": {
+        "question": "The bid is 24.80 and the ask is 25.00. What is the spread?",
+        "options": [
+          "0.20",
+          "0.80",
+          "25.00"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Email marketing",
+      "explanation": "Email marketing sends messages directly to people who agreed to hear from you. It costs little and you own the list. Open rate is opens divided by emails delivered, so 50 opens from 200 emails is 25%.",
+      "check": {
+        "question": "30 people open an email delivered to 150. What is the open rate?",
+        "options": [
+          "15%",
+          "20%",
+          "30%"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 40 challenge",
+      "instructions": "Open with a short anecdote about a missed sale, then walk through three points in 60 seconds: what the bid and ask are, the spread for 9.95 and 10.00, and one tip for an email subject line."
+    }
+  }
+]

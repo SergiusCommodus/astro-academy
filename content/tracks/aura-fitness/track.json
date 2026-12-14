@@ -20,7 +20,51 @@
       },
       "why": "Your body adapts only when asked to do slightly more than it is used to, so gradual progression is how steady improvement happens.",
       "example": "Suppose you do 3 sets of 8 reps of a movement with a light weight and finish with good form. Next week you might add a rep to each set, then after reaching 3 sets of 10 you add a small amount of weight and drop back to 8 reps. Small steps like this keep form clean and let your body adjust. Check with a doctor first if you have health concerns.",
-      "explain": "Explain what progressive overload means and name two ways you could increase demand gradually."
+      "explain": "Explain what progressive overload means and name two ways you could increase demand gradually.",
+      "rubric": [
+        {
+          "point": "gradually raise demand on body",
+          "any": [
+            "gradual",
+            "gradually",
+            "increase",
+            "progress",
+            "slowly",
+            "demand"
+          ]
+        },
+        {
+          "point": "add weight, reps or time",
+          "any": [
+            "weight",
+            "reps",
+            "sets",
+            "heavier"
+          ]
+        },
+        {
+          "point": "small steps and good form",
+          "any": [
+            "form",
+            "slow",
+            "slowly",
+            "careful",
+            "safely",
+            "gradual",
+            "steady"
+          ]
+        },
+        {
+          "point": "see doctor if health concerns",
+          "any": [
+            "doctor",
+            "health",
+            "concern",
+            "concerns",
+            "medical"
+          ]
+        }
+      ]
     },
     {
       "id": "recovery",
@@ -37,7 +81,43 @@
       },
       "why": "Fitness gains show up during rest, so enough sleep and rest days help you train consistently and feel better.",
       "example": "Imagine someone who trains hard five days a week but sleeps only five hours a night and feels sluggish. They aim for 7 to 9 hours by setting a regular bedtime, and they plan one or two lighter days each week. Over time training feels easier because recovery keeps pace with the effort.",
-      "explain": "Explain why rest days and sleep are part of training and not a break from it."
+      "explain": "Explain why rest days and sleep are part of training and not a break from it.",
+      "rubric": [
+        {
+          "point": "adults need seven to nine hours sleep",
+          "any": [
+            "sleep",
+            "hours",
+            "bedtime",
+            "night",
+            "slept",
+            "rested"
+          ]
+        },
+        {
+          "point": "fitness improves during recovery",
+          "any": [
+            "improve",
+            "improves",
+            "recover",
+            "recovery",
+            "muscles",
+            "adapt"
+          ]
+        },
+        {
+          "point": "rest days are part of training",
+          "any": [
+            "rest",
+            "lighter",
+            "easier",
+            "recover",
+            "recovery",
+            "sleep",
+            "break"
+          ]
+        }
+      ]
     },
     {
       "id": "nutrition-basics",
@@ -54,7 +134,50 @@
       },
       "why": "Simple, balanced eating supports energy and recovery, and knowing when to get tailored advice keeps you from relying on generic claims.",
       "example": "A basic plate might be half vegetables, a portion of protein like beans, fish or chicken, a portion of whole grains, and a little healthy fat such as olive oil, with water alongside. Someone with a medical condition, allergy or special goal would ask a registered dietitian or doctor to adjust this. The plate is a general starting idea, not a personal prescription.",
-      "explain": "Describe a balanced meal in your own words and explain when you should ask a registered dietitian or doctor."
+      "explain": "Describe a balanced meal in your own words and explain when you should ask a registered dietitian or doctor.",
+      "rubric": [
+        {
+          "point": "balanced plate of food groups",
+          "any": [
+            "protein",
+            "vegetables",
+            "grains",
+            "fats",
+            "plate"
+          ]
+        },
+        {
+          "point": "drink water",
+          "any": [
+            "water",
+            "drink",
+            "hydrate",
+            "hydration",
+            "fluids"
+          ]
+        },
+        {
+          "point": "needs vary between people",
+          "any": [
+            "vary",
+            "individual",
+            "personal",
+            "tailor",
+            "condition"
+          ]
+        },
+        {
+          "point": "ask dietitian or doctor",
+          "any": [
+            "dietitian",
+            "doctor",
+            "professional",
+            "registered",
+            "allergy",
+            "medical"
+          ]
+        }
+      ]
     },
     {
       "id": "warm-up-mobility",
@@ -81,7 +204,52 @@
           "Working sets"
         ],
         "caption": "A warm-up builds up gradually."
-      }
+      },
+      "rubric": [
+        {
+          "point": "easy cardio raises heart rate",
+          "any": [
+            "cardio",
+            "heart",
+            "walk",
+            "brisk",
+            "briskly",
+            "temperature"
+          ]
+        },
+        {
+          "point": "controlled movements mimic workout",
+          "any": [
+            "gentle",
+            "controlled",
+            "squats",
+            "circles",
+            "swings",
+            "bodyweight"
+          ]
+        },
+        {
+          "point": "mobility means joint range",
+          "any": [
+            "mobility",
+            "joints",
+            "joint",
+            "range",
+            "motion"
+          ]
+        },
+        {
+          "point": "static stretches after training",
+          "any": [
+            "static",
+            "stretch",
+            "stretches",
+            "after",
+            "pain",
+            "long"
+          ]
+        }
+      ]
     },
     {
       "id": "movement-patterns",
@@ -109,7 +277,52 @@
           "Carry"
         ],
         "caption": "Cover each pattern across your week."
-      }
+      },
+      "rubric": [
+        {
+          "point": "squat and hinge patterns",
+          "any": [
+            "squat",
+            "squats",
+            "hinge",
+            "hinges",
+            "deadlift",
+            "knees"
+          ]
+        },
+        {
+          "point": "push and pull patterns",
+          "any": [
+            "push",
+            "pull",
+            "press",
+            "rows",
+            "pushes"
+          ]
+        },
+        {
+          "point": "carry pattern holding weight",
+          "any": [
+            "carry",
+            "carries",
+            "suitcase",
+            "walking",
+            "holding",
+            "farmer"
+          ]
+        },
+        {
+          "point": "adapt each pattern to level",
+          "any": [
+            "adapt",
+            "easier",
+            "harder",
+            "level",
+            "bodyweight",
+            "versions"
+          ]
+        }
+      ]
     },
     {
       "id": "weekly-volume-count",
@@ -145,7 +358,49 @@
         ],
         "unit": "sets",
         "caption": "Two sessions of 6 sets make 12 per week."
-      }
+      },
+      "rubric": [
+        {
+          "point": "set is group of reps",
+          "any": [
+            "sets",
+            "repetitions",
+            "reps",
+            "group"
+          ]
+        },
+        {
+          "point": "volume is sets per week",
+          "any": [
+            "volume",
+            "weekly",
+            "muscle",
+            "movement"
+          ]
+        },
+        {
+          "point": "multiply days exercises and sets",
+          "any": [
+            "exercises",
+            "exercise",
+            "multiply",
+            "sessions",
+            "session",
+            "tally",
+            "calculate"
+          ]
+        },
+        {
+          "point": "increase slowly keep reps in reserve",
+          "any": [
+            "slowly",
+            "reserve",
+            "form",
+            "gradual",
+            "increase"
+          ]
+        }
+      ]
     },
     {
       "id": "heart-rate-zones",
@@ -181,7 +436,52 @@
         ],
         "unit": "bpm",
         "caption": "Estimated easy zone for a 30 year old."
-      }
+      },
+      "rubric": [
+        {
+          "point": "220 minus age estimates maximum",
+          "any": [
+            "minus",
+            "maximum",
+            "subtract",
+            "estimate",
+            "estimates"
+          ]
+        },
+        {
+          "point": "easy effort is sixty to seventy percent",
+          "any": [
+            "percent",
+            "aerobic",
+            "beats",
+            "easy",
+            "sixty",
+            "seventy"
+          ]
+        },
+        {
+          "point": "talk test confirms effort",
+          "any": [
+            "talk",
+            "conversation",
+            "converse",
+            "speak",
+            "sentences",
+            "breathless"
+          ]
+        },
+        {
+          "point": "ask doctor with heart concerns",
+          "any": [
+            "doctor",
+            "concern",
+            "concerns",
+            "health",
+            "medical",
+            "heart"
+          ]
+        }
+      ]
     },
     {
       "id": "protein-energy-balance",
@@ -204,7 +504,51 @@
         "before": "One huge protein meal",
         "after": "Protein across 3 to 4 meals",
         "caption": "Spread protein through the day."
-      }
+      },
+      "rubric": [
+        {
+          "point": "energy in versus energy out",
+          "any": [
+            "energy",
+            "eaten",
+            "balance",
+            "calories",
+            "weight"
+          ]
+        },
+        {
+          "point": "protein grams per kilogram",
+          "any": [
+            "protein",
+            "gram",
+            "grams",
+            "kilogram",
+            "baseline",
+            "kilo"
+          ]
+        },
+        {
+          "point": "spread protein across meals",
+          "any": [
+            "spread",
+            "meals",
+            "meal",
+            "throughout",
+            "three"
+          ]
+        },
+        {
+          "point": "avoid extremes and ask professional",
+          "any": [
+            "extreme",
+            "dietitian",
+            "doctor",
+            "professional",
+            "advice",
+            "registered"
+          ]
+        }
+      ]
     },
     {
       "id": "walking-neat-habits",
@@ -231,7 +575,51 @@
           "Increase slightly"
         ],
         "caption": "Habits grow in small steps."
-      }
+      },
+      "rubric": [
+        {
+          "point": "NEAT is everyday non-exercise movement",
+          "any": [
+            "daily",
+            "chores",
+            "stairs",
+            "movement",
+            "walking"
+          ]
+        },
+        {
+          "point": "attach tiny habit to routine",
+          "any": [
+            "attach",
+            "habit",
+            "tiny",
+            "lunch",
+            "existing"
+          ]
+        },
+        {
+          "point": "start small and build gradually",
+          "any": [
+            "gradual",
+            "gradually",
+            "goal",
+            "starting",
+            "begin",
+            "manageable",
+            "build"
+          ]
+        },
+        {
+          "point": "walking is low impact",
+          "any": [
+            "walk",
+            "walking",
+            "walks",
+            "impact",
+            "scale"
+          ]
+        }
+      ]
     },
     {
       "id": "deloads-and-injury-care",
@@ -270,6 +658,638 @@
           }
         ],
         "caption": "A sample 6 week cycle with a deload."
+      },
+      "rubric": [
+        {
+          "point": "deload is planned lighter week",
+          "any": [
+            "deload",
+            "lighter",
+            "planned",
+            "reduce",
+            "half"
+          ]
+        },
+        {
+          "point": "take one when run down",
+          "any": [
+            "tired",
+            "stall",
+            "stalls",
+            "fatigued"
+          ]
+        },
+        {
+          "point": "sharp or lingering pain is a warning",
+          "any": [
+            "sharp",
+            "persistent",
+            "persistently",
+            "lingering",
+            "worsening",
+            "pain"
+          ]
+        },
+        {
+          "point": "see doctor or physiotherapist",
+          "any": [
+            "doctor",
+            "physiotherapist",
+            "physio",
+            "professional",
+            "qualified",
+            "therapist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rpe-reps-in-reserve",
+      "title": "RPE and reps in reserve",
+      "body": "Rate of perceived exertion, or RPE, is a 1 to 10 scale for how hard a set felt, where 10 means you could not do another rep. Reps in reserve, or RIR, counts how many good reps you had left, so RPE 8 is about 2 reps in reserve. Training most sets at RPE 7 to 8 builds fitness while keeping form clean and recovery manageable. Be honest and conservative at first, because beginners often misjudge how many reps remain.",
+      "check": {
+        "question": "A set at RPE 8 leaves about how many good reps in reserve?",
+        "options": [
+          "0 reps",
+          "2 reps",
+          "5 reps"
+        ],
+        "answer": 1
+      },
+      "why": "Rating effort helps you pick weights that challenge you without grinding form, so you progress steadily and recover well between sessions.",
+      "example": "You do a set of 10 squats and the last rep feels hard, but you are sure you could have done 2 more with good form. That set is RIR 2, or about RPE 8. You keep the same weight next set, and if a set ever feels like RIR 0 with shaky form, you lower the weight slightly.",
+      "explain": "Explain what RPE and reps in reserve mean and how you would use them to choose a weight.",
+      "rubric": [
+        {
+          "point": "RPE is a 1 to 10 effort scale",
+          "any": [
+            "scale",
+            "rate",
+            "rating",
+            "perceiv",
+            "effort",
+            "exert"
+          ]
+        },
+        {
+          "point": "RIR counts good reps left",
+          "any": [
+            "reser",
+            "left",
+            "remain",
+            "spare"
+          ]
+        },
+        {
+          "point": "Keep form clean and stay conservative",
+          "any": [
+            "form",
+            "clean",
+            "honest",
+            "conservat",
+            "manageable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-stability",
+      "title": "Core stability",
+      "body": "Your core is the group of muscles around your trunk, including the abdominals, deep stabilizers, back muscles and hips. Its main job is to keep your spine steady while your arms and legs move, not just to bend you forward. Good exercises include planks, side planks, dead bugs and bird dogs, which train you to brace without holding your breath. Aim for quality over time, and stop a hold when your form slips. If you have back pain, check with a doctor or physiotherapist first.",
+      "check": {
+        "question": "What is the main job of your core muscles?",
+        "options": [
+          "Replacing all other training",
+          "Only making abs look defined",
+          "Keeping the spine steady as limbs move"
+        ],
+        "answer": 2
+      },
+      "why": "A steady trunk lets your arms and legs work safely and powerfully, and short quality holds teach it better than long sloppy ones.",
+      "example": "You hold a plank for 20 seconds with a straight line from head to heels while breathing steadily. At 25 seconds your hips start to sag, so you stop and rest for 40 seconds. Over three sets you build toward 30 seconds each before trying a harder version.",
+      "explain": "Explain what the core does and how you would train it safely with good form.",
+      "rubric": [
+        {
+          "point": "Core keeps the spine steady",
+          "any": [
+            "spine",
+            "steady",
+            "stabil",
+            "trunk",
+            "stiff"
+          ]
+        },
+        {
+          "point": "Brace and keep breathing",
+          "any": [
+            "brace",
+            "breath",
+            "breathe",
+            "tension"
+          ]
+        },
+        {
+          "point": "Quality form over long holds",
+          "any": [
+            "form",
+            "quality",
+            "hips",
+            "straight",
+            "stop"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Brace gently",
+          "Hold good form",
+          "Breathe steadily",
+          "Stop when form slips"
+        ],
+        "caption": "A quality plank hold."
+      }
+    },
+    {
+      "id": "balance-stability",
+      "title": "Balance training basics",
+      "body": "Balance is the ability to control your body position, and it relies on your eyes, inner ear and the feedback from your muscles and joints. It matters for everyday tasks and for staying steady as you age. You can train it with simple practice such as standing on one leg, walking heel to toe and single leg movements. Progress slowly by narrowing your stance, closing your eyes or using a softer surface, and always practice near a wall or sturdy support. If you feel dizzy or have had falls, speak to a doctor first.",
+      "check": {
+        "question": "What is a safe way to make a balance exercise harder?",
+        "options": [
+          "Narrow your stance while staying near support",
+          "Remove all support at once",
+          "Practice in the middle of an empty room"
+        ],
+        "answer": 0
+      },
+      "why": "Balance is a trainable skill that keeps daily movement safe, and slow progress near support lets you build it without risking a fall.",
+      "example": "You stand on one leg next to a kitchen counter for 20 seconds per side, lightly touching the counter. After a week you manage 30 seconds with no touch. Next you try 15 seconds with your eyes closed, still staying right beside the counter.",
+      "explain": "Explain how balance works and how you would practice it safely and make it harder.",
+      "rubric": [
+        {
+          "point": "Balance uses eyes, ear and muscle feedback",
+          "any": [
+            "eyes",
+            "inner",
+            "sense",
+            "feedback",
+            "muscl",
+            "joint"
+          ]
+        },
+        {
+          "point": "Progress slowly and make it harder",
+          "any": [
+            "narrow",
+            "progres",
+            "harder",
+            "closing",
+            "slowly",
+            "softer"
+          ]
+        },
+        {
+          "point": "Practice near sturdy support",
+          "any": [
+            "support",
+            "counter",
+            "wall",
+            "sturdy",
+            "beside",
+            "near"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bodyweight-progressions",
+      "title": "Bodyweight progressions",
+      "body": "Bodyweight exercises can be made easier or harder by changing leverage, range of motion or how many limbs you use. For a push-up you can start against a wall, move to an incline on a table, then the floor, and later add a pause at the bottom. Move to the next step when you can do about 3 sets of 12 clean reps. This builds strength without equipment, almost anywhere. Choose a version where the last reps are challenging but your form stays solid.",
+      "check": {
+        "question": "When should you move to a harder push-up version?",
+        "options": [
+          "As soon as you finish one rep",
+          "After about 3 sets of 12 clean reps",
+          "Only after a month of rest"
+        ],
+        "answer": 1
+      },
+      "why": "Adjusting the leverage of a familiar move lets you progress gradually with no equipment, so you always train at a challenging but manageable level.",
+      "example": "You can do 3 sets of 12 incline push-ups with your hands on a table and good form. You move your hands to a lower bench and your reps drop to 3 sets of 8. Over a few weeks you build back to 12, then step down again toward the floor.",
+      "explain": "Explain how you could progress a push-up from easy to hard and when you would move up.",
+      "rubric": [
+        {
+          "point": "Change leverage or angle to adjust difficulty",
+          "any": [
+            "lever",
+            "incline",
+            "angle",
+            "easier",
+            "harder",
+            "adjust",
+            "chang"
+          ]
+        },
+        {
+          "point": "Move up after clean reps and sets",
+          "any": [
+            "reps",
+            "sets",
+            "clean",
+            "ready",
+            "limbs"
+          ]
+        },
+        {
+          "point": "Step by step with good form",
+          "any": [
+            "next",
+            "step",
+            "move",
+            "build",
+            "form",
+            "solid"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Wall push-up",
+          "Incline push-up",
+          "Knee push-up",
+          "Full push-up"
+        ],
+        "caption": "One example progression ladder."
+      }
+    },
+    {
+      "id": "steady-vs-intervals",
+      "title": "Steady cardio versus intervals",
+      "body": "Steady state cardio means holding a comfortable, even effort for a longer time, such as a 30 minute brisk walk, jog or cycle. Interval training alternates harder efforts with easier recovery periods, which can fit more challenging work into less time. Both improve heart and lung fitness, and they suit different days and goals. Most people do well with mostly easy sessions plus one short interval session a week. Build up gradually and check with a doctor first if you have heart or health concerns.",
+      "check": {
+        "question": "What describes interval training?",
+        "options": [
+          "One unchanging pace the whole time",
+          "Resting for the entire session",
+          "Alternating harder efforts with easier recovery"
+        ],
+        "answer": 2
+      },
+      "why": "Knowing both styles lets you match cardio to your energy and time, with mostly easy work and a small amount of hard work for variety.",
+      "example": "Option A is a 30 minute easy bike ride at a conversational pace. Option B is a 5 minute warm-up, then 6 rounds of 1 minute hard and 2 minutes easy, then a 5 minute cool-down, so 5 + 18 + 5 = 28 minutes. Both take about half an hour, but B feels harder and needs more recovery.",
+      "explain": "Compare steady cardio and interval training and say how you would mix them in a week.",
+      "rubric": [
+        {
+          "point": "Steady means even comfortable effort",
+          "any": [
+            "steady",
+            "even",
+            "easy",
+            "comfort",
+            "conversa"
+          ]
+        },
+        {
+          "point": "Intervals alternate hard and easy",
+          "any": [
+            "interv",
+            "altern",
+            "harder",
+            "recover",
+            "rounds"
+          ]
+        },
+        {
+          "point": "Mostly easy with limited hard work",
+          "any": [
+            "mostly",
+            "gradual",
+            "week",
+            "most",
+            "short"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Steady ride",
+            "value": 30
+          },
+          {
+            "label": "Interval total",
+            "value": 28
+          },
+          {
+            "label": "Hard minutes",
+            "value": 6
+          }
+        ],
+        "unit": "min",
+        "caption": "Similar time, very different effort."
+      }
+    },
+    {
+      "id": "weekly-schedule",
+      "title": "Planning a weekly schedule",
+      "body": "A weekly schedule turns good intentions into a plan you can follow. Start by choosing a number of training days you can realistically keep, such as three, and spread them out so hard days have rest days between them. Mix strength sessions, cardio and easy movement like walking, and write the plan where you will see it. Plan for busy weeks by having a shorter backup session. Consistency over months matters more than a perfect week.",
+      "check": {
+        "question": "What helps a weekly plan survive a busy week?",
+        "options": [
+          "A shorter backup session",
+          "Training every single day",
+          "Skipping rest days"
+        ],
+        "answer": 0
+      },
+      "why": "A realistic plan with rest and a backup option is easier to keep, and keeping it week after week is what produces results.",
+      "example": "You choose three 40 minute strength sessions on Monday, Wednesday and Friday, plus a 20 minute walk on Tuesday and Saturday. That is 3 x 40 + 2 x 20 = 160 minutes of planned activity, with Thursday and Sunday as rest days. On a hectic day you do a 15 minute backup version instead of skipping.",
+      "explain": "Describe how you would build a realistic weekly schedule, including rest and a backup plan.",
+      "rubric": [
+        {
+          "point": "Spread sessions with rest between",
+          "any": [
+            "spread",
+            "rest",
+            "space",
+            "between"
+          ]
+        },
+        {
+          "point": "Mix strength, cardio and walking",
+          "any": [
+            "mixed",
+            "strength",
+            "cardio",
+            "walk"
+          ]
+        },
+        {
+          "point": "Be realistic and have a backup",
+          "any": [
+            "backup",
+            "realis",
+            "consist",
+            "short"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Mon",
+            "what": "Strength, 40 min"
+          },
+          {
+            "when": "Tue",
+            "what": "Easy walk, 20 min"
+          },
+          {
+            "when": "Wed",
+            "what": "Strength, 40 min"
+          },
+          {
+            "when": "Thu",
+            "what": "Rest day"
+          },
+          {
+            "when": "Fri",
+            "what": "Strength, 40 min"
+          },
+          {
+            "when": "Sat",
+            "what": "Easy walk, 20 min"
+          }
+        ],
+        "caption": "A sample week with 160 planned minutes."
+      }
+    },
+    {
+      "id": "tracking-progress",
+      "title": "Tracking progress",
+      "body": "Tracking progress shows whether your plan is working and keeps you motivated when change feels slow. Simple measures include a workout log of weights, sets and reps, how long a walk takes, how you feel, and photos or measurements if you choose. Look at trends over several weeks rather than single days, because daily numbers like body weight naturally fluctuate. Use a method that you will actually keep up, such as a notes app or paper notebook. If tracking ever feels stressful, scale back and focus on how you feel.",
+      "check": {
+        "question": "Why look at trends over weeks instead of single days?",
+        "options": [
+          "Because tracking should be avoided",
+          "Because daily numbers fluctuate naturally",
+          "Because only photos count"
+        ],
+        "answer": 1
+      },
+      "why": "A simple log reveals real progress that daily ups and downs hide, which keeps you motivated and helps you adjust your plan.",
+      "example": "Your log shows 3 sets of 8 at 20 kg in week one and 3 sets of 10 at 20 kg in week four. That is 24 total reps rising to 30, a 25 percent increase, even though your scale weight moved up and down by a kilogram. The trend, not one day, tells the story.",
+      "explain": "Explain what you would track, how often, and how you would read your results.",
+      "rubric": [
+        {
+          "point": "Keep a simple workout log",
+          "any": [
+            "record",
+            "notes",
+            "notebook",
+            "write",
+            "measure"
+          ]
+        },
+        {
+          "point": "Judge trends over weeks",
+          "any": [
+            "trend",
+            "weeks",
+            "fluctuat",
+            "naturally"
+          ]
+        },
+        {
+          "point": "Use a method you will keep",
+          "any": [
+            "simple",
+            "actual",
+            "keep",
+            "stress",
+            "method"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Week 1 reps",
+            "value": 24
+          },
+          {
+            "label": "Week 4 reps",
+            "value": 30
+          }
+        ],
+        "unit": "reps",
+        "caption": "Total reps rose 25 percent."
+      }
+    },
+    {
+      "id": "plateau-causes",
+      "title": "Why progress plateaus",
+      "body": "A plateau is a stretch where progress stalls, and it happens to nearly everyone. Common causes include too little sleep, not eating enough food or protein, high life stress, doing the same routine for too long, or training hard without enough recovery. Review these basics before changing everything. Fixes can be small, such as adding a rep, swapping an exercise, taking a lighter deload week or improving sleep. If you feel unwell or lose weight without trying, see a doctor.",
+      "check": {
+        "question": "What should you do first when progress stalls?",
+        "options": [
+          "Quit the program entirely",
+          "Double your training with no rest",
+          "Review sleep, food, stress and recovery"
+        ],
+        "answer": 2
+      },
+      "why": "Most stalls come from simple basics like sleep and recovery, so checking those first saves you from drastic changes that you do not need.",
+      "example": "Your squat has stayed at 3 sets of 8 at 40 kg for five weeks. You check your log and see you sleep about 6 hours and have not taken a lighter week. You aim for 7.5 hours of sleep, take a lighter week, then return and reach 3 sets of 9 within two weeks.",
+      "explain": "Explain common reasons for a plateau and the small steps you would try first.",
+      "rubric": [
+        {
+          "point": "Name common causes like sleep or stress",
+          "any": [
+            "sleep",
+            "food",
+            "stress",
+            "recover",
+            "routine",
+            "protein"
+          ]
+        },
+        {
+          "point": "Review the basics first",
+          "any": [
+            "review",
+            "check",
+            "basic",
+            "basics"
+          ]
+        },
+        {
+          "point": "Try small fixes or a lighter week",
+          "any": [
+            "small",
+            "deload",
+            "swap",
+            "adding",
+            "lighter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hydration-electrolytes",
+      "title": "Hydration and electrolytes",
+      "body": "Water supports temperature control, circulation and energy, and you lose it through sweat and breathing. For most people, drinking regularly through the day and when thirsty is enough, and pale yellow urine is a rough sign of good hydration. During longer or very sweaty sessions you also lose electrolytes such as sodium, and a snack or drink with some salt can help. Drinking far more than you need is not helpful. People with medical conditions or on medication should ask a doctor about fluids and salt.",
+      "check": {
+        "question": "When might electrolytes matter most?",
+        "options": [
+          "During a long, very sweaty session",
+          "During a 5 minute stroll",
+          "While sleeping"
+        ],
+        "answer": 0
+      },
+      "why": "Simple, steady fluid habits cover most needs, and knowing when sweat loss is larger helps you adjust without overdoing it.",
+      "example": "You start a 45 minute easy jog after a glass of water and sip about 150 ml every 15 minutes, so 450 ml in total. After a hot 2 hour hike you also eat a salty snack and have a drink. A short 20 minute walk needs no special plan beyond water.",
+      "explain": "Explain how you would stay hydrated for a short session versus a long, sweaty one.",
+      "rubric": [
+        {
+          "point": "Drink water regularly",
+          "any": [
+            "water",
+            "fluid",
+            "drink",
+            "sips",
+            "thirst"
+          ]
+        },
+        {
+          "point": "Sweat removes electrolytes like sodium",
+          "any": [
+            "sweat",
+            "electro",
+            "sodium",
+            "salt"
+          ]
+        },
+        {
+          "point": "Adjust for longer or hotter sessions",
+          "any": [
+            "longer",
+            "hour",
+            "short",
+            "hours",
+            "sweaty"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Gulp a lot once",
+        "after": "Sip steadily all day",
+        "caption": "Regular sips beat one big drink."
+      }
+    },
+    {
+      "id": "desk-posture-breaks",
+      "title": "Desk posture and movement breaks",
+      "body": "Sitting for long periods can leave your neck, hips and back feeling stiff, and no single posture is perfect, so a helpful rule is that your next posture is the best one. Set your screen near eye level with your feet supported, then change position regularly. Every 30 to 60 minutes, stand up and move for one to three minutes with a walk, shoulder rolls or gentle hip stretches. These breaks add up across the day. If you have ongoing pain or numbness, check with a doctor or physiotherapist.",
+      "check": {
+        "question": "What is a good habit for long periods of sitting?",
+        "options": [
+          "Hold one rigid posture all day",
+          "Change position and take short movement breaks",
+          "Never move until work ends"
+        ],
+        "answer": 1
+      },
+      "why": "Frequent small movement breaks ease stiffness and cost very little time, and they are easier to keep up than a single big fix.",
+      "example": "You work 8 hours at a desk and set a timer for every 45 minutes. At each alert you stand, walk to refill water and do 10 shoulder rolls, which takes about 2 minutes. That gives roughly 10 breaks and 20 minutes of extra movement per day.",
+      "explain": "Describe a desk setup and a break routine you could follow during a work day.",
+      "rubric": [
+        {
+          "point": "Change position often",
+          "any": [
+            "change",
+            "position",
+            "vary",
+            "stand",
+            "move"
+          ]
+        },
+        {
+          "point": "Use timed regular breaks",
+          "any": [
+            "timer",
+            "every",
+            "regular",
+            "alert",
+            "break"
+          ]
+        },
+        {
+          "point": "Set screen and feet sensibly",
+          "any": [
+            "screen",
+            "eyes",
+            "feet",
+            "support"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Sit and work",
+          "Timer rings",
+          "Stand and move",
+          "Return refreshed"
+        ],
+        "caption": "A break every 45 minutes."
       }
     }
   ]

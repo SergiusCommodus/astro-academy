@@ -1,0 +1,48 @@
+{
+  "id": "day75",
+  "day": 75,
+  "theme": "Explaining",
+  "word": {
+    "term": "rapport",
+    "pos": "noun",
+    "definition": "A friendly connection in which people understand each other well.",
+    "example": "The teacher built rapport with the class in the first week."
+  },
+  "drill": {
+    "title": "Directions guide",
+    "instructions": "Give spoken directions from your front door to the nearest shop. Use landmarks and say left or right at each turn.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Stacked discounts",
+    "explanation": "Two discounts do not simply add up. Take 20% off a $100 item, then 10% off the new price: $100 x 0.80 = $80, then $80 x 0.90 = $72. That is 28% off in total, not 30%.",
+    "check": {
+      "question": "A $50 item is 20% off, then an extra 10% off. What is the final price?",
+      "options": [
+        "$35",
+        "$40",
+        "$36"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Trading concessions",
+    "explanation": "Never give something for nothing. When you give ground, ask for something back, such as lowering the price in return for a two year contract. The best trade costs you little and means a lot to them.",
+    "check": {
+      "question": "When you lower your price, what should you do?",
+      "options": [
+        "Ask for something in return",
+        "Apologize",
+        "Lower it again"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 75 challenge: Directions to the sale",
+    "instructions": "Give directions to a store having a sale, in a friendly tone that builds rapport. Then say the price of a $50 item after 20% off and 10% off ($36)."
+  }
+}

@@ -1,0 +1,2943 @@
+{
+ "field-business-ops": {
+  "prompt-basics": [
+   {
+    "point": "Names role, task, context and format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format",
+     "parts",
+     "four"
+    ]
+   },
+   {
+    "point": "Role and task say who and what",
+    "any": [
+     "role",
+     "persona",
+     "task",
+     "instruct",
+     "request"
+    ]
+   },
+   {
+    "point": "Keeps private identifying data out",
+    "any": [
+     "private",
+     "confidential",
+     "identif",
+     "sensitive",
+     "personal",
+     "privacy"
+    ]
+   },
+   {
+    "point": "Applies parts to a checklist request",
+    "any": [
+     "checklist",
+     "steps",
+     "onboard",
+     "vendor",
+     "supplier",
+     "numbered"
+    ]
+   }
+  ],
+  "ops-draft": [
+   {
+    "point": "Prompt with role, task and format",
+    "any": [
+     "role",
+     "task",
+     "format",
+     "prompt",
+     "context",
+     "specific"
+    ]
+   },
+   {
+    "point": "Edit draft to match real process",
+    "any": [
+     "edit",
+     "review",
+     "adjust",
+     "revise",
+     "match",
+     "real",
+     "tailor",
+     "actual"
+    ]
+   },
+   {
+    "point": "Process owner confirms before sharing",
+    "any": [
+     "owner",
+     "confirm",
+     "approv",
+     "verify",
+     "validate",
+     "sign"
+    ]
+   },
+   {
+    "point": "Keep confidential data out",
+    "any": [
+     "confidential",
+     "private",
+     "sensitive",
+     "approved",
+     "general",
+     "personal"
+    ]
+   }
+  ],
+  "ops-summarize": [
+   {
+    "point": "Specify audience and length",
+    "any": [
+     "audience",
+     "length",
+     "bullet",
+     "colleague",
+     "manager",
+     "short",
+     "format"
+    ]
+   },
+   {
+    "point": "Compare summary with the original",
+    "any": [
+     "compare",
+     "original",
+     "source",
+     "check",
+     "against",
+     "verify",
+     "cross"
+    ]
+   },
+   {
+    "point": "Summaries can drop or invent details",
+    "any": [
+     "drop",
+     "invent",
+     "miss",
+     "omit",
+     "fabricat",
+     "wrong",
+     "detail",
+     "figure"
+    ]
+   }
+  ],
+  "ops-verify": [
+   {
+    "point": "Check facts and numbers against source",
+    "any": [
+     "check",
+     "verify",
+     "spot",
+     "source",
+     "recalculat",
+     "number",
+     "fact",
+     "trusted"
+    ]
+   },
+   {
+    "point": "AI sounds confident but may be wrong",
+    "any": [
+     "confident",
+     "wrong",
+     "invent",
+     "mistake",
+     "error",
+     "hallucin",
+     "fabricat"
+    ]
+   },
+   {
+    "point": "Assumptions reveal unsupported claims",
+    "any": [
+     "assumption",
+     "guess",
+     "cause",
+     "evidence",
+     "data",
+     "reasoning",
+     "basis",
+     "unsupported"
+    ]
+   }
+  ],
+  "ops-current": [
+   {
+    "point": "Regular weekly reading habit",
+    "any": [
+     "weekly",
+     "habit",
+     "routine",
+     "minute",
+     "schedule",
+     "regular",
+     "time"
+    ]
+   },
+   {
+    "point": "Use AI to sort and summarize",
+    "any": [
+     "sort",
+     "summar",
+     "categor",
+     "organiz",
+     "bullet",
+     "filter"
+    ]
+   },
+   {
+    "point": "Keep source documents and links",
+    "any": [
+     "source",
+     "original",
+     "link",
+     "document",
+     "keep",
+     "reference"
+    ]
+   },
+   {
+    "point": "Compare reading with own metrics",
+    "any": [
+     "metric",
+     "compare",
+     "decision",
+     "data",
+     "measure"
+    ]
+   }
+  ],
+  "ops-privacy": [
+   {
+    "point": "Contracts, pricing, customer data are confidential",
+    "any": [
+     "confidential",
+     "sensitive",
+     "contract",
+     "pricing",
+     "customer",
+     "private",
+     "secret"
+    ]
+   },
+   {
+    "point": "Describe the problem generally",
+    "any": [
+     "general",
+     "describe",
+     "hypothetic",
+     "without",
+     "abstract",
+     "anonym"
+    ]
+   },
+   {
+    "point": "Use only company-approved tools",
+    "any": [
+     "approved",
+     "company",
+     "sanction",
+     "policy",
+     "permitted"
+    ]
+   }
+  ],
+  "ops-bottleneck": [
+   {
+    "point": "Bottleneck is the slowest step",
+    "any": [
+     "bottleneck",
+     "slowest",
+     "constraint",
+     "limit",
+     "slow"
+    ]
+   },
+   {
+    "point": "It caps whole process output",
+    "any": [
+     "output",
+     "throughput",
+     "whole",
+     "capacity",
+     "produce",
+     "rate"
+    ]
+   },
+   {
+    "point": "Improving other steps does not help",
+    "any": [
+     "improv",
+     "adding",
+     "extra",
+     "faster",
+     "useless",
+     "pointless"
+    ]
+   },
+   {
+    "point": "Map the steps in order",
+    "any": [
+     "step",
+     "order",
+     "sequence",
+     "process",
+     "flow"
+    ]
+   }
+  ],
+  "ops-kpis": [
+   {
+    "point": "Lagging indicator measures past results",
+    "any": [
+     "lagging",
+     "after",
+     "result",
+     "revenue",
+     "past",
+     "outcome",
+     "history"
+    ]
+   },
+   {
+    "point": "Leading indicator predicts results",
+    "any": [
+     "leading",
+     "predict",
+     "forecast",
+     "early",
+     "indicator",
+     "signal",
+     "upcoming"
+    ]
+   },
+   {
+    "point": "Act sooner before results arrive",
+    "any": [
+     "sooner",
+     "early",
+     "before",
+     "adjust",
+     "correct",
+     "proactiv",
+     "react"
+    ]
+   }
+  ],
+  "ops-iterate": [
+   {
+    "point": "First answer is only a draft",
+    "any": [
+     "draft",
+     "first",
+     "initial",
+     "refine",
+     "improv",
+     "iterat",
+     "revise"
+    ]
+   },
+   {
+    "point": "Use specific follow-up instructions",
+    "any": [
+     "specific",
+     "follow",
+     "shorter",
+     "table",
+     "example",
+     "column",
+     "beginner",
+     "trim"
+    ]
+   },
+   {
+    "point": "Vague feedback gives vague results",
+    "any": [
+     "vague",
+     "unclear",
+     "generic",
+     "better",
+     "unfocused",
+     "imprecise",
+     "ambigu"
+    ]
+   }
+  ],
+  "ops-workflow": [
+   {
+    "point": "State role, task, context, format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format",
+     "prompt",
+     "state",
+     "structure"
+    ]
+   },
+   {
+    "point": "Keep private data out of tools",
+    "any": [
+     "private",
+     "confidential",
+     "customer",
+     "pricing",
+     "contract",
+     "approved",
+     "sensitive"
+    ]
+   },
+   {
+    "point": "Verify facts and check against source",
+    "any": [
+     "verify",
+     "check",
+     "source",
+     "fact",
+     "summariz",
+     "validate",
+     "confirm"
+    ]
+   },
+   {
+    "point": "Written checklist builds safe habits",
+    "any": [
+     "checklist",
+     "habit",
+     "routine",
+     "written",
+     "automatic",
+     "consisten",
+     "team",
+     "shared"
+    ]
+   }
+  ],
+  "ops-action-items": [
+   {
+    "point": "Extract decisions, actions, open questions",
+    "any": [
+     "decision",
+     "action",
+     "question",
+     "task",
+     "owner",
+     "table",
+     "commitment"
+    ]
+   },
+   {
+    "point": "Mark missing owners as not stated",
+    "any": [
+     "guess",
+     "invent",
+     "missing",
+     "stated",
+     "owner",
+     "assum",
+     "accountab"
+    ]
+   },
+   {
+    "point": "Compare with notes and confirm owners",
+    "any": [
+     "compare",
+     "confirm",
+     "check",
+     "attendee",
+     "notes",
+     "verify",
+     "review"
+    ]
+   }
+  ],
+  "ops-vendor-compare": [
+   {
+    "point": "Agree criteria and weights first",
+    "any": [
+     "criteria",
+     "weight",
+     "before",
+     "bias",
+     "favorite",
+     "priorit",
+     "score",
+     "fair"
+    ]
+   },
+   {
+    "point": "Supply your own quotes, not AI memory",
+    "any": [
+     "outdated",
+     "invented",
+     "memory",
+     "quote",
+     "document",
+     "supply",
+     "provide",
+     "unreliable"
+    ]
+   },
+   {
+    "point": "Verify claims and recompute scores",
+    "any": [
+     "verify",
+     "check",
+     "recompute",
+     "recalculat",
+     "confirm",
+     "written",
+     "rating",
+     "quote"
+    ]
+   }
+  ],
+  "ops-data-cleanup": [
+   {
+    "point": "Work on a copy, keep original",
+    "any": [
+     "copy",
+     "original",
+     "backup",
+     "untouched",
+     "undo",
+     "preserve"
+    ]
+   },
+   {
+    "point": "Test on sample, compare row counts",
+    "any": [
+     "sample",
+     "test",
+     "count",
+     "rows",
+     "before",
+     "after",
+     "spot",
+     "compare"
+    ]
+   },
+   {
+    "point": "Ask AI for a rule, not data",
+    "any": [
+     "rule",
+     "formula",
+     "script",
+     "paste",
+     "pasting",
+     "instead",
+     "consistent"
+    ]
+   },
+   {
+    "point": "Fix names, dates and duplicates",
+    "any": [
+     "messy",
+     "duplicate",
+     "spelled",
+     "format",
+     "inconsisten",
+     "merge"
+    ]
+   }
+  ],
+  "ops-automation-candidates": [
+   {
+    "point": "Good candidates: frequent, rule-based, stable",
+    "any": [
+     "frequen",
+     "often",
+     "recurring",
+     "rule",
+     "stable",
+     "predictab",
+     "repeat"
+    ]
+   },
+   {
+    "point": "Poor candidates: rare, judgment, high stakes",
+    "any": [
+     "rare",
+     "judgment",
+     "stakes",
+     "risk",
+     "harm",
+     "complex",
+     "critical"
+    ]
+   },
+   {
+    "point": "Compare hours saved to build time",
+    "any": [
+     "hours",
+     "saved",
+     "build",
+     "pays",
+     "minutes",
+     "payback",
+     "cost"
+    ]
+   },
+   {
+    "point": "Keep a person checking output",
+    "any": [
+     "person",
+     "human",
+     "check",
+     "review",
+     "monitor",
+     "verify"
+    ]
+   }
+  ],
+  "ops-ai-governance": [
+   {
+    "point": "Risks: leaks, errors, bias, over-reliance",
+    "any": [
+     "leak",
+     "confidential",
+     "error",
+     "bias",
+     "reliance",
+     "risk",
+     "wrong"
+    ]
+   },
+   {
+    "point": "Approved tools and data rules",
+    "any": [
+     "approved",
+     "tool",
+     "data",
+     "rules",
+     "policy",
+     "enter",
+     "restrict",
+     "allowed"
+    ]
+   },
+   {
+    "point": "Human review before customer or money",
+    "any": [
+     "human",
+     "review",
+     "before",
+     "customer",
+     "approv",
+     "money",
+     "check"
+    ]
+   },
+   {
+    "point": "Named owner and usage record",
+    "any": [
+     "owner",
+     "record",
+     "accountab",
+     "track",
+     "responsib",
+     "audit"
+    ]
+   }
+  ],
+  "ops-littles-law": [
+   {
+    "point": "Items equal arrival rate times time",
+    "any": [
+     "items",
+     "average",
+     "arrival",
+     "multipl",
+     "times",
+     "equals",
+     "formula"
+    ]
+   },
+   {
+    "point": "Rearrange to find the third measure",
+    "any": [
+     "rearrang",
+     "divid",
+     "find",
+     "solve",
+     "missing",
+     "unknown"
+    ]
+   },
+   {
+    "point": "Longer wait means work piles up",
+    "any": [
+     "queue",
+     "pile",
+     "piling",
+     "backlog",
+     "longer",
+     "wait",
+     "grew"
+    ]
+   }
+  ],
+  "ops-reorder-point": [
+   {
+    "point": "Demand per day times lead time",
+    "any": [
+     "demand",
+     "lead",
+     "daily",
+     "sells",
+     "multipl",
+     "times",
+     "usage"
+    ]
+   },
+   {
+    "point": "Add safety stock buffer",
+    "any": [
+     "safety",
+     "buffer",
+     "extra",
+     "cushion",
+     "reserve",
+     "spare",
+     "plus"
+    ]
+   },
+   {
+    "point": "Variable demand or delays need more buffer",
+    "any": [
+     "variab",
+     "delay",
+     "uncertain",
+     "cost",
+     "hold",
+     "stockout",
+     "shortage"
+    ]
+   },
+   {
+    "point": "Order when stock hits the trigger level",
+    "any": [
+     "trigger",
+     "order",
+     "level",
+     "drops",
+     "place",
+     "threshold",
+     "reorder"
+    ]
+   }
+  ],
+  "ops-raci": [
+   {
+    "point": "Four roles: R, A, C, I",
+    "any": [
+     "responsible",
+     "accountable",
+     "consulted",
+     "informed",
+     "roles"
+    ]
+   },
+   {
+    "point": "Only one Accountable person",
+    "any": [
+     "single",
+     "approv",
+     "sign",
+     "charge",
+     "accountab",
+     "answer"
+    ]
+   },
+   {
+    "point": "Faults: no one or two accountable",
+    "any": [
+     "nobody",
+     "confus",
+     "fault",
+     "missing",
+     "both",
+     "conflict",
+     "unclear"
+    ]
+   }
+  ],
+  "ops-root-cause": [
+   {
+    "point": "Fix root cause, not symptom",
+    "any": [
+     "symptom",
+     "root",
+     "cause",
+     "return",
+     "recur",
+     "underlying"
+    ]
+   },
+   {
+    "point": "Ask why repeatedly (5 whys)",
+    "any": [
+     "whys",
+     "repeat",
+     "chain",
+     "deeper",
+     "question",
+     "drill"
+    ]
+   },
+   {
+    "point": "Cause is a process gap, not blame",
+    "any": [
+     "process",
+     "blame",
+     "person",
+     "data",
+     "fixabl"
+    ]
+   },
+   {
+    "point": "Fishbone sorts causes into groups",
+    "any": [
+     "fishbone",
+     "categor",
+     "group",
+     "people",
+     "equipment",
+     "materials",
+     "environment"
+    ]
+   }
+  ],
+  "ops-critical-path": [
+   {
+    "point": "Longest dependent chain sets finish time",
+    "any": [
+     "longest",
+     "chain",
+     "finish",
+     "shortest",
+     "total",
+     "duration",
+     "path"
+    ]
+   },
+   {
+    "point": "Delay on critical task delays project",
+    "any": [
+     "delay",
+     "push",
+     "move",
+     "shift",
+     "late",
+     "slip",
+     "directly"
+    ]
+   },
+   {
+    "point": "Off-path tasks have slack",
+    "any": [
+     "slack",
+     "float",
+     "slip",
+     "spare",
+     "flexib",
+     "buffer"
+    ]
+   },
+   {
+    "point": "Add durations along each path",
+    "any": [
+     "durations",
+     "dependent",
+     "paths",
+     "calculate"
+    ]
+   }
+  ],
+  "ops-queue-utilization": [
+   {
+    "point": "Utilization is share of time busy",
+    "any": [
+     "busy",
+     "share",
+     "arrival",
+     "service",
+     "rate",
+     "divid",
+     "percent",
+     "capacity"
+    ]
+   },
+   {
+    "point": "Delays grow sharply near 100 percent",
+    "any": [
+     "fast",
+     "exponent",
+     "nonlinear",
+     "sharp",
+     "skyrocket",
+     "grow",
+     "explod",
+     "disproportion"
+    ]
+   },
+   {
+    "point": "Spare capacity protects response times",
+    "any": [
+     "spare",
+     "buffer",
+     "capacity",
+     "variab",
+     "vary",
+     "protect",
+     "response",
+     "headroom"
+    ]
+   }
+  ],
+  "ops-sla-vendors": [
+   {
+    "point": "SLA states promise, measure, report, remedy",
+    "any": [
+     "promise",
+     "measure",
+     "report",
+     "remed",
+     "credit",
+     "penalt",
+     "metric",
+     "consequence"
+    ]
+   },
+   {
+    "point": "Small percent gap means big downtime",
+    "any": [
+     "downtime",
+     "uptime",
+     "percent",
+     "hours",
+     "tenfold",
+     "minutes",
+     "allowed"
+    ]
+   },
+   {
+    "point": "Review regularly and legal checks wording",
+    "any": [
+     "review",
+     "schedule",
+     "regular",
+     "legal",
+     "contract",
+     "wording",
+     "monitor",
+     "track"
+    ]
+   }
+  ]
+ },
+ "field-gov-defense": {
+  "prompt-basics": [
+   {
+    "point": "Names role, task, context and format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format",
+     "parts"
+    ]
+   },
+   {
+    "point": "Keeps sensitive details out",
+    "any": [
+     "sensitive",
+     "generic",
+     "names",
+     "locations",
+     "unclassified",
+     "private",
+     "details",
+     "omit"
+    ]
+   },
+   {
+    "point": "Gives a clear action and structure",
+    "any": [
+     "memo",
+     "bullet",
+     "heading",
+     "action",
+     "outline",
+     "training"
+    ]
+   }
+  ],
+  "gov-draft": [
+   {
+    "point": "Check document is unclassified and generic",
+    "any": [
+     "unclassified",
+     "classified",
+     "generic",
+     "sensitive",
+     "controlled",
+     "routine"
+    ]
+   },
+   {
+    "point": "Use only authorized tools and policy",
+    "any": [
+     "authorized",
+     "policy",
+     "organization",
+     "approved",
+     "tool",
+     "public"
+    ]
+   },
+   {
+    "point": "Stop and ask when unsure",
+    "any": [
+     "security",
+     "supervis",
+     "officer",
+     "unsure",
+     "stop",
+     "doubt",
+     "guidance"
+    ]
+   }
+  ],
+  "gov-summarize": [
+   {
+    "point": "Give audience and length",
+    "any": [
+     "audience",
+     "length",
+     "bullet",
+     "supervisor",
+     "colleague",
+     "provide",
+     "pasted",
+     "format"
+    ]
+   },
+   {
+    "point": "Summaries can drop or invent details",
+    "any": [
+     "drop",
+     "invent",
+     "miss",
+     "omit",
+     "fabricat",
+     "detail",
+     "wrong",
+     "inaccura"
+    ]
+   },
+   {
+    "point": "Check bullets against original report",
+    "any": [
+     "check",
+     "original",
+     "report",
+     "compare",
+     "reference",
+     "trace",
+     "verify",
+     "page"
+    ]
+   },
+   {
+    "point": "Public sources and approved tools only",
+    "any": [
+     "public",
+     "approved",
+     "unclassified",
+     "sources",
+     "authorized"
+    ]
+   }
+  ],
+  "gov-verify": [
+   {
+    "point": "AI sounds confident but may be wrong",
+    "any": [
+     "confident",
+     "wrong",
+     "invent",
+     "citation",
+     "fabricat",
+     "error",
+     "hallucin",
+     "mistake"
+    ]
+   },
+   {
+    "point": "Check claims against official source",
+    "any": [
+     "official",
+     "source",
+     "check",
+     "search",
+     "verify",
+     "trusted",
+     "primary",
+     "original"
+    ]
+   },
+   {
+    "point": "Traceability: keep source for each claim",
+    "any": [
+     "trace",
+     "retrace",
+     "keep",
+     "save",
+     "link",
+     "page",
+     "document",
+     "reviewer"
+    ]
+   }
+  ],
+  "gov-current": [
+   {
+    "point": "Consult official publications and policy",
+    "any": [
+     "official",
+     "publication",
+     "policy",
+     "agency",
+     "guidance",
+     "training",
+     "authorized"
+    ]
+   },
+   {
+    "point": "Check regularly, note the date",
+    "any": [
+     "regular",
+     "month",
+     "often",
+     "schedule",
+     "routine",
+     "periodic",
+     "date",
+     "frequent"
+    ]
+   },
+   {
+    "point": "Rules and authorized tool list change",
+    "any": [
+     "change",
+     "authorized",
+     "list",
+     "approved",
+     "update",
+     "tool",
+     "current"
+    ]
+   }
+  ],
+  "gov-handling": [
+   {
+    "point": "Classified and CUI stay in authorized systems",
+    "any": [
+     "classified",
+     "controlled",
+     "authorized",
+     "systems",
+     "public",
+     "marked"
+    ]
+   },
+   {
+    "point": "Ask security officer when unsure",
+    "any": [
+     "security",
+     "officer",
+     "unsure",
+     "contact",
+     "supervis",
+     "doubt"
+    ]
+   },
+   {
+    "point": "Write a generic version instead",
+    "any": [
+     "generic",
+     "general",
+     "details",
+     "routine",
+     "remove",
+     "sanitiz",
+     "redact",
+     "abstract"
+    ]
+   }
+  ],
+  "gov-plain": [
+   {
+    "point": "Short sentences, active voice, common words",
+    "any": [
+     "short",
+     "active",
+     "common",
+     "simple",
+     "clear",
+     "words",
+     "sentence",
+     "jargon"
+    ]
+   },
+   {
+    "point": "Plain Writing Act requires clarity",
+    "any": [
+     "plain",
+     "writing",
+     "requir",
+     "federal",
+     "agenc",
+     "clearly",
+     "2010"
+    ]
+   },
+   {
+    "point": "Confirm meaning and deadline unchanged",
+    "any": [
+     "meaning",
+     "accurate",
+     "deadline",
+     "confirm",
+     "check",
+     "unchanged",
+     "change",
+     "verify"
+    ]
+   }
+  ],
+  "gov-sources": [
+   {
+    "point": "Congress.gov and Federal Register primary sources",
+    "any": [
+     "congress",
+     "federal",
+     "register",
+     "agency",
+     "official",
+     "primary",
+     "site"
+    ]
+   },
+   {
+    "point": "AI can misquote or invent citations",
+    "any": [
+     "misquote",
+     "invent",
+     "citation",
+     "unreliable",
+     "wrong",
+     "fabricat",
+     "topic"
+    ]
+   },
+   {
+    "point": "Test citation by finding it at source",
+    "any": [
+     "confirm",
+     "search",
+     "find",
+     "read",
+     "look",
+     "open",
+     "check",
+     "verify"
+    ]
+   }
+  ],
+  "gov-iterate": [
+   {
+    "point": "Draft is first, then improve it",
+    "any": [
+     "draft",
+     "follow",
+     "improv",
+     "refine",
+     "iterat",
+     "revise",
+     "first"
+    ]
+   },
+   {
+    "point": "Use specific follow-up instructions",
+    "any": [
+     "specific",
+     "shorter",
+     "table",
+     "reading",
+     "level",
+     "audience",
+     "sentences",
+     "beginner"
+    ]
+   },
+   {
+    "point": "Vague feedback gives vague results",
+    "any": [
+     "vague",
+     "generic",
+     "unclear",
+     "better",
+     "ambigu",
+     "imprecise"
+    ]
+   },
+   {
+    "point": "Verify deadline against official source",
+    "any": [
+     "verify",
+     "check",
+     "official",
+     "source",
+     "deadline",
+     "requirements",
+     "match"
+    ]
+   }
+  ],
+  "gov-workflow": [
+   {
+    "point": "Content unclassified and not sensitive",
+    "any": [
+     "unclassified",
+     "sensitive",
+     "classified",
+     "private",
+     "names",
+     "details"
+    ]
+   },
+   {
+    "point": "Tool must be authorized",
+    "any": [
+     "authorized",
+     "tool",
+     "approved",
+     "organization",
+     "policy"
+    ]
+   },
+   {
+    "point": "Verify facts and citations at source",
+    "any": [
+     "verify",
+     "citation",
+     "primary",
+     "source",
+     "fact",
+     "check",
+     "confirm"
+    ]
+   },
+   {
+    "point": "Stop and ask if unsure",
+    "any": [
+     "stop",
+     "unsure",
+     "supervisor",
+     "security",
+     "doubt",
+     "pause"
+    ]
+   }
+  ],
+  "gd-records-foia": [
+   {
+    "point": "FOIA gives public right to agency records",
+    "any": [
+     "freedom",
+     "information",
+     "public",
+     "request",
+     "records",
+     "federal",
+     "foia",
+     "exempt"
+    ]
+   },
+   {
+    "point": "AI prompts and outputs may be records",
+    "any": [
+     "records",
+     "prompt",
+     "output",
+     "official",
+     "business",
+     "schedule",
+     "retain",
+     "kept"
+    ]
+   },
+   {
+    "point": "Write as if public could read it",
+    "any": [
+     "officer",
+     "policy",
+     "save",
+     "retain",
+     "release",
+     "comfortable",
+     "neutral",
+     "factual"
+    ]
+   }
+  ],
+  "gd-bias-fairness": [
+   {
+    "point": "AI reflects stereotypes in human data",
+    "any": [
+     "stereotyp",
+     "bias",
+     "training",
+     "human",
+     "data",
+     "unfair",
+     "skew",
+     "reflect"
+    ]
+   },
+   {
+    "point": "Affects services, benefits and rights",
+    "any": [
+     "service",
+     "benefit",
+     "rights",
+     "access",
+     "people",
+     "decision",
+     "affect",
+     "citizen"
+    ]
+   },
+   {
+    "point": "Review for loaded wording and missing views",
+    "any": [
+     "review",
+     "wording",
+     "assumption",
+     "perspective",
+     "neutral",
+     "colleague",
+     "language",
+     "check"
+    ]
+   },
+   {
+    "point": "A person must own the decision",
+    "any": [
+     "person",
+     "human",
+     "authority",
+     "decision",
+     "accountab",
+     "responsib",
+     "decide"
+    ]
+   }
+  ],
+  "gd-procurement-safe": [
+   {
+    "point": "Bid, proposal and selection info is protected",
+    "any": [
+     "procurement",
+     "integrity",
+     "proposal",
+     "pricing",
+     "source",
+     "selection",
+     "contractor",
+     "vendor"
+    ]
+   },
+   {
+    "point": "Use only generic public templates",
+    "any": [
+     "generic",
+     "template",
+     "public",
+     "blank",
+     "outline",
+     "general",
+     "paste"
+    ]
+   },
+   {
+    "point": "Authorized tools; ask contracting officer",
+    "any": [
+     "authorized",
+     "contracting",
+     "officer",
+     "doubt",
+     "organization",
+     "supervis"
+    ]
+   }
+  ],
+  "gd-prompt-patterns": [
+   {
+    "point": "Pattern is a reusable template",
+    "any": [
+     "reusable",
+     "template",
+     "pattern",
+     "reuse",
+     "save",
+     "repeat"
+    ]
+   },
+   {
+    "point": "Patterns: audience, constraints, questions, critique",
+    "any": [
+     "audience",
+     "constraint",
+     "questions",
+     "critique",
+     "length",
+     "tone",
+     "reading",
+     "level"
+    ]
+   },
+   {
+    "point": "Keep sensitive details out of patterns",
+    "any": [
+     "sensitive",
+     "public",
+     "generic",
+     "details",
+     "names",
+     "privacy"
+    ]
+   },
+   {
+    "point": "Verify the final text yourself",
+    "any": [
+     "verify",
+     "check",
+     "fact",
+     "final",
+     "confirm",
+     "review"
+    ]
+   }
+  ],
+  "gd-accountability": [
+   {
+    "point": "The user is responsible for output",
+    "any": [
+     "responsib",
+     "accountab",
+     "signature",
+     "yours",
+     "owner",
+     "blame",
+     "answerable"
+    ]
+   },
+   {
+    "point": "Review line by line, compare to source",
+    "any": [
+     "review",
+     "line",
+     "compare",
+     "source",
+     "check",
+     "verify",
+     "number",
+     "error"
+    ]
+   },
+   {
+    "point": "Keep sources and note AI assistance",
+    "any": [
+     "note",
+     "disclose",
+     "source",
+     "keep",
+     "retrace",
+     "supervisor",
+     "reviewer",
+     "assist"
+    ]
+   }
+  ],
+  "gd-bill-law": [
+   {
+    "point": "Introduced, committee, hearings, markup",
+    "any": [
+     "introduc",
+     "committee",
+     "hearing",
+     "markup",
+     "amend",
+     "refer",
+     "member",
+     "sponsor"
+    ]
+   },
+   {
+    "point": "Both chambers pass identical text",
+    "any": [
+     "chamber",
+     "house",
+     "senate",
+     "both",
+     "identical",
+     "pass",
+     "vote",
+     "floor"
+    ]
+   },
+   {
+    "point": "President signs or vetoes; override",
+    "any": [
+     "president",
+     "sign",
+     "veto",
+     "overrid",
+     "thirds",
+     "enact"
+    ]
+   },
+   {
+    "point": "Check status on Congress.gov",
+    "any": [
+     "congress",
+     "status",
+     "search",
+     "check",
+     "track",
+     "official",
+     "site"
+    ]
+   }
+  ],
+  "gd-budget-cycle": [
+   {
+    "point": "Fiscal year runs October to September",
+    "any": [
+     "fiscal",
+     "october",
+     "september",
+     "year",
+     "deadline",
+     "start",
+     "begin"
+    ]
+   },
+   {
+    "point": "President requests; Congress appropriates",
+    "any": [
+     "president",
+     "request",
+     "congress",
+     "appropriat",
+     "budget",
+     "authority",
+     "fund",
+     "spend"
+    ]
+   },
+   {
+    "point": "Continuing resolution or lapse in funding",
+    "any": [
+     "continuing",
+     "resolution",
+     "lapse",
+     "shutdown",
+     "prior",
+     "stopgap",
+     "temporary",
+     "levels"
+    ]
+   }
+  ],
+  "gd-rulemaking": [
+   {
+    "point": "Proposed rule published in Federal Register",
+    "any": [
+     "proposed",
+     "publish",
+     "federal",
+     "register",
+     "notice",
+     "announce",
+     "draft"
+    ]
+   },
+   {
+    "point": "Public comment period",
+    "any": [
+     "comment",
+     "public",
+     "period",
+     "days",
+     "feedback",
+     "input",
+     "invite",
+     "respond"
+    ]
+   },
+   {
+    "point": "Agency responds, issues final rule",
+    "any": [
+     "final",
+     "review",
+     "respond",
+     "effective",
+     "effect",
+     "response",
+     "adopt",
+     "publication"
+    ]
+   },
+   {
+    "point": "Useful comments give facts and data",
+    "any": [
+     "facts",
+     "data",
+     "reasons",
+     "specific",
+     "evidence",
+     "source",
+     "position",
+     "change"
+    ]
+   }
+  ],
+  "gd-civilian-control": [
+   {
+    "point": "President is Commander in Chief",
+    "any": [
+     "president",
+     "commander",
+     "chief",
+     "chain",
+     "command",
+     "orders",
+     "operational"
+    ]
+   },
+   {
+    "point": "Congress declares war, funds, oversees",
+    "any": [
+     "congress",
+     "declare",
+     "fund",
+     "raise",
+     "oversight",
+     "oversee",
+     "budget",
+     "support"
+    ]
+   },
+   {
+    "point": "Civilian Defense Secretary; Joint Chiefs advise",
+    "any": [
+     "secretary",
+     "civilian",
+     "joint",
+     "chiefs",
+     "advis",
+     "combatant",
+     "defense",
+     "outside"
+    ]
+   }
+  ],
+  "gd-bluf": [
+   {
+    "point": "Put the bottom line first",
+    "any": [
+     "bottom",
+     "conclusion",
+     "first",
+     "front",
+     "recommend",
+     "decision",
+     "answer",
+     "lead"
+    ]
+   },
+   {
+    "point": "Respects busy readers time",
+    "any": [
+     "time",
+     "busy",
+     "leader",
+     "reader",
+     "quickly",
+     "skim",
+     "efficien"
+    ]
+   },
+   {
+    "point": "Then reasons, short paragraphs, next step",
+    "any": [
+     "reasons",
+     "support",
+     "facts",
+     "short",
+     "paragraph",
+     "step",
+     "background",
+     "detail"
+    ]
+   },
+   {
+    "point": "Check the facts after AI edit",
+    "any": [
+     "check",
+     "confirm",
+     "correct",
+     "verify",
+     "facts",
+     "accurate"
+    ]
+   }
+  ],
+  "gd-opsec-general": [
+   {
+    "point": "Harmless details combine to reveal secrets",
+    "any": [
+     "harmless",
+     "combin",
+     "aggregate",
+     "piece",
+     "together",
+     "reveal",
+     "puzzle",
+     "small"
+    ]
+   },
+   {
+    "point": "OPSEC steps: identify, threats, risk, countermeasures",
+    "any": [
+     "identif",
+     "critical",
+     "threat",
+     "vulnerab",
+     "risk",
+     "countermeasure",
+     "assess",
+     "analyz"
+    ]
+   },
+   {
+    "point": "Everyday habits like thinking before posting",
+    "any": [
+     "habit",
+     "posting",
+     "post",
+     "public",
+     "places",
+     "think",
+     "careful",
+     "photo"
+    ]
+   }
+  ],
+  "gd-risk-matrix": [
+   {
+    "point": "Rate likelihood and impact",
+    "any": [
+     "likelihood",
+     "impact",
+     "probab",
+     "chance",
+     "severity",
+     "serious",
+     "scale",
+     "rate"
+    ]
+   },
+   {
+    "point": "Multiply to score and rank",
+    "any": [
+     "multipl",
+     "score",
+     "rank",
+     "priorit",
+     "first",
+     "product",
+     "compare",
+     "order"
+    ]
+   },
+   {
+    "point": "Scores are judgments; document reasoning",
+    "any": [
+     "judgment",
+     "subjective",
+     "reasoning",
+     "revisit",
+     "opinion",
+     "record",
+     "assum",
+     "change"
+    ]
+   },
+   {
+    "point": "Rare but severe risks deserve attention",
+    "any": [
+     "attention",
+     "catastroph",
+     "severe",
+     "serious",
+     "deserve",
+     "tail"
+    ]
+   }
+  ]
+ },
+ "field-general-office": {
+  "prompt-basics": [
+   {
+    "point": "Names role, task, context and format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format",
+     "parts"
+    ]
+   },
+   {
+    "point": "Keeps private information out",
+    "any": [
+     "private",
+     "identif",
+     "confidential",
+     "sensitive",
+     "personal",
+     "privacy"
+    ]
+   },
+   {
+    "point": "Says who, what, for whom, how long",
+    "any": [
+     "reminder",
+     "audience",
+     "reader",
+     "length",
+     "sentences",
+     "tone",
+     "colleague",
+     "deadline"
+    ]
+   }
+  ],
+  "off-draft": [
+   {
+    "point": "Prompt with role, task, context, format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format",
+     "prompt",
+     "agenda",
+     "email",
+     "draft"
+    ]
+   },
+   {
+    "point": "Edit timings, names before sending",
+    "any": [
+     "timing",
+     "names",
+     "check",
+     "edit",
+     "review",
+     "revise",
+     "adjust",
+     "real"
+    ]
+   },
+   {
+    "point": "Check fits manager; avoid private data",
+    "any": [
+     "manager",
+     "approved",
+     "private",
+     "confidential",
+     "personal",
+     "employer",
+     "tool"
+    ]
+   }
+  ],
+  "off-summarize": [
+   {
+    "point": "Specify audience, length, what to list",
+    "any": [
+     "audience",
+     "length",
+     "bullet",
+     "colleague",
+     "decision",
+     "action",
+     "owner",
+     "format"
+    ]
+   },
+   {
+    "point": "Summaries can drop or misstate details",
+    "any": [
+     "drop",
+     "invent",
+     "miss",
+     "misstate",
+     "omit",
+     "wrong",
+     "detail",
+     "leave"
+    ]
+   },
+   {
+    "point": "Check against original thread",
+    "any": [
+     "original",
+     "thread",
+     "skim",
+     "read",
+     "check",
+     "compare",
+     "dates",
+     "names"
+    ]
+   }
+  ],
+  "off-verify": [
+   {
+    "point": "AI sounds confident but may be wrong",
+    "any": [
+     "confident",
+     "wrong",
+     "invent",
+     "citation",
+     "fabricat",
+     "error",
+     "mistake",
+     "draft"
+    ]
+   },
+   {
+    "point": "Check real details in official source",
+    "any": [
+     "official",
+     "source",
+     "check",
+     "date",
+     "form",
+     "real",
+     "trusted",
+     "policy"
+    ]
+   },
+   {
+    "point": "Remove what you cannot confirm",
+    "any": [
+     "confirm",
+     "remove",
+     "verify",
+     "delete",
+     "unverif",
+     "omit",
+     "comes",
+     "cannot"
+    ]
+   }
+  ],
+  "off-current": [
+   {
+    "point": "Short weekly learning habit",
+    "any": [
+     "weekly",
+     "habit",
+     "minute",
+     "schedule",
+     "regular",
+     "friday",
+     "block",
+     "routine"
+    ]
+   },
+   {
+    "point": "Use AI to plan and quiz",
+    "any": [
+     "quiz",
+     "plan",
+     "coach",
+     "question",
+     "test",
+     "practice",
+     "learning"
+    ]
+   },
+   {
+    "point": "Apply one thing you learned",
+    "any": [
+     "apply",
+     "note",
+     "write",
+     "takeaway",
+     "implement",
+     "next"
+    ]
+   },
+   {
+    "point": "Check facts in good sources",
+    "any": [
+     "facts",
+     "source",
+     "article",
+     "check",
+     "verify",
+     "reliable",
+     "trusted"
+    ]
+   }
+  ],
+  "off-privacy": [
+   {
+    "point": "Keep passwords, customer, employee data out",
+    "any": [
+     "password",
+     "customer",
+     "financial",
+     "private",
+     "employee",
+     "personal",
+     "sensitive"
+    ]
+   },
+   {
+    "point": "Use general descriptions or fake samples",
+    "any": [
+     "general",
+     "fake",
+     "sample",
+     "generic",
+     "example",
+     "dummy",
+     "describe",
+     "placeholder"
+    ]
+   },
+   {
+    "point": "Ask manager or IT when unsure",
+    "any": [
+     "manager",
+     "unsure",
+     "supervis",
+     "security",
+     "team",
+     "employer"
+    ]
+   },
+   {
+    "point": "Apply steps to real data in approved tool",
+    "any": [
+     "approved",
+     "real",
+     "apply",
+     "tool",
+     "employer"
+    ]
+   }
+  ],
+  "off-email": [
+   {
+    "point": "Clear subject line",
+    "any": [
+     "subject",
+     "title",
+     "clear",
+     "specific",
+     "line",
+     "descriptive"
+    ]
+   },
+   {
+    "point": "Ask and deadline come first",
+    "any": [
+     "deadline",
+     "first",
+     "opening",
+     "upfront",
+     "start",
+     "request"
+    ]
+   },
+   {
+    "point": "Keep it short",
+    "any": [
+     "short",
+     "brief",
+     "concise",
+     "tight",
+     "three",
+     "lines",
+     "background"
+    ]
+   },
+   {
+    "point": "Read AI draft so it sounds like you",
+    "any": [
+     "sound",
+     "read",
+     "voice",
+     "tone",
+     "mean",
+     "authentic",
+     "tighten",
+     "yourself"
+    ]
+   }
+  ],
+  "off-spreadsheet": [
+   {
+    "point": "AI can suggest or explain formulas",
+    "any": [
+     "formula",
+     "explain",
+     "suggest",
+     "xlookup",
+     "clean",
+     "function",
+     "lookup"
+    ]
+   },
+   {
+    "point": "Test on a few rows by hand",
+    "any": [
+     "test",
+     "rows",
+     "hand",
+     "manual",
+     "sample",
+     "small",
+     "calculate",
+     "subset"
+    ]
+   },
+   {
+    "point": "Compare to known answer before trusting",
+    "any": [
+     "trust",
+     "known",
+     "expected",
+     "match",
+     "total",
+     "answer",
+     "whole",
+     "full"
+    ]
+   }
+  ],
+  "off-iterate": [
+   {
+    "point": "First answer is a draft",
+    "any": [
+     "draft",
+     "first",
+     "initial",
+     "refine",
+     "improve",
+     "iterat",
+     "revise"
+    ]
+   },
+   {
+    "point": "Use specific follow-up requests",
+    "any": [
+     "specific",
+     "shorten",
+     "shorter",
+     "table",
+     "bullet",
+     "example",
+     "beginner",
+     "sentences"
+    ]
+   },
+   {
+    "point": "Vague feedback gives vague results",
+    "any": [
+     "vague",
+     "unclear",
+     "generic",
+     "guess",
+     "better",
+     "ambigu",
+     "direction"
+    ]
+   }
+  ],
+  "off-workflow": [
+   {
+    "point": "State role, task, context, format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format",
+     "structure",
+     "prompt",
+     "state"
+    ]
+   },
+   {
+    "point": "Keep private data out; use allowed tools",
+    "any": [
+     "private",
+     "passwords",
+     "customer",
+     "employee",
+     "employer",
+     "allowed",
+     "confidential",
+     "approved"
+    ]
+   },
+   {
+    "point": "Check dates, names, numbers; verify facts",
+    "any": [
+     "check",
+     "verify",
+     "dates",
+     "names",
+     "numbers",
+     "facts",
+     "source",
+     "read"
+    ]
+   },
+   {
+    "point": "Written checklist makes habits automatic",
+    "any": [
+     "checklist",
+     "habit",
+     "routine",
+     "written",
+     "automatic",
+     "note",
+     "consisten",
+     "desktop"
+    ]
+   }
+  ],
+  "off-meeting-notes-ai": [
+   {
+    "point": "Summary, decisions, action list with owners",
+    "any": [
+     "summary",
+     "decision",
+     "action",
+     "owner",
+     "dates",
+     "table",
+     "follow",
+     "deadline"
+    ]
+   },
+   {
+    "point": "Include real decisions and deadlines in notes",
+    "any": [
+     "include",
+     "real",
+     "given",
+     "give",
+     "notes",
+     "deadline",
+     "rough",
+     "complete"
+    ]
+   },
+   {
+    "point": "Remove names and sensitive details",
+    "any": [
+     "remove",
+     "names",
+     "sensitive",
+     "approved",
+     "personal",
+     "roles",
+     "share",
+     "confidential"
+    ]
+   },
+   {
+    "point": "Compare result with your notes first",
+    "any": [
+     "compare",
+     "read",
+     "correct",
+     "notes",
+     "check",
+     "wrong",
+     "verify",
+     "send"
+    ]
+   }
+  ],
+  "off-tone-rewrite": [
+   {
+    "point": "Name audience, tone and length",
+    "any": [
+     "audience",
+     "tone",
+     "length",
+     "polite",
+     "client",
+     "manager",
+     "formal",
+     "sentences"
+    ]
+   },
+   {
+    "point": "Keep dates, numbers, commitments fixed",
+    "any": [
+     "facts",
+     "fixed",
+     "dates",
+     "numbers",
+     "commitment",
+     "unchanged",
+     "same",
+     "promise"
+    ]
+   },
+   {
+    "point": "Read carefully: tone can change promises",
+    "any": [
+     "read",
+     "carefully",
+     "promise",
+     "check",
+     "review",
+     "polished",
+     "quietly",
+     "compare"
+    ]
+   }
+  ],
+  "off-research-verify": [
+   {
+    "point": "AI helps start: questions, outline, sources",
+    "any": [
+     "start",
+     "questions",
+     "outline",
+     "ideas",
+     "where",
+     "look",
+     "brainstorm",
+     "topic"
+    ]
+   },
+   {
+    "point": "AI can state wrong facts or invent sources",
+    "any": [
+     "wrong",
+     "invent",
+     "sources",
+     "quotes",
+     "confidence",
+     "fabricat",
+     "hallucin",
+     "false"
+    ]
+   },
+   {
+    "point": "Verify relied-on claims in trusted source",
+    "any": [
+     "verify",
+     "trusted",
+     "official",
+     "confirm",
+     "source",
+     "rely",
+     "search",
+     "publication"
+    ]
+   },
+   {
+    "point": "Leave out or label unverified claims",
+    "any": [
+     "unverified",
+     "leave",
+     "label",
+     "remove",
+     "omit",
+     "exclude",
+     "flag"
+    ]
+   }
+  ],
+  "off-prompt-chaining": [
+   {
+    "point": "Split large task into smaller prompts",
+    "any": [
+     "chain",
+     "split",
+     "smaller",
+     "break",
+     "series",
+     "divid",
+     "steps",
+     "sequence"
+    ]
+   },
+   {
+    "point": "Each step uses previous result",
+    "any": [
+     "previous",
+     "before",
+     "result",
+     "builds",
+     "next",
+     "output",
+     "feed",
+     "outline"
+    ]
+   },
+   {
+    "point": "Review between steps and fix early",
+    "any": [
+     "review",
+     "early",
+     "check",
+     "correct",
+     "between",
+     "catch",
+     "charge",
+     "problems"
+    ]
+   }
+  ],
+  "off-prompt-templates": [
+   {
+    "point": "Reusable template with blanks",
+    "any": [
+     "template",
+     "blank",
+     "placeholder",
+     "reuse",
+     "fill",
+     "save",
+     "variable",
+     "brackets"
+    ]
+   },
+   {
+    "point": "Fixed parts versus changing parts",
+    "any": [
+     "fixed",
+     "change",
+     "role",
+     "task",
+     "format",
+     "audience",
+     "deadline",
+     "constant"
+    ]
+   },
+   {
+    "point": "Saves time and gives consistency",
+    "any": [
+     "time",
+     "consisten",
+     "repeat",
+     "every",
+     "weekly",
+     "efficien",
+     "same",
+     "faster"
+    ]
+   },
+   {
+    "point": "Keep private data out; update template",
+    "any": [
+     "private",
+     "update",
+     "improve",
+     "refine",
+     "hand",
+     "data",
+     "revise"
+    ]
+   }
+  ],
+  "off-confidential-ip": [
+   {
+    "point": "Pasted content may be stored or used",
+    "any": [
+     "stored",
+     "terms",
+     "used",
+     "retain",
+     "train",
+     "leak",
+     "exposed",
+     "paste"
+    ]
+   },
+   {
+    "point": "Keep contracts, plans, personal data out",
+    "any": [
+     "contract",
+     "unreleased",
+     "plans",
+     "personal",
+     "client",
+     "confidential",
+     "private",
+     "sensitive"
+    ]
+   },
+   {
+    "point": "Ask manager or legal; describe generally",
+    "any": [
+     "manager",
+     "legal",
+     "general",
+     "doubt",
+     "unsure",
+     "compliance",
+     "generic"
+    ]
+   },
+   {
+    "point": "Work belongs to employer; may resemble others",
+    "any": [
+     "belong",
+     "employer",
+     "resembl",
+     "copyright",
+     "ownership",
+     "existing",
+     "owns",
+     "similar"
+    ]
+   }
+  ],
+  "off-eisenhower": [
+   {
+    "point": "Sort by urgent and important",
+    "any": [
+     "urgent",
+     "important",
+     "matrix",
+     "priorit",
+     "sort",
+     "categor",
+     "quadrant",
+     "boxes"
+    ]
+   },
+   {
+    "point": "Do, schedule, delegate, drop",
+    "any": [
+     "schedule",
+     "delegate",
+     "drop",
+     "delete",
+     "eliminate",
+     "plan"
+    ]
+   },
+   {
+    "point": "Spend time on important before urgent",
+    "any": [
+     "before",
+     "planning",
+     "learning",
+     "protect",
+     "proactive",
+     "prevent",
+     "focus",
+     "time"
+    ]
+   }
+  ],
+  "off-agenda": [
+   {
+    "point": "Purpose, priority order, times, leads",
+    "any": [
+     "purpose",
+     "priority",
+     "time",
+     "limit",
+     "lead",
+     "topics",
+     "names",
+     "minutes"
+    ]
+   },
+   {
+    "point": "Mark information, discussion or decision",
+    "any": [
+     "information",
+     "discussion",
+     "decision",
+     "type",
+     "prepare",
+     "mark",
+     "label",
+     "action"
+    ]
+   },
+   {
+    "point": "Send ahead with documents to read",
+    "any": [
+     "ahead",
+     "send",
+     "before",
+     "documents",
+     "read",
+     "advance",
+     "prior",
+     "early"
+    ]
+   },
+   {
+    "point": "Use a message if no discussion needed",
+    "any": [
+     "message",
+     "instead",
+     "email",
+     "needs",
+     "async",
+     "unnecessary",
+     "discussion",
+     "cancel"
+    ]
+   }
+  ],
+  "off-sumif": [
+   {
+    "point": "Adds only rows meeting a condition",
+    "any": [
+     "condition",
+     "criteria",
+     "match",
+     "rows",
+     "only",
+     "meet",
+     "filter",
+     "specific"
+    ]
+   },
+   {
+    "point": "Range, criteria, sum range roles",
+    "any": [
+     "range",
+     "criteria",
+     "argument",
+     "three",
+     "parts",
+     "test",
+     "values",
+     "numbers"
+    ]
+   },
+   {
+    "point": "Test on small set by hand",
+    "any": [
+     "test",
+     "hand",
+     "small",
+     "total",
+     "check",
+     "verify",
+     "sample",
+     "manual"
+    ]
+   },
+   {
+    "point": "Ranges must cover same rows",
+    "any": [
+     "same",
+     "rows",
+     "cover",
+     "align",
+     "size",
+     "equal"
+    ]
+   }
+  ],
+  "off-file-naming": [
+   {
+    "point": "Date first, year-month-day",
+    "any": [
+     "date",
+     "year",
+     "month",
+     "first",
+     "sort",
+     "chronolog",
+     "order",
+     "format"
+    ]
+   },
+   {
+    "point": "Then project or topic and version",
+    "any": [
+     "version",
+     "project",
+     "topic",
+     "pattern",
+     "short",
+     "consistent",
+     "descriptive",
+     "name"
+    ]
+   },
+   {
+    "point": "Avoid final names; newest is clear",
+    "any": [
+     "final",
+     "newest",
+     "latest",
+     "confus",
+     "messy",
+     "clear",
+     "unclear",
+     "current"
+    ]
+   },
+   {
+    "point": "Agreed home; note what changed",
+    "any": [
+     "agreed",
+     "home",
+     "location",
+     "folder",
+     "note",
+     "changed",
+     "changes",
+     "single"
+    ]
+   }
+  ],
+  "off-status-update": [
+   {
+    "point": "Fixed four-part structure",
+    "any": [
+     "where",
+     "stands",
+     "done",
+     "next",
+     "help",
+     "decision",
+     "structure",
+     "need"
+    ]
+   },
+   {
+    "point": "Say honestly on track, at risk, late",
+    "any": [
+     "track",
+     "risk",
+     "late",
+     "honest",
+     "reason",
+     "issue",
+     "problem",
+     "delay"
+    ]
+   },
+   {
+    "point": "Give new date and what help you need",
+    "any": [
+     "date",
+     "moved",
+     "help",
+     "approval",
+     "decision",
+     "request",
+     "need",
+     "support"
+    ]
+   },
+   {
+    "point": "Early warning gives others time",
+    "any": [
+     "early",
+     "warning",
+     "time",
+     "news",
+     "transparen",
+     "upfront",
+     "surface",
+     "bury"
+    ]
+   }
+  ],
+  "off-choose-chart": [
+   {
+    "point": "Chart depends on the question",
+    "any": [
+     "question",
+     "depends",
+     "answer",
+     "purpose",
+     "message",
+     "goal",
+     "choose"
+    ]
+   },
+   {
+    "point": "Line for time, bar for categories",
+    "any": [
+     "line",
+     "time",
+     "categor",
+     "compare",
+     "trend",
+     "share",
+     "parts",
+     "whole"
+    ]
+   },
+   {
+    "point": "Keep it simple, labeled, zero baseline",
+    "any": [
+     "simple",
+     "title",
+     "label",
+     "axes",
+     "zero",
+     "honest",
+     "clear",
+     "decoration"
+    ]
+   }
+  ]
+ }
+}

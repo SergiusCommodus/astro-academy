@@ -21,7 +21,43 @@
       },
       "why": "Office staff write emails, agendas and notes every day, and a clear prompt gets a draft you can use rather than one you must rebuild.",
       "example": "Weak: 'Write a reminder.' Strong: 'Role: office assistant. Task: write a polite reminder about Friday's deadline. Context: the reader is a colleague who has not yet submitted their timesheet; no names. Format: 3 sentences, friendly tone.' The strong version tells the AI who it is, what to write, who it is for and how long.",
-      "explain": "Describe the four parts of a prompt and show how you would use them for a task you do at work every week."
+      "explain": "Describe the four parts of a prompt and show how you would use them for a task you do at work every week.",
+      "rubric": [
+        {
+          "point": "Names role, task, context and format",
+          "any": [
+            "role",
+            "task",
+            "context",
+            "format",
+            "parts"
+          ]
+        },
+        {
+          "point": "Keeps private information out",
+          "any": [
+            "private",
+            "identif",
+            "confidential",
+            "sensitive",
+            "personal",
+            "privacy"
+          ]
+        },
+        {
+          "point": "Says who, what, for whom, how long",
+          "any": [
+            "reminder",
+            "audience",
+            "reader",
+            "length",
+            "sentences",
+            "tone",
+            "colleague",
+            "deadline"
+          ]
+        }
+      ]
     },
     {
       "id": "off-draft",
@@ -38,7 +74,47 @@
       },
       "why": "Routine writing eats up the day, and AI can produce a first draft of an email or agenda in seconds for you to polish.",
       "example": "Prompt: 'Role: office assistant. Task: write an agenda for a 30 minute team meeting. Context: topics are the Friday deadline, a new filing process and open questions; no names. Format: numbered list with minutes for each item.' You then fix timings, add real names and check it fits what your manager wants.",
-      "explain": "Explain how you would use AI to draft an agenda or email and what you would change before sending it."
+      "explain": "Explain how you would use AI to draft an agenda or email and what you would change before sending it.",
+      "rubric": [
+        {
+          "point": "Prompt with role, task, context, format",
+          "any": [
+            "role",
+            "task",
+            "context",
+            "format",
+            "prompt",
+            "agenda",
+            "email",
+            "draft"
+          ]
+        },
+        {
+          "point": "Edit timings, names before sending",
+          "any": [
+            "timing",
+            "names",
+            "check",
+            "edit",
+            "review",
+            "revise",
+            "adjust",
+            "real"
+          ]
+        },
+        {
+          "point": "Check fits manager; avoid private data",
+          "any": [
+            "manager",
+            "approved",
+            "private",
+            "confidential",
+            "personal",
+            "employer",
+            "tool"
+          ]
+        }
+      ]
     },
     {
       "id": "off-summarize",
@@ -55,7 +131,48 @@
       },
       "why": "Long email threads and documents are hard to catch up on, and a summary tells you what decision or action is waiting for you.",
       "example": "Weak: 'Summarize this thread.' Strong: 'Summarize the pasted email thread in 5 bullets for a busy colleague. List decisions made, open questions and who owns each action.' Then skim the thread yourself for the dates and names, since a summary can miss or misstate them.",
-      "explain": "Describe how you would ask AI to summarize a long thread and how you would check that it did not leave out something important."
+      "explain": "Describe how you would ask AI to summarize a long thread and how you would check that it did not leave out something important.",
+      "rubric": [
+        {
+          "point": "Specify audience, length, what to list",
+          "any": [
+            "audience",
+            "length",
+            "bullet",
+            "colleague",
+            "decision",
+            "action",
+            "owner",
+            "format"
+          ]
+        },
+        {
+          "point": "Summaries can drop or misstate details",
+          "any": [
+            "drop",
+            "invent",
+            "miss",
+            "misstate",
+            "omit",
+            "wrong",
+            "detail",
+            "leave"
+          ]
+        },
+        {
+          "point": "Check against original thread",
+          "any": [
+            "original",
+            "thread",
+            "skim",
+            "read",
+            "check",
+            "compare",
+            "dates",
+            "names"
+          ]
+        }
+      ]
     },
     {
       "id": "off-verify",
@@ -72,7 +189,48 @@
       },
       "why": "A confident but wrong date, figure or policy in a message to a client or boss can embarrass you and cause real errors.",
       "example": "AI drafts a note saying a form is due 'by the 15th' and quotes a policy name. Before sending, you check the real due date on the official form or with the policy owner, and you confirm the policy name exists in your company documents. Anything you cannot confirm comes out of the message.",
-      "explain": "Explain what you would check in an AI-written message before sending it and where you would look to confirm it."
+      "explain": "Explain what you would check in an AI-written message before sending it and where you would look to confirm it.",
+      "rubric": [
+        {
+          "point": "AI sounds confident but may be wrong",
+          "any": [
+            "confident",
+            "wrong",
+            "invent",
+            "citation",
+            "fabricat",
+            "error",
+            "mistake",
+            "draft"
+          ]
+        },
+        {
+          "point": "Check real details in official source",
+          "any": [
+            "official",
+            "source",
+            "check",
+            "date",
+            "form",
+            "real",
+            "trusted",
+            "policy"
+          ]
+        },
+        {
+          "point": "Remove what you cannot confirm",
+          "any": [
+            "confirm",
+            "remove",
+            "verify",
+            "delete",
+            "unverif",
+            "omit",
+            "comes",
+            "cannot"
+          ]
+        }
+      ]
     },
     {
       "id": "off-current",
@@ -89,7 +247,57 @@
       },
       "why": "Software, processes and expectations keep changing, and a small regular learning habit keeps your skills from falling behind.",
       "example": "Block 20 minutes each Friday. Ask AI: 'Role: learning coach. Task: give me 3 quiz questions on the article I just read about shared calendars. Format: question first, answers listed after.' Write down one thing you will apply next week, and check any facts in the article itself.",
-      "explain": "Describe your weekly learning habit and how you would use AI to plan or quiz yourself while still checking facts in good sources."
+      "explain": "Describe your weekly learning habit and how you would use AI to plan or quiz yourself while still checking facts in good sources.",
+      "rubric": [
+        {
+          "point": "Short weekly learning habit",
+          "any": [
+            "weekly",
+            "habit",
+            "minute",
+            "schedule",
+            "regular",
+            "friday",
+            "block",
+            "routine"
+          ]
+        },
+        {
+          "point": "Use AI to plan and quiz",
+          "any": [
+            "quiz",
+            "plan",
+            "coach",
+            "question",
+            "test",
+            "practice",
+            "learning"
+          ]
+        },
+        {
+          "point": "Apply one thing you learned",
+          "any": [
+            "apply",
+            "note",
+            "write",
+            "takeaway",
+            "implement",
+            "next"
+          ]
+        },
+        {
+          "point": "Check facts in good sources",
+          "any": [
+            "facts",
+            "source",
+            "article",
+            "check",
+            "verify",
+            "reliable",
+            "trusted"
+          ]
+        }
+      ]
     },
     {
       "id": "off-privacy",
@@ -106,7 +314,55 @@
       },
       "why": "Employee records, customer details and passwords belong to other people, and pasting them into an unapproved tool can break trust and company rules.",
       "example": "Weak: pasting a list of customer names, emails and order totals and asking for help formatting it. Strong: 'Role: office assistant. Task: show me how to format a 3-column customer list in a spreadsheet. Context: fake sample rows like Customer A. Format: step-by-step.' You then apply the steps to the real list in an approved tool.",
-      "explain": "Explain how you would describe a problem to AI without including private data, and who you would ask if you were unsure."
+      "explain": "Explain how you would describe a problem to AI without including private data, and who you would ask if you were unsure.",
+      "rubric": [
+        {
+          "point": "Keep passwords, customer, employee data out",
+          "any": [
+            "password",
+            "customer",
+            "financial",
+            "private",
+            "employee",
+            "personal",
+            "sensitive"
+          ]
+        },
+        {
+          "point": "Use general descriptions or fake samples",
+          "any": [
+            "general",
+            "fake",
+            "sample",
+            "generic",
+            "example",
+            "dummy",
+            "describe",
+            "placeholder"
+          ]
+        },
+        {
+          "point": "Ask manager or IT when unsure",
+          "any": [
+            "manager",
+            "unsure",
+            "supervis",
+            "security",
+            "team",
+            "employer"
+          ]
+        },
+        {
+          "point": "Apply steps to real data in approved tool",
+          "any": [
+            "approved",
+            "real",
+            "apply",
+            "tool",
+            "employer"
+          ]
+        }
+      ]
     },
     {
       "id": "off-email",
@@ -123,7 +379,56 @@
       },
       "why": "Busy readers decide in seconds whether to act on an email, so a clear subject line and early ask get faster replies.",
       "example": "Weak: Subject 'Question', body starts with three paragraphs of background. Strong: Subject 'Timesheets needed by Friday 5 pm'. Body: 'Please send your timesheet by Friday at 5 pm. Late timesheets miss this payroll run. Reply if you need help.' The ask and deadline come first, and the whole message is 3 short lines.",
-      "explain": "Rewrite an email you sent recently so the ask and deadline appear in the first lines, and describe what you changed."
+      "explain": "Rewrite an email you sent recently so the ask and deadline appear in the first lines, and describe what you changed.",
+      "rubric": [
+        {
+          "point": "Clear subject line",
+          "any": [
+            "subject",
+            "title",
+            "clear",
+            "specific",
+            "line",
+            "descriptive"
+          ]
+        },
+        {
+          "point": "Ask and deadline come first",
+          "any": [
+            "deadline",
+            "first",
+            "opening",
+            "upfront",
+            "start",
+            "request"
+          ]
+        },
+        {
+          "point": "Keep it short",
+          "any": [
+            "short",
+            "brief",
+            "concise",
+            "tight",
+            "three",
+            "lines",
+            "background"
+          ]
+        },
+        {
+          "point": "Read AI draft so it sounds like you",
+          "any": [
+            "sound",
+            "read",
+            "voice",
+            "tone",
+            "mean",
+            "authentic",
+            "tighten",
+            "yourself"
+          ]
+        }
+      ]
     },
     {
       "id": "off-spreadsheet",
@@ -140,7 +445,47 @@
       },
       "why": "Spreadsheets run a lot of office work, and AI can explain or suggest a formula, but a wrong formula can quietly give bad totals.",
       "example": "You ask AI for a formula to total column B and it suggests =SUM(B2:B6). Test on values you can check by hand: 120, 80, 95, 60 and 45 add to 400. If the sheet shows 400, you trust it for the full list. For a lookup such as XLOOKUP, test a few rows where you already know the right answer.",
-      "explain": "Explain how you would test a formula that AI gave you before using it on a whole sheet."
+      "explain": "Explain how you would test a formula that AI gave you before using it on a whole sheet.",
+      "rubric": [
+        {
+          "point": "AI can suggest or explain formulas",
+          "any": [
+            "formula",
+            "explain",
+            "suggest",
+            "xlookup",
+            "clean",
+            "function",
+            "lookup"
+          ]
+        },
+        {
+          "point": "Test on a few rows by hand",
+          "any": [
+            "test",
+            "rows",
+            "hand",
+            "manual",
+            "sample",
+            "small",
+            "calculate",
+            "subset"
+          ]
+        },
+        {
+          "point": "Compare to known answer before trusting",
+          "any": [
+            "trust",
+            "known",
+            "expected",
+            "match",
+            "total",
+            "answer",
+            "whole",
+            "full"
+          ]
+        }
+      ]
     },
     {
       "id": "off-iterate",
@@ -157,7 +502,46 @@
       },
       "why": "A first AI draft is only a starting point, and specific follow-ups get you a better version in less time than rewriting it yourself.",
       "example": "AI writes a long announcement about a new filing process. Weak follow-up: 'Make it better.' Strong follow-up: 'Shorten it to 3 sentences, put the start date first and add a bullet list of the 2 steps staff need to take.' The result changes in just the ways you asked.",
-      "explain": "Give two specific follow-ups you could send on an AI draft from your own job and explain why they work better than vague feedback."
+      "explain": "Give two specific follow-ups you could send on an AI draft from your own job and explain why they work better than vague feedback.",
+      "rubric": [
+        {
+          "point": "First answer is a draft",
+          "any": [
+            "draft",
+            "first",
+            "initial",
+            "refine",
+            "improve",
+            "iterat",
+            "revise"
+          ]
+        },
+        {
+          "point": "Use specific follow-up requests",
+          "any": [
+            "specific",
+            "shorten",
+            "shorter",
+            "table",
+            "bullet",
+            "example",
+            "beginner",
+            "sentences"
+          ]
+        },
+        {
+          "point": "Vague feedback gives vague results",
+          "any": [
+            "vague",
+            "unclear",
+            "generic",
+            "guess",
+            "better",
+            "ambigu",
+            "direction"
+          ]
+        }
+      ]
     },
     {
       "id": "off-workflow",
@@ -174,7 +558,60 @@
       },
       "why": "A short checklist turns good AI habits into routine, so you stay safe and accurate even when you are rushing.",
       "example": "A sample checklist: 1) State role, task, context and format. 2) Leave out passwords, customer details and private employee information. 3) Use only tools my employer allows. 4) Read the result and check dates, names and numbers. 5) Verify facts in a good source. Keep it in a note on your desktop.",
-      "explain": "Write your own AI checklist for your job in 4 to 6 steps and say which step you will rely on most."
+      "explain": "Write your own AI checklist for your job in 4 to 6 steps and say which step you will rely on most.",
+      "rubric": [
+        {
+          "point": "State role, task, context, format",
+          "any": [
+            "role",
+            "task",
+            "context",
+            "format",
+            "structure",
+            "prompt",
+            "state"
+          ]
+        },
+        {
+          "point": "Keep private data out; use allowed tools",
+          "any": [
+            "private",
+            "passwords",
+            "customer",
+            "employee",
+            "employer",
+            "allowed",
+            "confidential",
+            "approved"
+          ]
+        },
+        {
+          "point": "Check dates, names, numbers; verify facts",
+          "any": [
+            "check",
+            "verify",
+            "dates",
+            "names",
+            "numbers",
+            "facts",
+            "source",
+            "read"
+          ]
+        },
+        {
+          "point": "Written checklist makes habits automatic",
+          "any": [
+            "checklist",
+            "habit",
+            "routine",
+            "written",
+            "automatic",
+            "note",
+            "consisten",
+            "desktop"
+          ]
+        }
+      ]
     },
     {
       "id": "off-meeting-notes-ai",
@@ -201,7 +638,61 @@
           "Send same day"
         ],
         "caption": "AI drafts the list, you confirm it is true."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Summary, decisions, action list with owners",
+          "any": [
+            "summary",
+            "decision",
+            "action",
+            "owner",
+            "dates",
+            "table",
+            "follow",
+            "deadline"
+          ]
+        },
+        {
+          "point": "Include real decisions and deadlines in notes",
+          "any": [
+            "include",
+            "real",
+            "given",
+            "give",
+            "notes",
+            "deadline",
+            "rough",
+            "complete"
+          ]
+        },
+        {
+          "point": "Remove names and sensitive details",
+          "any": [
+            "remove",
+            "names",
+            "sensitive",
+            "approved",
+            "personal",
+            "roles",
+            "share",
+            "confidential"
+          ]
+        },
+        {
+          "point": "Compare result with your notes first",
+          "any": [
+            "compare",
+            "read",
+            "correct",
+            "notes",
+            "check",
+            "wrong",
+            "verify",
+            "send"
+          ]
+        }
+      ]
     },
     {
       "id": "off-tone-rewrite",
@@ -223,7 +714,48 @@
         "type": "beforeAfter",
         "before": "Your report is late again. Send it today.",
         "after": "We still need the report by 5 pm today. Tell me if anything is blocking you."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Name audience, tone and length",
+          "any": [
+            "audience",
+            "tone",
+            "length",
+            "polite",
+            "client",
+            "manager",
+            "formal",
+            "sentences"
+          ]
+        },
+        {
+          "point": "Keep dates, numbers, commitments fixed",
+          "any": [
+            "facts",
+            "fixed",
+            "dates",
+            "numbers",
+            "commitment",
+            "unchanged",
+            "same",
+            "promise"
+          ]
+        },
+        {
+          "point": "Read carefully: tone can change promises",
+          "any": [
+            "read",
+            "carefully",
+            "promise",
+            "check",
+            "review",
+            "polished",
+            "quietly",
+            "compare"
+          ]
+        }
+      ]
     },
     {
       "id": "off-research-verify",
@@ -250,7 +782,60 @@
           "Keep only proven"
         ],
         "caption": "Unverified claims stay out."
-      }
+      },
+      "rubric": [
+        {
+          "point": "AI helps start: questions, outline, sources",
+          "any": [
+            "start",
+            "questions",
+            "outline",
+            "ideas",
+            "where",
+            "look",
+            "brainstorm",
+            "topic"
+          ]
+        },
+        {
+          "point": "AI can state wrong facts or invent sources",
+          "any": [
+            "wrong",
+            "invent",
+            "sources",
+            "quotes",
+            "confidence",
+            "fabricat",
+            "hallucin",
+            "false"
+          ]
+        },
+        {
+          "point": "Verify relied-on claims in trusted source",
+          "any": [
+            "verify",
+            "trusted",
+            "official",
+            "confirm",
+            "source",
+            "rely",
+            "search",
+            "publication"
+          ]
+        },
+        {
+          "point": "Leave out or label unverified claims",
+          "any": [
+            "unverified",
+            "leave",
+            "label",
+            "remove",
+            "omit",
+            "exclude",
+            "flag"
+          ]
+        }
+      ]
     },
     {
       "id": "off-prompt-chaining",
@@ -277,7 +862,48 @@
           "Tighten and finish"
         ],
         "caption": "Review between each step."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Split large task into smaller prompts",
+          "any": [
+            "chain",
+            "split",
+            "smaller",
+            "break",
+            "series",
+            "divid",
+            "steps",
+            "sequence"
+          ]
+        },
+        {
+          "point": "Each step uses previous result",
+          "any": [
+            "previous",
+            "before",
+            "result",
+            "builds",
+            "next",
+            "output",
+            "feed",
+            "outline"
+          ]
+        },
+        {
+          "point": "Review between steps and fix early",
+          "any": [
+            "review",
+            "early",
+            "check",
+            "correct",
+            "between",
+            "catch",
+            "charge",
+            "problems"
+          ]
+        }
+      ]
     },
     {
       "id": "off-prompt-templates",
@@ -299,7 +925,60 @@
         "type": "beforeAfter",
         "before": "Retype a new prompt from memory every time",
         "after": "Fill the blanks in a saved template"
-      }
+      },
+      "rubric": [
+        {
+          "point": "Reusable template with blanks",
+          "any": [
+            "template",
+            "blank",
+            "placeholder",
+            "reuse",
+            "fill",
+            "save",
+            "variable",
+            "brackets"
+          ]
+        },
+        {
+          "point": "Fixed parts versus changing parts",
+          "any": [
+            "fixed",
+            "change",
+            "role",
+            "task",
+            "format",
+            "audience",
+            "deadline",
+            "constant"
+          ]
+        },
+        {
+          "point": "Saves time and gives consistency",
+          "any": [
+            "time",
+            "consisten",
+            "repeat",
+            "every",
+            "weekly",
+            "efficien",
+            "same",
+            "faster"
+          ]
+        },
+        {
+          "point": "Keep private data out; update template",
+          "any": [
+            "private",
+            "update",
+            "improve",
+            "refine",
+            "hand",
+            "data",
+            "revise"
+          ]
+        }
+      ]
     },
     {
       "id": "off-confidential-ip",
@@ -316,7 +995,60 @@
       },
       "why": "A single careless paste can expose client or company secrets, and the consequences land on you, not the tool.",
       "example": "Weak: pasting a signed client contract and asking 'simplify this.' Strong: 'Role: office assistant. Task: explain in plain words what a payment term of net 30 means. Context: general question, no client details. Format: 3 sentences.' You then apply the idea to your real contract yourself, or ask legal to review it.",
-      "explain": "Explain what kinds of work content you would keep out of an AI tool, and who you would ask if you were unsure."
+      "explain": "Explain what kinds of work content you would keep out of an AI tool, and who you would ask if you were unsure.",
+      "rubric": [
+        {
+          "point": "Pasted content may be stored or used",
+          "any": [
+            "stored",
+            "terms",
+            "used",
+            "retain",
+            "train",
+            "leak",
+            "exposed",
+            "paste"
+          ]
+        },
+        {
+          "point": "Keep contracts, plans, personal data out",
+          "any": [
+            "contract",
+            "unreleased",
+            "plans",
+            "personal",
+            "client",
+            "confidential",
+            "private",
+            "sensitive"
+          ]
+        },
+        {
+          "point": "Ask manager or legal; describe generally",
+          "any": [
+            "manager",
+            "legal",
+            "general",
+            "doubt",
+            "unsure",
+            "compliance",
+            "generic"
+          ]
+        },
+        {
+          "point": "Work belongs to employer; may resemble others",
+          "any": [
+            "belong",
+            "employer",
+            "resembl",
+            "copyright",
+            "ownership",
+            "existing",
+            "owns",
+            "similar"
+          ]
+        }
+      ]
     },
     {
       "id": "off-eisenhower",
@@ -343,7 +1075,46 @@
           "Drop it"
         ],
         "caption": "Urgent+important, important, urgent only, neither."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Sort by urgent and important",
+          "any": [
+            "urgent",
+            "important",
+            "matrix",
+            "priorit",
+            "sort",
+            "categor",
+            "quadrant",
+            "boxes"
+          ]
+        },
+        {
+          "point": "Do, schedule, delegate, drop",
+          "any": [
+            "schedule",
+            "delegate",
+            "drop",
+            "delete",
+            "eliminate",
+            "plan"
+          ]
+        },
+        {
+          "point": "Spend time on important before urgent",
+          "any": [
+            "before",
+            "planning",
+            "learning",
+            "protect",
+            "proactive",
+            "prevent",
+            "focus",
+            "time"
+          ]
+        }
+      ]
     },
     {
       "id": "off-agenda",
@@ -381,7 +1152,61 @@
             "what": "Recap actions"
           }
         ]
-      }
+      },
+      "rubric": [
+        {
+          "point": "Purpose, priority order, times, leads",
+          "any": [
+            "purpose",
+            "priority",
+            "time",
+            "limit",
+            "lead",
+            "topics",
+            "names",
+            "minutes"
+          ]
+        },
+        {
+          "point": "Mark information, discussion or decision",
+          "any": [
+            "information",
+            "discussion",
+            "decision",
+            "type",
+            "prepare",
+            "mark",
+            "label",
+            "action"
+          ]
+        },
+        {
+          "point": "Send ahead with documents to read",
+          "any": [
+            "ahead",
+            "send",
+            "before",
+            "documents",
+            "read",
+            "advance",
+            "prior",
+            "early"
+          ]
+        },
+        {
+          "point": "Use a message if no discussion needed",
+          "any": [
+            "message",
+            "instead",
+            "email",
+            "needs",
+            "async",
+            "unnecessary",
+            "discussion",
+            "cancel"
+          ]
+        }
+      ]
     },
     {
       "id": "off-sumif",
@@ -416,7 +1241,59 @@
           }
         ],
         "unit": "sales"
-      }
+      },
+      "rubric": [
+        {
+          "point": "Adds only rows meeting a condition",
+          "any": [
+            "condition",
+            "criteria",
+            "match",
+            "rows",
+            "only",
+            "meet",
+            "filter",
+            "specific"
+          ]
+        },
+        {
+          "point": "Range, criteria, sum range roles",
+          "any": [
+            "range",
+            "criteria",
+            "argument",
+            "three",
+            "parts",
+            "test",
+            "values",
+            "numbers"
+          ]
+        },
+        {
+          "point": "Test on small set by hand",
+          "any": [
+            "test",
+            "hand",
+            "small",
+            "total",
+            "check",
+            "verify",
+            "sample",
+            "manual"
+          ]
+        },
+        {
+          "point": "Ranges must cover same rows",
+          "any": [
+            "same",
+            "rows",
+            "cover",
+            "align",
+            "size",
+            "equal"
+          ]
+        }
+      ]
     },
     {
       "id": "off-file-naming",
@@ -438,7 +1315,61 @@
         "type": "beforeAfter",
         "before": "Budget final, Budget final2, Budget REAL final",
         "after": "2025-03-14_Budget_v3_approved"
-      }
+      },
+      "rubric": [
+        {
+          "point": "Date first, year-month-day",
+          "any": [
+            "date",
+            "year",
+            "month",
+            "first",
+            "sort",
+            "chronolog",
+            "order",
+            "format"
+          ]
+        },
+        {
+          "point": "Then project or topic and version",
+          "any": [
+            "version",
+            "project",
+            "topic",
+            "pattern",
+            "short",
+            "consistent",
+            "descriptive",
+            "name"
+          ]
+        },
+        {
+          "point": "Avoid final names; newest is clear",
+          "any": [
+            "final",
+            "newest",
+            "latest",
+            "confus",
+            "messy",
+            "clear",
+            "unclear",
+            "current"
+          ]
+        },
+        {
+          "point": "Agreed home; note what changed",
+          "any": [
+            "agreed",
+            "home",
+            "location",
+            "folder",
+            "note",
+            "changed",
+            "changes",
+            "single"
+          ]
+        }
+      ]
     },
     {
       "id": "off-status-update",
@@ -455,7 +1386,61 @@
       },
       "why": "Managers make decisions from your update, and a clear honest status lets them help in time instead of finding out at the deadline.",
       "example": "Subject: Filing project status, week 3. Status: at risk. Done: 400 of 600 files moved. Next: finish remaining 200 by Friday the 21st. Issue: scanner broke on Tuesday, so the date moved from the 14th. Need: approval to use the other floor's scanner for 2 days.",
-      "explain": "Write a four part status update for a task you are working on now, including one honest risk."
+      "explain": "Write a four part status update for a task you are working on now, including one honest risk.",
+      "rubric": [
+        {
+          "point": "Fixed four-part structure",
+          "any": [
+            "where",
+            "stands",
+            "done",
+            "next",
+            "help",
+            "decision",
+            "structure",
+            "need"
+          ]
+        },
+        {
+          "point": "Say honestly on track, at risk, late",
+          "any": [
+            "track",
+            "risk",
+            "late",
+            "honest",
+            "reason",
+            "issue",
+            "problem",
+            "delay"
+          ]
+        },
+        {
+          "point": "Give new date and what help you need",
+          "any": [
+            "date",
+            "moved",
+            "help",
+            "approval",
+            "decision",
+            "request",
+            "need",
+            "support"
+          ]
+        },
+        {
+          "point": "Early warning gives others time",
+          "any": [
+            "early",
+            "warning",
+            "time",
+            "news",
+            "transparen",
+            "upfront",
+            "surface",
+            "bury"
+          ]
+        }
+      ]
     },
     {
       "id": "off-choose-chart",
@@ -490,7 +1475,953 @@
           }
         ],
         "unit": "sales by region"
+      },
+      "rubric": [
+        {
+          "point": "Chart depends on the question",
+          "any": [
+            "question",
+            "depends",
+            "answer",
+            "purpose",
+            "message",
+            "goal",
+            "choose"
+          ]
+        },
+        {
+          "point": "Line for time, bar for categories",
+          "any": [
+            "line",
+            "time",
+            "categor",
+            "compare",
+            "trend",
+            "share",
+            "parts",
+            "whole"
+          ]
+        },
+        {
+          "point": "Keep it simple, labeled, zero baseline",
+          "any": [
+            "simple",
+            "title",
+            "label",
+            "axes",
+            "zero",
+            "honest",
+            "clear",
+            "decoration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "off-xlookup-index-match",
+      "title": "Lookups: XLOOKUP and INDEX MATCH",
+      "body": "XLOOKUP finds a value in one column and returns the matching value from another column. The pattern is =XLOOKUP(lookup_value, lookup_array, return_array, if_not_found), and it uses exact match by default. Unlike VLOOKUP it needs no column number and can return a column to the left of the lookup column. In older Excel, =INDEX(return_range, MATCH(lookup_value, lookup_range, 0)) does the same job, where the 0 means exact match.",
+      "check": {
+        "question": "The price you need sits to the left of the ID column you search. Which approach works?",
+        "options": [
+          "VLOOKUP, because it searches leftward",
+          "XLOOKUP or INDEX with MATCH",
+          "Typing the prices again by hand"
+        ],
+        "answer": 1
+      },
+      "why": "Lookups replace slow, error prone copy and paste between lists, so prices and names stay correct when the source list changes.",
+      "example": "SKUs sit in A2:A5 and prices in C2:C5. To get the price of SKU B-204 typed in F2, enter =XLOOKUP(F2, A2:A5, C2:C5, \"Not found\"). If B-204 is in row 4 and costs 12.50, the cell returns 12.50, and a mistyped SKU shows Not found. The older equivalent is =INDEX(C2:C5, MATCH(F2, A2:A5, 0)).",
+      "explain": "Explain in your own words how a lookup formula finds and returns a value, and why exact match matters.",
+      "rubric": [
+        {
+          "point": "Lookup value is searched",
+          "any": [
+            "lookup",
+            "find",
+            "search",
+            "match"
+          ]
+        },
+        {
+          "point": "Return column holds the answer",
+          "any": [
+            "return",
+            "column",
+            "price",
+            "range"
+          ]
+        },
+        {
+          "point": "Exact match by default",
+          "any": [
+            "exact",
+            "match",
+            "default",
+            "precise"
+          ]
+        },
+        {
+          "point": "Handle missing values",
+          "any": [
+            "found",
+            "missing",
+            "error",
+            "absent",
+            "blank"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Lookup value",
+          "Find in lookup column",
+          "Return same row value"
+        ],
+        "caption": "XLOOKUP in three moves"
       }
+    },
+    {
+      "id": "off-pivot-logic",
+      "title": "Pivot table logic",
+      "body": "A pivot table summarizes a long list into a small table without writing formulas. You drag fields into four areas: Rows, Columns, Values, and Filters. Values are calculated with a function such as Sum, Count, or Average, so you choose how each group is summarized. A pivot does not update itself when the source data changes, so you must refresh it, and the source needs one header per column with no blank rows.",
+      "check": {
+        "question": "You add 20 new rows under your source data, but the pivot still shows old totals. What should you do?",
+        "options": [
+          "Retype the totals by hand",
+          "Add another Filter field",
+          "Refresh the pivot and confirm the source range includes the new rows"
+        ],
+        "answer": 2
+      },
+      "why": "Pivots turn hundreds of rows into a readable summary in seconds, which makes questions like which region sold most quick to answer.",
+      "example": "A sheet has 200 sales rows with Region, Rep, and Amount. Drag Region to Rows and Amount to Values set to Sum, and the pivot shows four lines such as East 48,000 and West 36,500 instead of 200 rows. Drag Rep under Region to see who built each total. If the East total looks odd, double click it to see the rows behind it.",
+      "explain": "Explain how you would build a pivot table that totals sales by region and what you must do when data changes.",
+      "rubric": [
+        {
+          "point": "Rows group the categories",
+          "any": [
+            "rows",
+            "region",
+            "group",
+            "build"
+          ]
+        },
+        {
+          "point": "Values use a function",
+          "any": [
+            "values",
+            "total",
+            "count",
+            "average",
+            "function"
+          ]
+        },
+        {
+          "point": "Refresh after source changes",
+          "any": [
+            "refresh",
+            "update",
+            "source",
+            "change"
+          ]
+        },
+        {
+          "point": "Four drag areas",
+          "any": [
+            "filter",
+            "columns",
+            "areas",
+            "drag",
+            "field"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "200 rows of raw sales",
+        "after": "4 regions with totals"
+      }
+    },
+    {
+      "id": "off-conditional-format",
+      "title": "Conditional formatting that works",
+      "body": "Conditional formatting changes how a cell looks when it meets a rule, so problems and patterns stand out. Built in rules cover values above a number, duplicates, top 10 percent, and color scales. For whole rows, use a formula rule and lock the column with a dollar sign, such as =$D2<TODAY(). Keep colors few and meaningful, because too many highlights hide the real warning.",
+      "check": {
+        "question": "Due dates are in column D. You want rows A to E red when overdue, applied to A2:E20. Which rule works?",
+        "options": [
+          "=$D2<TODAY()",
+          "=$D$2<TODAY()",
+          "=D2<TODAY()"
+        ],
+        "answer": 0
+      },
+      "why": "Highlighting overdue items automatically means you spot late work at a glance instead of reading every row each morning.",
+      "example": "A task list has due dates in D2:D20. Select A2:E20, choose New Rule, Use a formula, enter =$D2<TODAY(), and pick a light red fill. A task due last Friday turns red across all five columns, while a task due next week stays plain. A second rule, =$E2=\"Done\" with grey text, fades finished work.",
+      "explain": "Explain how you would highlight a whole row when its due date has passed, and why the dollar sign matters.",
+      "rubric": [
+        {
+          "point": "A rule triggers the format",
+          "any": [
+            "rule",
+            "meets",
+            "highlight",
+            "format"
+          ]
+        },
+        {
+          "point": "Lock the column reference",
+          "any": [
+            "lock",
+            "dollar",
+            "column",
+            "anchor"
+          ]
+        },
+        {
+          "point": "Formula rule for whole rows",
+          "any": [
+            "formula",
+            "rows",
+            "whole",
+            "across"
+          ]
+        },
+        {
+          "point": "Use few meaningful colors",
+          "any": [
+            "color",
+            "colors",
+            "fewer",
+            "meaningful"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Select the range",
+          "Choose a rule",
+          "Pick a format"
+        ],
+        "caption": "Setting up a rule"
+      }
+    },
+    {
+      "id": "off-time-blocking",
+      "title": "Calendar blocking",
+      "body": "Time blocking means putting planned work on your calendar as appointments instead of only keeping a to do list. Block your hardest task in your peak energy hours, group small tasks like email into set slots, and leave a buffer for surprises. A common rule is to leave about 20 to 25 percent of the day unplanned. Review the blocks each morning and move them, not delete them, when something urgent arrives.",
+      "check": {
+        "question": "Your day has 8 working hours. About how much should you leave as unplanned buffer?",
+        "options": [
+          "Nothing, plan every minute",
+          "About 2 hours",
+          "6 hours"
+        ],
+        "answer": 1
+      },
+      "why": "Blocks protect focus time from meetings and interruptions, and a buffer keeps one surprise from wrecking your whole day.",
+      "example": "On an 8 hour day you block 3 hours of deep work for the budget report starting at 9:00, 2 hours of meetings, and 1 hour of email in two slots. That leaves 2 hours as buffer, which is 25 percent of the day. When your manager adds an urgent request, it fits in the buffer and the report stays on schedule.",
+      "explain": "Explain how you would block your calendar for tomorrow, including where the hardest work and the buffer go.",
+      "rubric": [
+        {
+          "point": "Put tasks on the calendar",
+          "any": [
+            "block",
+            "calendar",
+            "appointment",
+            "schedule"
+          ]
+        },
+        {
+          "point": "Hardest work in peak hours",
+          "any": [
+            "hardest",
+            "peak",
+            "deep",
+            "energy"
+          ]
+        },
+        {
+          "point": "Group small tasks",
+          "any": [
+            "group",
+            "email",
+            "small",
+            "slot"
+          ]
+        },
+        {
+          "point": "Keep a buffer",
+          "any": [
+            "buffer",
+            "unplanned",
+            "surprise",
+            "spare"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Deep work",
+            "value": 3
+          },
+          {
+            "label": "Meetings",
+            "value": 2
+          },
+          {
+            "label": "Email",
+            "value": 1
+          },
+          {
+            "label": "Buffer",
+            "value": 2
+          }
+        ],
+        "unit": "hrs",
+        "caption": "An 8 hour day"
+      }
+    },
+    {
+      "id": "off-meeting-minutes",
+      "title": "Meeting minutes that get used",
+      "body": "Meeting minutes are a short record of what was decided and who does what, not a transcript. Include the date, attendees, decisions, and action items with an owner and a due date. An action with no owner or date is usually forgotten. Send the minutes within 24 hours while memory is fresh, and ask attendees to correct anything wrong.",
+      "check": {
+        "question": "Which action item is written best?",
+        "options": [
+          "Someone should update the vendor",
+          "Update the vendor soon",
+          "Priya sends the vendor update by Friday"
+        ],
+        "answer": 2
+      },
+      "why": "Clear minutes turn talk into commitments, so people know what was agreed and nobody has to guess who owns the next step.",
+      "example": "A 30 minute meeting ends with three notes. Decision: the launch moves from March 3 to March 10. Actions: Priya sends the vendor update by Friday, and Sam books the demo room by Monday. You send these to all 6 attendees within 24 hours.",
+      "explain": "Explain what a good set of meeting minutes contains and how fast you would send them.",
+      "rubric": [
+        {
+          "point": "Record decisions made",
+          "any": [
+            "decision",
+            "decided",
+            "outcome",
+            "conclusion"
+          ]
+        },
+        {
+          "point": "Owner and due date",
+          "any": [
+            "owner",
+            "dated",
+            "date",
+            "deadline"
+          ]
+        },
+        {
+          "point": "Short, not a transcript",
+          "any": [
+            "transcript",
+            "short",
+            "summary",
+            "brief"
+          ]
+        },
+        {
+          "point": "Send within a day",
+          "any": [
+            "send",
+            "within",
+            "hours",
+            "quick"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Note decisions",
+          "List actions",
+          "Add owner and date",
+          "Send in 24 hours"
+        ],
+        "caption": "Minutes in four steps"
+      }
+    },
+    {
+      "id": "off-delegating",
+      "title": "Delegating a task well",
+      "body": "Delegating means handing over a task and the authority to complete it, while you stay accountable for the result. A good handoff states the desired outcome, the deadline, the quality standard, and how much authority the person has. Agree on check in points so you can help early without taking the work back. Give credit publicly and feedback privately, and match the task to the person's skills so it stretches them without overwhelming them.",
+      "check": {
+        "question": "Which handoff is strongest?",
+        "options": [
+          "Q3 sales report, 2 pages, due Thursday 3 pm, with a check in on Tuesday",
+          "I will redo it myself if it is wrong",
+          "Please do the report when you can"
+        ],
+        "answer": 0
+      },
+      "why": "Clear handoffs free your time, build your team's skills, and prevent the rework that comes from vague instructions.",
+      "example": "You ask Dana to prepare the Q3 sales summary. You say it must be 2 pages for the Thursday 3 pm meeting, she may pull data from the shared drive without asking, and you will meet Tuesday for 10 minutes to review a draft. At the Tuesday check you spot a missing region, so she fixes it two days before the deadline.",
+      "explain": "Explain how you would hand a task to a colleague so the outcome, deadline, and check in points are clear.",
+      "rubric": [
+        {
+          "point": "State the outcome clearly",
+          "any": [
+            "outcome",
+            "result",
+            "standard",
+            "pages"
+          ]
+        },
+        {
+          "point": "Set a deadline",
+          "any": [
+            "deadline",
+            "thursday",
+            "before",
+            "date"
+          ]
+        },
+        {
+          "point": "Plan check in points",
+          "any": [
+            "check",
+            "review",
+            "draft",
+            "meet"
+          ]
+        },
+        {
+          "point": "Give authority, stay accountable",
+          "any": [
+            "authority",
+            "accountable",
+            "without",
+            "pull"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Explain the outcome",
+          "Agree the deadline",
+          "Check in midway",
+          "Give feedback"
+        ],
+        "caption": "The delegation loop"
+      }
+    },
+    {
+      "id": "off-gantt-thinking",
+      "title": "Simple Gantt thinking for projects",
+      "body": "A Gantt chart shows tasks as bars on a timeline, so you can see start dates, durations, and overlaps. Some tasks depend on others, such as testing that cannot start until building ends. The longest chain of dependent tasks is the critical path, and it sets the earliest finish date. Tasks outside that chain can slip a little without moving the end date, but any delay on the critical path delays the whole project.",
+      "check": {
+        "question": "Design takes 5 days, build 10 days after design, test 3 days after build, and guides take 6 days alongside the build. How long is the project?",
+        "options": [
+          "24 working days",
+          "18 working days",
+          "21 working days"
+        ],
+        "answer": 1
+      },
+      "why": "Seeing dependencies shows which tasks truly control the finish date, so you spend your attention where a delay would hurt most.",
+      "example": "Design takes 5 days, build 10 days, and test 3 days, each starting when the last ends, so the chain is 18 working days. Writing user guides takes 6 days and runs alongside the build. Because the guides sit outside the longest chain, a 2 day delay there changes nothing, while a 2 day delay in build moves the finish from day 18 to day 20.",
+      "explain": "Explain what the critical path is and why a delay on it matters more than a delay elsewhere.",
+      "rubric": [
+        {
+          "point": "Bars on a timeline",
+          "any": [
+            "bars",
+            "timeline",
+            "start",
+            "duration"
+          ]
+        },
+        {
+          "point": "Tasks depend on each other",
+          "any": [
+            "depend",
+            "after",
+            "until",
+            "chain"
+          ]
+        },
+        {
+          "point": "Critical path is longest chain",
+          "any": [
+            "critical",
+            "longest",
+            "path",
+            "chain"
+          ]
+        },
+        {
+          "point": "Slack outside the path",
+          "any": [
+            "slip",
+            "delay",
+            "outside",
+            "alongside"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Day 1",
+            "what": "Design starts"
+          },
+          {
+            "when": "Day 6",
+            "what": "Build starts"
+          },
+          {
+            "when": "Day 16",
+            "what": "Testing starts"
+          },
+          {
+            "when": "Day 19",
+            "what": "Launch ready"
+          }
+        ],
+        "caption": "The critical path"
+      }
+    },
+    {
+      "id": "off-data-validation",
+      "title": "Data validation: stop errors at entry",
+      "body": "Data validation limits what can be typed into a cell, which stops mistakes at the source. Common rules are a dropdown list, a whole number between limits, a date range, or text length. You can add an input message that explains the rule and an error alert that blocks or warns. Clean entries matter because pivot tables, filters, and lookups treat Done and Complete as different groups.",
+      "check": {
+        "question": "A Status column has entries like Done, Finished, and Complet. What is the best fix?",
+        "options": [
+          "Make the column wider",
+          "Ask staff to be more careful",
+          "Add a dropdown list with fixed choices"
+        ],
+        "answer": 2
+      },
+      "why": "Preventing a bad entry takes seconds, while cleaning hundreds of inconsistent entries later takes hours and still risks wrong totals.",
+      "example": "In a returns log, you set the Status column to a list of Open, Pending, and Closed through Data, Data Validation, List. You set Quantity to a whole number between 1 and 500 with a stop alert. When someone types 5000 the sheet refuses it, and a pivot of Status now shows exactly three groups instead of seven spellings.",
+      "explain": "Explain how data validation keeps a shared sheet clean and give one rule you would set.",
+      "rubric": [
+        {
+          "point": "Limit what can be entered",
+          "any": [
+            "limit",
+            "rule",
+            "stops",
+            "refuse"
+          ]
+        },
+        {
+          "point": "Dropdown list choices",
+          "any": [
+            "dropdown",
+            "list",
+            "choices",
+            "fixed"
+          ]
+        },
+        {
+          "point": "Error alert or message",
+          "any": [
+            "alert",
+            "message",
+            "error",
+            "warn"
+          ]
+        },
+        {
+          "point": "Clean data helps analysis",
+          "any": [
+            "clean",
+            "pivot",
+            "lookup",
+            "group"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Free typing: seven spellings",
+        "after": "Dropdown: three clean choices"
+      }
+    },
+    {
+      "id": "off-ai-brainstorm-filter",
+      "title": "AI brainstorming, then filtering",
+      "body": "AI is good at producing many options fast, but the first ideas are often generic. Ask for a large number, such as 20 ideas, then filter them with your own criteria like budget, time, and audience. Ask for variety by requesting some safe, some bold, and some low cost options. You make the final choice, because AI does not know your team, politics, or real constraints.",
+      "check": {
+        "question": "What is the best use of AI for brainstorming?",
+        "options": [
+          "Generate many options, then filter them with your own criteria",
+          "Ask AI to choose the final idea for your team",
+          "Take the first idea it gives, since it is usually best"
+        ],
+        "answer": 0
+      },
+      "why": "Wide generation followed by human filtering gives better options than accepting one answer, and it keeps the decision with the person who knows the context.",
+      "example": "Prompt: \"You are an office events planner. Give 20 ideas for a team thank you event for 15 people. Context: budget $300 total, one hour, in the office, no alcohol. Format: a table with idea, cost estimate, and effort.\" You then cut the list to 3 that fit the $300 limit and ask AI for a simple plan for your pick.",
+      "explain": "Explain how you would use AI to brainstorm and then decide, including what criteria you would apply.",
+      "rubric": [
+        {
+          "point": "Generate many options first",
+          "any": [
+            "many",
+            "ideas",
+            "options",
+            "variety"
+          ]
+        },
+        {
+          "point": "Filter by your criteria",
+          "any": [
+            "filter",
+            "criteria",
+            "budget",
+            "limit"
+          ]
+        },
+        {
+          "point": "Human makes the final choice",
+          "any": [
+            "choice",
+            "choose",
+            "decid",
+            "final"
+          ]
+        },
+        {
+          "point": "Give context and constraints",
+          "any": [
+            "context",
+            "budget",
+            "constraint",
+            "team"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Ask for 20 ideas",
+          "Set your criteria",
+          "Cut to the top 3",
+          "You decide"
+        ],
+        "caption": "Wide first, then narrow"
+      }
+    },
+    {
+      "id": "off-ai-hallucination-flags",
+      "title": "Recognizing AI hallucinations",
+      "body": "AI can produce hallucinations, meaning fluent statements that are false, such as invented statistics, quotes, laws, or links. Red flags are very specific numbers with no source, citations you cannot find, perfect sounding quotes, and answers to questions it could not know. To test, ask it for its sources and open them, search for the exact citation, or ask the question again in a different way and compare. Treat anything you cannot confirm as unconfirmed and leave it out.",
+      "check": {
+        "question": "AI cites Section 14.3 of the Labor Code to support a point. What do you do?",
+        "options": [
+          "Use it, since it sounds specific",
+          "Search for the real section in an official source before using it",
+          "Ask the AI if it is sure and accept a yes"
+        ],
+        "answer": 1
+      },
+      "why": "A confident invention in a report or message can mislead decisions and damage your credibility, so catching it before sending protects you.",
+      "example": "Prompt: \"You are a careful research assistant. List 3 benefits of a 4 day work week for a 40 person office. Context: no company data. Format: bullets, mark any claim you are unsure of, and do not invent statistics.\" The reply says productivity rose 37 percent in a study, so you ask for the study name, search for it, find nothing, and delete the number.",
+      "explain": "Explain the warning signs of an AI hallucination and the steps you would take to check a suspicious claim.",
+      "rubric": [
+        {
+          "point": "Hallucinations are fluent but false",
+          "any": [
+            "halluc",
+            "false",
+            "invent",
+            "fluent"
+          ]
+        },
+        {
+          "point": "Know the red flags",
+          "any": [
+            "flag",
+            "specific",
+            "citation",
+            "quote"
+          ]
+        },
+        {
+          "point": "Check the sources",
+          "any": [
+            "source",
+            "search",
+            "open",
+            "check"
+          ]
+        },
+        {
+          "point": "Remove what you cannot confirm",
+          "any": [
+            "unconfirmed",
+            "delete",
+            "leave",
+            "confirm"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Spot a red flag",
+          "Ask for the source",
+          "Open and check it",
+          "Keep or delete"
+        ],
+        "caption": "Testing a claim"
+      }
+    },
+    {
+      "id": "off-ai-team-policy",
+      "title": "Building a team AI policy",
+      "body": "A team AI policy is a one page set of rules so everyone uses AI the same safe way. It should name approved tools, say which data may never be pasted in (customer details, passwords, unreleased financials, personal information), and require a human to review anything sent outside the team. Add when to disclose AI use, who to ask with questions, and an owner who reviews the policy every few months, because tools change quickly. Keep it short and give examples, or nobody will read it.",
+      "check": {
+        "question": "Which item belongs in a team AI policy?",
+        "options": [
+          "A rule that AI output can go out without review",
+          "A promise that AI is always accurate",
+          "A list of data that must never be pasted into AI tools"
+        ],
+        "answer": 2
+      },
+      "why": "A shared policy prevents data leaks and inconsistent habits, and it gives staff clear permission to use AI safely instead of guessing.",
+      "example": "Prompt: \"You are an office manager. Draft a one page AI use policy for a 12 person accounting office. Context: the approved tool is our company chat assistant, and no client names or tax IDs may be entered. Format: five short headings with two bullets each.\" You then add an owner name and a review date in six months before sharing.",
+      "explain": "Explain what you would put in a one page team AI policy and who should keep it up to date.",
+      "rubric": [
+        {
+          "point": "List approved tools",
+          "any": [
+            "approved",
+            "tool",
+            "tools",
+            "name"
+          ]
+        },
+        {
+          "point": "Name forbidden data",
+          "any": [
+            "data",
+            "never",
+            "customer",
+            "personal"
+          ]
+        },
+        {
+          "point": "Require human review",
+          "any": [
+            "review",
+            "human",
+            "sent",
+            "outside"
+          ]
+        },
+        {
+          "point": "Owner keeps it current",
+          "any": [
+            "owner",
+            "months",
+            "date",
+            "chang"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Approve tools",
+          "Define data rules",
+          "Require human review",
+          "Review every 6 months"
+        ],
+        "caption": "A living policy"
+      }
+    },
+    {
+      "id": "off-ai-slides-images",
+      "title": "AI help with slides and images",
+      "body": "AI can speed up a presentation by drafting an outline, tightening wording, and suggesting visuals. Start by telling it the audience, the goal, and the number of slides, and ask for one clear message per slide with a title that states the takeaway. Check every generated image for wrong text, odd details, and usage rights, and replace charts with your real data. Never paste confidential figures into a public tool to get slide help.",
+      "check": {
+        "question": "AI generates a chart image for your slide using made up numbers. What should you do?",
+        "options": [
+          "Replace it with a chart built from your real data",
+          "Check the chart type but not the numbers",
+          "Keep it because it looks professional"
+        ],
+        "answer": 0
+      },
+      "why": "AI saves time on structure and wording, but only you can guarantee the numbers and images on screen are true and safe to show.",
+      "example": "Prompt: \"You are a presentation coach. Create an outline of 6 slides for a 10 minute update to department heads on the new filing system. Context: the audience is non technical, the goal is approval to start in April, and use no real client names. Format: slide number, a title that states the takeaway, and two bullets.\" You add your own numbers and photos before presenting.",
+      "explain": "Explain how you would use AI to build a slide deck and what you would check before presenting.",
+      "rubric": [
+        {
+          "point": "Start with an outline",
+          "any": [
+            "outline",
+            "draft",
+            "slide",
+            "title"
+          ]
+        },
+        {
+          "point": "State audience and goal",
+          "any": [
+            "audience",
+            "goal",
+            "context",
+            "number"
+          ]
+        },
+        {
+          "point": "Check every visual",
+          "any": [
+            "check",
+            "image",
+            "visual",
+            "wrong"
+          ]
+        },
+        {
+          "point": "Replace with real data",
+          "any": [
+            "real",
+            "data",
+            "numbers",
+            "chart"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Give audience and goal",
+          "Get a 6 slide outline",
+          "Add your real data",
+          "Check every visual"
+        ],
+        "caption": "AI slide workflow"
+      }
+    },
+    {
+      "id": "off-ai-formula-debug",
+      "title": "Debugging a formula with AI",
+      "body": "AI can explain and fix spreadsheet formulas if you describe the problem clearly. Give it the goal, the program (Excel or Google Sheets), the exact error, and a few sample rows with made up values instead of real data. Ask for the formula plus a plain explanation so you can learn it. Always test the answer on a copy of your file with cases where you already know the result, because a formula can run without errors and still be wrong.",
+      "check": {
+        "question": "AI gives you a formula that shows no error. What should you do next?",
+        "options": [
+          "Fill it down the whole sheet",
+          "Test it on a copy with rows where you know the answer",
+          "Assume it works"
+        ],
+        "answer": 1
+      },
+      "why": "Pasting dummy rows keeps real data private, and testing a known case catches formulas that look right but quietly return wrong numbers.",
+      "example": "Prompt: \"You are an Excel expert. Column B holds text dates like 03/14/2026 and my formulas cannot sort them, so the goal is to convert them to real dates. Sample rows (made up): 03/14/2026 and 11/02/2025. Format: one formula for B2 and a one line explanation.\" You test the formula on three rows where you know the date, and it works.",
+      "explain": "Explain how you would ask AI to fix a broken formula without sharing real data, and how you would test the answer.",
+      "rubric": [
+        {
+          "point": "Describe the goal and error",
+          "any": [
+            "goal",
+            "describe",
+            "error",
+            "problem"
+          ]
+        },
+        {
+          "point": "Use made up sample rows",
+          "any": [
+            "sample",
+            "made",
+            "rows",
+            "values"
+          ]
+        },
+        {
+          "point": "Test on a copy",
+          "any": [
+            "test",
+            "copy",
+            "know",
+            "result"
+          ]
+        },
+        {
+          "point": "Ask for an explanation",
+          "any": [
+            "explanation",
+            "explain",
+            "plain",
+            "learn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "off-ai-customer-reply",
+      "title": "AI drafts for customer replies",
+      "body": "AI can draft a reply to a customer message in seconds, but a person must own what is sent. Remove names, order numbers, and personal details before pasting, and use placeholders such as [Customer]. Check that facts like refund amounts, dates, and policies match your real rules, and that the tone is calm and helpful. For refunds, legal threats, or upset customers, edit extra carefully or escalate instead of sending a draft.",
+      "check": {
+        "question": "AI drafted a reply promising a full refund within 24 hours. Before sending, you should...",
+        "options": [
+          "Send it, since AI knows the policy",
+          "Only remove the greeting",
+          "Confirm the refund policy and timing, then edit"
+        ],
+        "answer": 2
+      },
+      "why": "A fast reply helps customers, but a wrong promise or leaked detail costs money and trust, so a human check is essential.",
+      "example": "Prompt: \"You are a friendly customer service agent. Draft a reply to [Customer] whose parcel is 5 days late. Context: our policy gives a 10 percent credit on deliveries over 3 days late, and the replacement ships in 2 days. Format: under 100 words, apology first, then the next step.\" You confirm the 10 percent credit is still the policy, add the real order number yourself, and send.",
+      "explain": "Explain how you would use AI to draft a customer reply while protecting customer data and checking the facts.",
+      "rubric": [
+        {
+          "point": "Remove personal details first",
+          "any": [
+            "remove",
+            "placeholder",
+            "personal",
+            "name"
+          ]
+        },
+        {
+          "point": "Verify facts and policy",
+          "any": [
+            "fact",
+            "policy",
+            "check",
+            "confirm"
+          ]
+        },
+        {
+          "point": "Keep the tone calm",
+          "any": [
+            "tone",
+            "calm",
+            "helpful",
+            "apolog"
+          ]
+        },
+        {
+          "point": "Escalate risky cases",
+          "any": [
+            "escalat",
+            "refund",
+            "legal",
+            "upset"
+          ]
+        }
+      ]
     }
   ]
 }

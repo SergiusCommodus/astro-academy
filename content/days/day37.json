@@ -1,0 +1,48 @@
+{
+  "id": "day37",
+  "day": 37,
+  "theme": "Delivery",
+  "word": {
+    "term": "compelling",
+    "pos": "adj.",
+    "definition": "Strongly holding attention or convincing.",
+    "example": "The founder gave a compelling reason to try the product."
+  },
+  "drill": {
+    "title": "Pause before the point",
+    "instructions": "Give a 40 second talk on why people should sleep more. Before your two most important sentences, stop for a full 2 seconds of silence, look at your audience, then say them. Count the pause silently.",
+    "seconds": 40
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Volume of a box",
+    "explanation": "Volume is the space inside a 3D object, in cubic units. For a box, multiply length x width x height. A box 4 by 3 by 2 meters holds 4 x 3 x 2 = 24 cubic meters.",
+    "check": {
+      "question": "What is the volume of a box 5 by 2 by 3?",
+      "options": [
+        "30",
+        "10",
+        "25"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Word of mouth",
+    "explanation": "Word of mouth is when customers recommend you to others without being paid. It is trusted because it comes from people they know. You earn it with great service and by asking happy customers to share.",
+    "check": {
+      "question": "Which is word of mouth?",
+      "options": [
+        "A paid billboard",
+        "A happy customer telling a friend",
+        "A coupon in the mail"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 37 challenge",
+    "instructions": "Give a compelling 50 second talk about a box shaped product, such as a 5 by 4 by 3 centimeter gift box. State its volume after a 2 second pause, and say how word of mouth would help sell it."
+  }
+}

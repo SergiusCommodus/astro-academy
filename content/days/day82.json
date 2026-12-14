@@ -1,0 +1,48 @@
+{
+  "id": "day82",
+  "day": 82,
+  "theme": "Presence",
+  "word": {
+    "term": "tactful",
+    "pos": "adj.",
+    "definition": "Careful to say difficult things in a way that does not hurt or offend.",
+    "example": "He gave tactful feedback that helped the team without embarrassing anyone."
+  },
+  "drill": {
+    "title": "Argue the other side",
+    "instructions": "Pick an opinion you hold, such as homework should be shorter. Now argue the opposite for 90 seconds with two real reasons, and sound like you believe it.",
+    "seconds": 90
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Simple machines",
+    "explanation": "Levers, pulleys, ramps and wheels trade force for distance. Lifting a 200 N load straight up 1 m takes 200 x 1 = 200 J of work. Pushing it up a 4 m ramp needs only about 200 / 4 = 50 N of force, ignoring friction, but you push four times as far.",
+    "check": {
+      "question": "Ignoring friction, what force pushes a 200 N load up a 4 m ramp that rises 1 m?",
+      "options": [
+        "200 N",
+        "100 N",
+        "50 N"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Check AI math yourself",
+    "explanation": "AI tools can make arithmetic slips while sounding confident. Recompute any important number by hand or with a calculator. For example, 15% of 80 is 0.15 x 80 = 12, so an answer of 15 is wrong.",
+    "check": {
+      "question": "An AI says 15% of 80 is 15. What should you do?",
+      "options": [
+        "Trust it because it sounded sure",
+        "Recompute it, which gives 12",
+        "Round it to 20"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 82 challenge",
+    "instructions": "While arguing the other side, be tactful toward the view you disagree with, and use a ramp or lever as an example of getting a big result from a smaller push."
+  }
+}

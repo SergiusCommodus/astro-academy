@@ -1,0 +1,48 @@
+{
+  "id": "day35",
+  "day": 35,
+  "theme": "Presence",
+  "word": {
+    "term": "adept",
+    "pos": "adj.",
+    "definition": "Very skilled at something.",
+    "example": "He became adept at turning complex ideas into simple stories."
+  },
+  "drill": {
+    "title": "Tone swing",
+    "instructions": "Say the sentence We are ready to begin in four tones: warm, serious, excited and calm, 10 seconds each. Then retell a short event in the tone that fits it best, for 40 seconds.",
+    "seconds": 80
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Stock exchange",
+    "explanation": "A stock exchange is an organized marketplace where buyers and sellers trade shares under set rules, with public prices. Well known examples are the NYSE and Nasdaq. The exchange matches buy and sell orders; it is the trading that sets prices. This is general education, not advice.",
+    "check": {
+      "question": "What does a stock exchange do?",
+      "options": [
+        "Decides how much every company is worth",
+        "Matches buyers and sellers under set rules",
+        "Guarantees prices go up"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Market segmentation",
+    "explanation": "Market segmentation splits a broad market into groups with shared needs, such as age, location or habits. Each group can get a message that fits. A bike shop might separate daily commuters from weekend racers.",
+    "check": {
+      "question": "Which is an example of segmentation?",
+      "options": [
+        "Lowering every price by 10%",
+        "Using one ad for everyone",
+        "Writing different messages for commuters and racers"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 35 challenge",
+    "instructions": "Be adept with tone. In 50 seconds, explain what a stock exchange is in a calm tone, then pitch a bike shop message to commuters in a warm tone."
+  }
+}

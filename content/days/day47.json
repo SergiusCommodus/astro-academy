@@ -1,0 +1,48 @@
+{
+  "id": "day47",
+  "day": 47,
+  "theme": "Impact",
+  "word": {
+    "term": "forthright",
+    "pos": "adj.",
+    "definition": "Direct and honest, without hiding what you think.",
+    "example": "She was forthright about the risks, which earned the client's trust."
+  },
+  "drill": {
+    "title": "Three beat opening hook",
+    "instructions": "Write and say a three part opening for a talk on any topic in 30 seconds: a surprising fact, a question to the audience, then a one sentence promise of what they will gain.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "APR and the cost of borrowing",
+    "explanation": "APR, or annual percentage rate, is the yearly cost of borrowing shown as a percentage, and it can include some fees. If you carry a $500 balance at 20% APR for a full year without paying it down, interest is about 0.20 x 500 = $100. A lower APR means cheaper borrowing.",
+    "check": {
+      "question": "Roughly how much yearly interest on a $500 balance at 20% APR if left unpaid all year?",
+      "options": [
+        "$20",
+        "$520",
+        "$100"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Service recovery",
+    "explanation": "When something goes wrong, service recovery turns an upset customer into a loyal one. Apologize sincerely, fix the problem quickly, and follow up to confirm they are satisfied.",
+    "check": {
+      "question": "An order arrives late. What is the best response?",
+      "options": [
+        "Apologize, fix it, and follow up",
+        "Explain it was not your fault",
+        "Do nothing unless they ask again"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 47 challenge",
+    "instructions": "Open a short talk about borrowing costs with a three beat hook that mentions a $500 balance at 20% APR. Use the word forthright once, as in being forthright about what credit really costs."
+  }
+}

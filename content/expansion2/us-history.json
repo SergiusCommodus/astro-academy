@@ -1,0 +1,1109 @@
+{
+  "us-history": [
+    {
+      "id": "colonial-atlantic-trade",
+      "title": "Colonial economies and the Atlantic trade",
+      "body": "By the 1700s the British colonies were tied into an Atlantic trading system linking North America, Britain, the Caribbean and West Africa. Southern colonies grew cash crops such as tobacco, rice and indigo, much of it using the forced labor of enslaved Africans, while New England built ships and sold fish, timber and rum. Britain passed Navigation Acts, beginning in the 1650s, requiring that colonial trade travel on English ships and that key goods such as tobacco go through England. The rules were meant to enrich Britain and its merchants, and colonists often resented them. This trade built wealth for many, but it rested heavily on slavery.",
+      "check": {
+        "question": "Why did Britain pass the Navigation Acts?",
+        "options": [
+          "To end trade between the colonies and the Caribbean",
+          "To direct colonial trade so that it enriched Britain",
+          "To free enslaved Africans in the colonies"
+        ],
+        "answer": 1
+      },
+      "why": "Colonial trade explains where early American wealth came from and why disputes over British trade rules helped push colonists toward independence.",
+      "example": "Follow one barrel of tobacco. A Virginia planter ships it on an English vessel to England, as the Navigation Acts required, where merchants resell it across Europe and the profits flow back to British traders. The planter's crop was grown with enslaved labor, so the same trade that created wealth also tied the colonies to slavery.",
+      "explain": "In one or two sentences, explain how the Atlantic trade connected the colonies to Britain and why Britain regulated it.",
+      "rubric": [
+        {
+          "point": "Cash crops grown for export",
+          "any": [
+            "crops",
+            "tobacco",
+            "rice",
+            "indigo",
+            "export",
+            "plant"
+          ]
+        },
+        {
+          "point": "Enslaved labor underpinned wealth",
+          "any": [
+            "enslaved",
+            "slavery",
+            "slaves",
+            "labor",
+            "africans"
+          ]
+        },
+        {
+          "point": "Navigation Acts steered trade to Britain",
+          "any": [
+            "navigation",
+            "regulat",
+            "rules",
+            "england",
+            "english",
+            "britain"
+          ]
+        },
+        {
+          "point": "Britain and merchants profited",
+          "any": [
+            "enrich",
+            "profit",
+            "wealth",
+            "merchant",
+            "benefit"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Colonies send raw goods",
+          "Britain makes products",
+          "Ships carry goods back"
+        ],
+        "caption": "The Atlantic trade loop between colonies and Britain."
+      }
+    },
+    {
+      "id": "great-awakening-enlightenment",
+      "title": "The Great Awakening and Enlightenment ideas",
+      "body": "Two movements shaped colonial thinking in the 1700s. The Great Awakening was a wave of religious revival, strongest in the 1730s and 1740s, led by preachers such as Jonathan Edwards and George Whitefield who spoke to large crowds outside regular church settings. The Enlightenment stressed reason, science and natural rights, and thinkers such as John Locke argued that people hold rights to life, liberty and property that governments must protect. Both movements encouraged ordinary people to question established authority and think for themselves. Those habits helped prepare colonists to challenge British rule.",
+      "check": {
+        "question": "How did these movements help prepare colonists for the Revolution?",
+        "options": [
+          "They taught people to question authority and think about rights",
+          "They made colonists loyal to Parliament",
+          "They ended all religious differences"
+        ],
+        "answer": 0
+      },
+      "why": "The ideas behind the Declaration did not appear from nowhere, and tracing them shows how beliefs about rights can change what people are willing to demand.",
+      "example": "Compare two audiences. A colonist in the 1740s might hear Whitefield preach to thousands in an open field, learning that ordinary people could judge spiritual questions for themselves. Decades later, Jefferson's Declaration in 1776 echoed Locke by saying people have rights to life, liberty and the pursuit of happiness. Both taught that authority depends on the consent and conscience of ordinary people.",
+      "explain": "In one or two sentences, explain how religious revival and Enlightenment ideas encouraged colonists to question authority.",
+      "rubric": [
+        {
+          "point": "Religious revival drew crowds",
+          "any": [
+            "revival",
+            "preach",
+            "sermon",
+            "religio",
+            "crowds"
+          ]
+        },
+        {
+          "point": "Enlightenment valued reason and rights",
+          "any": [
+            "reason",
+            "rights",
+            "natural",
+            "science",
+            "locke"
+          ]
+        },
+        {
+          "point": "People questioned established authority",
+          "any": [
+            "question",
+            "authority",
+            "challeng",
+            "think",
+            "consent"
+          ]
+        },
+        {
+          "point": "Ideas fed the Declaration",
+          "any": [
+            "declaration",
+            "echoed",
+            "jefferson",
+            "liberty",
+            "happiness"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "1730s",
+            "what": "Great Awakening revival grows"
+          },
+          {
+            "when": "1741",
+            "what": "Edwards gives Enfield sermon"
+          },
+          {
+            "when": "1776",
+            "what": "Declaration adopted"
+          }
+        ],
+        "caption": "From religious revival to a declaration of rights."
+      }
+    },
+    {
+      "id": "federalism",
+      "title": "Federalism and shared power",
+      "body": "Federalism is the system in which power is divided between a national government and state governments. The Constitution gives the national government specific powers, such as coining money, regulating trade between states and declaring war, while the Tenth Amendment says powers not given to the national government are reserved to the states or the people. The Supremacy Clause makes the Constitution and valid federal laws the supreme law of the land when they conflict with state laws. In McCulloch v. Maryland in 1819, the Supreme Court ruled that Congress could create a national bank and that Maryland could not tax it. Federalism keeps many everyday decisions, such as schools and local policing, close to the states.",
+      "check": {
+        "question": "What does the Supremacy Clause say happens when a state law conflicts with valid federal law?",
+        "options": [
+          "The state law wins",
+          "The two laws are averaged together",
+          "Federal law prevails"
+        ],
+        "answer": 2
+      },
+      "why": "Many arguments today, from schools to health rules, are really arguments about whether the nation or the states should decide.",
+      "example": "Maryland placed a tax on the Baltimore branch of the national bank. In McCulloch v. Maryland in 1819, the Supreme Court said the state could not tax a federal institution, because federal law prevails over state law. Yet the same system leaves schools mostly to states, so students in Ohio and in Texas follow different local rules.",
+      "explain": "In one or two sentences, explain how federalism divides power and what happens when state and federal laws conflict.",
+      "rubric": [
+        {
+          "point": "Power split between nation and states",
+          "any": [
+            "divided",
+            "split",
+            "shared",
+            "national",
+            "state"
+          ]
+        },
+        {
+          "point": "Tenth Amendment reserves other powers",
+          "any": [
+            "tenth",
+            "reserved",
+            "amendment",
+            "people"
+          ]
+        },
+        {
+          "point": "Federal law prevails in conflicts",
+          "any": [
+            "suprem",
+            "prevail",
+            "conflict",
+            "federal",
+            "override"
+          ]
+        },
+        {
+          "point": "McCulloch limited state power over bank",
+          "any": [
+            "mcculloch",
+            "bank",
+            "taxed",
+            "maryland",
+            "institution"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Articles: weak national government",
+        "after": "Constitution: power shared by nation and states",
+        "caption": "How the Constitution rebalanced power."
+      }
+    },
+    {
+      "id": "market-revolution",
+      "title": "The market revolution and early industry",
+      "body": "In the early 1800s new technology and transportation changed how Americans worked and traded, a shift historians call the market revolution. Eli Whitney's cotton gin of 1793 made it far easier to process cotton, which made cotton growing very profitable and increased demand for enslaved labor in the South. Robert Fulton's steamboat of 1807 and the Erie Canal, finished in 1825, cut the time and cost of moving goods and people. Factories, such as the textile mills of Lowell, Massachusetts, began to replace some home production. More families bought goods from distant markets instead of making everything themselves.",
+      "check": {
+        "question": "Why did the Erie Canal help trade grow?",
+        "options": [
+          "It closed the Hudson River to boats",
+          "It made moving goods between the Great Lakes region and the Atlantic cheaper and faster",
+          "It replaced farming with fishing"
+        ],
+        "answer": 1
+      },
+      "why": "Cheaper transport and new machines created a national market, but they also deepened slavery in the South, so progress brought both gains and costs.",
+      "example": "Look at the Erie Canal, which opened in 1825 and ran about 363 miles from Albany to Buffalo. It is often said to have cut the cost of shipping a ton of freight from roughly 100 dollars to roughly 10 dollars. A farmer in western New York could now sell grain to eastern cities and the world, so growing for the market became more attractive.",
+      "explain": "In one or two sentences, explain how new transportation and machines changed how Americans produced and sold goods.",
+      "rubric": [
+        {
+          "point": "Canals and steamboats cut costs",
+          "any": [
+            "canal",
+            "steamboat",
+            "transport",
+            "cost",
+            "shipping",
+            "cheaper"
+          ]
+        },
+        {
+          "point": "Cotton gin expanded cotton and slavery",
+          "any": [
+            "cotton",
+            "whitney",
+            "enslaved",
+            "profitable",
+            "south"
+          ]
+        },
+        {
+          "point": "Factories replaced home production",
+          "any": [
+            "factor",
+            "mills",
+            "textile",
+            "home",
+            "production"
+          ]
+        },
+        {
+          "point": "Goods sold in distant markets",
+          "any": [
+            "market",
+            "distant",
+            "sell",
+            "grain",
+            "trade"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "1793",
+            "what": "Cotton gin invented"
+          },
+          {
+            "when": "1807",
+            "what": "Fulton's steamboat service begins"
+          },
+          {
+            "when": "1825",
+            "what": "Erie Canal opens"
+          }
+        ],
+        "caption": "Machines and waterways built a national market."
+      }
+    },
+    {
+      "id": "abolitionism-underground-railroad",
+      "title": "Abolitionism and the Underground Railroad",
+      "body": "Abolitionists were people who worked to end slavery, using newspapers, speeches, petitions and books. William Lloyd Garrison began publishing the newspaper The Liberator in 1831, and Frederick Douglass, who escaped slavery in 1838, became a leading speaker and writer. The Underground Railroad was not a real railroad but a network of secret routes and safe houses that helped enslaved people reach free states or Canada. Harriet Tubman escaped in 1849 and then returned to the South on several trips to guide others to freedom. The Fugitive Slave Act of 1850 required citizens to help return escaped people, which angered many Northerners.",
+      "check": {
+        "question": "What was the Underground Railroad?",
+        "options": [
+          "A train line that ran beneath cities",
+          "A secret network of routes and safe houses that helped enslaved people escape",
+          "A law that ended slavery in 1850"
+        ],
+        "answer": 1
+      },
+      "why": "Ordinary people risked their safety to oppose slavery, which shows how moral conviction and organized action can challenge a law many saw as unjust.",
+      "example": "Trace a journey on the network. Harriet Tubman escaped in 1849 and then made repeated trips back to Maryland, guiding about 70 people to freedom. After the Fugitive Slave Act of 1850 made it riskier to stay in the free states, many travelers continued on to Canada, where that law could not reach them.",
+      "explain": "In one or two sentences, explain what abolitionists did and how the Underground Railroad worked.",
+      "rubric": [
+        {
+          "point": "Abolitionists used speech and writing",
+          "any": [
+            "newspaper",
+            "speech",
+            "writing",
+            "petition",
+            "book",
+            "speaker",
+            "publish"
+          ]
+        },
+        {
+          "point": "Secret routes and safe houses",
+          "any": [
+            "secret",
+            "route",
+            "safe",
+            "house",
+            "network"
+          ]
+        },
+        {
+          "point": "Individuals risked danger to guide others",
+          "any": [
+            "tubman",
+            "guide",
+            "escap",
+            "returned",
+            "trip",
+            "risk"
+          ]
+        },
+        {
+          "point": "Fugitive Slave Act raised the stakes",
+          "any": [
+            "fugitive",
+            "canada",
+            "required",
+            "northerners",
+            "return"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "1831",
+            "what": "Garrison starts The Liberator"
+          },
+          {
+            "when": "1838",
+            "what": "Douglass escapes slavery"
+          },
+          {
+            "when": "1849",
+            "what": "Tubman escapes slavery"
+          },
+          {
+            "when": "1850",
+            "what": "Fugitive Slave Act passed"
+          }
+        ],
+        "caption": "Resistance to slavery grew through the 1830s and 1840s."
+      }
+    },
+    {
+      "id": "sectional-crisis",
+      "title": "Compromises on the road to civil war",
+      "body": "As the country grew, each new state raised the question of whether slavery would spread, because free and slave states wanted equal weight in the Senate. The Missouri Compromise of 1820 admitted Missouri as a slave state and Maine as a free state, and banned slavery in the rest of the Louisiana Purchase north of latitude 36 degrees 30 minutes. The Compromise of 1850 admitted California as a free state and included a stronger Fugitive Slave Act. The Kansas-Nebraska Act of 1854 let settlers decide the question for themselves and undid the old 1820 line, which led to violent clashes in Kansas. After Abraham Lincoln, who opposed the spread of slavery, won the 1860 election, South Carolina seceded in December 1860 and other Southern states followed.",
+      "check": {
+        "question": "Why did the Kansas-Nebraska Act of 1854 increase tension?",
+        "options": [
+          "It reopened the question of slavery in lands where the 1820 line had banned it",
+          "It abolished the Senate",
+          "It gave Kansas to Mexico"
+        ],
+        "answer": 0
+      },
+      "why": "Each compromise delayed a conflict without settling it, which helps explain how disagreement over one issue can build until peaceful solutions run out.",
+      "example": "Follow the 1820 line. In 1820 Congress banned slavery north of 36 degrees 30 minutes in most of the Louisiana Purchase. In 1854 the Kansas-Nebraska Act let settlers in Kansas and Nebraska decide, though those lands lay north of that line. Kansas then saw years of violence between supporters and opponents of slavery, often called Bleeding Kansas.",
+      "explain": "In one or two sentences, explain why the compromises over slavery did not last.",
+      "rubric": [
+        {
+          "point": "Free and slave states balanced in Senate",
+          "any": [
+            "senate",
+            "balance",
+            "equal",
+            "weight",
+            "states"
+          ]
+        },
+        {
+          "point": "Compromises limited slavery's spread",
+          "any": [
+            "missouri",
+            "compromise",
+            "banned",
+            "line",
+            "latitude",
+            "california"
+          ]
+        },
+        {
+          "point": "Kansas-Nebraska undid the 1820 line",
+          "any": [
+            "kansas",
+            "nebraska",
+            "settlers",
+            "undid",
+            "decide"
+          ]
+        },
+        {
+          "point": "Lincoln's win led to secession",
+          "any": [
+            "lincoln",
+            "election",
+            "seceded",
+            "south",
+            "carolina"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "1820",
+            "what": "Missouri Compromise"
+          },
+          {
+            "when": "1850",
+            "what": "Compromise of 1850"
+          },
+          {
+            "when": "1854",
+            "what": "Kansas-Nebraska Act"
+          },
+          {
+            "when": "Nov 1860",
+            "what": "Lincoln wins the election"
+          },
+          {
+            "when": "Dec 1860",
+            "what": "South Carolina secedes"
+          }
+        ],
+        "caption": "Compromises that delayed but did not end the conflict."
+      }
+    },
+    {
+      "id": "immigration-waves",
+      "title": "Immigration waves",
+      "body": "Immigration came in waves, each shaped by events abroad and by American law. Before the 1880s most newcomers came from northern and western Europe, including large numbers of Irish people fleeing the potato famine of the 1840s and Germans seeking land and work. From the 1880s to the 1920s many more came from southern and eastern Europe, and Ellis Island in New York Harbor opened in 1892 as the main processing station. Meanwhile Congress began to restrict entry, passing the Chinese Exclusion Act in 1882 and the Immigration Act of 1924, which set national quotas. The Immigration and Nationality Act of 1965 ended those quotas based on national origin.",
+      "check": {
+        "question": "What did the Immigration Act of 1924 do?",
+        "options": [
+          "It opened Ellis Island",
+          "It banned all European immigration forever",
+          "It set national quotas that sharply limited arrivals"
+        ],
+        "answer": 2
+      },
+      "why": "Immigration shaped who Americans are and keeps shaping debates about work, citizenship and identity, so knowing past waves gives context for the present.",
+      "example": "Picture a family leaving Italy in 1905. They cross the Atlantic, and on arrival at Ellis Island, which processed millions of people between 1892 and 1954, officials inspect them before they enter New York. Less than twenty years later, the 1924 quota law would have sharply limited how many people from southern and eastern Europe could follow.",
+      "explain": "In one or two sentences, explain what drove immigration waves and how American law responded.",
+      "rubric": [
+        {
+          "point": "Events abroad pushed people to leave",
+          "any": [
+            "famine",
+            "fleeing",
+            "abroad",
+            "work",
+            "land",
+            "seeking"
+          ]
+        },
+        {
+          "point": "Ellis Island processed arrivals",
+          "any": [
+            "ellis",
+            "processing",
+            "island",
+            "inspect",
+            "arrival",
+            "harbor"
+          ]
+        },
+        {
+          "point": "Laws restricted entry",
+          "any": [
+            "restrict",
+            "exclusion",
+            "quota",
+            "limit",
+            "congress"
+          ]
+        },
+        {
+          "point": "1965 law ended national quotas",
+          "any": [
+            "nationality",
+            "origin",
+            "ended",
+            "1965"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "1845",
+            "what": "Irish famine drives emigration"
+          },
+          {
+            "when": "1882",
+            "what": "Chinese Exclusion Act"
+          },
+          {
+            "when": "1892",
+            "what": "Ellis Island opens"
+          },
+          {
+            "when": "1924",
+            "what": "National quota law passed"
+          },
+          {
+            "when": "1965",
+            "what": "National origin quotas ended"
+          }
+        ],
+        "caption": "Waves of arrival and changing laws."
+      }
+    },
+    {
+      "id": "labor-movement",
+      "title": "The labor movement",
+      "body": "As factories grew, workers faced long hours, low pay and dangerous conditions, and many joined together in unions to bargain as a group. The American Federation of Labor, founded in 1886 under Samuel Gompers, focused on skilled workers and practical goals such as higher wages and shorter hours. Strikes sometimes ended in conflict, as in the Pullman Strike of 1894, when a national railroad strike was halted after federal troops and a court order intervened. In the 1930s the Wagner Act of 1935 protected workers' right to organize and bargain collectively, and the Fair Labor Standards Act of 1938 set a federal minimum wage and overtime pay. Union membership grew sharply after these laws, though its share of workers has declined since the 1950s.",
+      "check": {
+        "question": "What did the Wagner Act of 1935 do?",
+        "options": [
+          "It banned all strikes",
+          "It protected the right of workers to organize and bargain collectively",
+          "It set the first federal minimum wage"
+        ],
+        "answer": 2
+      },
+      "why": "Overtime pay and the minimum wage came from organized pressure and new laws, so this history explains rules that shape most paychecks.",
+      "example": "Compare a worker's position before and after. In the 1880s an individual factory worker who complained about pay could simply be fired. After the Wagner Act of 1935, employees could form a union and bargain together, and the 1938 Fair Labor Standards Act added a minimum wage of 25 cents an hour. Bargaining as a group gave workers leverage that one person lacked.",
+      "explain": "In one or two sentences, explain why workers formed unions and what laws later protected them.",
+      "rubric": [
+        {
+          "point": "Poor conditions led workers to unite",
+          "any": [
+            "conditions",
+            "hours",
+            "wages",
+            "dangerous",
+            "together",
+            "joined"
+          ]
+        },
+        {
+          "point": "Group bargaining gave leverage",
+          "any": [
+            "bargain",
+            "union",
+            "leverage",
+            "group",
+            "strike"
+          ]
+        },
+        {
+          "point": "Government sometimes stepped in against strikes",
+          "any": [
+            "troops",
+            "court",
+            "federal",
+            "pullman",
+            "order"
+          ]
+        },
+        {
+          "point": "Laws protected organizing and wages",
+          "any": [
+            "wagner",
+            "organize",
+            "minimum",
+            "overtime",
+            "wage"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "1886",
+            "what": "AFL founded"
+          },
+          {
+            "when": "1894",
+            "what": "Pullman Strike"
+          },
+          {
+            "when": "1935",
+            "what": "Wagner Act protects organizing"
+          },
+          {
+            "when": "1938",
+            "what": "Fair Labor Standards Act"
+          }
+        ],
+        "caption": "From organizing to labor law."
+      }
+    },
+    {
+      "id": "spanish-american-war",
+      "title": "Imperialism and the Spanish-American War",
+      "body": "In 1898 the United States fought a short war with Spain that made it an overseas power. Many Americans sympathized with Cubans fighting for independence from Spain, and the explosion of the battleship USS Maine in Havana harbor in February 1898, which many newspapers blamed on Spain, raised public anger. Congress declared war in April, and the fighting ended within months. In the Treaty of Paris in December 1898, Spain gave up Cuba and ceded Puerto Rico, Guam and the Philippines to the United States, which paid 20 million dollars for the Philippines. Supporters saw a chance for American influence and trade abroad, while critics, including the Anti-Imperialist League, argued that ruling other peoples without their consent contradicted American ideals.",
+      "check": {
+        "question": "What was a major result of the Treaty of Paris of 1898?",
+        "options": [
+          "The United States gained overseas territories such as Puerto Rico, Guam and the Philippines",
+          "Spain gained control of Texas",
+          "Cuba became a U.S. state"
+        ],
+        "answer": 0
+      },
+      "why": "Debates about whether a democracy should hold territory abroad began here, and this war set up a lasting American role in the Caribbean and Pacific.",
+      "example": "Count the gains. The war lasted only about four months, from April to August 1898, yet the Treaty of Paris in December transferred Puerto Rico, Guam and the Philippines to the United States. In the Philippines, Filipino leaders who had expected independence fought the United States in a war that began in 1899 and lasted until 1902, which showed why critics warned about ruling distant peoples.",
+      "explain": "In one or two sentences, explain what the United States gained from the Spanish-American War and why some Americans objected.",
+      "rubric": [
+        {
+          "point": "Cuban independence struggle and the Maine",
+          "any": [
+            "cuba",
+            "maine",
+            "spain",
+            "explosion",
+            "sympath"
+          ]
+        },
+        {
+          "point": "Treaty of Paris transferred territories",
+          "any": [
+            "treaty",
+            "puerto",
+            "guam",
+            "philippines",
+            "ceded"
+          ]
+        },
+        {
+          "point": "Supporters wanted influence and trade",
+          "any": [
+            "influence",
+            "trade",
+            "power",
+            "overseas",
+            "abroad"
+          ]
+        },
+        {
+          "point": "Critics opposed ruling others",
+          "any": [
+            "critics",
+            "anti",
+            "consent",
+            "ideals",
+            "warned"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Feb 1898",
+            "what": "USS Maine explodes in Havana"
+          },
+          {
+            "when": "Apr 1898",
+            "what": "Congress declares war"
+          },
+          {
+            "when": "Dec 1898",
+            "what": "Treaty of Paris signed"
+          },
+          {
+            "when": "1899",
+            "what": "Philippine war begins"
+          }
+        ],
+        "caption": "A short war with long consequences."
+      }
+    },
+    {
+      "id": "roaring-twenties",
+      "title": "The Roaring Twenties",
+      "body": "The 1920s brought rapid economic growth and big cultural change. Assembly line production made cars affordable, so the price of a Ford Model T fell from 850 dollars in 1908 to about 260 dollars by 1925, and car ownership spread. Radio began commercial broadcasting in 1920, creating shared national entertainment, and cities saw the rise of jazz and the Harlem Renaissance, a flowering of Black art and writing in New York. Prohibition, the national ban on making and selling alcohol under the 18th Amendment, began in 1920 and was repealed by the 21st Amendment in 1933. Many families bought goods on credit, and stock prices soared, but the boom ended with the crash of October 1929.",
+      "check": {
+        "question": "How did mass production affect car ownership in the 1920s?",
+        "options": [
+          "It made cars more expensive",
+          "It lowered prices so more families could buy cars",
+          "It ended the use of cars"
+        ],
+        "answer": 1
+      },
+      "why": "Cars, radio and credit changed daily life in ways we still live with, and the boom's sudden end shows how fast good times can turn.",
+      "example": "Look at one price. A Ford Model T cost 850 dollars in 1908 and about 260 dollars by 1925, a drop of roughly 70 percent. A family that could not have afforded a car before could now consider buying one, often on credit. Millions did, and the car industry fueled demand for steel, rubber and roads.",
+      "explain": "In one or two sentences, explain how new technology and spending changed life in the 1920s.",
+      "rubric": [
+        {
+          "point": "Assembly lines cut car prices",
+          "any": [
+            "assembly",
+            "price",
+            "afford",
+            "model",
+            "cheaper",
+            "mass"
+          ]
+        },
+        {
+          "point": "Radio created shared culture",
+          "any": [
+            "radio",
+            "broadcast",
+            "entertainment",
+            "jazz",
+            "culture",
+            "national"
+          ]
+        },
+        {
+          "point": "Credit and stocks fueled the boom",
+          "any": [
+            "credit",
+            "stock",
+            "boom",
+            "spending",
+            "buying"
+          ]
+        },
+        {
+          "point": "Boom ended in the 1929 crash",
+          "any": [
+            "crash",
+            "ended",
+            "1929",
+            "october",
+            "collapse"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "1908",
+            "value": 850
+          },
+          {
+            "label": "1925",
+            "value": 260
+          }
+        ],
+        "unit": "dollars",
+        "caption": "The Model T price fell about 70 percent."
+      }
+    },
+    {
+      "id": "korean-war",
+      "title": "The Korean War",
+      "body": "After World War II, Korea was divided at the 38th parallel, with a communist government in the North and a U.S. backed government in the South. On June 25, 1950, North Korean forces invaded the South, and the United Nations, with the United States providing most of the troops, sent forces to defend it. President Harry Truman saw the invasion as a test of containment, and the fight became the first major armed conflict of the Cold War. After U.N. forces pushed deep into North Korea, China entered the war in late 1950 and drove them back. The fighting settled near the original border, and an armistice was signed on July 27, 1953, but no peace treaty followed.",
+      "check": {
+        "question": "Why did the United States fight in Korea?",
+        "options": [
+          "To end the Cold War immediately",
+          "To defend South Korea and stop communism from spreading by force",
+          "To gain Korea as a colony"
+        ],
+        "answer": 2
+      },
+      "why": "Korea shows how Cold War rivalry turned into real war and why the peninsula is still divided and tense today.",
+      "example": "Follow the lines on the map. The war began at the 38th parallel in 1950, saw armies move far north and then far south, and ended in 1953 at nearly the same place. More than 36,000 Americans died, yet the border barely moved, and because only an armistice was signed, the two Koreas remain technically at war.",
+      "explain": "In one or two sentences, explain why the United States entered the Korean War and how it ended.",
+      "rubric": [
+        {
+          "point": "Korea divided at the 38th parallel",
+          "any": [
+            "divided",
+            "parallel",
+            "north",
+            "south",
+            "communist"
+          ]
+        },
+        {
+          "point": "North invaded and the UN responded",
+          "any": [
+            "invaded",
+            "united",
+            "defend",
+            "forces",
+            "troops"
+          ]
+        },
+        {
+          "point": "Containment test in the Cold War",
+          "any": [
+            "contain",
+            "cold",
+            "test",
+            "communism"
+          ]
+        },
+        {
+          "point": "China entered, ending in armistice",
+          "any": [
+            "china",
+            "armistice",
+            "border",
+            "settled",
+            "treaty"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "1945",
+            "what": "Korea divided at 38th parallel"
+          },
+          {
+            "when": "Jun 1950",
+            "what": "North Korea invades the South"
+          },
+          {
+            "when": "Late 1950",
+            "what": "China enters the war"
+          },
+          {
+            "when": "Jul 1953",
+            "what": "Armistice signed"
+          }
+        ],
+        "caption": "A war that ended near where it began."
+      }
+    },
+    {
+      "id": "great-society",
+      "title": "The Great Society",
+      "body": "In 1964 President Lyndon B. Johnson announced a set of domestic goals he called the Great Society, which aimed to reduce poverty and expand opportunity. The Economic Opportunity Act of 1964 launched a War on Poverty, including job training and the preschool program Head Start. In 1965 Congress created Medicare, health insurance for people 65 and older, and Medicaid, health coverage for some low income people. The Elementary and Secondary Education Act of 1965 sent federal money to schools serving poor students. The official poverty rate fell from about 19 percent in 1964 to about 11 percent in 1973, although people still debate how much credit the programs deserve.",
+      "check": {
+        "question": "What problem was Medicare created to address?",
+        "options": [
+          "Many older Americans lacked affordable health insurance",
+          "A shortage of public schools",
+          "High taxes on small farms"
+        ],
+        "answer": 0
+      },
+      "why": "Medicare, Medicaid and federal school aid still affect millions of families, and the debate about their size and cost continues in politics.",
+      "example": "Compare two numbers. The official poverty rate was about 19 percent in 1964 and about 11 percent in 1973, a fall of roughly 8 percentage points. Over the same years Medicare began covering Americans aged 65 and older, so a retired worker no longer had to rely only on savings or family to pay hospital bills.",
+      "explain": "In one or two sentences, explain what the Great Society tried to do and name one program it created.",
+      "rubric": [
+        {
+          "point": "Goal was reducing poverty",
+          "any": [
+            "poverty",
+            "opportunity",
+            "reduce",
+            "program",
+            "johnson"
+          ]
+        },
+        {
+          "point": "Medicare and Medicaid expanded health coverage",
+          "any": [
+            "medicare",
+            "medicaid",
+            "health",
+            "insurance",
+            "older",
+            "coverage"
+          ]
+        },
+        {
+          "point": "Federal money for schools",
+          "any": [
+            "education",
+            "school",
+            "head",
+            "federal",
+            "preschool"
+          ]
+        },
+        {
+          "point": "Poverty rate fell but credit debated",
+          "any": [
+            "rate",
+            "fell",
+            "debate",
+            "percent",
+            "credit"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "1964",
+            "value": 19
+          },
+          {
+            "label": "1973",
+            "value": 11
+          }
+        ],
+        "unit": "percent",
+        "caption": "Official U.S. poverty rate."
+      }
+    },
+    {
+      "id": "reagan-end-cold-war",
+      "title": "The Reagan era and the end of the Cold War",
+      "body": "Ronald Reagan won the presidency in 1980 and took office in 1981, promising lower taxes, smaller government and a stronger military. He signed large tax cuts in 1981 and oversaw a big defense buildup, and in 1983 he proposed the Strategic Defense Initiative, a missile defense research program. The Soviet Union's economy was struggling, and when Mikhail Gorbachev became its leader in 1985 he pursued reforms and talks. Reagan and Gorbachev signed the INF Treaty in 1987, which eliminated a whole class of medium range nuclear missiles. The Berlin Wall fell on November 9, 1989, and the Soviet Union dissolved in December 1991, and historians still debate how much credit belongs to U.S. pressure versus Soviet internal problems.",
+      "check": {
+        "question": "What did the 1987 INF Treaty do?",
+        "options": [
+          "It created the Berlin Wall",
+          "It eliminated a class of medium range nuclear missiles",
+          "It ended the Korean War"
+        ],
+        "answer": 1
+      },
+      "why": "The end of the Cold War reshaped alliances and borders, and the debate over what caused it still guides how leaders think about pressure and diplomacy.",
+      "example": "Notice the pattern of pressure and talks. Reagan expanded defense spending in the early 1980s, yet by 1987 he and Gorbachev were signing a treaty to destroy missiles instead of adding them. Two years later the Berlin Wall fell, and in December 1991, about four years after the treaty, the Soviet Union dissolved.",
+      "explain": "In one or two sentences, explain how arms talks and Soviet problems helped bring the Cold War to an end.",
+      "rubric": [
+        {
+          "point": "Reagan's military buildup and tax cuts",
+          "any": [
+            "defense",
+            "military",
+            "taxes",
+            "buildup",
+            "spending"
+          ]
+        },
+        {
+          "point": "Gorbachev's reforms and talks",
+          "any": [
+            "gorbachev",
+            "reform",
+            "talks",
+            "leader",
+            "struggling"
+          ]
+        },
+        {
+          "point": "INF Treaty cut missiles",
+          "any": [
+            "treaty",
+            "missiles",
+            "nuclear",
+            "eliminated",
+            "destroy"
+          ]
+        },
+        {
+          "point": "Berlin Wall fell and Soviet collapse",
+          "any": [
+            "wall",
+            "berlin",
+            "soviet",
+            "dissolved",
+            "1991"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "1981",
+            "what": "Reagan takes office"
+          },
+          {
+            "when": "1985",
+            "what": "Gorbachev leads the Soviet Union"
+          },
+          {
+            "when": "1987",
+            "what": "INF Treaty signed"
+          },
+          {
+            "when": "1989",
+            "what": "Berlin Wall falls"
+          },
+          {
+            "when": "1991",
+            "what": "Soviet Union dissolves"
+          }
+        ],
+        "caption": "Pressure, talks and collapse."
+      }
+    },
+    {
+      "id": "digital-age",
+      "title": "The digital age",
+      "body": "The digital age grew from government and university research. In 1969 the ARPANET, funded by the U.S. Defense Department, sent its first message between computers in California. The World Wide Web, created by Tim Berners-Lee at CERN, opened to the public in 1991 and made the internet far easier to use. Companies such as Google, founded in 1998, helped people find information, and Apple's iPhone in 2007 put the internet in a pocket. These tools changed shopping, news, work and friendship, while raising continuing debates about privacy, online misinformation and how much time people spend on screens.",
+      "check": {
+        "question": "What made the internet far easier for ordinary people to use after 1991?",
+        "options": [
+          "The Defense Department's funding",
+          "The World Wide Web",
+          "The invention of the telegraph"
+        ],
+        "answer": 2
+      },
+      "why": "Phones and the internet shape how people learn, work and vote, and understanding where they came from helps in judging both their benefits and risks.",
+      "example": "Trace the timeline. A 1969 message between two computers grew into a public web by 1991, 22 years later, and into pocket sized phones by 2007, another 16 years on. Each step made the technology cheaper and easier, so access moved from a few research labs to most American homes.",
+      "explain": "In one or two sentences, explain how the internet grew from research projects into a part of daily life.",
+      "rubric": [
+        {
+          "point": "Government research started the internet",
+          "any": [
+            "arpanet",
+            "defense",
+            "research",
+            "government",
+            "universit"
+          ]
+        },
+        {
+          "point": "Web made the internet easy to use",
+          "any": [
+            "world",
+            "berners",
+            "public",
+            "easier",
+            "browser"
+          ]
+        },
+        {
+          "point": "Smartphones and search spread use",
+          "any": [
+            "iphone",
+            "google",
+            "phone",
+            "pocket",
+            "search"
+          ]
+        },
+        {
+          "point": "Tools raised privacy debates",
+          "any": [
+            "privacy",
+            "misinformation",
+            "debates",
+            "screens",
+            "continuing"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "1969",
+            "what": "ARPANET sends first message"
+          },
+          {
+            "when": "1991",
+            "what": "World Wide Web opens to public"
+          },
+          {
+            "when": "1998",
+            "what": "Google founded"
+          },
+          {
+            "when": "2007",
+            "what": "iPhone introduced"
+          }
+        ],
+        "caption": "From lab network to pocket device."
+      }
+    }
+  ]
+}

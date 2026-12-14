@@ -1,0 +1,48 @@
+{
+  "id": "day52",
+  "day": 52,
+  "theme": "Influence",
+  "word": {
+    "term": "lucrative",
+    "pos": "adj.",
+    "definition": "Producing a lot of money or profit.",
+    "example": "He turned his hobby into a lucrative business."
+  },
+  "drill": {
+    "title": "Bridge back to your point",
+    "instructions": "Pick a topic you care about. Pretend someone asks something off track, then answer briefly and bridge back with \"What matters most here is...\" Do it 3 times in 60 seconds.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "science",
+    "title": "The water cycle",
+    "explanation": "The water cycle moves water between oceans, air and land. Heat from the Sun causes evaporation, the vapor cools and condenses into clouds, and water falls as precipitation. Much of it runs back to the sea or soaks into the ground, and then the cycle repeats.",
+    "check": {
+      "question": "Which step turns water vapor into tiny droplets that form clouds?",
+      "options": [
+        "Evaporation",
+        "Precipitation",
+        "Condensation"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Drafting an email with AI",
+    "explanation": "To draft an email, tell AI who it is for, your goal and the key facts. Ask for a short first draft, then edit it so the facts are right and it sounds like you. AI saves time on the blank page, but you still own what gets sent.",
+    "check": {
+      "question": "Which request will give the best email draft?",
+      "options": [
+        "Write an email.",
+        "Write a 4 sentence email to my landlord asking him to fix a leaking tap, in a polite tone.",
+        "Make something about a tap."
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 52 challenge",
+    "instructions": "In 45 seconds, explain the water cycle to a friend. If they ask an off-topic question, bridge back to your point. Include the word lucrative, for example by calling a clear explanation a lucrative skill."
+  }
+}

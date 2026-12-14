@@ -1,0 +1,48 @@
+{
+  "id": "day76",
+  "day": 76,
+  "theme": "Teaching",
+  "word": {
+    "term": "streamline",
+    "pos": "verb",
+    "definition": "To make a process simpler and faster by removing extra steps.",
+    "example": "They streamlined the sign up form from ten fields to three."
+  },
+  "drill": {
+    "title": "Define and illustrate",
+    "instructions": "Define the word budget in one sentence, then give one real example from daily life.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Working memory",
+    "explanation": "Working memory is your mental notepad, and it holds only about 4 new items at once. Chunking helps: 5550142899 is hard to hold, but 555 014 2899 is just three chunks.",
+    "check": {
+      "question": "What is chunking?",
+      "options": [
+        "Grouping items into larger units",
+        "Repeating a fact 10 times",
+        "Studying while asleep"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Data entry from text",
+    "explanation": "AI can pull names, dates and amounts out of messy emails and place them in a table. Ask for a fixed column layout so every row looks the same, and spot check 5 rows against the originals.",
+    "check": {
+      "question": "Why spot check the rows?",
+      "options": [
+        "AI never makes errors",
+        "To catch extraction mistakes",
+        "To make it faster"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 76 challenge: Chunking made simple",
+    "instructions": "Define chunking in one sentence, give the phone number example, and say how it can streamline remembering."
+  }
+}

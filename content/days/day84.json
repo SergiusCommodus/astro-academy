@@ -1,0 +1,48 @@
+{
+  "id": "day84",
+  "day": 84,
+  "theme": "Presence",
+  "word": {
+    "term": "vivid",
+    "pos": "adj.",
+    "definition": "Producing clear, strong pictures in the mind; bright and full of life.",
+    "example": "Her vivid description of the sunrise made everyone feel they were there."
+  },
+  "drill": {
+    "title": "Raise a glass",
+    "instructions": "Give a 45 second toast for a friend or family member. Start with a short story, name two things you admire, and end with Cheers to you.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Volatility",
+    "explanation": "Volatility describes how much a price swings up and down. Share A that moves between 98 and 102 is calm, while share B that moves between 70 and 130 is much more volatile. High volatility means bigger swings in both directions, not a guaranteed loss. This is general education, not advice.",
+    "check": {
+      "question": "Which describes high volatility?",
+      "options": [
+        "Small steady price moves",
+        "Large price swings up and down",
+        "A price that never changes"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Does the total add up",
+    "explanation": "When AI summarizes a table, add the parts yourself. If it says sales were 120, 80 and 50 for three months and a total of 240, the true total is 120 + 80 + 50 = 250. Parts that do not match the total are a clear warning sign.",
+    "check": {
+      "question": "AI lists three months of 120, 80 and 50 and a total of 240. What is the true total?",
+      "options": [
+        "240",
+        "250",
+        "260"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 84 challenge",
+    "instructions": "In your toast, use the word vivid to describe one memory, and compare your friend to a steady calm share instead of a wildly volatile one."
+  }
+}

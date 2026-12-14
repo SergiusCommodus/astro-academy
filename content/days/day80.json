@@ -1,0 +1,48 @@
+{
+  "id": "day80",
+  "day": 80,
+  "theme": "Teaching",
+  "word": {
+    "term": "rectify",
+    "pos": "verb",
+    "definition": "To correct something that is wrong.",
+    "example": "The store moved quickly to rectify the billing error."
+  },
+  "drill": {
+    "title": "One minute lesson",
+    "instructions": "Teach one useful idea in exactly one minute. Open with a hook, give the idea, and close with one thing to try.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Sleep and memory",
+    "explanation": "During sleep the brain replays and stores what you learned that day. This is why an all night study session before a test often backfires compared with a review followed by a full night of rest.",
+    "check": {
+      "question": "What is a good plan for the night before a test?",
+      "options": [
+        "Study all night",
+        "Review, then sleep",
+        "Skip the review"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Weekly report draft",
+    "explanation": "Give AI your weekly numbers and a past report as a model, then ask it to write the summary in the same style. You still check each figure, because one wrong number can cost you trust.",
+    "check": {
+      "question": "Who checks the numbers in an AI drafted report?",
+      "options": [
+        "The AI alone",
+        "Nobody",
+        "You"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 80 challenge: Lesson and fix",
+    "instructions": "Teach in one minute why sleep helps memory, and show how a student can rectify the all nighter mistake."
+  }
+}

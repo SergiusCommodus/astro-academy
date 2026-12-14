@@ -1,0 +1,482 @@
+[
+  {
+    "id": "day61",
+    "day": 61,
+    "theme": "Vivid Description",
+    "word": {
+      "term": "mitigate",
+      "pos": "v.",
+      "definition": "To make something less severe, harmful or painful.",
+      "example": "Planting trees along the street helped mitigate the summer heat."
+    },
+    "drill": {
+      "title": "Paint a place",
+      "instructions": "Describe a place you know well, such as a kitchen, a street or a park, so clearly that a listener could picture it. Cover what is near, what is far and what stands out most.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Arithmetic sequences",
+      "explanation": "An arithmetic sequence adds the same step each time. In 5, 8, 11, 14 the step is 3, so the 10th term is 5 + 9 x 3 = 32.",
+      "check": {
+        "question": "What is the next term in 2, 6, 10, 14?",
+        "options": [
+          "16",
+          "18",
+          "20"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Clear expectations",
+      "explanation": "A team works better when each person knows what done looks like, by when, and who decides. Vague asks like handle it soon cause rework and quiet frustration.",
+      "check": {
+        "question": "Which request sets a clear expectation?",
+        "options": [
+          "Handle the report soon",
+          "Send the finished report to Dana by Friday at 3 pm",
+          "Do your best on the report"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 61 challenge",
+      "instructions": "Describe a place in exactly four sentences. Use the word mitigate once, and give the places in your description a count that follows a pattern, like 3, 6, 9 windows, then name the step."
+    }
+  },
+  {
+    "id": "day62",
+    "day": 62,
+    "theme": "Vivid Description",
+    "word": {
+      "term": "nurture",
+      "pos": "v.",
+      "definition": "To care for and encourage the growth of someone or something.",
+      "example": "A good manager nurtures new talent instead of just assigning tasks."
+    },
+    "drill": {
+      "title": "Portrait of someone you admire",
+      "instructions": "Describe a person you admire. Give one habit, one moment that shows their character and one thing they taught you without meaning to.",
+      "seconds": 75
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Light and its speed",
+      "explanation": "Light travels about 300,000 km every second. The Sun is about 150,000,000 km away, so its light takes 150,000,000 / 300,000 = 500 seconds, roughly 8 minutes, to reach Earth.",
+      "check": {
+        "question": "About how long does sunlight take to reach Earth?",
+        "options": [
+          "8 hours",
+          "8 seconds",
+          "8 minutes"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Bias in AI answers",
+      "explanation": "AI learns from human writing, so it can repeat unfair patterns or leave some groups out. Ask for other viewpoints and check important claims before you act on them.",
+      "check": {
+        "question": "What is a good habit when an AI answer may be one sided?",
+        "options": [
+          "Trust it because it sounds sure",
+          "Ask for other viewpoints and check them",
+          "Delete the question"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 62 challenge",
+      "instructions": "Describe a person who nurtured you in 45 seconds. Use the word nurture, and compare how fast their kindness reached you to light reaching Earth: a few minutes, not instant."
+    }
+  },
+  {
+    "id": "day63",
+    "day": 63,
+    "theme": "Vivid Description",
+    "word": {
+      "term": "opportune",
+      "pos": "adj.",
+      "definition": "Happening at a good or well chosen time.",
+      "example": "She waited for an opportune moment to ask for the day off."
+    },
+    "drill": {
+      "title": "Funny but clean story",
+      "instructions": "Tell a funny story that anyone could enjoy. Set up the scene fast, build to one surprise and end on the punchline without explaining it.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Premium and deductible",
+      "explanation": "A premium is the price you pay for insurance. A deductible is the part of a loss you pay first. With a 500 dollar deductible and a 2,000 dollar repair, you pay 500 and the insurer pays 1,500.",
+      "check": {
+        "question": "A policy has a 250 dollar deductible and you have a 1,000 dollar loss. How much does the insurer pay?",
+        "options": [
+          "750",
+          "250",
+          "1,000"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Feedback that helps",
+      "explanation": "Useful feedback is specific, about the work and not the person, and points to a next step. The intro ran long, so cut it to two lines beats this is bad.",
+      "check": {
+        "question": "Which is the most useful feedback?",
+        "options": [
+          "You are always careless",
+          "Good job I guess",
+          "The summary is clear; add the cost number in line two"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 63 challenge",
+      "instructions": "Tell a clean funny story about a costly mishap, such as a broken phone or a dented car. Use the word opportune for the worst possible timing, and mention a deductible as part of the punchline."
+    }
+  },
+  {
+    "id": "day64",
+    "day": 64,
+    "theme": "Vivid Description",
+    "word": {
+      "term": "prudent",
+      "pos": "adj.",
+      "definition": "Careful and sensible, especially about risk or money.",
+      "example": "It is prudent to save a little each month before a big purchase."
+    },
+    "drill": {
+      "title": "Story with a lesson",
+      "instructions": "Tell a short story from your life that ends with a clear lesson. Spend most of the time on what happened, then state the lesson in one sentence.",
+      "seconds": 75
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Fermi estimation",
+      "explanation": "A Fermi estimate breaks a big unknown into small guesses you can multiply. If 1 in 50 people in a town of 10,000 owns a boat, then 10,000 / 50 = 200 boats is a sensible rough answer.",
+      "check": {
+        "question": "In a town of 10,000 people, 1 in 50 owns a boat. About how many boats is that?",
+        "options": [
+          "20",
+          "200",
+          "2,000"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Consent before sharing others' data",
+      "explanation": "Before you paste a friend's or coworker's messages, photos or details into an AI tool, ask whether they would agree. Their information is theirs, and the tool may store it.",
+      "check": {
+        "question": "What should you do before pasting a coworker's private email into an AI tool?",
+        "options": [
+          "Ask permission or remove identifying details",
+          "Paste it, they will never know",
+          "Post it publicly first"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 64 challenge",
+      "instructions": "Tell a story whose lesson is to be prudent. Use the word prudent, and include one rough Fermi style estimate, such as how many hours or dollars the mistake cost you, and show the small steps behind your guess."
+    }
+  },
+  {
+    "id": "day65",
+    "day": 65,
+    "theme": "Vivid Description",
+    "word": {
+      "term": "momentum",
+      "pos": "n.",
+      "definition": "Strength or speed gained as something moves forward or develops.",
+      "example": "The team built momentum after its first win and kept improving."
+    },
+    "drill": {
+      "title": "Step by step, vividly",
+      "instructions": "Describe how to do something familiar, such as making toast or tying shoes, in clear steps. Use a first, next, then, finally order and add one vivid detail to each step.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Bonds and coupons",
+      "explanation": "A bond is a loan to a government or company. You receive regular interest, called the coupon, and your face value back at maturity. A 1,000 dollar bond with a 5% coupon pays 50 dollars a year. This is general education, not advice.",
+      "check": {
+        "question": "A 1,000 dollar bond has a 4% coupon. How much interest does it pay per year?",
+        "options": [
+          "4",
+          "400",
+          "40"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Short team meetings",
+      "explanation": "A good meeting has a goal, an agenda and a time limit, and ends with named owners for each action. If there is no decision or action to make, a short message may do the job.",
+      "check": {
+        "question": "What should a good meeting end with?",
+        "options": [
+          "Applause",
+          "Who does what by when",
+          "Another meeting on the same topic"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 65 challenge",
+      "instructions": "Explain how a bond works in five numbered steps, with a vivid image in each. Use the word momentum once, for example how small steady payments add up over the years."
+    }
+  },
+  {
+    "id": "day66",
+    "day": 66,
+    "theme": "Stories That Land",
+    "word": {
+      "term": "nostalgia",
+      "pos": "n.",
+      "definition": "A warm, wistful longing for a time or place in the past.",
+      "example": "The smell of fresh bread filled him with nostalgia for his grandmother's kitchen."
+    },
+    "drill": {
+      "title": "Say it with a metaphor",
+      "instructions": "Explain a hard idea, like stress, learning or saving money, using one extended metaphor. Name the comparison, then follow it through for three or four sentences.",
+      "seconds": 45
+    },
+    "concept": {
+      "subject": "science",
+      "title": "How heat moves",
+      "explanation": "Heat moves three ways. Conduction passes through touch, like a spoon warming in hot soup. Convection moves in flowing liquid or air, like warm air rising. Radiation travels as waves with no contact, like the Sun warming your face.",
+      "check": {
+        "question": "How does the Sun's heat cross empty space to reach Earth?",
+        "options": [
+          "Radiation",
+          "Conduction",
+          "Convection"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Spotting fake media",
+      "explanation": "AI can make realistic fake images, voices and videos. Check where a clip came from, look for the original, and be careful with shocking posts that push you to share fast.",
+      "check": {
+        "question": "What is the best first step with a shocking video you cannot verify?",
+        "options": [
+          "Share it at once",
+          "Trust it if it looks real",
+          "Check the original source"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 66 challenge",
+      "instructions": "Compare nostalgia to heat in a metaphor: does it warm you like the Sun, through touch like a spoon, or by rising like air? Use the word nostalgia and carry the comparison for four sentences."
+    }
+  },
+  {
+    "id": "day67",
+    "day": 67,
+    "theme": "Stories That Land",
+    "word": {
+      "term": "plausible",
+      "pos": "adj.",
+      "definition": "Seeming reasonable or likely to be true.",
+      "example": "Her excuse sounded plausible, but we checked the facts anyway."
+    },
+    "drill": {
+      "title": "Five senses scene",
+      "instructions": "Describe a scene using sight, sound, smell, touch and taste, such as a market, a beach or a bakery. Give one concrete detail for each sense.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "If-then logic",
+      "explanation": "An if-then statement says that if P is true, then Q is true. If it is a square, then it has four sides. A shape with three sides therefore cannot be a square, but a four sided shape might not be one.",
+      "check": {
+        "question": "If it is a square, then it has four sides. A shape has three sides. What follows?",
+        "options": [
+          "It is a square",
+          "It is not a square",
+          "Nothing can be said"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Handling a team disagreement",
+      "explanation": "When teammates disagree, restate the other view until they say yes, that is it, then compare goals. Most conflicts are about methods, not aims.",
+      "check": {
+        "question": "What is a good first step in a disagreement?",
+        "options": [
+          "Restate their view so they agree you understood",
+          "Win by talking louder",
+          "Escalate to the boss at once"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 67 challenge",
+      "instructions": "Describe a scene with all five senses, then add one if-then sentence about it, such as if the bread is warm, then the oven was just opened. Use the word plausible to say which detail is most believable."
+    }
+  },
+  {
+    "id": "day68",
+    "day": 68,
+    "theme": "Stories That Land",
+    "word": {
+      "term": "meander",
+      "pos": "v.",
+      "definition": "To wander or wind along without a fixed path or hurry.",
+      "example": "The river meanders slowly through the green valley."
+    },
+    "drill": {
+      "title": "Childhood memory story",
+      "instructions": "Tell a story from when you were a child. Say how old you were, where you were and who was there, then one moment you can still see clearly.",
+      "seconds": 75
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Expected loss",
+      "explanation": "Expected loss is the chance of a loss times its size. A 2% chance of a 10,000 dollar loss gives 0.02 x 10,000 = 200 dollars a year. Insurers price premiums above this to cover their costs.",
+      "check": {
+        "question": "There is a 1% chance of a 5,000 dollar loss. What is the expected loss?",
+        "options": [
+          "500",
+          "5",
+          "50"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Anonymizing before you paste",
+      "explanation": "Replace names, numbers and addresses with labels like Client A before sending text to an AI tool. You still get the help, and personal details stay out.",
+      "check": {
+        "question": "Which text is safest to paste into an AI tool?",
+        "options": [
+          "Jane Roe, her home address and phone",
+          "Client A, City X, details removed",
+          "A full scan of an ID card"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 68 challenge",
+      "instructions": "Tell a childhood story that meanders, using the word meander, and end by sharing a chance you took, such as a 1 in 10 risk, then say what the expected cost would have been."
+    }
+  },
+  {
+    "id": "day69",
+    "day": 69,
+    "theme": "Stories That Land",
+    "word": {
+      "term": "orchestrate",
+      "pos": "v.",
+      "definition": "To plan and coordinate many parts so they work together.",
+      "example": "She orchestrated the whole event, from catering to the schedule."
+    },
+    "drill": {
+      "title": "Lessons from a failure",
+      "instructions": "Tell about a time something did not work out. Describe what you tried, what went wrong and what you now do differently, without blaming anyone.",
+      "seconds": 90
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Interest rates and bond prices",
+      "explanation": "When market interest rates rise, existing bonds with lower coupons look less attractive, so their prices usually fall. When rates fall, prices usually rise. A 3% bond looks weak when new bonds pay 5%. This is general education, not advice.",
+      "check": {
+        "question": "When market interest rates rise, what do existing bond prices usually do?",
+        "options": [
+          "Fall",
+          "Rise",
+          "Never move"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Owning a mistake as a leader",
+      "explanation": "When a leader admits an error early, states the fix and shares what will change, the team learns it is safe to report problems. Hiding or blaming makes problems surface late.",
+      "check": {
+        "question": "What should a leader do after a mistake?",
+        "options": [
+          "Blame the newest hire",
+          "Say nothing and hope",
+          "Admit it, fix it, and share what will change"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 69 challenge",
+      "instructions": "Tell a failure story in which you failed to orchestrate something. Use the word orchestrate, and end by owning the mistake in one sentence, the way a leader would."
+    }
+  },
+  {
+    "id": "day70",
+    "day": 70,
+    "theme": "Stories That Land",
+    "word": {
+      "term": "paramount",
+      "pos": "adj.",
+      "definition": "More important than anything else.",
+      "example": "Safety is paramount on a building site."
+    },
+    "drill": {
+      "title": "Picture the future",
+      "instructions": "Paint a picture of an ordinary day ten years from now in the best realistic version of your life. Use the present tense and make the details concrete.",
+      "seconds": 75
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Magnets and poles",
+      "explanation": "Magnets have north and south poles. Opposite poles attract and like poles repel. A moving electric current also makes a magnetic field, which is how electromagnets and motors work. Earth acts like a giant magnet, so a compass needle points north.",
+      "check": {
+        "question": "Two north poles of magnets are brought together. What happens?",
+        "options": [
+          "They attract",
+          "They repel",
+          "Nothing"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Keep a human in the loop",
+      "explanation": "For decisions that affect health, money, jobs or safety, a person should review AI output before action and stay accountable. AI is a helper, not the decider.",
+      "check": {
+        "question": "Who should make the final call on an important decision with AI help?",
+        "options": [
+          "A responsible person who reviews it",
+          "The AI alone",
+          "A coin flip"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 70 challenge",
+      "instructions": "Describe your future day in the present tense and name the one thing that is paramount in it. Use the word paramount, and mention one human check you would keep in place even if AI did most of the work."
+    }
+  }
+]

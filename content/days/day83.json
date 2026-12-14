@@ -1,0 +1,48 @@
+{
+  "id": "day83",
+  "day": 83,
+  "theme": "Presence",
+  "word": {
+    "term": "versatile",
+    "pos": "adj.",
+    "definition": "Able to adapt to many different uses or situations.",
+    "example": "A versatile speaker can inform a classroom in the morning and inspire a crowd at night."
+  },
+  "drill": {
+    "title": "Rebuttal round",
+    "instructions": "Imagine an opponent says, Phones should be banned in school. Restate their claim fairly in one sentence, then rebut it with one reason and one example in 60 seconds.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Startup costs",
+    "explanation": "Startup costs are what you pay to begin a business. Some are one time, like a $600 oven and tools, and some repeat, like $200 a month of ingredients. For a first year of baking, the total is 600 + 12 x 200 = 3,000 dollars.",
+    "check": {
+      "question": "A stand needs $500 of equipment once and $100 a month of supplies. What is the cost of the first 6 months?",
+      "options": [
+        "$1,100",
+        "$600",
+        "$1,600"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Signpost your talk",
+    "explanation": "Signposts are short phrases that tell listeners where you are, such as first, second, and finally. They work like road signs and help people follow a talk without getting lost. Say your plan early, then name each step as you reach it.",
+    "check": {
+      "question": "What is the job of a signpost phrase?",
+      "options": [
+        "To fill time",
+        "To hide mistakes",
+        "To show listeners where you are in the talk"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 83 challenge",
+    "instructions": "Deliver your rebuttal using signposts first and second, be versatile by giving one personal example and one number, and mention a startup cost of $500 once plus $100 a month as your number."
+  }
+}

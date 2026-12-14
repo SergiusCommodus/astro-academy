@@ -1,0 +1,48 @@
+{
+  "id": "day78",
+  "day": 78,
+  "theme": "Teaching",
+  "word": {
+    "term": "sustain",
+    "pos": "verb",
+    "definition": "To keep something going over a long time.",
+    "example": "It is hard to sustain a habit without a simple routine."
+  },
+  "drill": {
+    "title": "Myth buster",
+    "instructions": "Name one common mistake people make, such as thinking you only use 10% of your brain, and correct it calmly in 45 seconds.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Loss aversion",
+    "explanation": "People feel a loss about twice as strongly as an equal gain, so losing $100 stings more than gaining $100 pleases. This can push investors to sell in a panic or to hold losing choices too long.",
+    "check": {
+      "question": "What does loss aversion mean?",
+      "options": [
+        "Gains feel stronger than losses",
+        "Losses never matter",
+        "Losses feel stronger than equal gains"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Meeting notes",
+    "explanation": "Give AI a transcript and ask for decisions, owners and deadlines in a short list. A good prompt is: list each decision, who owns it and the due date. Then confirm the names and dates yourself.",
+    "check": {
+      "question": "What should the notes list?",
+      "options": [
+        "Decisions, owners and dates",
+        "Every joke told",
+        "Only the first minute"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 78 challenge: Calm correction",
+    "instructions": "Correct the mistake that gains and losses feel equal, and explain how an investor can sustain calm when prices drop."
+  }
+}

@@ -1,0 +1,977 @@
+{
+  "business": [
+    {
+      "id": "customer-segmentation",
+      "title": "Customer segmentation",
+      "body": "Segmentation splits customers into groups that share needs or behaviour, such as age, location, usage or budget. Treating everyone alike leads to messages and products that fit nobody well. A good segment is measurable, reachable and large enough to serve profitably. Teams then choose which segments to target first.",
+      "check": {
+        "question": "A cafe sees students buying cheap drinks in the morning and office workers buying premium drinks at lunch. What is this an example of?",
+        "options": [
+          "Two customer segments with different needs",
+          "One customer with random habits",
+          "A pricing mistake"
+        ],
+        "answer": 0
+      },
+      "why": "Knowing which groups you serve lets you fit products, prices and messages to real needs instead of guessing for an imaginary average customer.",
+      "example": "A gym has 1,000 members. 400 students pay 20 dollars a month and 600 adults pay 50. Student revenue is 400 x 20 = 8,000 and adult revenue is 600 x 50 = 30,000, a total of 38,000. Adults are 60% of members but 30,000 / 38,000 = about 79% of revenue.",
+      "explain": "In your own words, explain what customer segmentation is and why a business would target some segments first.",
+      "rubric": [
+        {
+          "point": "Split customers into groups",
+          "any": [
+            "group",
+            "segment",
+            "split",
+            "divid"
+          ]
+        },
+        {
+          "point": "Groups share needs or behaviour",
+          "any": [
+            "need",
+            "behaviour",
+            "behavior",
+            "similar",
+            "share"
+          ]
+        },
+        {
+          "point": "Groups differ in revenue value",
+          "any": [
+            "revenue",
+            "value",
+            "spend",
+            "profit",
+            "worth"
+          ]
+        },
+        {
+          "point": "Choose which to target first",
+          "any": [
+            "target",
+            "choose",
+            "focus",
+            "priorit"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Students",
+            "value": 8000
+          },
+          {
+            "label": "Adults",
+            "value": 30000
+          }
+        ],
+        "unit": "dollars a month",
+        "caption": "The smaller adult group brings most of the revenue."
+      }
+    },
+    {
+      "id": "brand-positioning",
+      "title": "Brand and positioning",
+      "body": "Positioning is the place a product holds in a customer's mind compared with the alternatives. A brand is the set of promises and impressions people link to the business. Clear positioning names who the product is for, what it offers and why it is different. Weak positioning tries to appeal to everyone and ends up memorable to no one.",
+      "check": {
+        "question": "Which is the clearest positioning statement?",
+        "options": [
+          "Great products for everyone at every price",
+          "Fast, affordable laptop repair for small offices, done in one day",
+          "We care about quality and service"
+        ],
+        "answer": 1
+      },
+      "why": "Clear positioning helps customers understand quickly why to choose you, which supports a higher price, stronger loyalty and cheaper marketing.",
+      "example": "Two shops sell helmets. Shop A says it is cheap and good, sells 30 a week at 60 dollars, and earns 30 x 60 = 1,800. Shop B positions itself as the safest helmet for kids, charges 75 dollars and sells 28 a week, earning 28 x 75 = 2,100. The clear position supports a higher price.",
+      "explain": "Explain in your own words what positioning means and why a clear position beats trying to appeal to everyone.",
+      "rubric": [
+        {
+          "point": "A place in the customer's mind",
+          "any": [
+            "mind",
+            "perceiv",
+            "percept",
+            "image",
+            "impression"
+          ]
+        },
+        {
+          "point": "Names audience and difference",
+          "any": [
+            "audience",
+            "customer",
+            "buyer",
+            "different",
+            "unique"
+          ]
+        },
+        {
+          "point": "Specific beats appealing to everyone",
+          "any": [
+            "everyone",
+            "focus",
+            "narrow",
+            "specific",
+            "clear"
+          ]
+        },
+        {
+          "point": "Can support a higher price",
+          "any": [
+            "price",
+            "premium",
+            "higher",
+            "loyal",
+            "charge"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Shop A",
+            "value": 1800
+          },
+          {
+            "label": "Shop B",
+            "value": 2100
+          }
+        ],
+        "unit": "dollars a week",
+        "caption": "Clear positioning let Shop B charge more and earn more."
+      }
+    },
+    {
+      "id": "sales-pipeline",
+      "title": "The sales pipeline and conversion math",
+      "body": "A sales pipeline tracks prospects through stages such as lead, qualified, proposal and won. The conversion rate is the share that moves from one stage to the next. Multiplying the stage rates gives the overall rate, which lets you work backwards from a revenue goal to the number of leads needed. The weakest stage is usually the best place to improve first.",
+      "check": {
+        "question": "A business has 200 leads. 50% become qualified and 20% of those are won. How many deals are won?",
+        "options": [
+          "10",
+          "40",
+          "20"
+        ],
+        "answer": 2
+      },
+      "why": "Conversion math turns a sales goal into clear targets for each stage, so a team knows how many leads it needs and where it loses most prospects.",
+      "example": "From 1,000 leads, 30% qualify (300), 40% of those get a proposal (120) and 25% of proposals are won (30). The overall rate is 30 / 1,000 = 3%. To win 90 deals the team needs 90 / 0.03 = 3,000 leads.",
+      "explain": "Explain how stage conversion rates combine and how you could use them to plan how many leads you need.",
+      "rubric": [
+        {
+          "point": "Pipeline moves through stages",
+          "any": [
+            "stage",
+            "lead",
+            "qualif",
+            "proposal",
+            "pipeline"
+          ]
+        },
+        {
+          "point": "Conversion is share moving on",
+          "any": [
+            "conver",
+            "share",
+            "percent",
+            "rate"
+          ]
+        },
+        {
+          "point": "Multiply rates for overall result",
+          "any": [
+            "multipl",
+            "overall",
+            "total",
+            "together"
+          ]
+        },
+        {
+          "point": "Work backwards from the goal",
+          "any": [
+            "backward",
+            "goal",
+            "needed",
+            "target"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "1,000 leads",
+          "300 qualified",
+          "120 proposals",
+          "30 won"
+        ],
+        "caption": "Each stage keeps only part of the stage before."
+      }
+    },
+    {
+      "id": "retention-churn",
+      "title": "Customer retention and churn math",
+      "body": "Churn is the share of customers who leave in a period, and retention is the share who stay. Even small monthly churn compounds, because the same loss repeats every month. Average customer lifetime is roughly one divided by the monthly churn rate. Keeping a customer usually costs less than winning a new one, so lowering churn raises lifetime value.",
+      "check": {
+        "question": "A subscription service has 5% monthly churn. Roughly how long does the average customer stay?",
+        "options": [
+          "20 months",
+          "10 months",
+          "5 months"
+        ],
+        "answer": 0
+      },
+      "why": "Small improvements in retention add up month after month, so reducing churn is often a cheaper route to growth than finding new customers.",
+      "example": "A service starts with 1,000 customers and has 2% monthly churn. After 12 months about 1,000 x 0.98^12 = 785 remain, and after 24 months about 616. The average lifetime is 1 / 0.02 = 50 months.",
+      "explain": "Explain what churn is, why a small monthly rate still matters, and how it relates to customer lifetime.",
+      "rubric": [
+        {
+          "point": "Churn is customers leaving",
+          "any": [
+            "leave",
+            "churn",
+            "lose",
+            "lost",
+            "depart"
+          ]
+        },
+        {
+          "point": "Small losses compound each month",
+          "any": [
+            "compound",
+            "repeat",
+            "month",
+            "every"
+          ]
+        },
+        {
+          "point": "Lifetime is one divided by churn",
+          "any": [
+            "lifetime",
+            "divid",
+            "inverse",
+            "average"
+          ]
+        },
+        {
+          "point": "Keeping costs less than winning",
+          "any": [
+            "cheaper",
+            "cost",
+            "retain",
+            "keep",
+            "stay"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Start",
+            "value": 1000
+          },
+          {
+            "label": "After 12 months",
+            "value": 785
+          },
+          {
+            "label": "After 24 months",
+            "value": 616
+          }
+        ],
+        "unit": "customers",
+        "caption": "A steady 2% monthly loss shrinks the base."
+      }
+    },
+    {
+      "id": "product-market-fit",
+      "title": "Product-market fit",
+      "body": "Product-market fit means a product satisfies a strong demand in a market, so customers keep using it and tell others. A common test asks users how they would feel if they could no longer use it, and 40 percent answering very disappointed is a popular benchmark. Other signs are steady retention, organic referrals and customers pulling the product from you. Before fit, effort should go into learning and fixing the product, not into spending heavily on growth.",
+      "check": {
+        "question": "Which result most suggests a product has found fit?",
+        "options": [
+          "Many sign-ups from ads, but most people stop within a week",
+          "Users keep returning month after month and recommend it to friends",
+          "The team is very proud of the product"
+        ],
+        "answer": 1
+      },
+      "why": "Scaling a product nobody strongly needs wastes money, so checking for real demand first protects a young company from growing in the wrong direction.",
+      "example": "A team surveys 150 users and 66 say they would be very disappointed without the product. 66 / 150 = 44%, which is above the 40% benchmark, so the signal is positive. The benchmark would need 0.40 x 150 = 60 such answers.",
+      "explain": "Explain in your own words what product-market fit looks like and what a team should do before it has it.",
+      "rubric": [
+        {
+          "point": "Strong demand from a market",
+          "any": [
+            "demand",
+            "need",
+            "want",
+            "strong"
+          ]
+        },
+        {
+          "point": "Disappointment survey as a test",
+          "any": [
+            "disappoint",
+            "survey",
+            "test",
+            "benchmark",
+            "percent"
+          ]
+        },
+        {
+          "point": "Retention and referrals show it",
+          "any": [
+            "retention",
+            "referr",
+            "recommend",
+            "return",
+            "keep"
+          ]
+        },
+        {
+          "point": "Learn and fix before growth spending",
+          "any": [
+            "learn",
+            "fixing",
+            "before",
+            "growth",
+            "spend"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Survey result",
+            "value": 44
+          },
+          {
+            "label": "Benchmark",
+            "value": 40
+          }
+        ],
+        "unit": "percent",
+        "caption": "The result clears the common 40% benchmark."
+      }
+    },
+    {
+      "id": "ab-testing",
+      "title": "A/B testing",
+      "body": "An A/B test shows two versions of something to similar groups at the same time and compares a result such as the purchase rate. Random assignment makes the groups comparable, so a difference is more likely caused by the change itself. Small samples can show gaps by pure luck, so you need enough people and a clear decision rule set before you start. Test one change at a time, or you will not know which one mattered.",
+      "check": {
+        "question": "Why are visitors assigned to versions A and B at random?",
+        "options": [
+          "It guarantees that version B wins",
+          "It lets you test many changes at once",
+          "It makes the groups comparable, so a difference points to the change"
+        ],
+        "answer": 2
+      },
+      "why": "A/B tests replace opinions with evidence, so a team can learn what actually changes customer behaviour before rolling a change out to everyone.",
+      "example": "Version A is shown to 2,000 visitors and 100 buy, a 5% rate. Version B is shown to 2,000 visitors and 130 buy, a 6.5% rate. The lift is 1.5 points, or 1.5 / 5 = 30% relative, which is 30 extra sales per 2,000 visitors.",
+      "explain": "Explain how an A/B test works and why random groups and enough people matter.",
+      "rubric": [
+        {
+          "point": "Compare two versions side by side",
+          "any": [
+            "version",
+            "compare",
+            "pair",
+            "variant"
+          ]
+        },
+        {
+          "point": "Random groups are comparable",
+          "any": [
+            "random",
+            "similar",
+            "comparable",
+            "group"
+          ]
+        },
+        {
+          "point": "Enough people to avoid luck",
+          "any": [
+            "sample",
+            "enough",
+            "luck",
+            "chance"
+          ]
+        },
+        {
+          "point": "Change one thing at a time",
+          "any": [
+            "single",
+            "change",
+            "isolat",
+            "mattered"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Version A",
+            "value": 5
+          },
+          {
+            "label": "Version B",
+            "value": 6.5
+          }
+        ],
+        "unit": "percent buying",
+        "caption": "Version B converts 1.5 points better."
+      }
+    },
+    {
+      "id": "inventory-turnover",
+      "title": "Inventory turnover",
+      "body": "Inventory turnover shows how many times a business sells and replaces its stock in a period. It equals cost of goods sold divided by average inventory. A high turnover means stock sells quickly and ties up less cash, while a very low one suggests overstock or slow products. Dividing the days in the period by turnover gives the days it takes to sell the stock. A very high figure can also signal stockouts and lost sales.",
+      "check": {
+        "question": "Cost of goods sold is 600,000 and average inventory is 100,000. What is the turnover?",
+        "options": [
+          "6 times a year",
+          "60 times a year",
+          "0.17 times a year"
+        ],
+        "answer": 0
+      },
+      "why": "Stock that sits unsold is cash locked on a shelf, so turnover shows how efficiently a business turns its purchases back into money.",
+      "example": "A shop has cost of goods sold of 480,000 dollars a year and average inventory of 80,000. Turnover is 480,000 / 80,000 = 6 times. Days to sell stock is 365 / 6 = about 61 days.",
+      "explain": "Explain what inventory turnover measures and what a very low or very high figure might tell you.",
+      "rubric": [
+        {
+          "point": "Stock sold and replaced",
+          "any": [
+            "sell",
+            "sold",
+            "replace",
+            "stock",
+            "turn"
+          ]
+        },
+        {
+          "point": "Cost of sales divided by inventory",
+          "any": [
+            "divid",
+            "cost",
+            "average",
+            "equal"
+          ]
+        },
+        {
+          "point": "Fast turnover frees cash",
+          "any": [
+            "fast",
+            "quick",
+            "cash",
+            "tied",
+            "free"
+          ]
+        },
+        {
+          "point": "Converts to days to sell",
+          "any": [
+            "days",
+            "long",
+            "period",
+            "divid"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Cost of sales 480,000",
+          "Divide by stock 80,000",
+          "Turns: 6 a year",
+          "About 61 days to sell"
+        ],
+        "caption": "Turnover and days tell the same story."
+      }
+    },
+    {
+      "id": "supply-chain-basics",
+      "title": "Supply chain basics",
+      "body": "A supply chain is the network of steps that turns raw materials into a product in a customer's hands: suppliers, manufacturing, storage, transport and retail. Each link adds cost and time, and a delay at one link slows all the later ones. Lead time is the wait between placing an order and receiving it. Businesses reduce risk by keeping some safety stock or by using more than one supplier.",
+      "check": {
+        "question": "A supplier takes 14 days to deliver and you sell 10 units a day. About how much stock do you need to cover the wait?",
+        "options": [
+          "14 units",
+          "140 units",
+          "1,400 units"
+        ],
+        "answer": 1
+      },
+      "why": "Late deliveries cause empty shelves and unhappy customers, so understanding lead times and backups helps a business keep promises without holding too much stock.",
+      "example": "A shop sells 25 units a day and its lead time is 8 days, so demand during the wait is 25 x 8 = 200 units. It adds safety stock of 3 days of sales, 25 x 3 = 75 units. The reorder point is 200 + 75 = 275 units.",
+      "explain": "Explain what a supply chain is and how lead time and safety stock help a business avoid running out.",
+      "rubric": [
+        {
+          "point": "A network of linked steps",
+          "any": [
+            "network",
+            "steps",
+            "link",
+            "chain",
+            "materials"
+          ]
+        },
+        {
+          "point": "Delays pass along the chain",
+          "any": [
+            "delay",
+            "slow",
+            "later",
+            "time"
+          ]
+        },
+        {
+          "point": "Lead time is the ordering wait",
+          "any": [
+            "lead",
+            "wait",
+            "order",
+            "receiv"
+          ]
+        },
+        {
+          "point": "Safety stock or backup suppliers",
+          "any": [
+            "safety",
+            "buffer",
+            "supplier",
+            "backup",
+            "risk"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Supplier",
+          "Factory",
+          "Warehouse",
+          "Store",
+          "Customer"
+        ],
+        "caption": "A delay at any link slows everything after it."
+      }
+    },
+    {
+      "id": "return-on-investment",
+      "title": "Return on investment",
+      "body": "Return on investment compares the gain from an investment with its cost: ROI equals net gain divided by cost, shown as a percentage. Net gain is what you receive minus what you paid. ROI is simple and easy to compare, but it ignores time and risk, so 20 percent in one year is better than 20 percent in five years. Use it together with a payback period for a fuller picture.",
+      "check": {
+        "question": "You spend 2,000 dollars and later receive 2,500 dollars. What is the ROI?",
+        "options": [
+          "20%",
+          "125%",
+          "25%"
+        ],
+        "answer": 2
+      },
+      "why": "ROI gives a common yardstick for choosing between projects, equipment or campaigns, so limited money goes where it is likely to earn the most.",
+      "example": "A company buys a machine for 12,000 dollars that adds 4,500 dollars of profit a year for 3 years, a total of 13,500. Net gain is 13,500 - 12,000 = 1,500, so ROI is 1,500 / 12,000 = 12.5%. Payback takes 12,000 / 4,500 = about 2.7 years.",
+      "explain": "Explain how to calculate ROI and what it leaves out.",
+      "rubric": [
+        {
+          "point": "Net gain divided by cost",
+          "any": [
+            "gain",
+            "cost",
+            "divid",
+            "profit"
+          ]
+        },
+        {
+          "point": "Shown as a percentage to compare",
+          "any": [
+            "percent",
+            "compar",
+            "ratio",
+            "yardstick"
+          ]
+        },
+        {
+          "point": "Ignores time and risk",
+          "any": [
+            "time",
+            "risk",
+            "ignore",
+            "year"
+          ]
+        },
+        {
+          "point": "Pair it with payback period",
+          "any": [
+            "payback",
+            "period",
+            "fuller",
+            "together"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Cost",
+            "value": 12000
+          },
+          {
+            "label": "Total return",
+            "value": 13500
+          }
+        ],
+        "unit": "dollars",
+        "caption": "The return beats the cost by 1,500 dollars."
+      }
+    },
+    {
+      "id": "cash-runway",
+      "title": "Cash runway",
+      "body": "Cash runway is how many months a business can keep operating before its cash runs out. Divide the cash on hand by the net monthly burn, which is spending minus incoming cash. Runway shortens when costs rise or sales drop, and fundraising or collecting from customers usually takes months, so plan to act early. Many founders aim to keep at least 12 to 18 months of runway.",
+      "check": {
+        "question": "A firm has 300,000 dollars in cash and loses a net 25,000 dollars a month. What is its runway?",
+        "options": [
+          "12 months",
+          "25 months",
+          "3 months"
+        ],
+        "answer": 0
+      },
+      "why": "Running out of cash ends a company even when the idea is good, so knowing your runway tells you how much time you have to fix problems.",
+      "example": "A startup holds 540,000 dollars and spends 90,000 a month while earning 45,000 in revenue, so net burn is 45,000. Runway is 540,000 / 45,000 = 12 months. If revenue grows to 60,000, net burn falls to 30,000 and runway rises to 540,000 / 30,000 = 18 months.",
+      "explain": "Explain how to calculate cash runway and why acting early matters.",
+      "rubric": [
+        {
+          "point": "Months until cash runs out",
+          "any": [
+            "month",
+            "long",
+            "until",
+            "runs"
+          ]
+        },
+        {
+          "point": "Cash divided by net burn",
+          "any": [
+            "divid",
+            "cash",
+            "burn",
+            "hand"
+          ]
+        },
+        {
+          "point": "Burn is spending minus income",
+          "any": [
+            "spend",
+            "minus",
+            "incoming",
+            "revenue",
+            "burn"
+          ]
+        },
+        {
+          "point": "Act early because raising is slow",
+          "any": [
+            "early",
+            "plan",
+            "fundrais",
+            "action",
+            "slow"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Now",
+            "value": 12
+          },
+          {
+            "label": "After growth",
+            "value": 18
+          }
+        ],
+        "unit": "months",
+        "caption": "Higher revenue lowers burn and stretches runway."
+      }
+    },
+    {
+      "id": "equity-dilution",
+      "title": "Equity and dilution",
+      "body": "Equity is ownership in a company, held as shares. When a company issues new shares to raise money, existing owners keep the same number of shares but a smaller percentage, which is called dilution. The new investor's percentage equals the new shares divided by the total shares after the round. Dilution is not always bad, because a smaller share of a bigger company can be worth more than a larger share of a small one.",
+      "check": {
+        "question": "A founder owns 500 of 1,000 shares. The company issues 250 new shares to an investor. What percentage does the founder own now?",
+        "options": [
+          "25%",
+          "40%",
+          "45%"
+        ],
+        "answer": 1
+      },
+      "why": "Every funding round changes who owns what, so understanding dilution helps founders and employees judge whether raising money is worth the share they give up.",
+      "example": "Founders hold 8,000,000 shares, which is 100%. An investor pays 1,000,000 dollars for 2,000,000 new shares, making 10,000,000 in total. Founders now own 8 / 10 = 80% and the investor owns 20%. The price is 0.50 dollars a share, so the company is valued at 10,000,000 x 0.50 = 5,000,000 dollars after the round.",
+      "explain": "Explain what dilution means and why it can still be a good trade for existing owners.",
+      "rubric": [
+        {
+          "point": "Equity means owning shares",
+          "any": [
+            "ownership",
+            "share",
+            "equity",
+            "owners"
+          ]
+        },
+        {
+          "point": "New shares shrink your percentage",
+          "any": [
+            "issue",
+            "issued",
+            "dilut",
+            "percent",
+            "smaller"
+          ]
+        },
+        {
+          "point": "Percent is shares over total",
+          "any": [
+            "divid",
+            "total",
+            "after",
+            "number"
+          ]
+        },
+        {
+          "point": "Smaller piece of a bigger company",
+          "any": [
+            "bigger",
+            "worth",
+            "value",
+            "grow"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Founders before",
+            "value": 100
+          },
+          {
+            "label": "Founders after",
+            "value": 80
+          },
+          {
+            "label": "Investor after",
+            "value": 20
+          }
+        ],
+        "unit": "percent",
+        "caption": "New shares move ownership toward the investor."
+      }
+    },
+    {
+      "id": "contracts-basics",
+      "title": "Contracts basics",
+      "body": "A contract is an agreement the law will enforce, and it normally needs an offer, acceptance, something of value exchanged and the intent to be bound. Good contracts state the parties, the deliverables, the price, the dates and what happens if someone breaks the terms. Vague wording is the most common cause of disputes, so write down what each side must do and by when. This is general education, not legal advice, and important contracts deserve review by a qualified lawyer.",
+      "check": {
+        "question": "Which choice most reduces the risk of a later dispute?",
+        "options": [
+          "Agreeing by handshake with no details",
+          "Leaving payment timing to be discussed later",
+          "Writing clear terms for duties, price and dates"
+        ],
+        "answer": 2
+      },
+      "why": "Clear written agreements protect both sides, because everyone knows what was promised, when payment is due and what happens if something goes wrong.",
+      "example": "A freelancer agrees to design a logo for 900 dollars with a 30% deposit and the balance on delivery by 1 March. The deposit is 0.30 x 900 = 270 dollars and the balance is 900 - 270 = 630. A late fee of 2% a month on the balance would add 0.02 x 630 = 12.60 dollars.",
+      "explain": "Explain what makes a contract enforceable and which terms help prevent disputes. Remember this is general education.",
+      "rubric": [
+        {
+          "point": "An agreement the law enforces",
+          "any": [
+            "agree",
+            "enforce",
+            "legal",
+            "bound"
+          ]
+        },
+        {
+          "point": "Offer, acceptance and value",
+          "any": [
+            "offer",
+            "accept",
+            "exchange",
+            "value",
+            "intent"
+          ]
+        },
+        {
+          "point": "Specific terms on price and dates",
+          "any": [
+            "term",
+            "price",
+            "date",
+            "deliver",
+            "dispute"
+          ]
+        },
+        {
+          "point": "Get qualified legal review",
+          "any": [
+            "advice",
+            "lawyer",
+            "review",
+            "qualified"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Offer",
+          "Acceptance",
+          "Value exchanged",
+          "Both intend to be bound"
+        ],
+        "caption": "The basic ingredients of an enforceable contract."
+      }
+    },
+    {
+      "id": "giving-feedback",
+      "title": "Giving feedback",
+      "body": "Useful feedback is specific, timely and about behaviour rather than character. A simple structure describes the situation, the behaviour you saw and its impact, then agrees on what to do next. Saying that a report missed the deadline and the client waited two days works better than saying someone is careless. Give praise and correction regularly, give criticism in private, and ask for the other person's view. Feedback is meant to help someone improve, not to win.",
+      "check": {
+        "question": "Which is the better piece of feedback?",
+        "options": [
+          "In Tuesday's meeting you interrupted three times, and others stopped sharing ideas",
+          "You are rude in meetings",
+          "Try to be better"
+        ],
+        "answer": 0
+      },
+      "why": "Specific, respectful feedback helps people fix problems and repeat strengths, while vague or personal comments create defensiveness and teach them nothing.",
+      "example": "A manager says: in Monday's review, your demo ran 12 minutes over its 15-minute slot, so it took 27 minutes. As a result, two teams lost 20 minutes of their time together. Can we agree on a 15-minute limit with a timer next week?",
+      "explain": "Explain the situation, behaviour and impact structure and why it works better than judging a person.",
+      "rubric": [
+        {
+          "point": "Be specific, not vague",
+          "any": [
+            "specif",
+            "concrete",
+            "exact",
+            "detail"
+          ]
+        },
+        {
+          "point": "Describe behaviour, not character",
+          "any": [
+            "behaviour",
+            "behavior",
+            "action",
+            "character",
+            "person"
+          ]
+        },
+        {
+          "point": "Situation, behaviour, impact structure",
+          "any": [
+            "situation",
+            "impact",
+            "structure",
+            "next"
+          ]
+        },
+        {
+          "point": "Listen and aim to help",
+          "any": [
+            "view",
+            "listen",
+            "private",
+            "improv",
+            "help"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Situation",
+          "Behaviour",
+          "Impact",
+          "Next step"
+        ],
+        "caption": "A simple frame for feedback that people can use."
+      }
+    },
+    {
+      "id": "scaling-vs-profitability",
+      "title": "Scaling versus profitability",
+      "body": "Scaling means growing revenue faster than costs, while profitability means revenue already exceeds costs. A company can chase growth by spending cash on marketing and hiring, accepting losses now for a larger market later. That works only if each new customer eventually returns more than it costs and funding lasts long enough. Profitable growth gives independence, while fast but unprofitable growth depends on investors continuing to provide cash.",
+      "check": {
+        "question": "Which is the healthiest sign of scaling?",
+        "options": [
+          "Losses grow faster than revenue with no gain per customer",
+          "Each new customer returns more than it costs to win, and margins improve with volume",
+          "Spending rises to match whatever funding is available"
+        ],
+        "answer": 1
+      },
+      "why": "Growth that burns cash can build a great company or end one, so knowing which path you are on shapes how you spend and when you raise money.",
+      "example": "Company A earns 1,000,000 dollars on costs of 1,200,000, a loss of 200,000, and holds 400,000 in cash, so it can fund 400,000 / 200,000 = 2 years. Company B earns 600,000 on costs of 500,000, a profit of 100,000, and can fund its own growth.",
+      "explain": "Explain the difference between growing fast and being profitable, and what must be true for fast growth to pay off.",
+      "rubric": [
+        {
+          "point": "Revenue compared with costs",
+          "any": [
+            "revenue",
+            "cost",
+            "expense",
+            "exceed"
+          ]
+        },
+        {
+          "point": "Spending now for later growth",
+          "any": [
+            "spend",
+            "loss",
+            "growth",
+            "invest"
+          ]
+        },
+        {
+          "point": "Each customer must return more",
+          "any": [
+            "customer",
+            "return",
+            "eventually",
+            "each"
+          ]
+        },
+        {
+          "point": "Funding and investor dependence",
+          "any": [
+            "fund",
+            "investor",
+            "depend",
+            "independ",
+            "cash"
+          ]
+        }
+      ]
+    }
+  ]
+}

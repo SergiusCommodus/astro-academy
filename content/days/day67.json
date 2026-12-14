@@ -1,0 +1,48 @@
+{
+  "id": "day67",
+  "day": 67,
+  "theme": "Stories That Land",
+  "word": {
+    "term": "plausible",
+    "pos": "adj.",
+    "definition": "Seeming reasonable or likely to be true.",
+    "example": "Her excuse sounded plausible, but we checked the facts anyway."
+  },
+  "drill": {
+    "title": "Five senses scene",
+    "instructions": "Describe a scene using sight, sound, smell, touch and taste, such as a market, a beach or a bakery. Give one concrete detail for each sense.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "If-then logic",
+    "explanation": "An if-then statement says that if P is true, then Q is true. If it is a square, then it has four sides. A shape with three sides therefore cannot be a square, but a four sided shape might not be one.",
+    "check": {
+      "question": "If it is a square, then it has four sides. A shape has three sides. What follows?",
+      "options": [
+        "It is a square",
+        "It is not a square",
+        "Nothing can be said"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Handling a team disagreement",
+    "explanation": "When teammates disagree, restate the other view until they say yes, that is it, then compare goals. Most conflicts are about methods, not aims.",
+    "check": {
+      "question": "What is a good first step in a disagreement?",
+      "options": [
+        "Restate their view so they agree you understood",
+        "Win by talking louder",
+        "Escalate to the boss at once"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 67 challenge",
+    "instructions": "Describe a scene with all five senses, then add one if-then sentence about it, such as if the bread is warm, then the oven was just opened. Use the word plausible to say which detail is most believable."
+  }
+}

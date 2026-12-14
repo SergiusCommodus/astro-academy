@@ -1,0 +1,48 @@
+{
+  "id": "day72",
+  "day": 72,
+  "theme": "Explaining",
+  "word": {
+    "term": "rationale",
+    "pos": "noun",
+    "definition": "The reasons behind a decision or action.",
+    "example": "He shared the rationale for moving the meeting to the morning."
+  },
+  "drill": {
+    "title": "Skill walkthrough",
+    "instructions": "Teach someone how to make a cup of tea in clear numbered steps. Say what to do first, next and last.",
+    "seconds": 90
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Spaced repetition",
+    "explanation": "Memory fades quickly after learning, but each review slows the fading. Reviewing a fact after 1 day, 3 days and then 7 days keeps it far longer than reading it 3 times in one night.",
+    "check": {
+      "question": "Which plan helps memory the most?",
+      "options": [
+        "Read it 3 times tonight",
+        "Read it once and never again",
+        "Review after 1, 3 and 7 days"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Email reply templates",
+    "explanation": "Write a template for questions you answer again and again, then ask AI to fill in the names and details for each case. This can turn a 5 minute reply into a 1 minute one, as long as you read the draft first.",
+    "check": {
+      "question": "What should you do before sending an AI filled reply?",
+      "options": [
+        "Read and check it",
+        "Send it right away",
+        "Delete the names"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 72 challenge: Teach the review plan",
+    "instructions": "Teach the 1, 3 and 7 day review plan step by step, and give the rationale for each step."
+  }
+}

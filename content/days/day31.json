@@ -1,0 +1,48 @@
+{
+  "id": "day31",
+  "day": 31,
+  "theme": "Presence",
+  "word": {
+    "term": "astute",
+    "pos": "adj.",
+    "definition": "Quick to notice and understand things; shrewd.",
+    "example": "The astute manager spotted the problem before anyone complained."
+  },
+  "drill": {
+    "title": "Open hand gestures",
+    "instructions": "Talk for 40 seconds about your favorite meal. Use an open palm gesture on each key point, and drop your hands to your sides between points. No pointing and no fidgeting.",
+    "seconds": 40
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Area of rectangles and triangles",
+    "explanation": "Area is the space inside a flat shape, measured in square units. A rectangle has area length x width, so 8 by 5 is 40 square units. A triangle is half of a rectangle with the same base and height, so base 6 and height 4 gives 6 x 4 / 2 = 12.",
+    "check": {
+      "question": "What is the area of a triangle with base 10 and height 6?",
+      "options": [
+        "30",
+        "60",
+        "16"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Brand awareness",
+    "explanation": "Brand awareness is how many people in your target market recognize your business. People rarely buy from a name they have never seen, so steady and consistent visibility comes first. If 150 of 1,000 people surveyed know your shop, awareness is 15%.",
+    "check": {
+      "question": "If 150 of 1,000 people surveyed know your shop, what is your awareness?",
+      "options": [
+        "10%",
+        "15%",
+        "150%"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 31 challenge",
+    "instructions": "Use the word astute in a 40 second talk that explains how to find the area of a triangle with base 8 and height 5. Use an open hand gesture for each of the three steps."
+  }
+}

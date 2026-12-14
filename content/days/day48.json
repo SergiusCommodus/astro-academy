@@ -1,0 +1,48 @@
+{
+  "id": "day48",
+  "day": 48,
+  "theme": "Impact",
+  "word": {
+    "term": "discreet",
+    "pos": "adj.",
+    "definition": "Careful about what you say or do, especially to protect privacy.",
+    "example": "A discreet assistant never shares what she hears in meetings."
+  },
+  "drill": {
+    "title": "Signpost your talk",
+    "instructions": "Give a 90 second talk on any subject with three clear signposts: say at the start that you will make three points, then say 'first', 'second' and 'third' as you move on, and end with 'to sum up'.",
+    "seconds": 90
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Index funds and fees",
+    "explanation": "An index fund tries to match a market index, such as the S&P 500, which tracks 500 large US companies, instead of picking stocks. Funds charge a yearly fee called the expense ratio. A 0.2% fee on $5,000 costs 0.002 x 5,000 = $10 a year. This is general education, not advice.",
+    "check": {
+      "question": "What yearly fee does a 0.2% expense ratio charge on $5,000?",
+      "options": [
+        "$10",
+        "$100",
+        "$1"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Keeping a source log",
+    "explanation": "A source log is a simple list of each claim, where it came from, the link and the date you checked it. It makes your research traceable so you or a teammate can re check any statement later.",
+    "check": {
+      "question": "Why keep a source log when researching with AI?",
+      "options": [
+        "To use fewer sources",
+        "To make every claim traceable and re checkable",
+        "To make the AI answer faster"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 48 challenge",
+    "instructions": "Give a signposted talk with three points on why fees matter in an index fund. Use the word discreet once, perhaps about keeping private details out of what you share with AI tools."
+  }
+}

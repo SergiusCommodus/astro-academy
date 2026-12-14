@@ -41,7 +41,7 @@ for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) 
   const t = JSON.parse(rf(new URL(`${d.name}/track.json`, tdir), 'utf8'));
   const ids = t.lessons.map(l => l.id);
   if (new Set(ids).size !== ids.length) { console.error(`track ${d.name} has duplicate lesson ids`); dbad++; }
-  const min = t.segment === 'aura' ? 10 : 20;
+  const min = t.segment === 'aura' ? 20 : 35;
   if (t.lessons.length < min) { console.error(`track ${d.name} has only ${t.lessons.length} lessons (target ${min}+)`); dbad++; }
 }
 if (dbad) process.exit(1);
@@ -83,14 +83,33 @@ if (gbad) process.exit(1);
 console.log('diagram specs ok');
 
 // Phase 10: Daily Core must be at least 30 days, with no repeated drills.
-if (files.length < 30) { console.error(`only ${files.length} daily days (target 30)`); process.exit(1); }
+if (files.length < 90) { console.error(`only ${files.length} daily days (target 90)`); process.exit(1); }
 const drills = files.map(f => JSON.parse(readFileSync(new URL(f, dir), 'utf8')).drill.instructions.trim().toLowerCase());
 const dd = drills.filter((x, i) => drills.indexOf(x) !== i);
 if (dd.length) { console.error(`repeated drill instructions: ${dd.length}`); process.exit(1); }
-console.log('30+ days, drills unique');
+const dt = files.slice(30).map(f => JSON.parse(readFileSync(new URL(f, dir), 'utf8')).drill.title.trim().toLowerCase());
+const dtd = dt.filter((x, i) => dt.indexOf(x) !== i);
+if (dtd.length) { console.error(`repeated drill titles (days 31+; days 1-30 reuse generic titles with different instructions): ${[...new Set(dtd)].join(', ')}`); process.exit(1); }
+console.log('90+ days, drills unique');
 
 // Concept and business topics must not repeat across daily days.
 const topics = files.flatMap(f => { const d = JSON.parse(readFileSync(new URL(f, dir), 'utf8')); return [d.concept.title.toLowerCase(), d.business.title.toLowerCase()]; });
 const tdupes = topics.filter((x, i) => topics.indexOf(x) !== i);
 if (tdupes.length) { console.error(`repeated daily topics: ${[...new Set(tdupes)].join(', ')}`); process.exit(1); }
 console.log('daily topics unique');
+
+// Phase 11: every lesson carries a valid explain-it-back rubric, and no em or en dashes anywhere in lessons or days.
+import { rubricProblems } from '../src/explain.mjs';
+let rbad = 0;
+const dash = /[\u2013\u2014]/;
+for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) {
+  const t = JSON.parse(rf(new URL(`${d.name}/track.json`, tdir), 'utf8'));
+  for (const l of t.lessons) {
+    const probs = rubricProblems(l.rubric, `${l.title} ${l.body} ${l.example || ''}`);
+    if (probs.length) { console.error(`${d.name}/${l.id}: rubric ${probs[0]}`); rbad++; }
+    if (dash.test(JSON.stringify(l))) { console.error(`${d.name}/${l.id}: has an em or en dash`); rbad++; }
+  }
+}
+for (const f of files) if (dash.test(readFileSync(new URL(f, dir), 'utf8'))) { console.error(`${f}: has an em or en dash`); rbad++; }
+if (rbad) process.exit(1);
+console.log('rubrics valid, no dashes');

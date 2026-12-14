@@ -1,0 +1,48 @@
+{
+  "id": "day65",
+  "day": 65,
+  "theme": "Vivid Description",
+  "word": {
+    "term": "momentum",
+    "pos": "n.",
+    "definition": "Strength or speed gained as something moves forward or develops.",
+    "example": "The team built momentum after its first win and kept improving."
+  },
+  "drill": {
+    "title": "Step by step, vividly",
+    "instructions": "Describe how to do something familiar, such as making toast or tying shoes, in clear steps. Use a first, next, then, finally order and add one vivid detail to each step.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Bonds and coupons",
+    "explanation": "A bond is a loan to a government or company. You receive regular interest, called the coupon, and your face value back at maturity. A 1,000 dollar bond with a 5% coupon pays 50 dollars a year. This is general education, not advice.",
+    "check": {
+      "question": "A 1,000 dollar bond has a 4% coupon. How much interest does it pay per year?",
+      "options": [
+        "4",
+        "400",
+        "40"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Short team meetings",
+    "explanation": "A good meeting has a goal, an agenda and a time limit, and ends with named owners for each action. If there is no decision or action to make, a short message may do the job.",
+    "check": {
+      "question": "What should a good meeting end with?",
+      "options": [
+        "Applause",
+        "Who does what by when",
+        "Another meeting on the same topic"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 65 challenge",
+    "instructions": "Explain how a bond works in five numbered steps, with a vivid image in each. Use the word momentum once, for example how small steady payments add up over the years."
+  }
+}

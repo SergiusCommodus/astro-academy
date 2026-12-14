@@ -1,0 +1,48 @@
+{
+  "id": "day62",
+  "day": 62,
+  "theme": "Vivid Description",
+  "word": {
+    "term": "nurture",
+    "pos": "v.",
+    "definition": "To care for and encourage the growth of someone or something.",
+    "example": "A good manager nurtures new talent instead of just assigning tasks."
+  },
+  "drill": {
+    "title": "Portrait of someone you admire",
+    "instructions": "Describe a person you admire. Give one habit, one moment that shows their character and one thing they taught you without meaning to.",
+    "seconds": 75
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Light and its speed",
+    "explanation": "Light travels about 300,000 km every second. The Sun is about 150,000,000 km away, so its light takes 150,000,000 / 300,000 = 500 seconds, roughly 8 minutes, to reach Earth.",
+    "check": {
+      "question": "About how long does sunlight take to reach Earth?",
+      "options": [
+        "8 hours",
+        "8 seconds",
+        "8 minutes"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Bias in AI answers",
+    "explanation": "AI learns from human writing, so it can repeat unfair patterns or leave some groups out. Ask for other viewpoints and check important claims before you act on them.",
+    "check": {
+      "question": "What is a good habit when an AI answer may be one sided?",
+      "options": [
+        "Trust it because it sounds sure",
+        "Ask for other viewpoints and check them",
+        "Delete the question"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 62 challenge",
+    "instructions": "Describe a person who nurtured you in 45 seconds. Use the word nurture, and compare how fast their kindness reached you to light reaching Earth: a few minutes, not instant."
+  }
+}

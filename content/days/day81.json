@@ -1,0 +1,48 @@
+{
+  "id": "day81",
+  "day": 81,
+  "theme": "Presence",
+  "word": {
+    "term": "tenacious",
+    "pos": "adj.",
+    "definition": "Holding firmly to a goal and refusing to give up easily.",
+    "example": "The tenacious student rewrote her speech five times until it felt right."
+  },
+  "drill": {
+    "title": "Random word talk",
+    "instructions": "Ask a friend or open a dictionary to pick a random word. Speak for two minutes about it with an opening, one example and a closing line, and do not stop.",
+    "seconds": 120
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Permutations",
+    "explanation": "A permutation counts the ways to arrange items when order matters. Three books on a shelf can be ordered in 3 x 2 x 1 = 6 ways. Choosing a president and then a vice president from 5 people gives 5 x 4 = 20 ways, because the two jobs are different.",
+    "check": {
+      "question": "In how many ways can 4 friends stand in a line?",
+      "options": [
+        "12",
+        "24",
+        "16"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Open with a hook",
+    "explanation": "The first ten seconds of a talk decide whether people listen. A hook can be a surprising number, a short question or a tiny story. It should make the audience want the next sentence, not just say hello and your topic.",
+    "check": {
+      "question": "Which opening is the strongest hook?",
+      "options": [
+        "Hello, today I will talk about sleep",
+        "Teenagers who sleep 8 hours score about a grade higher on tests",
+        "Thank you for having me here"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 81 challenge",
+    "instructions": "In your random word talk, use the word tenacious once, and tell the audience how many ways 3 things could be ordered (6) as a hook before you begin your main point."
+  }
+}

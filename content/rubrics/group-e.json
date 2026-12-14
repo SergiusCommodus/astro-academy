@@ -1,0 +1,1300 @@
+{
+  "aura-styling": {
+    "color-basics": [
+      {
+        "point": "undertone and colors that suit you",
+        "any": [
+          "undertone",
+          "warm",
+          "cool",
+          "neutral",
+          "flatter",
+          "complement"
+        ]
+      },
+      {
+        "point": "test with natural daylight",
+        "any": [
+          "natural",
+          "daylight",
+          "window",
+          "sunlight",
+          "outdoors"
+        ]
+      },
+      {
+        "point": "hold colors near your face",
+        "any": [
+          "face",
+          "chin",
+          "hold",
+          "held",
+          "skin"
+        ]
+      },
+      {
+        "point": "look for even healthy skin",
+        "any": [
+          "healthy",
+          "tired",
+          "shadow",
+          "glow",
+          "balanced"
+        ]
+      }
+    ],
+    "fit-first": [
+      {
+        "point": "fit beats price",
+        "any": [
+          "fits",
+          "fitting",
+          "price",
+          "expensive",
+          "cheap",
+          "costly"
+        ]
+      },
+      {
+        "point": "shoulder seams at shoulder edge",
+        "any": [
+          "shoulder",
+          "seam",
+          "edge",
+          "sits"
+        ]
+      },
+      {
+        "point": "sleeves end near wrist bone",
+        "any": [
+          "sleeve",
+          "wrist",
+          "bone",
+          "length",
+          "cuff"
+        ]
+      },
+      {
+        "point": "tailor fixes hems and sleeves",
+        "any": [
+          "tailor",
+          "alter",
+          "shorten",
+          "hemmed",
+          "tailored",
+          "fixed"
+        ]
+      }
+    ],
+    "grooming-routine": [
+      {
+        "point": "cleanse and moisturize face",
+        "any": [
+          "cleanse",
+          "wash",
+          "moisturize",
+          "moisturizer",
+          "face",
+          "skincare"
+        ]
+      },
+      {
+        "point": "daily sunscreen SPF 30",
+        "any": [
+          "sunscreen",
+          "sunblock",
+          "morning",
+          "protection",
+          "protect",
+          "spf30"
+        ]
+      },
+      {
+        "point": "regular nails and haircut upkeep",
+        "any": [
+          "nails",
+          "trim",
+          "haircut",
+          "hair",
+          "weekly"
+        ]
+      },
+      {
+        "point": "consistency over many products",
+        "any": [
+          "consistent",
+          "consistency",
+          "daily",
+          "schedule",
+          "regular",
+          "routine"
+        ]
+      }
+    ],
+    "color-contrast-levels": [
+      {
+        "point": "contrast is lightness difference",
+        "any": [
+          "difference",
+          "lightness",
+          "contrast",
+          "skin",
+          "hair",
+          "eyes"
+        ]
+      },
+      {
+        "point": "low, medium or high levels",
+        "any": [
+          "medium",
+          "high",
+          "level",
+          "levels"
+        ]
+      },
+      {
+        "point": "match outfit to your contrast",
+        "any": [
+          "match",
+          "harmonious",
+          "balanced",
+          "soft",
+          "crisp",
+          "pairing"
+        ]
+      },
+      {
+        "point": "choose pieces near face first",
+        "any": [
+          "closest",
+          "face",
+          "collar",
+          "layer"
+        ]
+      }
+    ],
+    "capsule-wardrobe-count": [
+      {
+        "point": "small set of versatile pieces",
+        "any": [
+          "capsule",
+          "versatile",
+          "fewer",
+          "limited"
+        ]
+      },
+      {
+        "point": "base colors plus accents",
+        "any": [
+          "base",
+          "accent",
+          "neutral",
+          "palette"
+        ]
+      },
+      {
+        "point": "every top pairs with every bottom",
+        "any": [
+          "multiply",
+          "multiplies",
+          "combination",
+          "pair",
+          "outfits"
+        ]
+      },
+      {
+        "point": "chosen for real life",
+        "any": [
+          "lifestyle",
+          "faster",
+          "dressed",
+          "suit"
+        ]
+      }
+    ],
+    "fabric-and-care": [
+      {
+        "point": "natural versus synthetic fibers",
+        "any": [
+          "cotton",
+          "linen",
+          "wool",
+          "polyester",
+          "synthetic",
+          "natural"
+        ]
+      },
+      {
+        "point": "care label gives instructions",
+        "any": [
+          "label",
+          "instructions",
+          "temperature",
+          "tumble",
+          "follow"
+        ]
+      },
+      {
+        "point": "following care protects clothes",
+        "any": [
+          "protect",
+          "shrink",
+          "color",
+          "last",
+          "damage"
+        ]
+      },
+      {
+        "point": "wash cold and less often",
+        "any": [
+          "cold",
+          "wash",
+          "gentle",
+          "hand"
+        ]
+      }
+    ],
+    "tailoring-fix-or-skip": [
+      {
+        "point": "hems and sleeves are easy fixes",
+        "any": [
+          "sleeve",
+          "trouser",
+          "length",
+          "cheap"
+        ]
+      },
+      {
+        "point": "waist can be taken in",
+        "any": [
+          "waist",
+          "seam",
+          "taken",
+          "tapered",
+          "narrow",
+          "sides"
+        ]
+      },
+      {
+        "point": "shoulders and chest cannot be fixed",
+        "any": [
+          "shoulder",
+          "chest",
+          "structure",
+          "impossible",
+          "difficult",
+          "pass"
+        ]
+      },
+      {
+        "point": "check hard parts before buying",
+        "any": [
+          "skip",
+          "should",
+          "pass",
+          "difficult",
+          "shoulders",
+          "structure"
+        ]
+      }
+    ],
+    "occasion-dress-codes": [
+      {
+        "point": "dress code signals formality",
+        "any": [
+          "formal",
+          "formality",
+          "casual",
+          "business",
+          "black",
+          "suit"
+        ]
+      },
+      {
+        "point": "ask host or check venue",
+        "any": [
+          "host",
+          "venue",
+          "message",
+          "invitation"
+        ]
+      },
+      {
+        "point": "lean slightly smarter if unsure",
+        "any": [
+          "smarter",
+          "dressier",
+          "unsure",
+          "safe",
+          "upgrade"
+        ]
+      },
+      {
+        "point": "comfort and fit still matter",
+        "any": [
+          "comfort",
+          "comfortable",
+          "fits",
+          "neatly",
+          "condition",
+          "pressed"
+        ]
+      }
+    ],
+    "barber-and-stylist-talk": [
+      {
+        "point": "bring reference photos",
+        "any": [
+          "photo",
+          "photos",
+          "pictures",
+          "picture",
+          "reference",
+          "examples"
+        ]
+      },
+      {
+        "point": "describe length in numbers",
+        "any": [
+          "length",
+          "inch",
+          "numbers",
+          "short",
+          "sides"
+        ]
+      },
+      {
+        "point": "mention texture and styling time",
+        "any": [
+          "texture",
+          "styling",
+          "minutes",
+          "cowlick",
+          "parting"
+        ]
+      },
+      {
+        "point": "ask for less and trim later",
+        "any": [
+          "trim",
+          "regrow",
+          "conservative",
+          "cautious"
+        ]
+      }
+    ],
+    "cost-per-wear": [
+      {
+        "point": "price divided by wears",
+        "any": [
+          "price",
+          "divided",
+          "divide",
+          "wears",
+          "cost"
+        ]
+      },
+      {
+        "point": "cheap worn rarely costs more",
+        "any": [
+          "cheap",
+          "twice",
+          "rarely",
+          "pricier",
+          "expensive"
+        ]
+      },
+      {
+        "point": "avoids impulse buys with budget",
+        "any": [
+          "impulse",
+          "budget",
+          "compare",
+          "honest",
+          "honestly",
+          "shopping"
+        ]
+      },
+      {
+        "point": "test with three outfits",
+        "any": [
+          "three",
+          "outfits",
+          "outfit",
+          "combine"
+        ]
+      }
+    ]
+  },
+  "aura-fitness": {
+    "overload": [
+      {
+        "point": "gradually raise demand on body",
+        "any": [
+          "gradual",
+          "gradually",
+          "increase",
+          "progress",
+          "slowly",
+          "demand"
+        ]
+      },
+      {
+        "point": "add weight, reps or time",
+        "any": [
+          "weight",
+          "reps",
+          "sets",
+          "heavier"
+        ]
+      },
+      {
+        "point": "small steps and good form",
+        "any": [
+          "form",
+          "slow",
+          "slowly",
+          "careful",
+          "safely",
+          "gradual",
+          "steady"
+        ]
+      },
+      {
+        "point": "see doctor if health concerns",
+        "any": [
+          "doctor",
+          "health",
+          "concern",
+          "concerns",
+          "medical"
+        ]
+      }
+    ],
+    "recovery": [
+      {
+        "point": "adults need seven to nine hours sleep",
+        "any": [
+          "sleep",
+          "hours",
+          "bedtime",
+          "night",
+          "slept",
+          "rested"
+        ]
+      },
+      {
+        "point": "fitness improves during recovery",
+        "any": [
+          "improve",
+          "improves",
+          "recover",
+          "recovery",
+          "muscles",
+          "adapt"
+        ]
+      },
+      {
+        "point": "rest days are part of training",
+        "any": [
+          "rest",
+          "lighter",
+          "easier",
+          "recover",
+          "recovery",
+          "sleep",
+          "break"
+        ]
+      }
+    ],
+    "nutrition-basics": [
+      {
+        "point": "balanced plate of food groups",
+        "any": [
+          "protein",
+          "vegetables",
+          "grains",
+          "fats",
+          "plate"
+        ]
+      },
+      {
+        "point": "drink water",
+        "any": [
+          "water",
+          "drink",
+          "hydrate",
+          "hydration",
+          "fluids"
+        ]
+      },
+      {
+        "point": "needs vary between people",
+        "any": [
+          "vary",
+          "individual",
+          "personal",
+          "tailor",
+          "condition"
+        ]
+      },
+      {
+        "point": "ask dietitian or doctor",
+        "any": [
+          "dietitian",
+          "doctor",
+          "professional",
+          "registered",
+          "allergy",
+          "medical"
+        ]
+      }
+    ],
+    "warm-up-mobility": [
+      {
+        "point": "easy cardio raises heart rate",
+        "any": [
+          "cardio",
+          "heart",
+          "walk",
+          "brisk",
+          "briskly",
+          "temperature"
+        ]
+      },
+      {
+        "point": "controlled movements mimic workout",
+        "any": [
+          "gentle",
+          "controlled",
+          "squats",
+          "circles",
+          "swings",
+          "bodyweight"
+        ]
+      },
+      {
+        "point": "mobility means joint range",
+        "any": [
+          "mobility",
+          "joints",
+          "joint",
+          "range",
+          "motion"
+        ]
+      },
+      {
+        "point": "static stretches after training",
+        "any": [
+          "static",
+          "stretch",
+          "stretches",
+          "after",
+          "pain",
+          "long"
+        ]
+      }
+    ],
+    "movement-patterns": [
+      {
+        "point": "squat and hinge patterns",
+        "any": [
+          "squat",
+          "squats",
+          "hinge",
+          "hinges",
+          "deadlift",
+          "knees"
+        ]
+      },
+      {
+        "point": "push and pull patterns",
+        "any": [
+          "push",
+          "pull",
+          "press",
+          "rows",
+          "pushes"
+        ]
+      },
+      {
+        "point": "carry pattern holding weight",
+        "any": [
+          "carry",
+          "carries",
+          "suitcase",
+          "walking",
+          "holding",
+          "farmer"
+        ]
+      },
+      {
+        "point": "adapt each pattern to level",
+        "any": [
+          "adapt",
+          "easier",
+          "harder",
+          "level",
+          "bodyweight",
+          "versions"
+        ]
+      }
+    ],
+    "weekly-volume-count": [
+      {
+        "point": "set is group of reps",
+        "any": [
+          "sets",
+          "repetitions",
+          "reps",
+          "group"
+        ]
+      },
+      {
+        "point": "volume is sets per week",
+        "any": [
+          "volume",
+          "weekly",
+          "muscle",
+          "movement"
+        ]
+      },
+      {
+        "point": "multiply days exercises and sets",
+        "any": [
+          "exercises",
+          "exercise",
+          "multiply",
+          "sessions",
+          "session",
+          "tally",
+          "calculate"
+        ]
+      },
+      {
+        "point": "increase slowly keep reps in reserve",
+        "any": [
+          "slowly",
+          "reserve",
+          "form",
+          "gradual",
+          "increase"
+        ]
+      }
+    ],
+    "heart-rate-zones": [
+      {
+        "point": "220 minus age estimates maximum",
+        "any": [
+          "minus",
+          "maximum",
+          "subtract",
+          "estimate",
+          "estimates"
+        ]
+      },
+      {
+        "point": "easy effort is sixty to seventy percent",
+        "any": [
+          "percent",
+          "aerobic",
+          "beats",
+          "easy",
+          "sixty",
+          "seventy"
+        ]
+      },
+      {
+        "point": "talk test confirms effort",
+        "any": [
+          "talk",
+          "conversation",
+          "converse",
+          "speak",
+          "sentences",
+          "breathless"
+        ]
+      },
+      {
+        "point": "ask doctor with heart concerns",
+        "any": [
+          "doctor",
+          "concern",
+          "concerns",
+          "health",
+          "medical",
+          "heart"
+        ]
+      }
+    ],
+    "protein-energy-balance": [
+      {
+        "point": "energy in versus energy out",
+        "any": [
+          "energy",
+          "eaten",
+          "balance",
+          "calories",
+          "weight"
+        ]
+      },
+      {
+        "point": "protein grams per kilogram",
+        "any": [
+          "protein",
+          "gram",
+          "grams",
+          "kilogram",
+          "baseline",
+          "kilo"
+        ]
+      },
+      {
+        "point": "spread protein across meals",
+        "any": [
+          "spread",
+          "meals",
+          "meal",
+          "throughout",
+          "three"
+        ]
+      },
+      {
+        "point": "avoid extremes and ask professional",
+        "any": [
+          "extreme",
+          "dietitian",
+          "doctor",
+          "professional",
+          "advice",
+          "registered"
+        ]
+      }
+    ],
+    "walking-neat-habits": [
+      {
+        "point": "NEAT is everyday non-exercise movement",
+        "any": [
+          "daily",
+          "chores",
+          "stairs",
+          "movement",
+          "walking"
+        ]
+      },
+      {
+        "point": "attach tiny habit to routine",
+        "any": [
+          "attach",
+          "habit",
+          "tiny",
+          "lunch",
+          "existing"
+        ]
+      },
+      {
+        "point": "start small and build gradually",
+        "any": [
+          "gradual",
+          "gradually",
+          "goal",
+          "starting",
+          "begin",
+          "manageable",
+          "build"
+        ]
+      },
+      {
+        "point": "walking is low impact",
+        "any": [
+          "walk",
+          "walking",
+          "walks",
+          "impact",
+          "scale"
+        ]
+      }
+    ],
+    "deloads-and-injury-care": [
+      {
+        "point": "deload is planned lighter week",
+        "any": [
+          "deload",
+          "lighter",
+          "planned",
+          "reduce",
+          "half"
+        ]
+      },
+      {
+        "point": "take one when run down",
+        "any": [
+          "tired",
+          "stall",
+          "stalls",
+          "fatigued"
+        ]
+      },
+      {
+        "point": "sharp or lingering pain is a warning",
+        "any": [
+          "sharp",
+          "persistent",
+          "persistently",
+          "lingering",
+          "worsening",
+          "pain"
+        ]
+      },
+      {
+        "point": "see doctor or physiotherapist",
+        "any": [
+          "doctor",
+          "physiotherapist",
+          "physio",
+          "professional",
+          "qualified",
+          "therapist"
+        ]
+      }
+    ]
+  },
+  "aura-presence": {
+    "posture": [
+      {
+        "point": "shoulders relaxed and back",
+        "any": [
+          "shoulders",
+          "shoulder",
+          "relaxed",
+          "drop"
+        ]
+      },
+      {
+        "point": "feet shoulder width and balanced",
+        "any": [
+          "feet",
+          "width",
+          "balanced",
+          "balance",
+          "weight",
+          "stance"
+        ]
+      },
+      {
+        "point": "open posture signals ease",
+        "any": [
+          "ease",
+          "attention",
+          "uncrossed",
+          "arms"
+        ]
+      },
+      {
+        "point": "reminders build the habit",
+        "any": [
+          "reminder",
+          "reminders",
+          "habit",
+          "reset",
+          "practice",
+          "phone"
+        ]
+      }
+    ],
+    "listening": [
+      {
+        "point": "face the person and give attention",
+        "any": [
+          "face",
+          "attention",
+          "turn",
+          "focus"
+        ]
+      },
+      {
+        "point": "put away your phone",
+        "any": [
+          "phone",
+          "device",
+          "distraction",
+          "screen",
+          "silence",
+          "silent",
+          "ignore"
+        ]
+      },
+      {
+        "point": "reflect back what you heard",
+        "any": [
+          "reflect",
+          "repeat",
+          "paraphrase",
+          "summarize",
+          "heard"
+        ]
+      },
+      {
+        "point": "people feel valued when heard",
+        "any": [
+          "valued",
+          "heard",
+          "understand",
+          "understanding",
+          "misunderstandings",
+          "respected"
+        ]
+      }
+    ],
+    "calm": [
+      {
+        "point": "inhale four exhale six",
+        "any": [
+          "inhale",
+          "exhale",
+          "breathe",
+          "breath",
+          "breathing",
+          "counts"
+        ]
+      },
+      {
+        "point": "slow exhale settles the body",
+        "any": [
+          "slow",
+          "slower",
+          "settle",
+          "heart",
+          "calm",
+          "relax"
+        ]
+      },
+      {
+        "point": "pause before responding",
+        "any": [
+          "pause",
+          "pausing",
+          "respond",
+          "answer",
+          "rushing",
+          "instantly"
+        ]
+      },
+      {
+        "point": "use before presentations or tough questions",
+        "any": [
+          "presentation",
+          "question",
+          "questions",
+          "nervous",
+          "stress",
+          "control"
+        ]
+      }
+    ],
+    "body-language-signals": [
+      {
+        "point": "posture gestures expression eye contact",
+        "any": [
+          "posture",
+          "gestures",
+          "gesture",
+          "facial",
+          "expressions"
+        ]
+      },
+      {
+        "point": "open gestures and smile approachable",
+        "any": [
+          "smile",
+          "approachable",
+          "warm",
+          "warmer",
+          "relaxed"
+        ]
+      },
+      {
+        "point": "crossed arms look closed",
+        "any": [
+          "crossed",
+          "folded",
+          "arms",
+          "closed",
+          "lowered",
+          "gaze"
+        ]
+      },
+      {
+        "point": "few seconds of eye contact",
+        "any": [
+          "seconds",
+          "contact",
+          "natural",
+          "naturally",
+          "comfortable"
+        ]
+      }
+    ],
+    "first-impressions": [
+      {
+        "point": "impressions form quickly",
+        "any": [
+          "quick",
+          "quickly",
+          "moments",
+          "impression",
+          "impressions"
+        ]
+      },
+      {
+        "point": "smile hello and use their name",
+        "any": [
+          "smile",
+          "hello",
+          "name",
+          "greet",
+          "greeting",
+          "introduce"
+        ]
+      },
+      {
+        "point": "steady handshake or friendly nod",
+        "any": [
+          "handshake",
+          "steady",
+          "friendly",
+          "firm"
+        ]
+      },
+      {
+        "point": "genuine interest over impressing",
+        "any": [
+          "genuine",
+          "interest",
+          "curious",
+          "curiosity",
+          "impressive"
+        ]
+      }
+    ],
+    "small-talk-bridges": [
+      {
+        "point": "small talk finds common ground",
+        "any": [
+          "common",
+          "ground",
+          "connection",
+          "friendly",
+          "friendliness"
+        ]
+      },
+      {
+        "point": "open questions need more than yes or no",
+        "any": [
+          "question",
+          "questions",
+          "closed",
+          "elaborate"
+        ]
+      },
+      {
+        "point": "listen for a detail and follow up",
+        "any": [
+          "detail",
+          "follow",
+          "listen",
+          "mention",
+          "mentions",
+          "pick"
+        ]
+      },
+      {
+        "point": "share a little in return",
+        "any": [
+          "share",
+          "sharing",
+          "return",
+          "balanced"
+        ]
+      }
+    ],
+    "setting-boundaries": [
+      {
+        "point": "boundary states what you will do",
+        "any": [
+          "boundary",
+          "boundaries",
+          "limit",
+          "protects",
+          "clear",
+          "statement"
+        ]
+      },
+      {
+        "point": "brief kind and direct",
+        "any": [
+          "brief",
+          "kind",
+          "direct",
+          "short",
+          "calm",
+          "polite"
+        ]
+      },
+      {
+        "point": "do not over-explain or apologize",
+        "any": [
+          "explain",
+          "explanation",
+          "apologize",
+          "apology",
+          "justify",
+          "excuse"
+        ]
+      },
+      {
+        "point": "offer an alternative",
+        "any": [
+          "alternative",
+          "instead",
+          "offer",
+          "offering",
+          "monday"
+        ]
+      }
+    ],
+    "nerves-grounding": [
+      {
+        "point": "nerves are normal to handle",
+        "any": [
+          "normal",
+          "nerves",
+          "nervous",
+          "handle",
+          "natural",
+          "erase"
+        ]
+      },
+      {
+        "point": "use senses to notice present moment",
+        "any": [
+          "senses",
+          "sense",
+          "present",
+          "moment",
+          "five",
+          "notice"
+        ]
+      },
+      {
+        "point": "feel feet on the floor",
+        "any": [
+          "feet",
+          "floor",
+          "palms",
+          "pressing",
+          "press",
+          "touch"
+        ]
+      },
+      {
+        "point": "label feeling as excitement",
+        "any": [
+          "label",
+          "labeling",
+          "excitement",
+          "excited",
+          "name",
+          "naming"
+        ]
+      }
+    ],
+    "warm-conversational-voice": [
+      {
+        "point": "warmth comes through tone",
+        "any": [
+          "tone",
+          "warmth",
+          "warm",
+          "voice"
+        ]
+      },
+      {
+        "point": "slight smile softens voice",
+        "any": [
+          "smile",
+          "smiling",
+          "soften",
+          "softens",
+          "friendly"
+        ]
+      },
+      {
+        "point": "relaxed shoulders and jaw",
+        "any": [
+          "shoulders",
+          "relaxed",
+          "tension",
+          "tense",
+          "drop"
+        ]
+      },
+      {
+        "point": "pitch varies and relaxed breath",
+        "any": [
+          "pitch",
+          "flat",
+          "breath",
+          "breathe",
+          "varied",
+          "rise"
+        ]
+      }
+    ],
+    "dress-for-confidence": [
+      {
+        "point": "comfortable and well fitting",
+        "any": [
+          "comfortable",
+          "comfort",
+          "fits",
+          "fitting",
+          "ease"
+        ]
+      },
+      {
+        "point": "suits the setting",
+        "any": [
+          "setting",
+          "occasion",
+          "event",
+          "meeting",
+          "suits",
+          "appropriate"
+        ]
+      },
+      {
+        "point": "test by sitting standing moving",
+        "any": [
+          "stand",
+          "test",
+          "sitting",
+          "standing",
+          "walk",
+          "reach"
+        ]
+      },
+      {
+        "point": "keep go-to outfits ready",
+        "any": [
+          "outfit",
+          "outfits",
+          "ready",
+          "favorite",
+          "blazer",
+          "prepared"
+        ]
+      }
+    ]
+  }
+}

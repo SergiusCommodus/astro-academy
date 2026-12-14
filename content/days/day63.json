@@ -1,0 +1,48 @@
+{
+  "id": "day63",
+  "day": 63,
+  "theme": "Vivid Description",
+  "word": {
+    "term": "opportune",
+    "pos": "adj.",
+    "definition": "Happening at a good or well chosen time.",
+    "example": "She waited for an opportune moment to ask for the day off."
+  },
+  "drill": {
+    "title": "Funny but clean story",
+    "instructions": "Tell a funny story that anyone could enjoy. Set up the scene fast, build to one surprise and end on the punchline without explaining it.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Premium and deductible",
+    "explanation": "A premium is the price you pay for insurance. A deductible is the part of a loss you pay first. With a 500 dollar deductible and a 2,000 dollar repair, you pay 500 and the insurer pays 1,500.",
+    "check": {
+      "question": "A policy has a 250 dollar deductible and you have a 1,000 dollar loss. How much does the insurer pay?",
+      "options": [
+        "750",
+        "250",
+        "1,000"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Feedback that helps",
+    "explanation": "Useful feedback is specific, about the work and not the person, and points to a next step. The intro ran long, so cut it to two lines beats this is bad.",
+    "check": {
+      "question": "Which is the most useful feedback?",
+      "options": [
+        "You are always careless",
+        "Good job I guess",
+        "The summary is clear; add the cost number in line two"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 63 challenge",
+    "instructions": "Tell a clean funny story about a costly mishap, such as a broken phone or a dented car. Use the word opportune for the worst possible timing, and mention a deductible as part of the punchline."
+  }
+}

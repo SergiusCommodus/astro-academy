@@ -1,0 +1,48 @@
+{
+  "id": "day56",
+  "day": 56,
+  "theme": "Composure",
+  "word": {
+    "term": "keen",
+    "pos": "adj.",
+    "definition": "Eager, sharp or highly interested.",
+    "example": "He has a keen eye for small errors."
+  },
+  "drill": {
+    "title": "Make a clear request",
+    "instructions": "Practice asking for something at work or school. In 30 seconds, state what you need, why it matters, and the date you need it by.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Correlation versus causation",
+    "explanation": "Correlation means two things tend to move together, while causation means one actually makes the other happen. Ice cream sales and sunburns both rise in summer, yet ice cream does not cause sunburn. Hot sunny weather drives both.",
+    "check": {
+      "question": "Ice cream sales and sunburn cases rise together. What best explains this?",
+      "options": [
+        "A third factor, such as hot sunny weather",
+        "Ice cream causes sunburn",
+        "Sunburn makes people buy ice cream"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Matching tone with AI",
+    "explanation": "Tone is how writing sounds, such as formal, warm or direct. Tell AI the tone and the audience, or paste a short sample of your own writing for it to copy. Read the result aloud to check that it sounds like you.",
+    "check": {
+      "question": "How can you get AI to match your own writing voice?",
+      "options": [
+        "Ask for no tone at all",
+        "Use as many adjectives as possible",
+        "Paste a short sample of your writing and ask it to match"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 56 challenge",
+    "instructions": "Make a clear request in 40 seconds to a teacher or manager, using the word keen. Back it up with one example of correlation that is not causation."
+  }
+}

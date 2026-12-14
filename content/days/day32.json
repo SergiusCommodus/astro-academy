@@ -1,0 +1,48 @@
+{
+  "id": "day32",
+  "day": 32,
+  "theme": "Presence",
+  "word": {
+    "term": "bolster",
+    "pos": "verb",
+    "definition": "To support or strengthen something.",
+    "example": "She brought extra data to bolster her argument."
+  },
+  "drill": {
+    "title": "Eye contact triangle",
+    "instructions": "Pick three spots on a wall or three objects in the room. Tell a 45 second story and move your eyes between the spots every sentence or two, holding each for about 3 seconds, as if speaking to three people.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "science",
+    "title": "The heart and pulse",
+    "explanation": "The heart is a muscle pump with four chambers. It sends blood to the lungs to pick up oxygen and to the body to deliver it. A resting adult heart beats about 60 to 100 times per minute, so counting 18 beats in 15 seconds means 18 x 4 = 72 beats per minute.",
+    "check": {
+      "question": "You count 20 heartbeats in 15 seconds. What is the rate per minute?",
+      "options": [
+        "60",
+        "80",
+        "95"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Role prompting",
+    "explanation": "Telling AI to take a role, such as a patient math tutor, shapes its tone, vocabulary and depth. Combine the role with the task and the audience. A role does not make facts more accurate, so you still need to check them.",
+    "check": {
+      "question": "What does giving AI a role mainly change?",
+      "options": [
+        "Whether facts are guaranteed correct",
+        "The speed of the computer",
+        "The tone and depth of the answer"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 32 challenge",
+    "instructions": "Give a 45 second talk that uses the word bolster to explain why a steady pulse matters. Ask AI for a tutor style version first, then deliver it using your eye contact triangle."
+  }
+}

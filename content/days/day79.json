@@ -1,0 +1,48 @@
+{
+  "id": "day79",
+  "day": 79,
+  "theme": "Teaching",
+  "word": {
+    "term": "salient",
+    "pos": "adj.",
+    "definition": "Most noticeable or important.",
+    "example": "The salient point of the report was the sharp drop in costs."
+  },
+  "drill": {
+    "title": "Graph narrator",
+    "instructions": "Describe aloud a line graph that rises for three months, then falls. Say what the axes show and what the main takeaway is.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Reading the spread",
+    "explanation": "The bid is the highest price a buyer will pay, and the ask is the lowest price a seller will take. With a bid of $49.90 and an ask of $50.10 the spread is $0.20. A tight spread usually means the stock is easy to trade.",
+    "check": {
+      "question": "The bid is $49.90 and the ask is $50.10. What is the spread?",
+      "options": [
+        "$0.20",
+        "$0.10",
+        "$50.00"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Using silence",
+    "explanation": "After you state your price, stop talking. Silence feels long, and the other side often fills it with a concession or useful information. Count to 5 in your head before you speak again.",
+    "check": {
+      "question": "After you name your price, what often helps?",
+      "options": [
+        "Explaining it again and again",
+        "Waiting quietly",
+        "Dropping it"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 79 challenge: Narrate the spread",
+    "instructions": "Narrate a day's chart of bid and ask prices and point out the salient feature, the $0.20 spread."
+  }
+}

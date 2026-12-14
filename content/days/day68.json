@@ -1,0 +1,48 @@
+{
+  "id": "day68",
+  "day": 68,
+  "theme": "Stories That Land",
+  "word": {
+    "term": "meander",
+    "pos": "v.",
+    "definition": "To wander or wind along without a fixed path or hurry.",
+    "example": "The river meanders slowly through the green valley."
+  },
+  "drill": {
+    "title": "Childhood memory story",
+    "instructions": "Tell a story from when you were a child. Say how old you were, where you were and who was there, then one moment you can still see clearly.",
+    "seconds": 75
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Expected loss",
+    "explanation": "Expected loss is the chance of a loss times its size. A 2% chance of a 10,000 dollar loss gives 0.02 x 10,000 = 200 dollars a year. Insurers price premiums above this to cover their costs.",
+    "check": {
+      "question": "There is a 1% chance of a 5,000 dollar loss. What is the expected loss?",
+      "options": [
+        "500",
+        "5",
+        "50"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Anonymizing before you paste",
+    "explanation": "Replace names, numbers and addresses with labels like Client A before sending text to an AI tool. You still get the help, and personal details stay out.",
+    "check": {
+      "question": "Which text is safest to paste into an AI tool?",
+      "options": [
+        "Jane Roe, her home address and phone",
+        "Client A, City X, details removed",
+        "A full scan of an ID card"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 68 challenge",
+    "instructions": "Tell a childhood story that meanders, using the word meander, and end by sharing a chance you took, such as a 1 in 10 risk, then say what the expected cost would have been."
+  }
+}

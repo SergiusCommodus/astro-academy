@@ -1,0 +1,48 @@
+{
+  "id": "day40",
+  "day": 40,
+  "theme": "Delivery",
+  "word": {
+    "term": "anecdote",
+    "pos": "noun",
+    "definition": "A short, interesting story about a real event or person.",
+    "example": "He opened the talk with an anecdote about his first job."
+  },
+  "drill": {
+    "title": "Walk and talk",
+    "instructions": "Stand, then take two or three slow steps on each main point, stopping completely when you make it. Give a 60 second talk with three points, moving only between points and keeping your hands visible.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Bid and ask",
+    "explanation": "The bid is the highest price a buyer currently offers; the ask is the lowest price a seller will accept. The gap between them is the spread. If the bid is 49.90 and the ask is 50.00, the spread is 0.10. A trade happens when the two meet. General education only.",
+    "check": {
+      "question": "The bid is 24.80 and the ask is 25.00. What is the spread?",
+      "options": [
+        "0.20",
+        "0.80",
+        "25.00"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Email marketing",
+    "explanation": "Email marketing sends messages directly to people who agreed to hear from you. It costs little and you own the list. Open rate is opens divided by emails delivered, so 50 opens from 200 emails is 25%.",
+    "check": {
+      "question": "30 people open an email delivered to 150. What is the open rate?",
+      "options": [
+        "15%",
+        "20%",
+        "30%"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 40 challenge",
+    "instructions": "Open with a short anecdote about a missed sale, then walk through three points in 60 seconds: what the bid and ask are, the spread for 9.95 and 10.00, and one tip for an email subject line."
+  }
+}

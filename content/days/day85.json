@@ -1,0 +1,48 @@
+{
+  "id": "day85",
+  "day": 85,
+  "theme": "Presence",
+  "word": {
+    "term": "unbiased",
+    "pos": "adj.",
+    "definition": "Fair and not favoring one side over another.",
+    "example": "A good referee must be unbiased, even when their own team is playing."
+  },
+  "drill": {
+    "title": "Farewell speech",
+    "instructions": "Pretend you are leaving a team or class you love. Speak for 90 seconds: thank two people, share one memory, and give one piece of advice for those staying.",
+    "seconds": 90
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Combinations",
+    "explanation": "A combination counts the ways to choose items when order does not matter. Choosing 2 friends from 4 gives 4 x 3 = 12 ordered picks, but each pair is counted twice, so there are 12 / 2 = 6 pairs. The same group in a different order is still the same group.",
+    "check": {
+      "question": "How many different pairs can be chosen from 5 people?",
+      "options": [
+        "5",
+        "20",
+        "10"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "One idea per slide",
+    "explanation": "A slide is a backup for your voice, not a script. Give each slide one idea, a few words and one picture or number. If people read a crowded slide, they stop listening to you.",
+    "check": {
+      "question": "What makes a strong slide?",
+      "options": [
+        "One clear idea with few words",
+        "Every sentence you plan to say",
+        "As many charts as will fit"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 85 challenge",
+    "instructions": "In your farewell, be unbiased and thank everyone fairly, and say that from 5 people there were 10 possible pairs, so you are grateful for each pairing you had."
+  }
+}

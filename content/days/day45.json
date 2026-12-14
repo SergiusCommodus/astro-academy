@@ -1,0 +1,48 @@
+{
+  "id": "day45",
+  "day": 45,
+  "theme": "Precision",
+  "word": {
+    "term": "diverse",
+    "pos": "adj.",
+    "definition": "Made up of many different kinds.",
+    "example": "The team is diverse, with people from five countries and many backgrounds."
+  },
+  "drill": {
+    "title": "First, next, finally",
+    "instructions": "Describe how to do something you know well, such as making tea or locking up a shop, in chronological order. Use the words first, next, then and finally, and keep the steps in the right order for 60 seconds.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Solving two step equations",
+    "explanation": "A two step equation needs two reverse operations. Undo the adding or subtracting first, then undo the multiplying or dividing. For 2x + 3 = 11, subtract 3 to get 2x = 8, then divide by 2 to get x = 4.",
+    "check": {
+      "question": "Solve 3x - 4 = 14.",
+      "options": [
+        "6",
+        "10",
+        "18"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Active listening on calls",
+    "explanation": "Active listening means giving your full attention and then repeating back what you heard in your own words. It shows the customer you understood and lets them correct you before you offer a fix.",
+    "check": {
+      "question": "A customer finishes explaining a problem. What shows active listening?",
+      "options": [
+        "Start listing product features",
+        "Mention another customer's story",
+        "Repeat the problem back in your own words"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 45 challenge",
+    "instructions": "Explain in chronological order how you would solve 2x + 3 = 11 out loud. Use the word diverse once, for example about how many different problems the same steps can solve."
+  }
+}

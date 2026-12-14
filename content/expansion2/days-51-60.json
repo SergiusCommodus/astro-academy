@@ -1,0 +1,482 @@
+[
+  {
+    "id": "day51",
+    "day": 51,
+    "theme": "Influence",
+    "word": {
+      "term": "judicious",
+      "pos": "adj.",
+      "definition": "Showing good judgment and sound sense.",
+      "example": "She made a judicious choice by waiting for more information."
+    },
+    "drill": {
+      "title": "Tough question response",
+      "instructions": "Imagine a hard question like \"Why did this project run late?\" Answer it honestly in 40 seconds: own the facts, then say what you will do next.",
+      "seconds": 40
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Range and spread",
+      "explanation": "The range is the highest value minus the lowest, and it shows how spread out data is. Two groups can share the same average yet differ in spread. Scores of 60, 70 and 80 have a range of 20, while scores of 40, 70 and 100 have a range of 60, and both groups average 70.",
+      "check": {
+        "question": "Scores are 40, 55, 62 and 70. What is the range?",
+        "options": [
+          "15",
+          "30",
+          "70"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Finding the bottleneck",
+      "explanation": "A bottleneck is the slowest step in a process, and it sets the pace for the whole line. Speeding up any other step does not raise output. If a bakery bakes 50 loaves an hour but packs only 35, it can ship just 35 an hour.",
+      "check": {
+        "question": "A bakery bakes 50 loaves an hour but packs 35 an hour. How many loaves can it ship each hour?",
+        "options": [
+          "35",
+          "50",
+          "85"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 51 challenge",
+      "instructions": "Use the word judicious while answering a tough question about a slow step in a process. Name the bottleneck, then give one range-style number, such as \"between 20 and 35 an hour\"."
+    }
+  },
+  {
+    "id": "day52",
+    "day": 52,
+    "theme": "Influence",
+    "word": {
+      "term": "lucrative",
+      "pos": "adj.",
+      "definition": "Producing a lot of money or profit.",
+      "example": "He turned his hobby into a lucrative business."
+    },
+    "drill": {
+      "title": "Bridge back to your point",
+      "instructions": "Pick a topic you care about. Pretend someone asks something off track, then answer briefly and bridge back with \"What matters most here is...\" Do it 3 times in 60 seconds.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "science",
+      "title": "The water cycle",
+      "explanation": "The water cycle moves water between oceans, air and land. Heat from the Sun causes evaporation, the vapor cools and condenses into clouds, and water falls as precipitation. Much of it runs back to the sea or soaks into the ground, and then the cycle repeats.",
+      "check": {
+        "question": "Which step turns water vapor into tiny droplets that form clouds?",
+        "options": [
+          "Evaporation",
+          "Precipitation",
+          "Condensation"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Drafting an email with AI",
+      "explanation": "To draft an email, tell AI who it is for, your goal and the key facts. Ask for a short first draft, then edit it so the facts are right and it sounds like you. AI saves time on the blank page, but you still own what gets sent.",
+      "check": {
+        "question": "Which request will give the best email draft?",
+        "options": [
+          "Write an email.",
+          "Write a 4 sentence email to my landlord asking him to fix a leaking tap, in a polite tone.",
+          "Make something about a tap."
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 52 challenge",
+      "instructions": "In 45 seconds, explain the water cycle to a friend. If they ask an off-topic question, bridge back to your point. Include the word lucrative, for example by calling a clear explanation a lucrative skill."
+    }
+  },
+  {
+    "id": "day53",
+    "day": 53,
+    "theme": "Influence",
+    "word": {
+      "term": "inevitable",
+      "pos": "adj.",
+      "definition": "Certain to happen and impossible to avoid.",
+      "example": "Some delays are inevitable on a big project."
+    },
+    "drill": {
+      "title": "Polite no",
+      "instructions": "Think of a request you would rather decline. Say no in 20 seconds using three parts: a thanks, a clear no, and a helpful alternative.",
+      "seconds": 20
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Gross pay versus net pay",
+      "explanation": "Gross pay is the total you earn before anything is taken out. Net pay, or take-home pay, is what is left after items such as taxes are subtracted. If gross pay is 2,000 dollars and 300 dollars is withheld, net pay is 1,700 dollars.",
+      "check": {
+        "question": "Gross pay is 3,000 dollars and 450 dollars is taken out. What is net pay?",
+        "options": [
+          "2,550 dollars",
+          "3,450 dollars",
+          "450 dollars"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Writing a checklist",
+      "explanation": "A checklist lists the steps of a repeating task so nothing is skipped. It works best with short steps that start with an action word, in order. A 5 step opening checklist for a shop lets any employee open it the same way each day.",
+      "check": {
+        "question": "What is the main benefit of a checklist?",
+        "options": [
+          "It makes every task take longer",
+          "It replaces all training",
+          "It helps steps get done the same way every time"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 53 challenge",
+      "instructions": "Say a polite no in 30 seconds to a request to work unpaid overtime. Use the word inevitable, and mention the difference between gross and net, such as \"my take-home pay is what is left, not the gross\"."
+    }
+  },
+  {
+    "id": "day54",
+    "day": 54,
+    "theme": "Influence",
+    "word": {
+      "term": "hinder",
+      "pos": "v.",
+      "definition": "To make something slower or harder to do.",
+      "example": "Noisy rooms can hinder clear thinking."
+    },
+    "drill": {
+      "title": "Clarifying question drill",
+      "instructions": "Pretend a boss gives you a vague task, such as \"Make the report better.\" Ask three short clarifying questions about goal, audience and deadline in 30 seconds.",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Market capitalization",
+      "explanation": "Market capitalization is the total market value of a company's shares: share price times number of shares. A company with 5 million shares priced at 40 dollars has a market cap of 200 million dollars. It measures a company's size, not whether the stock is cheap or expensive.",
+      "check": {
+        "question": "A company has 5 million shares priced at 40 dollars each. What is its market capitalization?",
+        "options": [
+          "45 million dollars",
+          "200 million dollars",
+          "8 million dollars"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Editing for concision with AI",
+      "explanation": "Paste your draft and ask AI to cut it by a third without losing the key points. Compare the result with the original, because AI sometimes drops a detail you needed. A 300 word draft cut by a third lands near 200 words.",
+      "check": {
+        "question": "A 450 word draft is cut by one third. About how many words remain?",
+        "options": [
+          "300",
+          "150",
+          "350"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 54 challenge",
+      "instructions": "Ask a clarifying question about what market cap means, then answer it yourself in 45 seconds. Use the word hinder, such as \"a vague question can hinder a good answer\"."
+    }
+  },
+  {
+    "id": "day55",
+    "day": 55,
+    "theme": "Influence",
+    "word": {
+      "term": "integrity",
+      "pos": "n.",
+      "definition": "Honesty and strong moral principles.",
+      "example": "Her integrity made people trust her word."
+    },
+    "drill": {
+      "title": "Taking criticism",
+      "instructions": "Imagine someone says your presentation was too long. In 40 seconds, respond by thanking them, restating the point, and naming one change you will make.",
+      "seconds": 40
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Plate tectonics",
+      "explanation": "Earth's outer shell is broken into large moving pieces called tectonic plates. They drift a few centimeters a year, about as fast as fingernails grow. Where plates collide, pull apart or slide past each other, earthquakes and volcanoes are common.",
+      "check": {
+        "question": "About how fast do tectonic plates move?",
+        "options": [
+          "Several meters per day",
+          "Several kilometers per hour",
+          "A few centimeters per year"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Time blocking",
+      "explanation": "Time blocking means giving each task a set slot on your calendar instead of working from a loose list. Group demanding work into blocks and protect them from interruptions. For example, a 2 hour morning block for writing leaves the afternoon for email and meetings.",
+      "check": {
+        "question": "What is time blocking?",
+        "options": [
+          "Checking email every few minutes",
+          "Giving tasks set slots on your calendar",
+          "Stopping coworkers from messaging you"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 55 challenge",
+      "instructions": "Respond to the criticism \"you talk about science too fast\" in 50 seconds. Use the word integrity, and explain plate movement slowly, with one number, as proof you took the feedback."
+    }
+  },
+  {
+    "id": "day56",
+    "day": 56,
+    "theme": "Composure",
+    "word": {
+      "term": "keen",
+      "pos": "adj.",
+      "definition": "Eager, sharp or highly interested.",
+      "example": "He has a keen eye for small errors."
+    },
+    "drill": {
+      "title": "Make a clear request",
+      "instructions": "Practice asking for something at work or school. In 30 seconds, state what you need, why it matters, and the date you need it by.",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Correlation versus causation",
+      "explanation": "Correlation means two things tend to move together, while causation means one actually makes the other happen. Ice cream sales and sunburns both rise in summer, yet ice cream does not cause sunburn. Hot sunny weather drives both.",
+      "check": {
+        "question": "Ice cream sales and sunburn cases rise together. What best explains this?",
+        "options": [
+          "A third factor, such as hot sunny weather",
+          "Ice cream causes sunburn",
+          "Sunburn makes people buy ice cream"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Matching tone with AI",
+      "explanation": "Tone is how writing sounds, such as formal, warm or direct. Tell AI the tone and the audience, or paste a short sample of your own writing for it to copy. Read the result aloud to check that it sounds like you.",
+      "check": {
+        "question": "How can you get AI to match your own writing voice?",
+        "options": [
+          "Ask for no tone at all",
+          "Use as many adjectives as possible",
+          "Paste a short sample of your writing and ask it to match"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 56 challenge",
+      "instructions": "Make a clear request in 40 seconds to a teacher or manager, using the word keen. Back it up with one example of correlation that is not causation."
+    }
+  },
+  {
+    "id": "day57",
+    "day": 57,
+    "theme": "Composure",
+    "word": {
+      "term": "legitimate",
+      "pos": "adj.",
+      "definition": "Valid, reasonable or allowed by the rules.",
+      "example": "That is a legitimate concern worth discussing."
+    },
+    "drill": {
+      "title": "Respectful disagreement",
+      "instructions": "Choose a mild opinion, such as the best way to start the day. Imagine a friend disagrees and respond for 45 seconds: acknowledge their view, then give your reason.",
+      "seconds": 45
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Deductions and withholding",
+      "explanation": "A deduction is an amount that lowers the income a tax is based on. Withholding is the portion of each paycheck an employer sends toward taxes in advance. If 40,000 dollars of income has a 5,000 dollar deduction, tax is figured on 35,000 dollars.",
+      "check": {
+        "question": "Income is 50,000 dollars with a 6,000 dollar deduction. What amount is left to be taxed?",
+        "options": [
+          "56,000 dollars",
+          "44,000 dollars",
+          "6,000 dollars"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Weekly review",
+      "explanation": "A weekly review is a short, regular session to check what got done, what slipped and what comes next. Use it to clear loose notes and pick your top three priorities for the coming week. Thirty minutes every Friday is enough for most people.",
+      "check": {
+        "question": "What is a weekly review mainly for?",
+        "options": [
+          "Looking back and setting next week's priorities",
+          "Doing the hardest task of the week",
+          "Skipping daily planning forever"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 57 challenge",
+      "instructions": "Disagree respectfully in 50 seconds with the idea that a deduction means free money. Use the word legitimate and one worked number."
+    }
+  },
+  {
+    "id": "day58",
+    "day": 58,
+    "theme": "Composure",
+    "word": {
+      "term": "jeopardize",
+      "pos": "v.",
+      "definition": "To put something at risk of harm or loss.",
+      "example": "Missing the deadline could jeopardize the whole project."
+    },
+    "drill": {
+      "title": "Answer with a number",
+      "instructions": "When asked a question, lead with a number. Answer \"How long does your commute take?\" in under 30 seconds: give the number first, then one reason. Try 3 different questions.",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Weather versus climate",
+      "explanation": "Weather is what the atmosphere does over hours or days, such as rain today. Climate is the average pattern over many years, usually 30 or more. One cold day does not disprove a warming climate, just as one hot day does not prove it.",
+      "check": {
+        "question": "Which statement describes climate?",
+        "options": [
+          "It rained heavily this morning",
+          "Tomorrow will be windy",
+          "Summers in this region are usually hot and dry"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Proofreading with AI",
+      "explanation": "AI can spot typos, grammar slips and awkward sentences quickly. Ask it to list each change and explain it, so you can accept or reject them one by one. It can miss errors or alter names and numbers, so check those yourself.",
+      "check": {
+        "question": "What should you check yourself after AI proofreads your text?",
+        "options": [
+          "Whether the text got longer",
+          "Names, numbers and facts it may have changed",
+          "The font size"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 58 challenge",
+      "instructions": "Answer \"Is this month hot for the season?\" with a number first, in 40 seconds. Explain weather versus climate, and use the word jeopardize."
+    }
+  },
+  {
+    "id": "day59",
+    "day": 59,
+    "theme": "Composure",
+    "word": {
+      "term": "imminent",
+      "pos": "adj.",
+      "definition": "About to happen very soon.",
+      "example": "Dark clouds warned that rain was imminent."
+    },
+    "drill": {
+      "title": "One clear recommendation",
+      "instructions": "Someone asks what to eat tonight, watch or read. Recommend exactly one option in 30 seconds: your pick, one reason, and one honest drawback.",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Price to sales ratio",
+      "explanation": "The price to sales ratio is a company's market cap divided by its yearly revenue. A company worth 300 million dollars with 100 million dollars of sales has a ratio of 3. It is useful for firms with no profit yet, but it ignores their costs.",
+      "check": {
+        "question": "Market cap is 600 million dollars and yearly sales are 200 million dollars. What is the price to sales ratio?",
+        "options": [
+          "3",
+          "0.3",
+          "400"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Saying no to protect focus",
+      "explanation": "Every yes to a new request uses time you cannot spend on your main goals. Decline or delay requests that do not fit your priorities, and offer a later date or another person when you can. Protecting focus helps you finish important work.",
+      "check": {
+        "question": "What is a good way to protect focus when asked for an extra task?",
+        "options": [
+          "Accept everything to be nice",
+          "Ignore the message",
+          "Decline or offer a later date, based on your priorities"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 59 challenge",
+      "instructions": "Recommend one company metric to a friend in 45 seconds, with one reason. Use the word imminent, and mention the price to sales ratio with a number."
+    }
+  },
+  {
+    "id": "day60",
+    "day": 60,
+    "theme": "Composure",
+    "word": {
+      "term": "harness",
+      "pos": "v.",
+      "definition": "To control and use something for a purpose.",
+      "example": "Engineers harness wind to produce electricity."
+    },
+    "drill": {
+      "title": "Thank and acknowledge",
+      "instructions": "Thank someone who helped you in 30 seconds. Name what they did, the effect it had, and how you will use it, without using the word \"just\".",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Sampling a population",
+      "explanation": "A sample is a smaller group chosen to represent a larger population. A random sample gives everyone an equal chance of being picked, so it is less biased. Surveying only gym members about exercise would give a skewed picture of a whole town.",
+      "check": {
+        "question": "Which sample best represents a whole town?",
+        "options": [
+          "People at the town gym",
+          "Residents chosen at random from the town list",
+          "Friends of the person running the survey"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Rewriting for a new audience",
+      "explanation": "The same facts can be explained differently to a child, a manager or an expert. Tell AI the audience, reading level and length, then compare the versions. Check that simplified text is still accurate.",
+      "check": {
+        "question": "What should you tell AI when rewriting a report for new readers?",
+        "options": [
+          "Only the topic",
+          "Nothing, it will guess",
+          "The audience, reading level and length"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 60 challenge",
+      "instructions": "Thank a teacher in 60 seconds for helping you learn. Use the word harness, and explain in one sentence why a random sample is a fair way to harness data."
+    }
+  }
+]

@@ -20,7 +20,40 @@
       },
       "why": "Compounding explains why starting to save early matters so much and why debt can grow faster than people expect.",
       "example": "Suppose you put 5000 into an account that pays 7 percent a year and leave it for 10 years. The formula gives 5000 x 1.07^10, which is about 5000 x 1.967 = 9836. Simple interest on the same amount would only give 5000 + (5000 x 0.07 x 10) = 8500, so the extra 1336 comes from interest earning interest.",
-      "explain": "Explain in your own words why 1000 at 10 percent grows to more than 1200 over two years."
+      "explain": "Explain in your own words why 1000 at 10 percent grows to more than 1200 over two years.",
+      "rubric": [
+        {
+          "point": "Interest earns interest",
+          "any": [
+            "earn",
+            "itself",
+            "previous",
+            "accumul",
+            "compound",
+            "grow"
+          ]
+        },
+        {
+          "point": "Multiplied each year, not added",
+          "any": [
+            "1210",
+            "multipl",
+            "second",
+            "each",
+            "year"
+          ]
+        },
+        {
+          "point": "Beats simple interest",
+          "any": [
+            "simple",
+            "principal",
+            "base",
+            "extra",
+            "larger"
+          ]
+        }
+      ]
     },
     {
       "id": "budget-50-30-20",
@@ -37,7 +70,50 @@
       },
       "why": "A simple split gives you a quick way to see where your money is going and whether saving is getting enough room.",
       "example": "Take monthly after-tax income of 3000. The guideline suggests 1500 for needs such as rent, food and transport, 900 for wants such as dining out and hobbies, and 600 for saving and debt repayment. If your rent and bills already cost 1800, you would adjust, perhaps trimming wants to 700 so you still keep 500 or more for saving.",
-      "explain": "Describe how you would adjust the 50/30/20 shares if your needs cost more than half of your income."
+      "explain": "Describe how you would adjust the 50/30/20 shares if your needs cost more than half of your income.",
+      "rubric": [
+        {
+          "point": "Shares: needs, wants, saving",
+          "any": [
+            "needs",
+            "wants",
+            "saving",
+            "debt",
+            "half"
+          ]
+        },
+        {
+          "point": "Trim wants when needs run high",
+          "any": [
+            "trim",
+            "reduce",
+            "adjust",
+            "shrink",
+            "shift"
+          ]
+        },
+        {
+          "point": "Still protect saving",
+          "any": [
+            "saving",
+            "keep",
+            "protect",
+            "priorit",
+            "still",
+            "minimum"
+          ]
+        },
+        {
+          "point": "Guideline is flexible, not rule",
+          "any": [
+            "guideline",
+            "starting",
+            "flexib",
+            "situation",
+            "rule"
+          ]
+        }
+      ]
     },
     {
       "id": "emergency-fund",
@@ -54,7 +130,50 @@
       },
       "why": "A cash cushion keeps a surprise bill or job loss from turning into high interest debt.",
       "example": "Say your essential expenses (rent, utilities, groceries, insurance, transport) add up to 2400 a month. A three to six month target is then 3 x 2400 = 7200 up to 6 x 2400 = 14400. If you can save 300 a month, reaching the lower target takes 24 months, so you might start with a first milestone of one month, 2400.",
-      "explain": "Explain what counts as essential expenses and why an emergency fund should be easy to reach."
+      "explain": "Explain what counts as essential expenses and why an emergency fund should be easy to reach.",
+      "rubric": [
+        {
+          "point": "Essential expenses: rent, food, bills",
+          "any": [
+            "rent",
+            "utilit",
+            "grocer",
+            "insurance",
+            "transport",
+            "essential"
+          ]
+        },
+        {
+          "point": "Three to six months target",
+          "any": [
+            "three",
+            "months",
+            "target",
+            "multipl"
+          ]
+        },
+        {
+          "point": "Kept in easy-to-reach safe cash",
+          "any": [
+            "reach",
+            "cash",
+            "safe",
+            "liquid",
+            "access",
+            "quick"
+          ]
+        },
+        {
+          "point": "Covers job loss or repairs",
+          "any": [
+            "surpris",
+            "repair",
+            "unexpect",
+            "emergenc",
+            "loss"
+          ]
+        }
+      ]
     },
     {
       "id": "index-funds",
@@ -71,7 +190,39 @@
       },
       "why": "Index funds are a common low cost way to own many companies at once, so understanding them helps you read about investing with confidence.",
       "example": "Imagine a fund that tracks an index of 500 companies, and one company makes up 1 percent of the fund. If that company's stock drops 50 percent, the fund falls about 0.5 percent from that holding, which on 10000 invested is about 50. Owning only that single stock would have lost 5000, which shows how holding many companies spreads risk. This is education, not investment advice.",
-      "explain": "Explain in your own words what an index fund holds and why that spreads risk across many companies."
+      "explain": "Explain in your own words what an index fund holds and why that spreads risk across many companies.",
+      "rubric": [
+        {
+          "point": "Holds many stocks tracking an index",
+          "any": [
+            "track",
+            "index",
+            "stocks",
+            "hundreds",
+            "basket"
+          ]
+        },
+        {
+          "point": "Spreads risk across companies",
+          "any": [
+            "spread",
+            "single",
+            "diversif",
+            "small",
+            "falls",
+            "drop"
+          ]
+        },
+        {
+          "point": "Usually low fees",
+          "any": [
+            "fees",
+            "cheap",
+            "cost",
+            "expens"
+          ]
+        }
+      ]
     },
     {
       "id": "apr",
@@ -88,7 +239,50 @@
       },
       "why": "Knowing APR helps you compare loans and understand why carrying a credit card balance quietly costs so much.",
       "example": "Carry a 2000 balance for one year with no payments made. At 25 percent APR the yearly cost is roughly 2000 x 0.25 = 500 in interest, while at 5 percent it is about 2000 x 0.05 = 100. Monthly, the card charges around 25 / 12 = 2.08 percent, or about 41.67 on 2000, and paying the full statement balance each month avoids that interest.",
-      "explain": "Explain why the same balance costs much more at 25 percent APR than at 5 percent."
+      "explain": "Explain why the same balance costs much more at 25 percent APR than at 5 percent.",
+      "rubric": [
+        {
+          "point": "APR is yearly cost of borrowing",
+          "any": [
+            "yearly",
+            "borrow",
+            "cost",
+            "rate",
+            "percentage"
+          ]
+        },
+        {
+          "point": "Higher APR costs far more interest",
+          "any": [
+            "times",
+            "higher",
+            "expens",
+            "interest",
+            "percent"
+          ]
+        },
+        {
+          "point": "Carrying balance accrues charges monthly",
+          "any": [
+            "carry",
+            "balance",
+            "month",
+            "charg",
+            "time",
+            "accrue"
+          ]
+        },
+        {
+          "point": "Paying statement in full avoids interest",
+          "any": [
+            "full",
+            "statement",
+            "avoid",
+            "paying",
+            "every"
+          ]
+        }
+      ]
     },
     {
       "id": "credit-score",
@@ -105,7 +299,42 @@
       },
       "why": "Your credit score can affect loan approvals, interest rates and sometimes rental applications, so knowing what moves it helps you act on the right habits.",
       "example": "Suppose you have a 5000 total credit limit and a 1500 balance, so you are using 1500 / 5000 = 30 percent of your available credit. Paying the balance down to 500 lowers that to 10 percent, which usually helps the score. Paying every bill on time matters even more, since payment history is the largest factor.",
-      "explain": "Explain in your own words which two habits matter most for a FICO score and why."
+      "explain": "Explain in your own words which two habits matter most for a FICO score and why.",
+      "rubric": [
+        {
+          "point": "Payment history largest factor",
+          "any": [
+            "payment",
+            "history",
+            "largest",
+            "late",
+            "reliabl",
+            "bills"
+          ]
+        },
+        {
+          "point": "Keep credit utilization low",
+          "any": [
+            "utiliz",
+            "utilis",
+            "limit",
+            "available",
+            "balances",
+            "percent"
+          ]
+        },
+        {
+          "point": "Score estimates reliability to lenders",
+          "any": [
+            "repay",
+            "reliabl",
+            "lender",
+            "trust",
+            "risk",
+            "estimat"
+          ]
+        }
+      ]
     },
     {
       "id": "inflation",
@@ -122,7 +351,43 @@
       },
       "why": "Inflation quietly shrinks what your money can buy, which is why savings and investment returns are judged against it.",
       "example": "With 3 percent inflation, something that costs 100 today costs about 100 x 1.03^10 = 134 after 10 years. If your 1000 sits in an account paying 1 percent, after one year you have 1010, but what cost 1000 now costs 1030. Your balance grew, but 1010 / 1030 is only about 98 percent of your old buying power.",
-      "explain": "Explain what it means to lose purchasing power even when your account balance goes up."
+      "explain": "Explain what it means to lose purchasing power even when your account balance goes up.",
+      "rubric": [
+        {
+          "point": "Prices rise over time",
+          "any": [
+            "price",
+            "rise",
+            "increas",
+            "general",
+            "cost",
+            "time"
+          ]
+        },
+        {
+          "point": "Purchasing power falls",
+          "any": [
+            "purchas",
+            "buying",
+            "power",
+            "real",
+            "afford",
+            "worth"
+          ]
+        },
+        {
+          "point": "Balance grows slower than prices",
+          "any": [
+            "balance",
+            "earn",
+            "grew",
+            "1010",
+            "1030",
+            "paying",
+            "less"
+          ]
+        }
+      ]
     },
     {
       "id": "diversification",
@@ -139,7 +404,42 @@
       },
       "why": "Spreading money across many holdings limits the damage from any one failure, which is a basic principle behind sensible long term investing.",
       "example": "Put 10000 into one company that then falls 40 percent, and you lose 4000. Spread the same 10000 evenly over 20 companies, which is 500 each, and the same 40 percent fall costs only 200. If the whole market falls 20 percent, both portfolios lose about 2000, which shows what diversification cannot remove.",
-      "explain": "Explain which risk diversification reduces and which risk it cannot remove."
+      "explain": "Explain which risk diversification reduces and which risk it cannot remove.",
+      "rubric": [
+        {
+          "point": "Spread money across many investments",
+          "any": [
+            "spread",
+            "many",
+            "companies",
+            "different",
+            "investments",
+            "basket"
+          ]
+        },
+        {
+          "point": "Reduces single company or sector risk",
+          "any": [
+            "single",
+            "company",
+            "sector",
+            "specific",
+            "failure",
+            "fail"
+          ]
+        },
+        {
+          "point": "Cannot remove whole market risk",
+          "any": [
+            "market",
+            "whole",
+            "systemic",
+            "cannot",
+            "fall",
+            "remain"
+          ]
+        }
+      ]
     },
     {
       "id": "marginal-tax",
@@ -156,7 +456,40 @@
       },
       "why": "Understanding brackets clears up the common fear that a raise could leave you with less take-home pay.",
       "example": "Use a made up system with 10 percent on income up to 10000 and 20 percent on income above that. On 12000 of income you pay 1000 + (2000 x 0.20) = 1400. After a 1000 raise to 13000 you pay 1000 + (3000 x 0.20) = 1600, so the raise costs 200 in extra tax and you keep 800 of it.",
-      "explain": "Explain in your own words why moving into a higher bracket does not tax all of your income at the higher rate."
+      "explain": "Explain in your own words why moving into a higher bracket does not tax all of your income at the higher rate.",
+      "rubric": [
+        {
+          "point": "Progressive brackets tax slices",
+          "any": [
+            "progressive",
+            "bracket",
+            "slice",
+            "portion",
+            "threshold",
+            "tier"
+          ]
+        },
+        {
+          "point": "Higher rate applies only above threshold",
+          "any": [
+            "above",
+            "excess",
+            "extra",
+            "additional",
+            "only",
+            "portion"
+          ]
+        },
+        {
+          "point": "A raise still leaves more take-home",
+          "any": [
+            "raise",
+            "keep",
+            "1600",
+            "home"
+          ]
+        }
+      ]
     },
     {
       "id": "debt-payoff",
@@ -173,7 +506,50 @@
       },
       "why": "Choosing a payoff order can save money or keep you motivated, so knowing both methods helps you pick a plan you will stick with.",
       "example": "Say you have card A with a 500 balance at 12 percent and card B with a 4000 balance at 24 percent, and 100 extra each month after minimums. B charges about 4000 x 0.02 = 80 interest a month, while A charges about 500 x 0.01 = 5. The avalanche method sends the extra 100 to B to cut interest fastest, while the snowball method clears A first for a quick win.",
-      "explain": "Explain the difference between the avalanche and snowball methods and when you might choose each."
+      "explain": "Explain the difference between the avalanche and snowball methods and when you might choose each.",
+      "rubric": [
+        {
+          "point": "Avalanche targets highest interest rate",
+          "any": [
+            "avalanche",
+            "highest",
+            "rate",
+            "minimiz",
+            "fastest",
+            "interest"
+          ]
+        },
+        {
+          "point": "Snowball clears smallest balance first",
+          "any": [
+            "snowball",
+            "smallest",
+            "motivat",
+            "quick",
+            "clear"
+          ]
+        },
+        {
+          "point": "Avalanche saves interest; snowball motivates",
+          "any": [
+            "total",
+            "motivat",
+            "prefer",
+            "depend",
+            "momentum"
+          ]
+        },
+        {
+          "point": "Keep paying every minimum",
+          "any": [
+            "minimum",
+            "every",
+            "keep",
+            "extra",
+            "paying"
+          ]
+        }
+      ]
     },
     {
       "id": "net-worth",
@@ -199,7 +575,42 @@
           "Subtract debts"
         ],
         "caption": "Net worth equals assets minus liabilities."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Assets minus liabilities",
+          "any": [
+            "asset",
+            "liabilit",
+            "minus",
+            "subtract",
+            "debt"
+          ]
+        },
+        {
+          "point": "Savings and debt both fall equally",
+          "any": [
+            "assets",
+            "liabilit",
+            "drop",
+            "fall",
+            "reduc",
+            "1000",
+            "12500"
+          ]
+        },
+        {
+          "point": "Net worth stays the same",
+          "any": [
+            "5500",
+            "stays",
+            "unchanged",
+            "remain",
+            "same",
+            "still"
+          ]
+        }
+      ]
     },
     {
       "id": "risk-and-return",
@@ -222,7 +633,43 @@
         "before": "Gain 20 percent: 1000 becomes 1200",
         "after": "Lose 25 percent: 1200 becomes 900",
         "caption": "A big loss can erase an earlier gain and more."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Higher return comes with higher risk",
+          "any": [
+            "higher",
+            "risk",
+            "swings",
+            "volatil",
+            "safer",
+            "slower",
+            "bigger"
+          ]
+        },
+        {
+          "point": "Loss needs larger percentage gain",
+          "any": [
+            "larger",
+            "bigger",
+            "gain",
+            "recover",
+            "even",
+            "back",
+            "percentage"
+          ]
+        },
+        {
+          "point": "Smaller base after loss",
+          "any": [
+            "smaller",
+            "base",
+            "1200",
+            "remaining",
+            "lower"
+          ]
+        }
+      ]
     },
     {
       "id": "asset-allocation",
@@ -258,7 +705,50 @@
         ],
         "unit": "%",
         "caption": "A sample target mix of 60/30/10."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Divides money among stocks, bonds, cash",
+          "any": [
+            "stocks",
+            "bonds",
+            "cash",
+            "divide",
+            "categor"
+          ]
+        },
+        {
+          "point": "Assets grow at different speeds",
+          "any": [
+            "drift",
+            "speed",
+            "faster",
+            "grow",
+            "different",
+            "rise"
+          ]
+        },
+        {
+          "point": "Rebalancing shifts back to target",
+          "any": [
+            "rebalanc",
+            "target",
+            "shift",
+            "adjust",
+            "sell",
+            "back"
+          ]
+        },
+        {
+          "point": "Mix drives how bumpy results are",
+          "any": [
+            "bumpy",
+            "risk",
+            "volatil",
+            "results"
+          ]
+        }
+      ]
     },
     {
       "id": "bonds-basics",
@@ -297,7 +787,53 @@
           }
         ],
         "caption": "A 1000 bond with a 5 percent coupon and 8 year term."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Bond is a loan to borrower",
+          "any": [
+            "loan",
+            "lend",
+            "borrow",
+            "government",
+            "company",
+            "issuer"
+          ]
+        },
+        {
+          "point": "Pays coupon and returns face value",
+          "any": [
+            "coupon",
+            "interest",
+            "face",
+            "maturity",
+            "principal",
+            "return"
+          ]
+        },
+        {
+          "point": "Price falls when rates rise",
+          "any": [
+            "opposite",
+            "inverse",
+            "valuable",
+            "rates",
+            "price",
+            "older",
+            "fall"
+          ]
+        },
+        {
+          "point": "Borrower may fail to pay",
+          "any": [
+            "default",
+            "fail",
+            "risk",
+            "credit",
+            "repay"
+          ]
+        }
+      ]
     },
     {
       "id": "stock-pe-ratio",
@@ -323,7 +859,42 @@
           "P/E ratio"
         ],
         "caption": "P/E equals price divided by earnings per share."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Price divided by earnings per share",
+          "any": [
+            "price",
+            "earnings",
+            "divid",
+            "share",
+            "profit",
+            "ratio"
+          ]
+        },
+        {
+          "point": "High P/E may mean growth expectations",
+          "any": [
+            "growth",
+            "expect",
+            "faster",
+            "strong",
+            "growing",
+            "future"
+          ]
+        },
+        {
+          "point": "Compare similar companies, not a signal",
+          "any": [
+            "compar",
+            "similar",
+            "industry",
+            "clue",
+            "signal",
+            "alone"
+          ]
+        }
+      ]
     },
     {
       "id": "etf-mutual-fund-fees",
@@ -346,7 +917,42 @@
         "before": "0.10 percent fee: about 55800 after 30 years",
         "after": "1.00 percent fee: about 43200 after 30 years",
         "caption": "Same 6 percent gross return on 10000, different fees."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Expense ratio is yearly percent fee",
+          "any": [
+            "expense",
+            "ratio",
+            "fees",
+            "yearly",
+            "percent",
+            "charge"
+          ]
+        },
+        {
+          "point": "Fees compound over decades",
+          "any": [
+            "compound",
+            "decades",
+            "years",
+            "growth",
+            "reduc",
+            "cumulat"
+          ]
+        },
+        {
+          "point": "Dollar gap becomes large",
+          "any": [
+            "12600",
+            "55800",
+            "43200",
+            "difference",
+            "costs",
+            "dollar"
+          ]
+        }
+      ]
     },
     {
       "id": "401k-employer-match",
@@ -373,7 +979,53 @@
           "Money is invested"
         ],
         "caption": "How contributions and a match reach your account."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Employer adds share of contributions",
+          "any": [
+            "employer",
+            "adds",
+            "match",
+            "share",
+            "contribut",
+            "extra",
+            "free"
+          ]
+        },
+        {
+          "point": "Match has a limit or cap",
+          "any": [
+            "limit",
+            "maximum",
+            "ceiling",
+            "budget",
+            "stops",
+            "percent"
+          ]
+        },
+        {
+          "point": "Match is immediate return",
+          "any": [
+            "3600",
+            "1800",
+            "5400",
+            "immediate",
+            "gain",
+            "return"
+          ]
+        },
+        {
+          "point": "Vesting may require staying",
+          "any": [
+            "vesting",
+            "stay",
+            "yours",
+            "fully",
+            "years"
+          ]
+        }
+      ]
     },
     {
       "id": "ira-traditional-roth",
@@ -396,7 +1048,42 @@
         "before": "Traditional: tax later, 15000 left",
         "after": "Roth: tax now, 15000 left",
         "caption": "With equal tax rates, both paths end at the same amount."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Traditional: deduct now, taxed later",
+          "any": [
+            "deduct",
+            "defer",
+            "withdraw",
+            "income",
+            "later",
+            "retire"
+          ]
+        },
+        {
+          "point": "Roth: taxed now, tax free later",
+          "any": [
+            "roth",
+            "already",
+            "free",
+            "qualified",
+            "first",
+            "upfront"
+          ]
+        },
+        {
+          "point": "Choice depends on tax rates",
+          "any": [
+            "rates",
+            "depend",
+            "equal",
+            "same",
+            "versus",
+            "bracket"
+          ]
+        }
+      ]
     },
     {
       "id": "insurance-basics",
@@ -423,7 +1110,53 @@
           "Insurer pays the rest"
         ],
         "caption": "The usual order of costs on an insured bill."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Premiums transfer large-loss risk",
+          "any": [
+            "premium",
+            "insurer",
+            "risk",
+            "payments",
+            "loss",
+            "protect"
+          ]
+        },
+        {
+          "point": "Deductible is paid first",
+          "any": [
+            "deductible",
+            "before",
+            "first",
+            "1000",
+            "cover",
+            "upfront"
+          ]
+        },
+        {
+          "point": "Coinsurance shares remaining bill percentage",
+          "any": [
+            "coinsurance",
+            "percentage",
+            "share",
+            "after",
+            "remaining",
+            "split"
+          ]
+        },
+        {
+          "point": "Out-of-pocket maximum caps cost",
+          "any": [
+            "maximum",
+            "pocket",
+            "4000",
+            "ceiling",
+            "limit",
+            "stops"
+          ]
+        }
+      ]
     },
     {
       "id": "rent-vs-buy",
@@ -440,7 +1173,51 @@
       },
       "why": "Comparing total costs instead of just rent versus the mortgage payment helps you see the real price of each choice.",
       "example": "Take a 300000 home with a 20 percent down payment of 60000, leaving a 240000 loan at 6 percent. First year interest is roughly 240000 x 0.06 = 14400. Add property tax of 1.2 percent (3600), insurance of 1200 and maintenance of 1 percent (3000), for about 22200 a year, or 1850 a month, before counting equity built. If similar rent is 1700 a month, which is 20400 a year, owning costs more each month but builds equity.",
-      "explain": "Explain in your own words why the monthly mortgage payment is not the full cost of owning a home."
+      "explain": "Explain in your own words why the monthly mortgage payment is not the full cost of owning a home.",
+      "rubric": [
+        {
+          "point": "Property tax, insurance, maintenance costs",
+          "any": [
+            "property",
+            "insurance",
+            "maintenance",
+            "upkeep",
+            "repairs"
+          ]
+        },
+        {
+          "point": "Down payment ties up money",
+          "any": [
+            "down",
+            "payment",
+            "opportunity",
+            "60000",
+            "elsewhere"
+          ]
+        },
+        {
+          "point": "Mortgage payments build equity",
+          "any": [
+            "equity",
+            "build",
+            "loan",
+            "principal",
+            "paydown",
+            "ownership"
+          ]
+        },
+        {
+          "point": "Owning favors staying several years",
+          "any": [
+            "stay",
+            "several",
+            "sell",
+            "closing",
+            "transaction",
+            "costs"
+          ]
+        }
+      ]
     },
     {
       "id": "student-loans",
@@ -479,7 +1256,41 @@
           }
         ],
         "caption": "A simplified loan where interest is added at the end."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Interest accrues during school",
+          "any": [
+            "accru",
+            "builds",
+            "school",
+            "unpaid",
+            "during",
+            "while"
+          ]
+        },
+        {
+          "point": "Capitalization adds interest to balance",
+          "any": [
+            "capitaliz",
+            "capitalis",
+            "added",
+            "larger",
+            "bigger",
+            "principal"
+          ]
+        },
+        {
+          "point": "Larger balance means more interest",
+          "any": [
+            "24000",
+            "1200",
+            "start",
+            "repayment",
+            "more"
+          ]
+        }
+      ]
     },
     {
       "id": "avoiding-scams",
@@ -506,6 +1317,1073 @@
           "Report the scam"
         ],
         "caption": "A simple routine for any suspicious request."
+      },
+      "rubric": [
+        {
+          "point": "Pressure to act fast",
+          "any": [
+            "pressure",
+            "fast",
+            "rush",
+            "hurry",
+            "urgent",
+            "immediate"
+          ]
+        },
+        {
+          "point": "Guaranteed high returns",
+          "any": [
+            "guarante",
+            "promis",
+            "returns",
+            "high",
+            "good",
+            "unrealistic"
+          ]
+        },
+        {
+          "point": "Unusual payments or sharing codes",
+          "any": [
+            "gift",
+            "crypto",
+            "wire",
+            "codes",
+            "passwords",
+            "verification"
+          ]
+        },
+        {
+          "point": "Stop and verify via official number",
+          "any": [
+            "stop",
+            "contact",
+            "official",
+            "number",
+            "verify",
+            "doubt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit-reports-utilization",
+      "title": "Credit reports and utilization",
+      "body": "A credit report is a record of your credit accounts, balances, and payment history that lenders and scoring models read. Two of the biggest influences on a score are paying on time and your utilization, which is your card balances divided by your credit limits. Lower utilization generally looks safer to lenders. You can usually request your own reports and check them for errors, and disputing a mistake is a normal process.",
+      "check": {
+        "question": "Your cards have a combined limit of 5000 and a combined balance of 1500. What is your utilization?",
+        "options": [
+          "15 percent",
+          "30 percent",
+          "33 percent"
+        ],
+        "answer": 1
+      },
+      "why": "Knowing what a report holds and how utilization is measured shows you which habits lenders see and which errors are worth disputing.",
+      "example": "You have two cards with limits of 4000 and 6000, so your total limit is 10000. Balances of 1500 and 500 give 2000 / 10000 = 20 percent utilization. If you pay the balances down to 1000 in total, utilization becomes 1000 / 10000 = 10 percent.",
+      "explain": "Explain in your own words what utilization is and why paying down card balances can help your credit.",
+      "rubric": [
+        {
+          "point": "Utilization is balance divided by limit",
+          "any": [
+            "balanc",
+            "limit",
+            "divid",
+            "percent",
+            "ratio"
+          ]
+        },
+        {
+          "point": "Report records accounts and payment history",
+          "any": [
+            "report",
+            "record",
+            "histor",
+            "account",
+            "payment"
+          ]
+        },
+        {
+          "point": "Lower utilization looks safer to lenders",
+          "any": [
+            "lower",
+            "safer",
+            "lender",
+            "paying",
+            "down"
+          ]
+        },
+        {
+          "point": "Check reports and dispute errors",
+          "any": [
+            "error",
+            "dispute",
+            "check",
+            "mistak",
+            "review"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Before paydown",
+            "value": 20
+          },
+          {
+            "label": "After paydown",
+            "value": 10
+          }
+        ],
+        "unit": "%",
+        "caption": "Utilization on 10000 of total limit."
+      }
+    },
+    {
+      "id": "minimum-payment-trap",
+      "title": "The minimum payment trap",
+      "body": "Card interest is usually charged monthly at the APR divided by 12 on your balance. A minimum payment is often only slightly larger than that month's interest, so very little goes toward the balance itself. Paying only the minimum can keep you in debt for years and make you pay far more than you borrowed. Any payment above the minimum goes straight at the balance, which reduces future interest.",
+      "check": {
+        "question": "A card has a 1200 balance at 18 percent APR. About how much interest is charged for one month?",
+        "options": [
+          "1.80",
+          "216",
+          "18"
+        ],
+        "answer": 2
+      },
+      "why": "Seeing how little of a minimum payment cuts the balance explains why card debt lingers and why extra payments matter so much.",
+      "example": "You owe 2000 at 24 percent APR, so the monthly rate is 24 / 12 = 2 percent. The first month's interest is 2000 x 0.02 = 40. If the minimum payment is 50, only 50 - 40 = 10 reduces the balance, leaving 1990.",
+      "explain": "Explain in your own words why paying only the minimum on a credit card keeps the balance from shrinking much.",
+      "rubric": [
+        {
+          "point": "Interest is charged monthly on the balance",
+          "any": [
+            "month",
+            "interest",
+            "annual",
+            "rate",
+            "balanc"
+          ]
+        },
+        {
+          "point": "Minimum barely exceeds interest",
+          "any": [
+            "minimum",
+            "barely",
+            "slightly",
+            "only",
+            "little"
+          ]
+        },
+        {
+          "point": "Little of the payment reduces the balance",
+          "any": [
+            "reduc",
+            "leaving",
+            "balanc",
+            "principal",
+            "shrink"
+          ]
+        },
+        {
+          "point": "Extra payments cut future interest",
+          "any": [
+            "extra",
+            "above",
+            "more",
+            "future",
+            "lower"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Balance 2000",
+          "Interest 40",
+          "Pay 50",
+          "Balance 1990"
+        ],
+        "caption": "One month at 24 percent APR with a 50 payment."
+      }
+    },
+    {
+      "id": "mortgage-amortization",
+      "title": "Mortgages and amortization",
+      "body": "A mortgage is a loan for a home that is repaid in equal monthly payments over many years. Each payment is split between interest and principal, which is the part that reduces what you owe. Early on the balance is large, so most of each payment is interest. As the balance falls, the interest share shrinks and the principal share grows, and this schedule is called amortization.",
+      "check": {
+        "question": "A mortgage has a 120000 balance at 6 percent APR and a 720 monthly payment. How much of this month's payment is principal?",
+        "options": [
+          "120",
+          "720",
+          "600"
+        ],
+        "answer": 0
+      },
+      "why": "Understanding amortization shows why early payments barely dent the balance and why extra principal payments can save so much interest.",
+      "example": "Take a 240000 loan at 6 percent with a payment of about 1439. Month one interest is 240000 x 0.06 / 12 = 1200, so principal is 1439 - 1200 = 239. Years later, with a 150000 balance, interest is 150000 x 0.005 = 750 and principal is 1439 - 750 = 689.",
+      "explain": "Explain in your own words why the principal part of a mortgage payment grows over the years.",
+      "rubric": [
+        {
+          "point": "Payment splits into interest and principal",
+          "any": [
+            "interest",
+            "principal",
+            "split",
+            "portion",
+            "share"
+          ]
+        },
+        {
+          "point": "Early balance is large so interest dominates",
+          "any": [
+            "early",
+            "month",
+            "large",
+            "balanc",
+            "240000"
+          ]
+        },
+        {
+          "point": "Falling balance shrinks interest charge",
+          "any": [
+            "falls",
+            "years",
+            "later",
+            "150000",
+            "smaller"
+          ]
+        },
+        {
+          "point": "Principal share rises over time",
+          "any": [
+            "principal",
+            "grows",
+            "reduc",
+            "owing",
+            "later"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Month one: 1200 interest, 239 principal",
+        "after": "Years later: 750 interest, 689 principal",
+        "caption": "Same payment of 1439, different split."
+      }
+    },
+    {
+      "id": "dollar-cost-averaging",
+      "title": "Dollar-cost averaging",
+      "body": "Dollar-cost averaging means investing the same amount of money at regular intervals, no matter what the price is. Because a fixed amount buys more shares when prices are low and fewer when prices are high, your average cost per share ends up below the simple average of the prices. It does not guarantee a profit or protect against losses. Its main benefit is a steady habit that avoids trying to guess the best moment to invest.",
+      "check": {
+        "question": "You invest 200 when a share costs 20, then 200 when it costs 10. What is your average cost per share?",
+        "options": [
+          "15",
+          "About 13.33",
+          "10"
+        ],
+        "answer": 1
+      },
+      "why": "This idea turns market ups and downs into a routine, and it shows why buying a fixed amount is different from buying a fixed number of shares.",
+      "example": "You invest 100 a month for 3 months at share prices of 10, 5, and 8. You buy 10 + 20 + 12.5 = 42.5 shares for 300 total, so your average cost is 300 / 42.5 = about 7.06 per share. The simple average of the prices is (10 + 5 + 8) / 3 = about 7.67, which is higher.",
+      "explain": "Explain in your own words why a fixed monthly amount buys more shares when prices drop.",
+      "rubric": [
+        {
+          "point": "Same amount invested at regular intervals",
+          "any": [
+            "fixed",
+            "same",
+            "regular",
+            "monthly",
+            "amount"
+          ]
+        },
+        {
+          "point": "Low prices buy more shares",
+          "any": [
+            "lower",
+            "shares",
+            "more",
+            "drop",
+            "cheap"
+          ]
+        },
+        {
+          "point": "Average cost beats simple average price",
+          "any": [
+            "average",
+            "higher",
+            "below"
+          ]
+        },
+        {
+          "point": "No guarantee of profit",
+          "any": [
+            "guarantee",
+            "profit",
+            "loss",
+            "protect",
+            "risk"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Price 10",
+            "value": 10
+          },
+          {
+            "label": "Price 5",
+            "value": 20
+          },
+          {
+            "label": "Price 8",
+            "value": 12.5
+          }
+        ],
+        "unit": "sh",
+        "caption": "Shares bought with 100 at each price."
+      }
+    },
+    {
+      "id": "capital-gains",
+      "title": "Capital gains",
+      "body": "A capital gain is the profit when you sell an asset for more than your basis, which is roughly what you paid for it. A gain is only realized when you sell, so a rising price on paper is an unrealized gain. If you sell for less than your basis, you have a capital loss. Many tax systems treat gains differently from wages and may care how long you held the asset, so rules and rates vary by place and change over time.",
+      "check": {
+        "question": "You bought shares for 800 and sold them for 650. What is the result?",
+        "options": [
+          "A gain of 150",
+          "A gain of 1450",
+          "A loss of 150"
+        ],
+        "answer": 2
+      },
+      "why": "Knowing that tax usually applies at the sale helps you see the real cost of selling and why the buy price matters.",
+      "example": "You buy 50 shares at 20 each, so your basis is 50 x 20 = 1000. You sell at 31 each for 50 x 31 = 1550, giving a gain of 1550 - 1000 = 550. If a gain were taxed at 15 percent as an illustration, the tax is 550 x 0.15 = 82.50 and you keep 467.50 of the gain.",
+      "explain": "Explain in your own words the difference between an unrealized gain and a realized gain.",
+      "rubric": [
+        {
+          "point": "Gain is sale price minus basis",
+          "any": [
+            "basis",
+            "price",
+            "minus",
+            "profit",
+            "paid"
+          ]
+        },
+        {
+          "point": "Realized only when you sell",
+          "any": [
+            "sell",
+            "sold",
+            "realiz",
+            "paper",
+            "unrealiz"
+          ]
+        },
+        {
+          "point": "Selling for less is a loss",
+          "any": [
+            "loss",
+            "less",
+            "below",
+            "lower",
+            "negative"
+          ]
+        },
+        {
+          "point": "Tax rules and rates vary",
+          "any": [
+            "taxes",
+            "rules",
+            "rates",
+            "vary",
+            "held"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Buy for 1000",
+          "Price rises",
+          "Sell for 1550",
+          "Gain of 550"
+        ],
+        "caption": "The gain is realized at the sale."
+      }
+    },
+    {
+      "id": "social-security-idea",
+      "title": "How public retirement benefits work",
+      "body": "Many countries run a public retirement program funded by payroll taxes paid by current workers. Your future monthly benefit is usually based on your earnings history and the age at which you start claiming. Claiming later often means a larger monthly benefit, while claiming earlier means smaller payments for more years. Rules differ by country and change over time, so treat these benefits as one part of retirement income, not the whole plan.",
+      "check": {
+        "question": "Why might someone who claims later receive a larger monthly benefit?",
+        "options": [
+          "The program trades fewer payment years for a bigger monthly amount",
+          "Payments are always the same at any age",
+          "They paid fewer taxes while working"
+        ],
+        "answer": 0
+      },
+      "why": "Seeing benefits as a trade between size and timing helps you plan retirement income without assuming the program covers everything.",
+      "example": "Suppose a hypothetical benefit is 1000 a month at an earlier age or 1300 a month four years later. Claiming later forgoes 4 x 12 x 1000 = 48000, and each year then pays 12 x 300 = 3600 more. The break-even point is 48000 / 3600 = about 13.3 years after the later start.",
+      "explain": "Explain in your own words the trade-off between claiming retirement benefits earlier or later.",
+      "rubric": [
+        {
+          "point": "Funded by payroll taxes from workers",
+          "any": [
+            "payroll",
+            "taxes",
+            "workers",
+            "funded",
+            "earnings"
+          ]
+        },
+        {
+          "point": "Benefit depends on earnings and claiming age",
+          "any": [
+            "history",
+            "claiming",
+            "based",
+            "benefit",
+            "earnings"
+          ]
+        },
+        {
+          "point": "Later claim means bigger monthly amount",
+          "any": [
+            "later",
+            "larger",
+            "bigger",
+            "1300",
+            "month"
+          ]
+        },
+        {
+          "point": "Break-even compares years of payments",
+          "any": [
+            "break",
+            "years",
+            "forgo",
+            "trade",
+            "extra"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Claim earlier: 1000 a month",
+        "after": "Claim later: 1300 a month",
+        "caption": "Hypothetical amounts, not real benefit figures."
+      }
+    },
+    {
+      "id": "hsa-fsa",
+      "title": "HSA and FSA accounts",
+      "body": "Health savings accounts (HSAs) and flexible spending accounts (FSAs) let you set aside money for medical costs, often before income tax is applied. Because the money is not taxed as regular pay, each dollar set aside can stretch further on eligible expenses. An FSA often has a deadline to use funds, while an HSA usually requires a qualifying health plan and the balance typically stays with you from year to year. Eligibility, limits, and rules differ and change, so check the current details.",
+      "check": {
+        "question": "Which is generally true of the tax advantage of these accounts?",
+        "options": [
+          "The money is always free to spend on anything",
+          "Money set aside pre-tax avoids income tax on that amount",
+          "The government matches every dollar"
+        ],
+        "answer": 1
+      },
+      "why": "Knowing how pre-tax medical savings work helps you see the real cost of a health expense and why some funds can be lost at a deadline.",
+      "example": "Say you set aside 2000 for medical costs and your marginal tax rate is 22 percent, used here only as an illustration. The tax you avoid is 2000 x 0.22 = 440, so the 2000 effectively costs you 1560 in take-home pay. If you used a use-it-or-lose-it FSA and left 300 unspent, that 300 could be forfeited.",
+      "explain": "Explain in your own words how setting aside pre-tax money for medical costs can lower what you effectively pay.",
+      "rubric": [
+        {
+          "point": "Money set aside before income tax",
+          "any": [
+            "before",
+            "taxed",
+            "taxes",
+            "income",
+            "regular"
+          ]
+        },
+        {
+          "point": "Use for eligible medical expenses",
+          "any": [
+            "medical",
+            "eligible",
+            "health",
+            "costs",
+            "expens"
+          ]
+        },
+        {
+          "point": "Effective cost is lower after avoided tax",
+          "any": [
+            "avoid",
+            "lower",
+            "effectiv",
+            "costs",
+            "1560"
+          ]
+        },
+        {
+          "point": "FSA funds may expire",
+          "any": [
+            "unspent",
+            "forfeit",
+            "deadline",
+            "lose",
+            "expire"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Set aside 2000",
+          "Tax avoided 440",
+          "Cost in pay 1560",
+          "Pay medical bills"
+        ],
+        "caption": "Illustration at a 22 percent marginal rate."
+      }
+    },
+    {
+      "id": "saving-for-college",
+      "title": "Saving for college",
+      "body": "College costs are a large, predictable future expense, so saving a little each month for many years can ease borrowing later. Monthly deposits grow in two ways: the money you put in, and the growth that money earns over time. Starting when a child is young gives growth more years to work. Some regions offer special education savings accounts with tax benefits, but the rules, limits, and effects on financial aid vary, so check current details.",
+      "check": {
+        "question": "You deposit 100 a month for 5 years, which is 6000, and the balance reaches 6800. How much came from growth?",
+        "options": [
+          "6800",
+          "6000",
+          "800"
+        ],
+        "answer": 2
+      },
+      "why": "Splitting a savings goal into deposits and growth shows why starting early matters even when each deposit is small.",
+      "example": "Deposit 200 a month for 18 years at an assumed 6 percent annual return, which is 0.5 percent a month. That is 216 deposits totaling 200 x 216 = 43200. The balance would be about 200 x ((1.005^216 - 1) / 0.005) = about 77471, so growth supplies roughly 77471 - 43200 = 34271.",
+      "explain": "Explain in your own words why saving for college starting early can add up to more than the deposits alone.",
+      "rubric": [
+        {
+          "point": "Balance has deposits plus growth",
+          "any": [
+            "deposits",
+            "growth",
+            "grow",
+            "earns",
+            "earned"
+          ]
+        },
+        {
+          "point": "More years give growth more time",
+          "any": [
+            "years",
+            "early",
+            "start",
+            "longer",
+            "time"
+          ]
+        },
+        {
+          "point": "Small steady monthly amounts add up",
+          "any": [
+            "month",
+            "steady",
+            "small",
+            "deposits",
+            "adds"
+          ]
+        },
+        {
+          "point": "Account rules and aid effects vary",
+          "any": [
+            "rules",
+            "account",
+            "limits",
+            "financial",
+            "vary"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Deposits",
+            "value": 43200
+          },
+          {
+            "label": "Growth",
+            "value": 34271
+          }
+        ],
+        "unit": "$",
+        "caption": "About 77471 after 18 years at 6 percent."
+      }
+    },
+    {
+      "id": "budget-from-scratch",
+      "title": "Building a budget from scratch",
+      "body": "To build a budget, start with your take-home income, then list fixed costs like rent, followed by variable costs like food. In a zero-based budget, every unit of income gets a job, so income minus planned spending and saving equals zero. This does not mean spending everything. Saving and debt payments count as jobs. Review actual spending against the plan each month and adjust the categories.",
+      "check": {
+        "question": "Your income is 2500 and you have assigned 2300 to categories. In a zero-based budget, what is next?",
+        "options": [
+          "Assign the remaining 200 a job",
+          "Spend the extra 200 freely",
+          "The budget is finished"
+        ],
+        "answer": 0
+      },
+      "why": "A written plan that gives every dollar a purpose makes it easier to spot leaks and to protect saving goals before money drifts away.",
+      "example": "Take-home pay is 3000. Housing is 1100, food 400, transport 250, savings 300, and everything else (utilities 200, debt 150, fun 600) totals 950. Adding up, 1100 + 400 + 250 + 300 + 950 = 3000, so income minus assigned money is 0.",
+      "explain": "Explain in your own words what it means to give every dollar a job in a budget.",
+      "rubric": [
+        {
+          "point": "Start from take-home income",
+          "any": [
+            "income",
+            "takehome",
+            "earn",
+            "start",
+            "assigned"
+          ]
+        },
+        {
+          "point": "List fixed and variable costs",
+          "any": [
+            "housing",
+            "fixed",
+            "variable",
+            "costs",
+            "food"
+          ]
+        },
+        {
+          "point": "Income minus assigned equals zero",
+          "any": [
+            "zero",
+            "assign",
+            "minus",
+            "every",
+            "total"
+          ]
+        },
+        {
+          "point": "Saving counts as a category",
+          "any": [
+            "saving",
+            "debt",
+            "category",
+            "categories",
+            "plan"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Housing",
+            "value": 1100
+          },
+          {
+            "label": "Food",
+            "value": 400
+          },
+          {
+            "label": "Transport",
+            "value": 250
+          },
+          {
+            "label": "Savings",
+            "value": 300
+          },
+          {
+            "label": "All else",
+            "value": 950
+          }
+        ],
+        "unit": "$",
+        "caption": "A 3000 income fully assigned."
+      }
+    },
+    {
+      "id": "sinking-funds",
+      "title": "Sinking funds",
+      "body": "A sinking fund is money set aside a little at a time for a known future expense, such as annual insurance, car repairs, or gifts. Instead of being hit by a large bill at once, you divide the cost by the number of months until it is due. This turns surprise-feeling costs into a small monthly line in your budget. It is different from an emergency fund, which covers true surprises.",
+      "check": {
+        "question": "A 960 expense is due in 8 months. How much should you set aside each month?",
+        "options": [
+          "80",
+          "120",
+          "160"
+        ],
+        "answer": 1
+      },
+      "why": "Spreading predictable but irregular costs across the year keeps them from wrecking a month and from landing on a credit card.",
+      "example": "Your yearly irregular costs are car insurance 720, car repairs 480, and gifts 300. They add up to 720 + 480 + 300 = 1500 a year. Dividing by 12 gives 1500 / 12 = 125 to set aside each month in a separate account.",
+      "explain": "Explain in your own words how a sinking fund differs from an emergency fund.",
+      "rubric": [
+        {
+          "point": "Save gradually for a known expense",
+          "any": [
+            "known",
+            "gradual",
+            "little",
+            "expens",
+            "aside"
+          ]
+        },
+        {
+          "point": "Divide the cost by months until due",
+          "any": [
+            "divid",
+            "months",
+            "monthly",
+            "until",
+            "separate"
+          ]
+        },
+        {
+          "point": "Separate account keeps it organized",
+          "any": [
+            "separate",
+            "account",
+            "budget",
+            "line",
+            "aside"
+          ]
+        },
+        {
+          "point": "Emergency fund covers true surprises",
+          "any": [
+            "emergen",
+            "surpris",
+            "unexpect",
+            "differ",
+            "covers"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "List yearly costs",
+          "Total 1500",
+          "Divide by 12",
+          "Save 125 monthly"
+        ],
+        "caption": "Turning big irregular bills into small steady ones."
+      }
+    },
+    {
+      "id": "lifestyle-inflation",
+      "title": "Lifestyle inflation",
+      "body": "Lifestyle inflation, sometimes called lifestyle creep, happens when your spending rises as fast as your income. After a raise, it is easy to upgrade housing, food, and subscriptions until nothing extra is saved. The danger is that your savings rate can fall even while your pay grows. A common counter is deciding in advance how much of each raise goes to saving before habits adjust.",
+      "check": {
+        "question": "Income rises from 5000 to 5500 and your spending also rises by the full 500. How much extra do you save?",
+        "options": [
+          "250",
+          "500",
+          "0"
+        ],
+        "answer": 2
+      },
+      "why": "Raising your income only improves your finances if you decide what happens to the extra money before everyday spending absorbs it.",
+      "example": "You earn 4000, spend 3400, and save 600, a rate of 600 / 4000 = 15 percent. After a raise to 4600, spending creeps to 4300, so saving is only 300, a rate of 300 / 4600 = about 6.5 percent. If you had kept spending to 3700 and saved 900 instead, the rate would be 900 / 4600 = about 19.6 percent.",
+      "explain": "Explain in your own words why a raise can leave your savings rate lower than before.",
+      "rubric": [
+        {
+          "point": "Spending rises as fast as income",
+          "any": [
+            "spend",
+            "spending",
+            "rises",
+            "creep",
+            "upgrade"
+          ]
+        },
+        {
+          "point": "Savings rate can fall despite a raise",
+          "any": [
+            "rate",
+            "saving",
+            "fall",
+            "lower",
+            "percent"
+          ]
+        },
+        {
+          "point": "Decide the saved share of a raise early",
+          "any": [
+            "decide",
+            "raise",
+            "advance",
+            "plan",
+            "share"
+          ]
+        },
+        {
+          "point": "Higher income alone adds no savings",
+          "any": [
+            "income",
+            "extra",
+            "grows",
+            "growth",
+            "earn"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Before raise",
+            "value": 15
+          },
+          {
+            "label": "Spending creeps",
+            "value": 6.5
+          },
+          {
+            "label": "Plan ahead",
+            "value": 19.6
+          }
+        ],
+        "unit": "%",
+        "caption": "Savings rate under three choices."
+      }
+    },
+    {
+      "id": "real-returns",
+      "title": "Real vs nominal returns",
+      "body": "A nominal return is the percentage your money earns before accounting for rising prices. A real return subtracts the effect of inflation, so it measures how much your buying power actually grew. A rough shortcut is nominal minus inflation, while the exact method divides (1 + nominal) by (1 + inflation) and subtracts 1. Judging savings and investments by real returns avoids feeling richer than you are.",
+      "check": {
+        "question": "An account earns 5 percent in a year when inflation is 2 percent. About what is the real return?",
+        "options": [
+          "About 3 percent",
+          "2.5 percent",
+          "7 percent"
+        ],
+        "answer": 0
+      },
+      "why": "Comparing returns to inflation shows whether your purchasing power truly grew, which matters more than the number on the statement.",
+      "example": "You invest 10000 at a 7 percent nominal return, so you have 10700 after a year. Prices rose 3 percent, so that is worth 10700 / 1.03 = about 10388 in last year's money. The real gain is about 388, a real return of about 3.9 percent, not 7.",
+      "explain": "Explain in your own words the difference between a nominal return and a real return.",
+      "rubric": [
+        {
+          "point": "Nominal return ignores price changes",
+          "any": [
+            "nominal",
+            "before",
+            "return",
+            "percent",
+            "earns"
+          ]
+        },
+        {
+          "point": "Real return adjusts for inflation",
+          "any": [
+            "real",
+            "inflation",
+            "prices",
+            "adjust",
+            "subtract"
+          ]
+        },
+        {
+          "point": "Real return shows buying power growth",
+          "any": [
+            "buying",
+            "power",
+            "worth",
+            "gain",
+            "money"
+          ]
+        },
+        {
+          "point": "Exact method uses division",
+          "any": [
+            "divide",
+            "exact",
+            "10388",
+            "shortcut"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Nominal",
+            "value": 7
+          },
+          {
+            "label": "Inflation",
+            "value": 3
+          },
+          {
+            "label": "Real",
+            "value": 3.9
+          }
+        ],
+        "unit": "%",
+        "caption": "A 7 percent return with 3 percent inflation."
+      }
+    },
+    {
+      "id": "present-value",
+      "title": "Time value of money and present value",
+      "body": "Money today is worth more than the same amount in the future because today's money can earn interest. Present value is the amount you would need today to reach a future amount at a given growth rate. The formula is present value = future value / (1 + r)^t, where r is the rate per period and t is the number of periods. A higher rate or a longer wait makes the present value smaller.",
+      "check": {
+        "question": "How much is 1100 due in one year worth today at a 10 percent annual rate?",
+        "options": [
+          "990",
+          "1000",
+          "1210"
+        ],
+        "answer": 1
+      },
+      "why": "Present value lets you compare money at different times fairly, which matters for loans, savings goals, and offers that pay later.",
+      "example": "You want 10000 in 5 years and can earn 4 percent a year. The present value is 10000 / 1.04^5 = 10000 / 1.2167 = about 8219. Check it forward: 8219 x 1.04 five times grows to about 10000.",
+      "explain": "Explain in your own words why money received today is worth more than the same amount received later.",
+      "rubric": [
+        {
+          "point": "Money today can earn interest",
+          "any": [
+            "earn",
+            "interest",
+            "today",
+            "grow",
+            "invest"
+          ]
+        },
+        {
+          "point": "Present value discounts a future amount",
+          "any": [
+            "present",
+            "future",
+            "discount",
+            "divid",
+            "8219"
+          ]
+        },
+        {
+          "point": "Higher rate lowers present value",
+          "any": [
+            "higher",
+            "rate",
+            "smaller",
+            "lower",
+            "percent"
+          ]
+        },
+        {
+          "point": "Longer wait lowers present value",
+          "any": [
+            "longer",
+            "wait",
+            "years",
+            "time",
+            "later"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Today",
+            "what": "8219 invested at 4 percent"
+          },
+          {
+            "when": "Year 1",
+            "what": "Grows to about 8548"
+          },
+          {
+            "when": "Year 3",
+            "what": "Grows to about 9246"
+          },
+          {
+            "when": "Year 5",
+            "what": "Reaches about 10000"
+          }
+        ],
+        "caption": "Present value 8219 grows into 10000."
+      }
+    },
+    {
+      "id": "identity-theft-prevention",
+      "title": "Preventing identity theft and fraud",
+      "body": "Identity theft happens when someone uses your personal information to open accounts or make purchases as you. Good habits cut the risk: use a unique password for each account, turn on multi-factor authentication, and never share one-time codes. Review statements often so you spot unfamiliar charges early. Many regions let you freeze your credit file, which makes it harder for anyone to open new credit in your name, and acting quickly after a problem limits the damage.",
+      "check": {
+        "question": "Which habit most reduces damage when one website suffers a data breach?",
+        "options": [
+          "Reusing one strong password everywhere",
+          "Sharing codes with support callers",
+          "Using a unique password for each account"
+        ],
+        "answer": 2
+      },
+      "why": "Small routines like unique passwords and statement checks make it far harder for a thief to turn one leak into lasting financial damage.",
+      "example": "Suppose you reuse one password on 6 accounts. A breach at one site can expose all 6, while unique passwords expose only 1, which is 6 times less. Checking statements monthly means a bad charge can sit unnoticed for at most about 30 days, rather than a year.",
+      "explain": "Explain in your own words how unique passwords and regular statement reviews limit fraud damage.",
+      "rubric": [
+        {
+          "point": "Unique passwords limit breach spread",
+          "any": [
+            "unique",
+            "password",
+            "reuse",
+            "breach",
+            "expose"
+          ]
+        },
+        {
+          "point": "Multi-factor and no sharing codes",
+          "any": [
+            "factor",
+            "codes",
+            "authentic",
+            "share",
+            "verify"
+          ]
+        },
+        {
+          "point": "Regular reviews catch charges early",
+          "any": [
+            "review",
+            "statement",
+            "charges",
+            "monthly",
+            "early"
+          ]
+        },
+        {
+          "point": "Credit freeze blocks new accounts",
+          "any": [
+            "freeze",
+            "credit",
+            "accounts",
+            "block",
+            "opening"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Unique passwords",
+          "Turn on MFA",
+          "Review statements",
+          "Freeze credit file"
+        ],
+        "caption": "Layers that limit fraud."
       }
     }
   ]

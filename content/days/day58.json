@@ -1,0 +1,48 @@
+{
+  "id": "day58",
+  "day": 58,
+  "theme": "Composure",
+  "word": {
+    "term": "jeopardize",
+    "pos": "v.",
+    "definition": "To put something at risk of harm or loss.",
+    "example": "Missing the deadline could jeopardize the whole project."
+  },
+  "drill": {
+    "title": "Answer with a number",
+    "instructions": "When asked a question, lead with a number. Answer \"How long does your commute take?\" in under 30 seconds: give the number first, then one reason. Try 3 different questions.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Weather versus climate",
+    "explanation": "Weather is what the atmosphere does over hours or days, such as rain today. Climate is the average pattern over many years, usually 30 or more. One cold day does not disprove a warming climate, just as one hot day does not prove it.",
+    "check": {
+      "question": "Which statement describes climate?",
+      "options": [
+        "It rained heavily this morning",
+        "Tomorrow will be windy",
+        "Summers in this region are usually hot and dry"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Proofreading with AI",
+    "explanation": "AI can spot typos, grammar slips and awkward sentences quickly. Ask it to list each change and explain it, so you can accept or reject them one by one. It can miss errors or alter names and numbers, so check those yourself.",
+    "check": {
+      "question": "What should you check yourself after AI proofreads your text?",
+      "options": [
+        "Whether the text got longer",
+        "Names, numbers and facts it may have changed",
+        "The font size"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 58 challenge",
+    "instructions": "Answer \"Is this month hot for the season?\" with a number first, in 40 seconds. Explain weather versus climate, and use the word jeopardize."
+  }
+}

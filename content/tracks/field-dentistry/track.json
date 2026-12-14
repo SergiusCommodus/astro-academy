@@ -21,7 +21,40 @@
       },
       "why": "Dental teams write patient instructions and office communications constantly, and a clear prompt gets a usable draft faster while keeping private details out.",
       "example": "Weak prompt: 'Tell me about flossing.' Strong prompt: 'Role: dental hygienist. Task: explain flossing in 5 steps. Context: adult new patient who has never flossed. Format: numbered list at a 6th grade level.' The strong prompt names who is speaking, the job, the audience and the shape of the answer, and it includes no patient name or chart details.",
-      "explain": "Explain in your own words the four parts of a strong prompt and why a dental prompt should never include chart details."
+      "explain": "Explain in your own words the four parts of a strong prompt and why a dental prompt should never include chart details.",
+      "rubric": [
+        {
+          "point": "Role: who the AI acts as",
+          "any": [
+            "role",
+            "persona",
+            "speaker"
+          ]
+        },
+        {
+          "point": "Task, context and format named",
+          "any": [
+            "task",
+            "context",
+            "format",
+            "shape",
+            "audience",
+            "answer"
+          ]
+        },
+        {
+          "point": "Keep patient identifiers out",
+          "any": [
+            "private",
+            "identif",
+            "chart",
+            "patient",
+            "name",
+            "confiden",
+            "protect"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-draft",
@@ -38,7 +71,43 @@
       },
       "why": "Patients follow instructions better when they understand them, and AI can speed up writing plain language handouts that you then review.",
       "example": "A hygienist asks for a handout on caring for a new filling, written for a worried adult patient as 5 short bullets. The draft is friendly but vague about when to call the office. The hygienist adds the office's own guidance from their training and policy, checks the wording, and prints it with no patient names or records involved.",
-      "explain": "Explain how you would use AI to draft a patient handout and what you would check before sharing it."
+      "explain": "Explain how you would use AI to draft a patient handout and what you would check before sharing it.",
+      "rubric": [
+        {
+          "point": "Give AI role, audience, format",
+          "any": [
+            "role",
+            "prompt",
+            "audience",
+            "format",
+            "bullets",
+            "level"
+          ]
+        },
+        {
+          "point": "Never enter patient names or records",
+          "any": [
+            "never",
+            "names",
+            "records",
+            "private",
+            "identif",
+            "confiden",
+            "patient"
+          ]
+        },
+        {
+          "point": "Review and edit before sharing",
+          "any": [
+            "review",
+            "check",
+            "edit",
+            "wording",
+            "policy",
+            "approve"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-summarize",
@@ -55,7 +124,42 @@
       },
       "why": "Guidelines and studies are long, and a quick summary helps you decide what to read in full before changing a clinical routine.",
       "example": "You paste a guideline section and ask: 'Summarize in 5 bullets for a busy colleague, and note any recommendations that depend on patient risk.' The summary flattens a conditional recommendation into a simple rule. You catch this by reading the original wording and correct the summary before sharing it with the team.",
-      "explain": "Explain why an AI summary of a guideline is a starting point and describe how you would check it against the source."
+      "explain": "Explain why an AI summary of a guideline is a starting point and describe how you would check it against the source.",
+      "rubric": [
+        {
+          "point": "Summary may drop or invent details",
+          "any": [
+            "drop",
+            "invent",
+            "miss",
+            "flatten",
+            "omit",
+            "detail",
+            "wrong"
+          ]
+        },
+        {
+          "point": "Read the original source",
+          "any": [
+            "original",
+            "source",
+            "read",
+            "compare",
+            "wording",
+            "guideline"
+          ]
+        },
+        {
+          "point": "Correct before sharing with team",
+          "any": [
+            "correct",
+            "share",
+            "colleague",
+            "team",
+            "edit"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-verify",
@@ -72,7 +176,44 @@
       },
       "why": "A wrong drug interaction or treatment indication in a patient document is a real safety risk, and AI can state errors with full confidence.",
       "example": "AI drafts a patient handout and cites a study to support a claim. You cannot find the study, so you treat it as possibly invented and look up the claim in a reputable dental reference. You change the handout to match what the reference says and leave out the citation you could not confirm.",
-      "explain": "Explain what you would do when AI gives a citation or clinical statement you cannot confirm, and why."
+      "explain": "Explain what you would do when AI gives a citation or clinical statement you cannot confirm, and why.",
+      "rubric": [
+        {
+          "point": "AI can invent confident citations",
+          "any": [
+            "invent",
+            "confident",
+            "wrong",
+            "citation",
+            "fake",
+            "made",
+            "sound"
+          ]
+        },
+        {
+          "point": "Check against trusted reference",
+          "any": [
+            "trusted",
+            "reference",
+            "reputable",
+            "verify",
+            "confirm",
+            "look",
+            "check"
+          ]
+        },
+        {
+          "point": "Apply professional judgment",
+          "any": [
+            "judgment",
+            "professional",
+            "draft",
+            "decide",
+            "dosage",
+            "clinician"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-current",
@@ -89,7 +230,43 @@
       },
       "why": "Dental guidance and techniques change over time, and your license depends on meeting your state board's continuing education requirements.",
       "example": "A dentist follows updates from the American Dental Association and reads a few peer reviewed journals. They ask AI to organize a list of article titles into a reading plan by topic, then read the actual papers. They also track continuing education credits against what their state board requires.",
-      "explain": "Explain how you would stay current in dentistry and what role AI should play in that routine."
+      "explain": "Explain how you would stay current in dentistry and what role AI should play in that routine.",
+      "rubric": [
+        {
+          "point": "Follow ADA and journals",
+          "any": [
+            "american",
+            "association",
+            "journal",
+            "peer",
+            "guidance",
+            "read",
+            "follow"
+          ]
+        },
+        {
+          "point": "Meet continuing education requirements",
+          "any": [
+            "continuing",
+            "education",
+            "credit",
+            "board",
+            "state"
+          ]
+        },
+        {
+          "point": "AI organizes reading, you read sources",
+          "any": [
+            "organize",
+            "list",
+            "plan",
+            "titles",
+            "sources",
+            "actual",
+            "papers"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-privacy",
@@ -106,7 +283,41 @@
       },
       "why": "Dental records include names, dates, contact details and images, and putting them in an unapproved AI tool can breach HIPAA and patient trust.",
       "example": "Safe prompt: 'How can I explain sealants to parents of a young child in plain language?' Unsafe prompt: a pasted treatment plan with a patient's name and insurance ID, or an X-ray image with a name visible. If you are unsure whether a tool is approved, you check your office policy before using it.",
-      "explain": "Explain which dental information counts as protected and how you would decide whether something is safe to put in an AI tool."
+      "explain": "Explain which dental information counts as protected and how you would decide whether something is safe to put in an AI tool.",
+      "rubric": [
+        {
+          "point": "HIPAA protects identifiable patient information",
+          "any": [
+            "hipaa",
+            "protect",
+            "identif",
+            "names",
+            "dates",
+            "contact",
+            "face"
+          ]
+        },
+        {
+          "point": "Only approved tools",
+          "any": [
+            "approve",
+            "policy",
+            "office",
+            "tool"
+          ]
+        },
+        {
+          "point": "Images and insurance IDs are protected",
+          "any": [
+            "image",
+            "insurance",
+            "xray",
+            "face",
+            "name",
+            "visible"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-numbering",
@@ -123,7 +334,49 @@
       },
       "why": "A wrong tooth number in a chart, referral or treatment plan can lead to confusion or treatment on the wrong tooth, so numbers must always be double checked.",
       "example": "In the Universal system, tooth 1 is the upper right third molar and numbers run across the top to tooth 16, the upper left third molar. Tooth 17 is the lower left third molar, and numbers run along the bottom to tooth 32, the lower right third molar. So tooth 3 is the upper right first molar and tooth 30 is the lower right first molar. If AI gives you a number for a described tooth, you check it against your chart.",
-      "explain": "Explain how the Universal Numbering System runs around the mouth, naming the four corner teeth, and why you check AI tooth numbers."
+      "explain": "Explain how the Universal Numbering System runs around the mouth, naming the four corner teeth, and why you check AI tooth numbers.",
+      "rubric": [
+        {
+          "point": "Numbers run 1 to 32",
+          "any": [
+            "sixteen",
+            "thirty",
+            "numbered",
+            "adult",
+            "teeth"
+          ]
+        },
+        {
+          "point": "Starts upper right, ends lower right",
+          "any": [
+            "upper",
+            "right",
+            "start",
+            "begin",
+            "across",
+            "around"
+          ]
+        },
+        {
+          "point": "Corner teeth are third molars",
+          "any": [
+            "third",
+            "molar",
+            "corner",
+            "wisdom"
+          ]
+        },
+        {
+          "point": "Check AI tooth numbers against chart",
+          "any": [
+            "check",
+            "chart",
+            "verify",
+            "slip",
+            "wrong"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-consent",
@@ -140,7 +393,41 @@
       },
       "why": "Informed consent protects patients and the practice, and clear explanations help patients make decisions they understand.",
       "example": "Before a procedure, the dentist explains the diagnosis, what the treatment involves, the risks, the alternatives including doing nothing, and that the patient may decline. They may use an AI drafted plain language summary as a leave behind, after editing it to match what they actually discussed. The conversation itself, and the patient's questions, stay with the dentist.",
-      "explain": "Explain what informed consent includes and describe how you would use an AI draft without replacing the conversation with the patient."
+      "explain": "Explain what informed consent includes and describe how you would use an AI draft without replacing the conversation with the patient.",
+      "rubric": [
+        {
+          "point": "Patient understands diagnosis and treatment",
+          "any": [
+            "diagnosis",
+            "treatment",
+            "understand",
+            "procedure",
+            "explain"
+          ]
+        },
+        {
+          "point": "Risks, alternatives, right to decline",
+          "any": [
+            "risk",
+            "alternative",
+            "decline",
+            "refuse",
+            "nothing",
+            "option"
+          ]
+        },
+        {
+          "point": "Dentist keeps the conversation",
+          "any": [
+            "conversation",
+            "review",
+            "edit",
+            "dentist",
+            "patient",
+            "questions"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-iterate",
@@ -157,7 +444,42 @@
       },
       "why": "A few precise follow-ups can turn a rough AI draft into something usable, which saves time in a busy practice.",
       "example": "First prompt: 'Explain gum disease to a patient.' The reply is long and clinical. Weak follow-up: 'Make it better.' Strong follow-up: 'Rewrite as 5 bullets for a beginner, with one everyday comparison.' The strong version states the length, audience and a required example.",
-      "explain": "Explain why specific follow-ups work better than vague ones and give your own example for a dental patient handout."
+      "explain": "Explain why specific follow-ups work better than vague ones and give your own example for a dental patient handout.",
+      "rubric": [
+        {
+          "point": "First answer is a draft",
+          "any": [
+            "draft",
+            "first",
+            "improve",
+            "revise",
+            "answer"
+          ]
+        },
+        {
+          "point": "Specific follow-ups name length or audience",
+          "any": [
+            "specific",
+            "shorter",
+            "table",
+            "beginner",
+            "audience",
+            "length",
+            "example",
+            "bullet"
+          ]
+        },
+        {
+          "point": "Vague feedback gives vague results",
+          "any": [
+            "vague",
+            "better",
+            "weak",
+            "results",
+            "unclear"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-workflow",
@@ -174,7 +496,53 @@
       },
       "why": "In a busy practice, a short written checklist keeps safe AI habits consistent across the whole team, including on rushed days.",
       "example": "A practice posts a short card at the front desk and operatories: 1) Role, task, context, format. 2) No patient names, records or images. 3) Is this tool approved by the office? 4) Verify facts in a trusted reference. 5) A clinician reviews before anything reaches a patient. A new hygienist follows the card on their first day.",
-      "explain": "Write your own AI checklist for dentistry in your own words and explain why each item matters."
+      "explain": "Write your own AI checklist for dentistry in your own words and explain why each item matters.",
+      "rubric": [
+        {
+          "point": "Role, task, context, format",
+          "any": [
+            "role",
+            "task",
+            "context",
+            "format",
+            "prompt"
+          ]
+        },
+        {
+          "point": "Keep private data and images out",
+          "any": [
+            "private",
+            "identif",
+            "names",
+            "records",
+            "images",
+            "patient",
+            "data"
+          ]
+        },
+        {
+          "point": "Verify facts before use",
+          "any": [
+            "verify",
+            "facts",
+            "trusted",
+            "reference",
+            "check",
+            "clinician"
+          ]
+        },
+        {
+          "point": "Written checklist builds habits",
+          "any": [
+            "checklist",
+            "routine",
+            "habit",
+            "card",
+            "written",
+            "automatic"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-ai-treatment-plan",
@@ -201,7 +569,55 @@
           "Talk with patient"
         ],
         "caption": "AI drafts the words; the clinician owns the plan and the conversation."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Plain language for the patient",
+          "any": [
+            "plain",
+            "language",
+            "simple",
+            "level",
+            "audience",
+            "paragraph",
+            "understand"
+          ]
+        },
+        {
+          "point": "Keep identity and chart out",
+          "any": [
+            "identity",
+            "chart",
+            "private",
+            "name",
+            "patient",
+            "record"
+          ]
+        },
+        {
+          "point": "Dentist edits to match actual plan",
+          "any": [
+            "edit",
+            "clinician",
+            "dentist",
+            "review",
+            "match",
+            "recommended",
+            "discussed"
+          ]
+        },
+        {
+          "point": "No promised outcomes, prices or risks",
+          "any": [
+            "promise",
+            "price",
+            "invent",
+            "outcome",
+            "cost",
+            "result"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-ai-documentation",
@@ -218,7 +634,41 @@
       },
       "why": "Notes support patient care, billing and legal protection, and an unchecked AI error in a record can follow a patient for years.",
       "example": "Sample prompt: 'Role: dental office administrator. Task: create a blank template for a periodontal maintenance visit note, headings only. Context: no patient information; include medical history update, findings, treatment provided, home care instructions and next visit. Format: bulleted headings I can paste into our system.' The team fills in real findings by hand, so the note records what was done and no patient data went into the tool.",
-      "explain": "Explain why the clinician stays responsible for a note that AI helped write, and describe a safe way to use AI for documentation."
+      "explain": "Explain why the clinician stays responsible for a note that AI helped write, and describe a safe way to use AI for documentation.",
+      "rubric": [
+        {
+          "point": "Notes are legal records",
+          "any": [
+            "legal",
+            "record",
+            "accurate",
+            "accuracy",
+            "happened"
+          ]
+        },
+        {
+          "point": "Clinician reads, corrects and signs",
+          "any": [
+            "read",
+            "correct",
+            "sign",
+            "review",
+            "clinician",
+            "responsible"
+          ]
+        },
+        {
+          "point": "Use blank templates, no patient data",
+          "any": [
+            "blank",
+            "template",
+            "headings",
+            "checklist",
+            "wording",
+            "patient"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-ai-radiograph-privacy",
@@ -235,7 +685,52 @@
       },
       "why": "Images and charts hold more identifying detail than people expect, and one careless upload to an unapproved tool can become a reportable breach.",
       "example": "A dentist wants help describing a bone pattern seen on a patient's panoramic image. Instead of uploading the file, they type a general prompt: 'Role: oral radiology educator. Task: list features to note when describing a radiolucent area near a root tip. Context: teaching notes, no patient data. Format: 5 bullets.' The image stays in the office system and the dentist makes the diagnosis.",
-      "explain": "Explain why cropping a name is not enough to protect a radiograph, and what you would do instead before asking AI for help."
+      "explain": "Explain why cropping a name is not enough to protect a radiograph, and what you would do instead before asking AI for help.",
+      "rubric": [
+        {
+          "point": "Identifiers go beyond the name",
+          "any": [
+            "date",
+            "birth",
+            "metadata",
+            "identifier",
+            "hidden",
+            "beyond",
+            "embedded"
+          ]
+        },
+        {
+          "point": "Cropping does not de-identify",
+          "any": [
+            "crop",
+            "screenshot",
+            "guarantee",
+            "identif"
+          ]
+        },
+        {
+          "point": "Use approved tools or general text",
+          "any": [
+            "approve",
+            "general",
+            "text",
+            "question",
+            "privacy",
+            "officer",
+            "agreement"
+          ]
+        },
+        {
+          "point": "Do not upload the image",
+          "any": [
+            "upload",
+            "file",
+            "image",
+            "office",
+            "keep"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-ai-limits-bias",
@@ -252,7 +747,49 @@
       },
       "why": "Knowing where AI is weak helps you catch errors that would otherwise fall hardest on patients the tool saw least during training.",
       "example": "Sample prompt: 'Role: dental quality educator. Task: list 5 ways an AI caries detection tool could perform unevenly. Context: staff training session, no vendor named. Format: bullets with a one line reason each, and mark any point you are unsure about.' The team then checks each point against published evaluations before changing how they use the tool.",
-      "explain": "Explain two ways AI can be biased or wrong in dentistry and how you would guard against each."
+      "explain": "Explain two ways AI can be biased or wrong in dentistry and how you would guard against each.",
+      "rubric": [
+        {
+          "point": "Underrepresented groups get uneven results",
+          "any": [
+            "data",
+            "train",
+            "underrepresent",
+            "group",
+            "uneven",
+            "bias",
+            "unevenly"
+          ]
+        },
+        {
+          "point": "May be outdated or generic",
+          "any": [
+            "outdated",
+            "generic",
+            "stale"
+          ]
+        },
+        {
+          "point": "Sounds sure when wrong",
+          "any": [
+            "sure",
+            "confident",
+            "wrong",
+            "sound"
+          ]
+        },
+        {
+          "point": "Verify in trusted reference",
+          "any": [
+            "verify",
+            "check",
+            "trusted",
+            "reference",
+            "unsure",
+            "evaluation"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-ai-evidence-search",
@@ -279,7 +816,52 @@
           "Read and appraise"
         ],
         "caption": "AI helps with the search plan; you read the real sources."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Frame clear clinical question",
+          "any": [
+            "question",
+            "patient",
+            "intervention",
+            "comparison",
+            "outcome",
+            "terms"
+          ]
+        },
+        {
+          "point": "AI may invent citations",
+          "any": [
+            "invent",
+            "citation",
+            "fake",
+            "cannot",
+            "trust"
+          ]
+        },
+        {
+          "point": "Prefer systematic reviews and trials",
+          "any": [
+            "systematic",
+            "review",
+            "randomized",
+            "trial",
+            "stronger",
+            "evidence"
+          ]
+        },
+        {
+          "point": "Check PubMed and read the paper",
+          "any": [
+            "pubmed",
+            "abstract",
+            "methods",
+            "paper",
+            "read",
+            "search"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-caries-process",
@@ -308,7 +890,49 @@
           "Minerals return"
         ],
         "caption": "Each cycle either loses or regains mineral."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Balance of demineralization and remineralization",
+          "any": [
+            "demineraliz",
+            "remineraliz",
+            "mineral",
+            "balance",
+            "dynamic"
+          ]
+        },
+        {
+          "point": "Bacteria turn sugar into acid",
+          "any": [
+            "bacteria",
+            "sugar",
+            "acid",
+            "plaque",
+            "ferment"
+          ]
+        },
+        {
+          "point": "Protective factors tip balance back",
+          "any": [
+            "saliva",
+            "fluoride",
+            "protect",
+            "recover"
+          ]
+        },
+        {
+          "point": "Risk factors: frequent sugar, poor plaque control",
+          "any": [
+            "frequent",
+            "sugar",
+            "exposure",
+            "plaque",
+            "risk",
+            "salivary"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-perio-probing",
@@ -344,7 +968,50 @@
         ],
         "unit": "mm",
         "caption": "Attachment loss = probing depth + recession."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Probing depth: margin to pocket base",
+          "any": [
+            "probing",
+            "depth",
+            "margin",
+            "sulcus",
+            "pocket",
+            "millimeter"
+          ]
+        },
+        {
+          "point": "Attachment loss adds recession",
+          "any": [
+            "attachment",
+            "recession",
+            "cementoenamel",
+            "loss"
+          ]
+        },
+        {
+          "point": "Depth alone misses lost support",
+          "any": [
+            "support",
+            "lost",
+            "bone",
+            "same",
+            "depth",
+            "alone"
+          ]
+        },
+        {
+          "point": "Record both to stage disease",
+          "any": [
+            "stage",
+            "staging",
+            "radiograph",
+            "both",
+            "record"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-tooth-surfaces",
@@ -361,7 +1028,39 @@
       },
       "why": "Clear surface names prevent charting errors, and wrong surfaces in a plan or referral can mean the wrong tooth area is treated.",
       "example": "A chart entry reads 'tooth 19, MOD composite.' Tooth 19 is the lower left first molar, and the entry means a filling covering the mesial, occlusal and distal surfaces. If AI drafted a plan that said 'DO,' you would catch that the mesial surface is missing and correct it against the chart before the plan goes any further.",
-      "explain": "Explain what MOD means and describe how mesial, distal, buccal and lingual relate to the mouth."
+      "explain": "Explain what MOD means and describe how mesial, distal, buccal and lingual relate to the mouth.",
+      "rubric": [
+        {
+          "point": "Mesial toward midline, distal away",
+          "any": [
+            "mesial",
+            "distal",
+            "midline",
+            "toward",
+            "away"
+          ]
+        },
+        {
+          "point": "Buccal cheek, lingual tongue",
+          "any": [
+            "buccal",
+            "lingual",
+            "cheek",
+            "tongue",
+            "facial",
+            "palatal"
+          ]
+        },
+        {
+          "point": "MOD means mesial, occlusal, distal",
+          "any": [
+            "occlusal",
+            "chewing",
+            "filling",
+            "surfaces"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-radiograph-types",
@@ -378,7 +1077,48 @@
       },
       "why": "Choosing the right image gets the answer you need while limiting radiation, and it helps you understand what each image can and cannot show.",
       "example": "A patient reports pain on biting at tooth 30. A bitewing shows the crown and the crest of the bone but cuts off the root tip, so the dentist takes a periapical to see the apex and the bone around it. A panoramic image would show the whole jaw but with less detail of this one tooth.",
-      "explain": "Explain what bitewing, periapical and panoramic images are each best for, and why one image type is not enough for every question."
+      "explain": "Explain what bitewing, periapical and panoramic images are each best for, and why one image type is not enough for every question.",
+      "rubric": [
+        {
+          "point": "Bitewing shows crowns and between teeth",
+          "any": [
+            "bitewing",
+            "crown",
+            "caries",
+            "between",
+            "back"
+          ]
+        },
+        {
+          "point": "Periapical shows root and surrounding bone",
+          "any": [
+            "periapical",
+            "root",
+            "apex",
+            "bone"
+          ]
+        },
+        {
+          "point": "Panoramic gives whole-jaw overview",
+          "any": [
+            "panoramic",
+            "overview",
+            "both",
+            "whole"
+          ]
+        },
+        {
+          "point": "Pick by patient need, low exposure",
+          "any": [
+            "need",
+            "exposure",
+            "question",
+            "pick",
+            "select",
+            "different"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-standard-precautions",
@@ -405,7 +1145,52 @@
           "Store"
         ],
         "caption": "Reprocessing heat tolerant instruments."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Treat every patient as potentially infectious",
+          "any": [
+            "every",
+            "patient",
+            "blood",
+            "saliva",
+            "infectious",
+            "same",
+            "assume"
+          ]
+        },
+        {
+          "point": "Hand hygiene and protective equipment",
+          "any": [
+            "hand",
+            "gloves",
+            "mask",
+            "eyewear",
+            "protective"
+          ]
+        },
+        {
+          "point": "Clean, package, sterilize instruments",
+          "any": [
+            "clean",
+            "package",
+            "sterilize",
+            "sterilization",
+            "instrument",
+            "disinfect"
+          ]
+        },
+        {
+          "point": "Monitor sterilization with spore tests",
+          "any": [
+            "spore",
+            "indicator",
+            "biological",
+            "monitor",
+            "test"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-fluoride-mechanisms",
@@ -427,7 +1212,50 @@
         "type": "beforeAfter",
         "before": "Acid attack: enamel loses mineral",
         "after": "Fluoride present: mineral returns, stronger crystal"
-      }
+      },
+      "rubric": [
+        {
+          "point": "Works topically on tooth surface",
+          "any": [
+            "topical",
+            "surface",
+            "mouth",
+            "saliva",
+            "plaque"
+          ]
+        },
+        {
+          "point": "Helps minerals return after acid",
+          "any": [
+            "remineraliz",
+            "mineral",
+            "return",
+            "recover",
+            "regain"
+          ]
+        },
+        {
+          "point": "Makes enamel more acid resistant",
+          "any": [
+            "resistant",
+            "crystal",
+            "built",
+            "stronger",
+            "harder"
+          ]
+        },
+        {
+          "point": "Daily regular exposure matters",
+          "any": [
+            "daily",
+            "regular",
+            "toothpaste",
+            "twice",
+            "steady",
+            "brush"
+          ]
+        }
+      ]
     },
     {
       "id": "dent-oral-cancer-screening",
@@ -454,7 +1282,962 @@
           "Refer if persistent"
         ],
         "caption": "Screening and follow up at a routine visit."
+      },
+      "rubric": [
+        {
+          "point": "Visual and hands-on exam of mouth and neck",
+          "any": [
+            "exam",
+            "tongue",
+            "floor",
+            "palate",
+            "lips",
+            "neck",
+            "lymph",
+            "visual"
+          ]
+        },
+        {
+          "point": "Warning signs: non-healing sore or patch",
+          "any": [
+            "sore",
+            "heal",
+            "patch",
+            "lump",
+            "ulcer",
+            "white"
+          ]
+        },
+        {
+          "point": "Persisting lesion needs follow-up referral",
+          "any": [
+            "persist",
+            "weeks",
+            "follow",
+            "referral",
+            "dentist"
+          ]
+        },
+        {
+          "point": "Biopsy confirms and document findings",
+          "any": [
+            "biopsy",
+            "document",
+            "confirm",
+            "record"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dent-ai-recall-messages",
+      "title": "AI for recall and reminder messages",
+      "body": "Recall and reminder messages bring patients back for hygiene visits and follow up on unfinished care. AI can draft a friendly template in several tones and reading levels, which saves front desk time. The message should be generic, with merge fields filled by the practice software and no clinical details in the prompt. Staff review the text for accuracy, check that it fits the practice's consent rules for texts and email, and make sure it does not pressure or shame anyone.",
+      "check": {
+        "question": "Which belongs in the prompt used to draft a reminder template?",
+        "options": [
+          "The patient's name and last treatment",
+          "A generic description of the audience and tone",
+          "The patient's phone number"
+        ],
+        "answer": 1
+      },
+      "why": "A reusable template saves staff time and protects privacy because personal details are added only by the practice system, never typed into an AI tool.",
+      "example": "Sample prompt: 'Role: front desk coordinator at a family dental office. Task: write a text reminder for a routine cleaning visit. Context: adult patients who are about 6 months since the last visit; use a warm tone, no guilt, no prices, no health claims. Format: under 40 words with a placeholder for [first name] and [date], plus a second version in a more formal tone.' Staff check both versions and load the better one into the reminder software.",
+      "explain": "Explain how you would use AI to draft a reminder template and what you would keep out of the prompt.",
+      "rubric": [
+        {
+          "point": "Keep identifiers out of prompt",
+          "any": [
+            "name",
+            "private",
+            "identif",
+            "personal",
+            "generic"
+          ]
+        },
+        {
+          "point": "Use placeholders",
+          "any": [
+            "placeholder",
+            "template",
+            "merge",
+            "fields"
+          ]
+        },
+        {
+          "point": "Staff review before use",
+          "any": [
+            "review",
+            "check",
+            "staff",
+            "accur"
+          ]
+        },
+        {
+          "point": "Match tone to audience",
+          "any": [
+            "tone",
+            "warm",
+            "audience",
+            "formal",
+            "guilt"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Write generic prompt",
+          "AI drafts template",
+          "Staff review",
+          "Load into system"
+        ],
+        "caption": "Personal details are added by the practice system, not the AI tool."
       }
+    },
+    {
+      "id": "dent-ai-prior-auth",
+      "title": "AI for prior authorization letters",
+      "body": "Some treatments need prior authorization, where the payer asks for a written justification before agreeing to cover them. AI can help structure a letter so it is clear and complete, but the clinical facts must come from the chart and the clinician. Use a template with blanks for diagnosis, findings and attachments, and let a trained team member fill them in inside the secure practice system. The clinician verifies every statement, and the letter should cite only what is documented, never invented findings or guaranteed outcomes.",
+      "check": {
+        "question": "What should the clinician do with an AI drafted authorization letter?",
+        "options": [
+          "Send it unchanged to save time",
+          "Delete the diagnosis so the payer cannot object",
+          "Verify each clinical statement against the chart before it goes out"
+        ],
+        "answer": 2
+      },
+      "why": "Payers decide on documented facts, so an AI letter that sounds convincing but includes a wrong or invented finding can delay care or create liability.",
+      "example": "Sample prompt: 'Role: dental insurance coordinator. Task: write a template for a prior authorization letter for a crown on a tooth with a large fracture. Context: leave blanks for [tooth number], [findings], [radiograph date] and [clinician name]; do not invent clinical details or promise approval. Format: opening line, 3 short paragraphs with headings for findings, rationale and attachments, and a closing line.' The coordinator fills the blanks from the chart and the dentist signs after checking the facts.",
+      "explain": "Explain how AI can help with a prior authorization letter and which facts must come from the chart.",
+      "rubric": [
+        {
+          "point": "Use template with blanks",
+          "any": [
+            "template",
+            "blanks",
+            "structure",
+            "placeholder"
+          ]
+        },
+        {
+          "point": "Facts come from the chart",
+          "any": [
+            "chart",
+            "documented",
+            "findings",
+            "facts"
+          ]
+        },
+        {
+          "point": "Clinician verifies and signs",
+          "any": [
+            "clinician",
+            "verifies",
+            "signs",
+            "dentist"
+          ]
+        },
+        {
+          "point": "Do not invent or promise",
+          "any": [
+            "invented",
+            "promise",
+            "approval",
+            "guaranteed"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Template with blanks",
+          "Fill from chart",
+          "Clinician verifies",
+          "Submit with images"
+        ],
+        "caption": "AI shapes the letter; the chart supplies the facts."
+      }
+    },
+    {
+      "id": "dent-ai-transparency",
+      "title": "Being open about AI use with patients",
+      "body": "Patients are entitled to honest information about how their care and their data are handled. If an AI tool is used for scheduling, note drafting or radiograph analysis, the practice should say so in plain language and explain who still makes the decisions. Many regions have rules on consent for data sharing, so check your privacy policy and any vendor agreement. A good disclosure names the tool's purpose, confirms a clinician reviews the output, and lets patients ask questions or decline where that is possible.",
+      "check": {
+        "question": "What is the main point of telling patients that AI is used in the practice?",
+        "options": [
+          "It lets patients make informed choices and keeps trust",
+          "It lets the practice avoid responsibility for errors",
+          "It is only needed when the AI is wrong"
+        ],
+        "answer": 0
+      },
+      "why": "Open disclosure supports informed consent and trust, and it shows that a clinician, not software, remains responsible for care decisions.",
+      "example": "Sample prompt: 'Role: patient communication writer for a dental practice. Task: draft a 3 sentence notice about our use of an AI tool that helps transcribe visit notes. Context: a clinician always reviews and signs the note; patients may ask questions or request that the tool not be used; do not mention any specific vendor. Format: plain language at a 6th grade level, suitable for a waiting room sign.' The practice owner edits the notice to match the real vendor agreement and privacy policy.",
+      "explain": "Explain what a good AI disclosure to patients includes and why it matters.",
+      "rubric": [
+        {
+          "point": "Say what tool does",
+          "any": [
+            "purpose",
+            "tool",
+            "transcribe",
+            "notes"
+          ]
+        },
+        {
+          "point": "Clinician still responsible",
+          "any": [
+            "clinician",
+            "reviews",
+            "signs",
+            "decisions"
+          ]
+        },
+        {
+          "point": "Patients can ask or decline",
+          "any": [
+            "questions",
+            "decline",
+            "request",
+            "possible"
+          ]
+        },
+        {
+          "point": "Matches policy and agreements",
+          "any": [
+            "policy",
+            "vendor",
+            "agreement",
+            "privacy"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "AI used, patient unaware",
+        "after": "AI used, patient informed"
+      }
+    },
+    {
+      "id": "dent-ai-chart-audit",
+      "title": "AI for chart audits and quality checks",
+      "body": "Practices often review charts to find missing items such as consent forms, updated medical histories or periodontal charting. AI can help design a checklist or write a scoring sheet, and it can summarize patterns from de-identified data. Do not paste full records into a public tool. Remove names, birth dates, record numbers and other identifiers first, or use a tool approved under your privacy agreement. Treat any finding as a lead for a human reviewer, because AI can misread abbreviations and local conventions.",
+      "check": {
+        "question": "What should happen before chart data is given to an AI tool for an audit?",
+        "options": [
+          "The chart is shortened to save space",
+          "Identifiers are removed or an approved tool is used",
+          "The patient is asked to proofread it"
+        ],
+        "answer": 1
+      },
+      "why": "Audits improve safety and documentation, but they must not expose patient identities or rely on AI readings that nobody has checked.",
+      "example": "Sample prompt: 'Role: dental practice quality coordinator. Task: build a 10 item checklist for auditing new patient charts. Context: items should cover medical history update, consent, radiograph record, periodontal charting and treatment plan; no patient data will be shared. Format: table with columns for item, what to look for and a yes or no box.' The team tests the checklist on 20 charts, finds that 3 lack a signed consent, and fixes the intake workflow.",
+      "explain": "Explain how AI can support a chart audit and how you would protect patient privacy while doing it.",
+      "rubric": [
+        {
+          "point": "Remove identifiers first",
+          "any": [
+            "identifiers",
+            "names",
+            "remove",
+            "privacy"
+          ]
+        },
+        {
+          "point": "Use checklist or template",
+          "any": [
+            "checklist",
+            "table",
+            "items",
+            "columns"
+          ]
+        },
+        {
+          "point": "Human reviews findings",
+          "any": [
+            "human",
+            "reviewer",
+            "team",
+            "tests"
+          ]
+        },
+        {
+          "point": "AI can misread charts",
+          "any": [
+            "misread",
+            "abbreviations",
+            "conventions",
+            "lead"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dent-eruption-patterns",
+      "title": "Tooth eruption patterns",
+      "body": "Children have 20 primary teeth, and the first, usually a lower central incisor, commonly appears around 6 months of age. Most primary teeth are in place by about age 3. The first permanent molars and lower central incisors usually arrive around age 6, and the mixed dentition stage follows as primary teeth are shed. Adults have 32 permanent teeth including four third molars, which often emerge between about 17 and 21 years if at all. Timing varies widely between children, so large delays call for assessment rather than a fixed deadline.",
+      "check": {
+        "question": "A 7 year old has a first permanent molar but no obvious baby tooth was lost behind it. What is the best explanation?",
+        "options": [
+          "The child has an extra tooth",
+          "Something is wrong with the permanent teeth",
+          "First permanent molars erupt behind the primary teeth and do not replace any"
+        ],
+        "answer": 2
+      },
+      "why": "Knowing normal timing helps you reassure families, spot true delays and explain why some teeth appear without any baby tooth falling out first.",
+      "example": "A parent asks why their 6 year old has a new tooth at the back of the mouth but has not lost any baby teeth there. The hygienist explains that the first permanent molars emerge behind the last primary molars at about age 6, so they replace nothing. With 20 primary teeth and 32 permanent teeth, 12 permanent teeth, the molars, have no primary predecessor.",
+      "explain": "Explain the general timing of primary and permanent tooth eruption and why timing varies.",
+      "rubric": [
+        {
+          "point": "Primary teeth start near six months",
+          "any": [
+            "primary",
+            "months",
+            "incisor",
+            "teeth"
+          ]
+        },
+        {
+          "point": "First permanent molars near age six",
+          "any": [
+            "molars",
+            "permanent",
+            "behind",
+            "mixed"
+          ]
+        },
+        {
+          "point": "Third molars come late",
+          "any": [
+            "third",
+            "adults",
+            "years",
+            "emerge"
+          ]
+        },
+        {
+          "point": "Timing varies between children",
+          "any": [
+            "varies",
+            "widely",
+            "delays",
+            "assessment"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "About 6 months",
+            "what": "First primary tooth"
+          },
+          {
+            "when": "About 3 years",
+            "what": "Primary set complete"
+          },
+          {
+            "when": "About 6 years",
+            "what": "First permanent molars"
+          },
+          {
+            "when": "About 12 years",
+            "what": "Second molars"
+          },
+          {
+            "when": "17 to 21 years",
+            "what": "Third molars, if present"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dent-gingivitis-periodontitis",
+      "title": "Gingivitis versus periodontitis",
+      "body": "Gingivitis is inflammation of the gums caused by plaque, with redness, swelling and bleeding but no loss of attachment, and it is reversible with good plaque control. Periodontitis involves loss of the supporting tissues, shown by clinical attachment loss and bone loss on radiographs, and that loss is not regained by home care alone. Gingivitis can precede periodontitis, but not every case progresses. Risk modifiers include smoking, poorly controlled diabetes and genetics, and the dentist diagnoses and stages the disease.",
+      "check": {
+        "question": "Which finding most clearly separates periodontitis from gingivitis?",
+        "options": [
+          "Loss of clinical attachment and bone",
+          "Red and swollen gums",
+          "Bleeding when probed"
+        ],
+        "answer": 0
+      },
+      "why": "Telling the two apart decides whether the plan is better home care and a cleaning or active periodontal therapy and long term maintenance.",
+      "example": "Patient A has bleeding at 40 percent of sites, probing depths of 2 to 3 mm and no attachment loss or bone loss on radiographs. Patient B has bleeding, 6 mm pockets and 3 mm of attachment loss with visible bone loss. Patient A has gingivitis that can return to health with better plaque control, while Patient B has periodontitis that needs periodontal treatment and regular maintenance.",
+      "explain": "Explain how gingivitis and periodontitis differ and which findings tell them apart.",
+      "rubric": [
+        {
+          "point": "Gingivitis is reversible",
+          "any": [
+            "reversible",
+            "gingivitis",
+            "health",
+            "return"
+          ]
+        },
+        {
+          "point": "Periodontitis loses attachment",
+          "any": [
+            "attachment",
+            "periodontitis",
+            "supporting",
+            "loss"
+          ]
+        },
+        {
+          "point": "Bone loss on radiographs",
+          "any": [
+            "bone",
+            "radiographs",
+            "visible",
+            "periodontitis"
+          ]
+        },
+        {
+          "point": "Risk modifiers matter",
+          "any": [
+            "smoking",
+            "diabetes",
+            "genetics",
+            "modifiers"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Gingivitis: inflamed, reversible",
+        "after": "Periodontitis: attachment lost"
+      }
+    },
+    {
+      "id": "dent-pulpal-diagnosis",
+      "title": "Pulpal and periapical diagnosis terms",
+      "body": "Endodontic diagnosis names the pulp and the tissues around the root tip separately. Pulpal terms include normal pulp, reversible pulpitis, irreversible pulpitis and pulp necrosis. Reversible pulpitis causes brief sensitivity that fades quickly once the stimulus is removed, while irreversible pulpitis often brings lingering pain or spontaneous pain. Periapical terms include symptomatic or asymptomatic apical periodontitis and acute or chronic apical abscess. Clinicians combine history, cold and percussion tests, palpation and radiographs, because no single test is definitive.",
+      "check": {
+        "question": "A tooth reacts to cold and the pain stops within seconds of removing it. This most suggests which pulpal term?",
+        "options": [
+          "Pulp necrosis",
+          "Reversible pulpitis",
+          "Acute apical abscess"
+        ],
+        "answer": 1
+      },
+      "why": "Precise terms let the team communicate clearly, document accurately and choose between monitoring, a restoration or root canal treatment.",
+      "example": "A patient reports a sharp twinge with cold that lasts 2 to 3 seconds, and percussion is normal. The dentist records reversible pulpitis with normal apical tissues and treats the cause, for example a leaking restoration. If the pain instead lingered for 30 seconds or woke the patient at night, the dentist would consider irreversible pulpitis and discuss endodontic treatment.",
+      "explain": "Explain the difference between reversible and irreversible pulpitis and the tests used to reach a diagnosis.",
+      "rubric": [
+        {
+          "point": "Reversible pain fades quickly",
+          "any": [
+            "reversible",
+            "brief",
+            "seconds",
+            "fades"
+          ]
+        },
+        {
+          "point": "Irreversible lingers or spontaneous",
+          "any": [
+            "irreversible",
+            "lingering",
+            "spontaneous",
+            "lingered"
+          ]
+        },
+        {
+          "point": "Pulpal and periapical separate",
+          "any": [
+            "periapical",
+            "apical",
+            "pulpal",
+            "abscess"
+          ]
+        },
+        {
+          "point": "Several tests combined",
+          "any": [
+            "cold",
+            "percussion",
+            "radiographs",
+            "palpation"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "History",
+          "Cold and percussion",
+          "Radiograph",
+          "Make diagnosis"
+        ],
+        "caption": "Combine findings; no single test decides."
+      }
+    },
+    {
+      "id": "dent-restorative-choice",
+      "title": "Reasoning about restorative material choice",
+      "body": "Choosing a restorative material starts with the tooth and the patient, not the product. Key questions are how much load the restoration will bear, how large it is, whether moisture can be controlled, how important appearance is, and how high the patient's caries risk is. Composite resin is versatile and tooth colored but sensitive to moisture and technique. Glass ionomer bonds chemically and releases fluoride, but is weaker, so it suits low load or high risk situations. Ceramics and metals suit large restorations under heavy load.",
+      "check": {
+        "question": "A small cavity near the gumline in a patient with very high caries risk and difficult moisture control. Which reasoning fits?",
+        "options": [
+          "Wait for the cavity to become larger",
+          "Pick the strongest material regardless of moisture",
+          "A fluoride releasing, moisture tolerant material may be reasonable"
+        ],
+        "answer": 2
+      },
+      "why": "Matching material properties to load, moisture, esthetics and risk gives restorations that last, and it shows why one material is never best for everyone.",
+      "example": "Case 1 is a small front tooth cavity with good moisture control and high esthetic demand, so composite resin is chosen. Case 2 is a root surface cavity in an older patient with dry mouth and high caries risk, where bleeding makes isolation hard, so glass ionomer may be chosen for its fluoride release and tolerance of moisture. The dentist explains that Case 2 may need replacement sooner because the material is less strong.",
+      "explain": "Explain the factors you would weigh when choosing a restorative material and how two materials differ.",
+      "rubric": [
+        {
+          "point": "Load and size of restoration",
+          "any": [
+            "load",
+            "large",
+            "size",
+            "strong"
+          ]
+        },
+        {
+          "point": "Moisture control",
+          "any": [
+            "moisture",
+            "isolation",
+            "bleeding",
+            "tolerant"
+          ]
+        },
+        {
+          "point": "Esthetics and caries risk",
+          "any": [
+            "esthetic",
+            "appearance",
+            "risk",
+            "fluoride"
+          ]
+        },
+        {
+          "point": "Compare two materials",
+          "any": [
+            "composite",
+            "glass",
+            "ionomer",
+            "ceramics"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Assess load and size",
+          "Check moisture control",
+          "Weigh looks and risk",
+          "Choose material"
+        ],
+        "caption": "Reason from the case, then pick the material."
+      }
+    },
+    {
+      "id": "dent-crown-bridge",
+      "title": "Crown and bridge concepts",
+      "body": "A crown is a cap that covers the visible part of a tooth to restore strength, shape and function, often after a large filling, fracture or root canal treatment. A fixed bridge replaces a missing tooth by joining a false tooth, the pontic, to crowns on neighboring teeth called abutments. Preparation removes enough tooth for adequate material thickness, and the margins must be clean and accessible. Remaining sound tooth structure above the margin, sometimes called a ferrule, helps resist fracture. An implant supported crown is another option that avoids preparing neighbors.",
+      "check": {
+        "question": "In a three unit fixed bridge, what is the pontic?",
+        "options": [
+          "The replacement tooth between the abutments",
+          "The cement under the crown",
+          "The crown on a neighboring tooth"
+        ],
+        "answer": 0
+      },
+      "why": "These terms appear in plans, lab prescriptions and patient talks, so knowing them prevents confusion about what is being placed and why.",
+      "example": "A patient lost a lower first molar, and the teeth on both sides have healthy roots. In a three unit bridge, the two neighboring teeth are prepared as abutments and the missing molar is replaced by one pontic, so 2 abutment crowns plus 1 pontic make 3 units. The dentist also explains an implant crown as an alternative that spares the neighbors, and the hygienist teaches cleaning under the pontic.",
+      "explain": "Explain what a crown, an abutment and a pontic are and how a bridge differs from an implant crown.",
+      "rubric": [
+        {
+          "point": "Crown covers tooth",
+          "any": [
+            "crown",
+            "covers",
+            "restore",
+            "strength"
+          ]
+        },
+        {
+          "point": "Abutments are supporting teeth",
+          "any": [
+            "abutments",
+            "neighboring",
+            "prepared",
+            "crowns"
+          ]
+        },
+        {
+          "point": "Pontic replaces missing tooth",
+          "any": [
+            "pontic",
+            "replaces",
+            "missing",
+            "false"
+          ]
+        },
+        {
+          "point": "Implant is an alternative",
+          "any": [
+            "implant",
+            "alternative",
+            "spares",
+            "neighbors"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Prepare abutments",
+          "Impression or scan",
+          "Temporary bridge",
+          "Cement final bridge"
+        ],
+        "caption": "Typical sequence for a fixed bridge."
+      }
+    },
+    {
+      "id": "dent-biofilm",
+      "title": "Biofilm and plaque",
+      "body": "Dental plaque is a structured biofilm, a community of bacteria embedded in a matrix, not just a coating of leftover food. Within minutes of cleaning, a thin salivary film called the pellicle covers the tooth, and early bacteria attach to it. Over days the community matures and becomes more complex, and the matrix protects bacteria from rinses and from the immune system. Mineralized plaque becomes calculus, which holds new plaque but is not itself the main cause of disease. Mechanical disruption by brushing and interdental cleaning is the foundation of control.",
+      "check": {
+        "question": "Why is mechanical cleaning more important than rinses alone for plaque control?",
+        "options": [
+          "Rinses do not reach the mouth",
+          "The biofilm matrix shields bacteria, so it must be physically disrupted",
+          "Bacteria are only in the mouth at night"
+        ],
+        "answer": 1
+      },
+      "why": "Seeing plaque as a protected biofilm explains why daily brushing and interdental cleaning matter more than any single product.",
+      "example": "After a cleaning at 9 am, a pellicle forms on the teeth within minutes, and early bacteria attach over the next few hours. If the patient skips cleaning between the teeth for 3 days, the biofilm matures and becomes thicker and harder to remove with a rinse. The hygienist shows the patient disclosing tablets to reveal the plaque and demonstrates interdental brushing to break it up.",
+      "explain": "Explain how a plaque biofilm forms and why mechanical disruption is the foundation of control.",
+      "rubric": [
+        {
+          "point": "Pellicle forms first",
+          "any": [
+            "pellicle",
+            "salivary",
+            "minutes",
+            "film"
+          ]
+        },
+        {
+          "point": "Bacteria attach and mature",
+          "any": [
+            "bacteria",
+            "attach",
+            "matures",
+            "community"
+          ]
+        },
+        {
+          "point": "Matrix protects bacteria",
+          "any": [
+            "matrix",
+            "protects",
+            "rinses",
+            "rinse"
+          ]
+        },
+        {
+          "point": "Mechanical cleaning disrupts",
+          "any": [
+            "brushing",
+            "interdental",
+            "mechanical",
+            "disruption"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Minutes",
+            "what": "Pellicle covers the tooth"
+          },
+          {
+            "when": "Hours",
+            "what": "Early bacteria attach"
+          },
+          {
+            "when": "Days",
+            "what": "Mature biofilm builds"
+          },
+          {
+            "when": "Over time",
+            "what": "Plaque can calcify to calculus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dent-anxiety-communication",
+      "title": "Communicating with dental anxious patients",
+      "body": "Dental anxiety is common and can lead people to delay care until problems are larger. Useful strategies start with listening, asking what worries the patient and what has gone wrong before. Giving a clear stop signal, such as raising a hand, restores a sense of control. Explaining steps in plain language before they happen, offering short breaks and avoiding phrases such as 'this won't hurt' keep trust. Tell show do is a classic technique for children, and persistent severe anxiety may call for referral or further options discussed by the dentist.",
+      "check": {
+        "question": "What is the main purpose of agreeing on a stop signal before treatment?",
+        "options": [
+          "It speeds up the procedure",
+          "It replaces the need for consent",
+          "It gives the patient a sense of control"
+        ],
+        "answer": 2
+      },
+      "why": "Patients who feel heard and in control cooperate more, avoid care less and have better experiences, which supports both health and trust.",
+      "example": "A patient says that a past visit left them feeling trapped. Before starting a cleaning, the hygienist asks what they find hardest, agrees that raising a left hand means stop, and promises a pause every 10 minutes. She narrates each step, such as 'now you will hear the polisher,' and checks in with a question after each 5 minutes. The patient uses the signal twice and finishes the visit.",
+      "explain": "Explain three communication techniques that help an anxious patient and why they work.",
+      "rubric": [
+        {
+          "point": "Listen to worries",
+          "any": [
+            "listening",
+            "worries",
+            "asking",
+            "trapped"
+          ]
+        },
+        {
+          "point": "Stop signal gives control",
+          "any": [
+            "signal",
+            "control",
+            "stop",
+            "hand"
+          ]
+        },
+        {
+          "point": "Explain steps beforehand",
+          "any": [
+            "explaining",
+            "steps",
+            "narrates",
+            "before"
+          ]
+        },
+        {
+          "point": "Short breaks and check ins",
+          "any": [
+            "breaks",
+            "pause",
+            "checks",
+            "trust"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Ask about fears",
+          "Agree stop signal",
+          "Explain each step",
+          "Pause and check in"
+        ],
+        "caption": "Control and predictability reduce anxiety."
+      }
+    },
+    {
+      "id": "dent-radiation-alara",
+      "title": "Radiation safety and ALARA",
+      "body": "ALARA stands for as low as reasonably achievable, the principle that radiation exposure should be kept as small as possible while still getting the diagnostic information needed. Dental doses are low, but the principle still applies because there is no reason to take unneeded images. Practical steps include choosing images based on the individual patient's needs and risk, using digital receptors or fast film, using collimation to limit the beam to the area of interest, and positioning correctly to avoid retakes. Staff should stay out of the primary beam and use distance or barriers.",
+      "check": {
+        "question": "Which action best reflects ALARA?",
+        "options": [
+          "Selecting images based on individual need and avoiding retakes",
+          "Skipping images to avoid any exposure",
+          "Taking a full set of images at every visit for every patient"
+        ],
+        "answer": 0
+      },
+      "why": "Following ALARA protects patients and staff while keeping images useful, since a missed diagnosis or a retake both add risk without benefit.",
+      "example": "A hygienist plans a visit for a low risk adult who had bitewings 12 months ago. The dentist decides that images are justified only if the exam shows a concern. For a high risk patient, the dentist orders bitewings, the hygienist uses a rectangular collimator and positioning aid, and the image is correct on the first attempt. One retake avoided means 1 less exposure, and the staff member steps outside the beam path.",
+      "explain": "Explain the ALARA principle and give three practical ways a dental team applies it.",
+      "rubric": [
+        {
+          "point": "Lowest exposure needed",
+          "any": [
+            "lowest",
+            "reasonably",
+            "possible",
+            "achievable"
+          ]
+        },
+        {
+          "point": "Select images by need",
+          "any": [
+            "needs",
+            "individual",
+            "risk",
+            "justified"
+          ]
+        },
+        {
+          "point": "Collimation and receptors",
+          "any": [
+            "collimation",
+            "collimator",
+            "receptors",
+            "digital"
+          ]
+        },
+        {
+          "point": "Avoid retakes and protect staff",
+          "any": [
+            "retakes",
+            "positioning",
+            "staff",
+            "distance"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Justify the image",
+          "Use right technique",
+          "Avoid retakes",
+          "Review dose habits"
+        ],
+        "caption": "Every exposure should have a clear reason."
+      }
+    },
+    {
+      "id": "dent-medical-emergencies",
+      "title": "Preparing for medical emergencies",
+      "body": "Medical emergencies in the dental office are uncommon but need planning, because staff must act in the first minutes. Prevention starts with a current medical history and recording of vital signs where appropriate. The practice should have staff trained in basic life support, an emergency plan with assigned roles, oxygen, an automated external defibrillator and an emergency kit that is checked regularly. Syncope, or fainting, is among the most common events, along with allergic reactions and episodes in patients with diabetes or heart disease. The team recognizes the problem, calls for help, supports the patient and documents the event.",
+      "check": {
+        "question": "Which step is most important to have ready before any emergency happens?",
+        "options": [
+          "A single staff member who knows what to do",
+          "A trained team with defined roles and checked equipment",
+          "Advice from the patient on what to do"
+        ],
+        "answer": 1
+      },
+      "why": "Early recognition and a rehearsed response are what protect patients, because nobody can learn the plan while an emergency is unfolding.",
+      "example": "A practice runs a 15 minute drill every 6 months. One person calls emergency services, one brings the oxygen and defibrillator, one stays with the patient and one records times. During a drill, the team finds that the oxygen tank is nearly empty, so they replace it and add a monthly check to the log. When a real fainting episode happens, the patient is positioned and monitored while the roles run smoothly.",
+      "explain": "Explain how a dental team prepares for medical emergencies and what the first steps in a response are.",
+      "rubric": [
+        {
+          "point": "Training and drills",
+          "any": [
+            "trained",
+            "drill",
+            "rehearsed",
+            "basic"
+          ]
+        },
+        {
+          "point": "Defined roles",
+          "any": [
+            "roles",
+            "assigned",
+            "team",
+            "calls"
+          ]
+        },
+        {
+          "point": "Equipment checked regularly",
+          "any": [
+            "oxygen",
+            "defibrillator",
+            "equipment",
+            "checked",
+            "emergency"
+          ]
+        },
+        {
+          "point": "Document the event",
+          "any": [
+            "documents",
+            "records",
+            "times",
+            "event"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Recognize problem",
+          "Call for help",
+          "Support patient",
+          "Document event"
+        ],
+        "caption": "Rehearsed roles save minutes."
+      }
+    },
+    {
+      "id": "dent-record-keeping",
+      "title": "Clinical record keeping",
+      "body": "Dental records are legal documents and a clinical tool, so entries should be accurate, complete, legible and made at the time of care. A good record includes the medical history and updates, the exam findings, diagnosis, treatment plan, informed consent, the procedure performed and post operative instructions. Entries are signed or authenticated by the clinician. Errors are corrected by a dated addendum, never by erasing or silently overwriting. Retention periods and access rights vary by jurisdiction, so follow local law and your privacy policy.",
+      "check": {
+        "question": "A clinician notices a mistake in yesterday's note. What is the correct approach?",
+        "options": [
+          "Delete the original entry and retype it",
+          "Leave it because notes cannot be changed",
+          "Add a dated correction that keeps the original visible"
+        ],
+        "answer": 2
+      },
+      "why": "Reliable records support continuity of care, billing and legal protection, and altered notes can destroy trust in the entire chart.",
+      "example": "At a filling visit, the note records the tooth number, the diagnosis, the local anesthetic type and amount used, the material, the post operative instructions given and the patient's questions. The next day, the dentist spots a wrong surface listed and adds a dated addendum that says 'correction to entry of the 12th, surface should read distal,' signed and timed. The original line stays visible, and the chart shows 1 entry and 1 correction.",
+      "explain": "Explain what a complete clinical record includes and how errors should be corrected.",
+      "rubric": [
+        {
+          "point": "Complete contents",
+          "any": [
+            "history",
+            "diagnosis",
+            "consent",
+            "treatment",
+            "procedure"
+          ]
+        },
+        {
+          "point": "Timely and signed entries",
+          "any": [
+            "accurate",
+            "signed",
+            "legible",
+            "time"
+          ]
+        },
+        {
+          "point": "Dated addendum for errors",
+          "any": [
+            "addendum",
+            "correction",
+            "dated",
+            "visible"
+          ]
+        },
+        {
+          "point": "Follow local law",
+          "any": [
+            "local",
+            "jurisdiction",
+            "retention",
+            "privacy"
+          ]
+        }
+      ]
     }
   ]
 }

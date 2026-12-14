@@ -1,0 +1,48 @@
+{
+  "id": "day50",
+  "day": 50,
+  "theme": "Impact",
+  "word": {
+    "term": "galvanize",
+    "pos": "verb",
+    "definition": "To shock or excite someone into taking action.",
+    "example": "The clear deadline helped galvanize the whole team."
+  },
+  "drill": {
+    "title": "Headline first answer",
+    "instructions": "Have a friend or a list of questions ask you something like 'How was your week?'. Answer each in 45 seconds total, starting with a one sentence headline answer, then give two supporting details.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "science",
+    "title": "The pH scale",
+    "explanation": "The pH scale runs from 0 to 14 and measures how acidic or basic a liquid is. Pure water is neutral at 7, lower numbers are acids, and higher numbers are bases. Each step is a factor of 10, so a liquid at pH 3 is 100 times more acidic than one at pH 5.",
+    "check": {
+      "question": "Compared with pH 5, a liquid at pH 3 is...",
+      "options": [
+        "100 times less acidic",
+        "100 times more acidic",
+        "2 times more acidic"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Cross checking numbers",
+    "explanation": "AI can make arithmetic mistakes or state a statistic with false confidence. Recalculate key numbers yourself or with a calculator, and trace each figure back to its original source before you use it.",
+    "check": {
+      "question": "AI says 15% of 80 is 15. What is the best check?",
+      "options": [
+        "Recalculate it yourself: 0.15 x 80 = 12",
+        "Accept it because it sounded sure",
+        "Ask the AI again until it agrees with itself"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 50 challenge",
+    "instructions": "Answer 'Why does pH matter?' with a headline first, then two supporting details, including the 10 times per step rule. Use the word galvanize once, and end with a strong closing line."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "day86",
+  "day": 86,
+  "theme": "Legacy",
+  "word": {
+    "term": "wary",
+    "pos": "adj.",
+    "definition": "Careful because you think there may be a danger or problem.",
+    "example": "Be wary of any offer that sounds too good to be true."
+  },
+  "drill": {
+    "title": "Pitch and question time",
+    "instructions": "Give a 90 second pitch for an invention or club. Then ask a friend to throw two tough questions at you and answer each in one calm sentence.",
+    "seconds": 90
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Efficiency",
+    "explanation": "Efficiency compares useful energy out to total energy in, times 100. A machine that takes in 500 J and gives 400 J of useful work is 400 / 500 x 100 = 80% efficient. The missing 100 J is not destroyed, it leaves mostly as heat.",
+    "check": {
+      "question": "A device takes in 200 J and gives 50 J of useful work. What is its efficiency?",
+      "options": [
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Check the chart axis",
+    "explanation": "A chart can mislead if its axis does not start at zero. A bar that goes from 98 to 102 can look like a huge jump when the axis begins at 97, though the real change is about 4%. Always read the axis numbers before trusting the picture.",
+    "check": {
+      "question": "Why check the axis of an AI made chart?",
+      "options": [
+        "A cut off axis can make a small change look huge",
+        "Axes decide the color",
+        "Charts always start at 100"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 86 challenge",
+    "instructions": "In your pitch, include one efficiency claim such as 80%, then during questions show you are wary by saying how you would check it before anyone relies on it."
+  }
+}

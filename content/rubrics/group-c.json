@@ -1,0 +1,2630 @@
+{
+ "field-dentistry": {
+  "prompt-basics": [
+   {
+    "point": "Role: who the AI acts as",
+    "any": [
+     "role",
+     "persona",
+     "acts",
+     "speaker",
+     "pretend"
+    ]
+   },
+   {
+    "point": "Task, context and format named",
+    "any": [
+     "task",
+     "context",
+     "format",
+     "shape",
+     "audience",
+     "answer"
+    ]
+   },
+   {
+    "point": "Keep patient identifiers out",
+    "any": [
+     "private",
+     "identif",
+     "chart",
+     "patient",
+     "name",
+     "confiden",
+     "protect"
+    ]
+   }
+  ],
+  "dent-draft": [
+   {
+    "point": "Give AI role, audience, format",
+    "any": [
+     "role",
+     "prompt",
+     "audience",
+     "format",
+     "bullets",
+     "level"
+    ]
+   },
+   {
+    "point": "Never enter patient names or records",
+    "any": [
+     "never",
+     "names",
+     "records",
+     "private",
+     "identif",
+     "confiden",
+     "patient"
+    ]
+   },
+   {
+    "point": "Review and edit before sharing",
+    "any": [
+     "review",
+     "check",
+     "edit",
+     "wording",
+     "policy",
+     "approve"
+    ]
+   }
+  ],
+  "dent-summarize": [
+   {
+    "point": "Summary may drop or invent details",
+    "any": [
+     "drop",
+     "invent",
+     "miss",
+     "flatten",
+     "omit",
+     "detail",
+     "wrong"
+    ]
+   },
+   {
+    "point": "Read the original source",
+    "any": [
+     "original",
+     "source",
+     "read",
+     "compare",
+     "wording",
+     "guideline"
+    ]
+   },
+   {
+    "point": "Correct before sharing with team",
+    "any": [
+     "correct",
+     "share",
+     "colleague",
+     "team",
+     "edit"
+    ]
+   }
+  ],
+  "dent-verify": [
+   {
+    "point": "AI can invent confident citations",
+    "any": [
+     "invent",
+     "confident",
+     "wrong",
+     "citation",
+     "fake",
+     "made",
+     "sound"
+    ]
+   },
+   {
+    "point": "Check against trusted reference",
+    "any": [
+     "trusted",
+     "reference",
+     "reputable",
+     "verify",
+     "confirm",
+     "look",
+     "check"
+    ]
+   },
+   {
+    "point": "Apply professional judgment",
+    "any": [
+     "judgment",
+     "professional",
+     "draft",
+     "decide",
+     "dosage",
+     "clinician"
+    ]
+   }
+  ],
+  "dent-current": [
+   {
+    "point": "Follow ADA and journals",
+    "any": [
+     "american",
+     "association",
+     "journal",
+     "peer",
+     "guidance",
+     "read",
+     "follow"
+    ]
+   },
+   {
+    "point": "Meet continuing education requirements",
+    "any": [
+     "continuing",
+     "education",
+     "credit",
+     "board",
+     "state"
+    ]
+   },
+   {
+    "point": "AI organizes reading, you read sources",
+    "any": [
+     "organize",
+     "list",
+     "plan",
+     "titles",
+     "sources",
+     "actual",
+     "papers"
+    ]
+   }
+  ],
+  "dent-privacy": [
+   {
+    "point": "HIPAA protects identifiable patient information",
+    "any": [
+     "hipaa",
+     "protect",
+     "identif",
+     "names",
+     "dates",
+     "contact",
+     "face"
+    ]
+   },
+   {
+    "point": "Only approved tools",
+    "any": [
+     "approve",
+     "policy",
+     "office",
+     "tool"
+    ]
+   },
+   {
+    "point": "Images and insurance IDs are protected",
+    "any": [
+     "image",
+     "insurance",
+     "x-ray",
+     "face",
+     "name",
+     "visible"
+    ]
+   }
+  ],
+  "dent-numbering": [
+   {
+    "point": "Numbers run 1 to 32",
+    "any": [
+     "thirty-two",
+     "numbered",
+     "adult",
+     "teeth",
+     "sixteen",
+     "thirty"
+    ]
+   },
+   {
+    "point": "Starts upper right, ends lower right",
+    "any": [
+     "upper",
+     "right",
+     "start",
+     "begin",
+     "across",
+     "around"
+    ]
+   },
+   {
+    "point": "Corner teeth are third molars",
+    "any": [
+     "third",
+     "molar",
+     "corner",
+     "wisdom",
+     "lower"
+    ]
+   },
+   {
+    "point": "Check AI tooth numbers against chart",
+    "any": [
+     "check",
+     "chart",
+     "verify",
+     "slip",
+     "wrong"
+    ]
+   }
+  ],
+  "dent-consent": [
+   {
+    "point": "Patient understands diagnosis and treatment",
+    "any": [
+     "diagnosis",
+     "treatment",
+     "understand",
+     "procedure",
+     "explain"
+    ]
+   },
+   {
+    "point": "Risks, alternatives, right to decline",
+    "any": [
+     "risk",
+     "alternative",
+     "decline",
+     "refuse",
+     "nothing",
+     "option"
+    ]
+   },
+   {
+    "point": "Dentist keeps the conversation",
+    "any": [
+     "conversation",
+     "review",
+     "edit",
+     "dentist",
+     "patient",
+     "questions"
+    ]
+   }
+  ],
+  "dent-iterate": [
+   {
+    "point": "First answer is a draft",
+    "any": [
+     "draft",
+     "first",
+     "improve",
+     "revise",
+     "answer"
+    ]
+   },
+   {
+    "point": "Specific follow-ups name length or audience",
+    "any": [
+     "specific",
+     "shorter",
+     "table",
+     "beginner",
+     "audience",
+     "length",
+     "example",
+     "bullet"
+    ]
+   },
+   {
+    "point": "Vague feedback gives vague results",
+    "any": [
+     "vague",
+     "better",
+     "weak",
+     "results",
+     "unclear"
+    ]
+   }
+  ],
+  "dent-workflow": [
+   {
+    "point": "Role, task, context, format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format",
+     "prompt"
+    ]
+   },
+   {
+    "point": "Keep private data and images out",
+    "any": [
+     "private",
+     "identif",
+     "names",
+     "records",
+     "images",
+     "patient",
+     "data"
+    ]
+   },
+   {
+    "point": "Verify facts before use",
+    "any": [
+     "verify",
+     "facts",
+     "trusted",
+     "reference",
+     "check",
+     "clinician"
+    ]
+   },
+   {
+    "point": "Written checklist builds habits",
+    "any": [
+     "checklist",
+     "routine",
+     "habit",
+     "card",
+     "written",
+     "automatic"
+    ]
+   }
+  ],
+  "dent-ai-treatment-plan": [
+   {
+    "point": "Plain language for the patient",
+    "any": [
+     "plain",
+     "language",
+     "simple",
+     "level",
+     "audience",
+     "paragraph",
+     "understand"
+    ]
+   },
+   {
+    "point": "Keep identity and chart out",
+    "any": [
+     "identity",
+     "chart",
+     "private",
+     "name",
+     "patient",
+     "record"
+    ]
+   },
+   {
+    "point": "Dentist edits to match actual plan",
+    "any": [
+     "edit",
+     "clinician",
+     "dentist",
+     "review",
+     "match",
+     "recommended",
+     "discussed"
+    ]
+   },
+   {
+    "point": "No promised outcomes, prices or risks",
+    "any": [
+     "promise",
+     "price",
+     "invent",
+     "outcome",
+     "cost",
+     "result"
+    ]
+   }
+  ],
+  "dent-ai-documentation": [
+   {
+    "point": "Notes are legal records",
+    "any": [
+     "legal",
+     "record",
+     "accurate",
+     "accuracy",
+     "happened"
+    ]
+   },
+   {
+    "point": "Clinician reads, corrects and signs",
+    "any": [
+     "read",
+     "correct",
+     "sign",
+     "review",
+     "clinician",
+     "responsible"
+    ]
+   },
+   {
+    "point": "Use blank templates, no patient data",
+    "any": [
+     "blank",
+     "template",
+     "headings",
+     "checklist",
+     "patient"
+    ]
+   }
+  ],
+  "dent-ai-radiograph-privacy": [
+   {
+    "point": "Identifiers go beyond the name",
+    "any": [
+     "date",
+     "birth",
+     "metadata",
+     "identifier",
+     "hidden",
+     "beyond",
+     "embedded"
+    ]
+   },
+   {
+    "point": "Cropping does not de-identify",
+    "any": [
+     "crop",
+     "screenshot",
+     "guarantee",
+     "identif"
+    ]
+   },
+   {
+    "point": "Use approved tools or general text",
+    "any": [
+     "approve",
+     "general",
+     "text",
+     "question",
+     "privacy",
+     "officer",
+     "agreement"
+    ]
+   },
+   {
+    "point": "Do not upload the image",
+    "any": [
+     "upload",
+     "file",
+     "image",
+     "office",
+     "keep"
+    ]
+   }
+  ],
+  "dent-ai-limits-bias": [
+   {
+    "point": "Underrepresented groups get uneven results",
+    "any": [
+     "data",
+     "train",
+     "underrepresent",
+     "group",
+     "uneven",
+     "bias",
+     "unevenly"
+    ]
+   },
+   {
+    "point": "May be outdated or generic",
+    "any": [
+     "outdated",
+     "generic",
+     "stale",
+     "unsure"
+    ]
+   },
+   {
+    "point": "Sounds sure when wrong",
+    "any": [
+     "sure",
+     "confident",
+     "wrong",
+     "sound"
+    ]
+   },
+   {
+    "point": "Verify in trusted reference",
+    "any": [
+     "verify",
+     "check",
+     "trusted",
+     "reference",
+     "evaluation"
+    ]
+   }
+  ],
+  "dent-ai-evidence-search": [
+   {
+    "point": "Frame clear clinical question",
+    "any": [
+     "question",
+     "patient",
+     "intervention",
+     "comparison",
+     "outcome",
+     "terms"
+    ]
+   },
+   {
+    "point": "AI may invent citations",
+    "any": [
+     "invent",
+     "citation",
+     "fake",
+     "cannot",
+     "trust"
+    ]
+   },
+   {
+    "point": "Prefer systematic reviews and trials",
+    "any": [
+     "systematic",
+     "review",
+     "randomized",
+     "trial",
+     "stronger",
+     "evidence"
+    ]
+   },
+   {
+    "point": "Check PubMed and read the paper",
+    "any": [
+     "pubmed",
+     "abstract",
+     "methods",
+     "paper",
+     "read",
+     "search"
+    ]
+   }
+  ],
+  "dent-caries-process": [
+   {
+    "point": "Balance of demineralization and remineralization",
+    "any": [
+     "demineraliz",
+     "remineraliz",
+     "mineral",
+     "balance",
+     "dynamic"
+    ]
+   },
+   {
+    "point": "Bacteria turn sugar into acid",
+    "any": [
+     "bacteria",
+     "sugar",
+     "acid",
+     "plaque",
+     "ferment"
+    ]
+   },
+   {
+    "point": "Protective factors tip balance back",
+    "any": [
+     "saliva",
+     "fluoride",
+     "protect",
+     "recover"
+    ]
+   },
+   {
+    "point": "Risk factors: frequent sugar, poor plaque control",
+    "any": [
+     "frequent",
+     "sugar",
+     "exposure",
+     "plaque",
+     "risk",
+     "salivary"
+    ]
+   }
+  ],
+  "dent-perio-probing": [
+   {
+    "point": "Probing depth: margin to pocket base",
+    "any": [
+     "probing",
+     "depth",
+     "margin",
+     "sulcus",
+     "pocket",
+     "millimeter"
+    ]
+   },
+   {
+    "point": "Attachment loss adds recession",
+    "any": [
+     "attachment",
+     "recession",
+     "cementoenamel",
+     "loss"
+    ]
+   },
+   {
+    "point": "Depth alone misses lost support",
+    "any": [
+     "support",
+     "lost",
+     "bone",
+     "same",
+     "depth",
+     "alone"
+    ]
+   },
+   {
+    "point": "Record both to stage disease",
+    "any": [
+     "stage",
+     "staging",
+     "radiograph",
+     "both",
+     "record"
+    ]
+   }
+  ],
+  "dent-tooth-surfaces": [
+   {
+    "point": "Mesial toward midline, distal away",
+    "any": [
+     "mesial",
+     "distal",
+     "midline",
+     "toward",
+     "away"
+    ]
+   },
+   {
+    "point": "Buccal cheek, lingual tongue",
+    "any": [
+     "buccal",
+     "lingual",
+     "cheek",
+     "tongue",
+     "facial",
+     "palatal"
+    ]
+   },
+   {
+    "point": "MOD means mesial, occlusal, distal",
+    "any": [
+     "occlusal",
+     "chewing",
+     "filling",
+     "surfaces",
+     "restoration"
+    ]
+   }
+  ],
+  "dent-radiograph-types": [
+   {
+    "point": "Bitewing shows crowns and between teeth",
+    "any": [
+     "bitewing",
+     "crown",
+     "caries",
+     "between",
+     "back"
+    ]
+   },
+   {
+    "point": "Periapical shows root and surrounding bone",
+    "any": [
+     "periapical",
+     "root",
+     "apex",
+     "bone"
+    ]
+   },
+   {
+    "point": "Panoramic gives whole-jaw overview",
+    "any": [
+     "panoramic",
+     "overview",
+     "both",
+     "whole"
+    ]
+   },
+   {
+    "point": "Pick by patient need, low exposure",
+    "any": [
+     "need",
+     "exposure",
+     "question",
+     "select",
+     "different"
+    ]
+   }
+  ],
+  "dent-standard-precautions": [
+   {
+    "point": "Treat every patient as potentially infectious",
+    "any": [
+     "every",
+     "patient",
+     "blood",
+     "saliva",
+     "infectious",
+     "same",
+     "assume"
+    ]
+   },
+   {
+    "point": "Hand hygiene and protective equipment",
+    "any": [
+     "hand",
+     "gloves",
+     "mask",
+     "eyewear",
+     "protective"
+    ]
+   },
+   {
+    "point": "Clean, package, sterilize instruments",
+    "any": [
+     "clean",
+     "package",
+     "sterilize",
+     "sterilization",
+     "instrument",
+     "disinfect"
+    ]
+   },
+   {
+    "point": "Monitor sterilization with spore tests",
+    "any": [
+     "spore",
+     "indicator",
+     "biological",
+     "monitor",
+     "test"
+    ]
+   }
+  ],
+  "dent-fluoride-mechanisms": [
+   {
+    "point": "Works topically on tooth surface",
+    "any": [
+     "topical",
+     "surface",
+     "mouth",
+     "saliva",
+     "plaque"
+    ]
+   },
+   {
+    "point": "Helps minerals return after acid",
+    "any": [
+     "remineraliz",
+     "mineral",
+     "return",
+     "recover",
+     "regain"
+    ]
+   },
+   {
+    "point": "Makes enamel more acid resistant",
+    "any": [
+     "resistant",
+     "crystal",
+     "built",
+     "stronger",
+     "harder"
+    ]
+   },
+   {
+    "point": "Daily regular exposure matters",
+    "any": [
+     "daily",
+     "regular",
+     "toothpaste",
+     "twice",
+     "steady",
+     "brush"
+    ]
+   }
+  ],
+  "dent-oral-cancer-screening": [
+   {
+    "point": "Visual and hands-on exam of mouth and neck",
+    "any": [
+     "exam",
+     "tongue",
+     "floor",
+     "palate",
+     "lips",
+     "neck",
+     "lymph",
+     "visual"
+    ]
+   },
+   {
+    "point": "Warning signs: non-healing sore or patch",
+    "any": [
+     "sore",
+     "heal",
+     "patch",
+     "lump",
+     "ulcer"
+    ]
+   },
+   {
+    "point": "Persisting lesion needs follow-up referral",
+    "any": [
+     "persist",
+     "weeks",
+     "follow",
+     "referral",
+     "dentist"
+    ]
+   },
+   {
+    "point": "Biopsy confirms and document findings",
+    "any": [
+     "biopsy",
+     "document",
+     "confirm",
+     "record"
+    ]
+   }
+  ]
+ },
+ "field-medicine": {
+  "prompt-basics": [
+   {
+    "point": "Role: who the AI acts as",
+    "any": [
+     "role",
+     "persona",
+     "acts",
+     "speaker",
+     "pretend"
+    ]
+   },
+   {
+    "point": "Task, context and format named",
+    "any": [
+     "task",
+     "context",
+     "format",
+     "audience",
+     "answer"
+    ]
+   },
+   {
+    "point": "Keep patient identifiers out",
+    "any": [
+     "private",
+     "identif",
+     "patient",
+     "confiden",
+     "protect"
+    ]
+   }
+  ],
+  "med-draft": [
+   {
+    "point": "AI drafts patient education text",
+    "any": [
+     "draft",
+     "education",
+     "plain",
+     "language",
+     "explain",
+     "handout"
+    ]
+   },
+   {
+    "point": "Never enter identifiable patient information",
+    "any": [
+     "never",
+     "identif",
+     "patient",
+     "private",
+     "data"
+    ]
+   },
+   {
+    "point": "Check institution policy and approved tool",
+    "any": [
+     "polic",
+     "approve",
+     "institution",
+     "organization",
+     "tool"
+    ]
+   },
+   {
+    "point": "Physician reviews and edits",
+    "any": [
+     "review",
+     "edit",
+     "physician",
+     "check"
+    ]
+   }
+  ],
+  "med-summarize": [
+   {
+    "point": "Use summary to triage reading",
+    "any": [
+     "decide",
+     "read",
+     "worth",
+     "screen",
+     "close",
+     "triage"
+    ]
+   },
+   {
+    "point": "Summaries can omit or misstate",
+    "any": [
+     "omit",
+     "misstate",
+     "drop",
+     "invent",
+     "miss",
+     "wrong"
+    ]
+   },
+   {
+    "point": "Check numbers in original paper",
+    "any": [
+     "original",
+     "paper",
+     "source",
+     "numbers",
+     "verify",
+     "check",
+     "abstract"
+    ]
+   }
+  ],
+  "med-verify": [
+   {
+    "point": "AI output is only a draft",
+    "any": [
+     "draft",
+     "sound",
+     "confident",
+     "wrong",
+     "invent"
+    ]
+   },
+   {
+    "point": "Verify in trusted source",
+    "any": [
+     "verify",
+     "trusted",
+     "guideline",
+     "source",
+     "check",
+     "society"
+    ]
+   },
+   {
+    "point": "Clinician makes final decision",
+    "any": [
+     "clinician",
+     "judgment",
+     "decide",
+     "physician",
+     "responsible",
+     "patient"
+    ]
+   }
+  ],
+  "med-current": [
+   {
+    "point": "Journals, guidelines and CME",
+    "any": [
+     "journal",
+     "guideline",
+     "continuing",
+     "education",
+     "society",
+     "peer"
+    ]
+   },
+   {
+    "point": "AI organizes reading plan",
+    "any": [
+     "organize",
+     "plan",
+     "reading",
+     "group",
+     "topic"
+    ]
+   },
+   {
+    "point": "Verify claims in the source",
+    "any": [
+     "verify",
+     "source",
+     "claim",
+     "check",
+     "read"
+    ]
+   }
+  ],
+  "med-privacy": [
+   {
+    "point": "HIPAA protects identifiable information",
+    "any": [
+     "hipaa",
+     "protect",
+     "identif",
+     "health"
+    ]
+   },
+   {
+    "point": "Institution rules may be stricter",
+    "any": [
+     "strict",
+     "institution",
+     "rules",
+     "polic",
+     "organization"
+    ]
+   },
+   {
+    "point": "Use only approved tools; ask if unsure",
+    "any": [
+     "approve",
+     "compliance",
+     "unsure",
+     "check",
+     "tool",
+     "clinical"
+    ]
+   }
+  ],
+  "med-differential": [
+   {
+    "point": "Differential is ranked list of causes",
+    "any": [
+     "ranked",
+     "list",
+     "possible",
+     "causes",
+     "differential",
+     "diagnos"
+    ]
+   },
+   {
+    "point": "Anchoring: early idea crowds out others",
+    "any": [
+     "anchor",
+     "early",
+     "crowd",
+     "idea",
+     "first"
+    ]
+   },
+   {
+    "point": "AI brainstorms but may miss rare causes",
+    "any": [
+     "brainstorm",
+     "miss",
+     "rare",
+     "dangerous",
+     "possib"
+    ]
+   },
+   {
+    "point": "Clinician examines and decides",
+    "any": [
+     "examine",
+     "decide",
+     "clinician",
+     "patient",
+     "history"
+    ]
+   }
+  ],
+  "med-evidence": [
+   {
+    "point": "Systematic reviews and RCTs rank higher",
+    "any": [
+     "systematic",
+     "randomized",
+     "trial",
+     "review",
+     "higher",
+     "hierarchy"
+    ]
+   },
+   {
+    "point": "Case reports rank lower",
+    "any": [
+     "case",
+     "report",
+     "series",
+     "cohort",
+     "lower"
+    ]
+   },
+   {
+    "point": "Design reduces bias",
+    "any": [
+     "bias",
+     "reduce",
+     "design",
+     "reduces"
+    ]
+   },
+   {
+    "point": "Size and fit to your patient matter",
+    "any": [
+     "size",
+     "patient",
+     "resemble",
+     "large",
+     "population"
+    ]
+   }
+  ],
+  "med-iterate": [
+   {
+    "point": "First answer is a draft",
+    "any": [
+     "draft",
+     "first",
+     "improve",
+     "answer"
+    ]
+   },
+   {
+    "point": "Specific follow-ups beat vague",
+    "any": [
+     "specific",
+     "shorter",
+     "table",
+     "beginner",
+     "example",
+     "length",
+     "audience"
+    ]
+   },
+   {
+    "point": "Vague feedback gives vague results",
+    "any": [
+     "vague",
+     "better",
+     "weak",
+     "results",
+     "unclear"
+    ]
+   }
+  ],
+  "med-workflow": [
+   {
+    "point": "Role, task, context, format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format",
+     "prompt"
+    ]
+   },
+   {
+    "point": "Keep identifiable data out",
+    "any": [
+     "identif",
+     "private",
+     "data",
+     "patient"
+    ]
+   },
+   {
+    "point": "Mark output as draft for review",
+    "any": [
+     "draft",
+     "review",
+     "clinician",
+     "approved"
+    ]
+   },
+   {
+    "point": "Verify facts; checklist builds habit",
+    "any": [
+     "verify",
+     "trusted",
+     "source",
+     "checklist",
+     "routine",
+     "habit"
+    ]
+   }
+  ],
+  "med-ai-note-drafting": [
+   {
+    "point": "Signing clinician stays responsible",
+    "any": [
+     "responsible",
+     "sign",
+     "clinician",
+     "accuracy",
+     "every"
+    ]
+   },
+   {
+    "point": "Check for invented findings and errors",
+    "any": [
+     "invent",
+     "finding",
+     "laterality",
+     "missing",
+     "wrong",
+     "history",
+     "side"
+    ]
+   },
+   {
+    "point": "Use only approved tools",
+    "any": [
+     "approve",
+     "organization",
+     "tool",
+     "clinical"
+    ]
+   },
+   {
+    "point": "Tell patients when tool is listening",
+    "any": [
+     "listen",
+     "patient",
+     "tell",
+     "local",
+     "rules"
+    ]
+   }
+  ],
+  "med-ai-patient-comms": [
+   {
+    "point": "Name audience, reading level, length",
+    "any": [
+     "audience",
+     "reading",
+     "level",
+     "grade",
+     "length",
+     "sentence"
+    ]
+   },
+   {
+    "point": "Plain language, no jargon",
+    "any": [
+     "plain",
+     "jargon",
+     "simple",
+     "short",
+     "language"
+    ]
+   },
+   {
+    "point": "AI may oversimplify or change meaning",
+    "any": [
+     "oversimplif",
+     "meaning",
+     "tone",
+     "wrong",
+     "accuracy"
+    ]
+   },
+   {
+    "point": "Clinician reviews before patient sees",
+    "any": [
+     "review",
+     "clinician",
+     "accuracy",
+     "patient"
+    ]
+   }
+  ],
+  "med-ai-automation-bias": [
+   {
+    "point": "Favoring automated suggestion over evidence",
+    "any": [
+     "favor",
+     "suggestion",
+     "automated",
+     "tool",
+     "defer",
+     "trust"
+    ]
+   },
+   {
+    "point": "Errors of commission and omission",
+    "any": [
+     "commission",
+     "omission",
+     "wrong",
+     "alert",
+     "missed"
+    ]
+   },
+   {
+    "point": "Tool may not fit your population",
+    "any": [
+     "validated",
+     "setting",
+     "population",
+     "patient"
+    ]
+   },
+   {
+    "point": "Compare with own assessment",
+    "any": [
+     "assessment",
+     "examination",
+     "patient",
+     "bedside",
+     "input"
+    ]
+   }
+  ],
+  "med-ai-deidentify": [
+   {
+    "point": "Name removal alone is insufficient",
+    "any": [
+     "name",
+     "alone",
+     "enough",
+     "point",
+     "person"
+    ]
+   },
+   {
+    "point": "Remove dates, locations, other identifiers",
+    "any": [
+     "dates",
+     "geographic",
+     "town",
+     "phone",
+     "record",
+     "face",
+     "identif"
+    ]
+   },
+   {
+    "point": "Safe Harbor lists 18 identifier types",
+    "any": [
+     "safe",
+     "harbor",
+     "types",
+     "hipaa",
+     "identifiers"
+    ]
+   },
+   {
+    "point": "Use only organization-approved tools",
+    "any": [
+     "approved",
+     "organization",
+     "allows",
+     "policy",
+     "tool"
+    ]
+   }
+  ],
+  "med-ai-bias-fairness": [
+   {
+    "point": "Models learn from biased or sparse data",
+    "any": [
+     "data",
+     "past",
+     "underrepresent",
+     "unequal",
+     "learn",
+     "train"
+    ]
+   },
+   {
+    "point": "Overall accuracy hides subgroup gaps",
+    "any": [
+     "overall",
+     "accuracy",
+     "hide",
+     "subgroup",
+     "group"
+    ]
+   },
+   {
+    "point": "Ask which populations validated",
+    "any": [
+     "validated",
+     "population",
+     "developed",
+     "vendor"
+    ]
+   },
+   {
+    "point": "Keep monitoring after adoption",
+    "any": [
+     "monitor",
+     "adoption",
+     "patients",
+     "performance"
+    ]
+   }
+  ],
+  "med-sens-spec-ppv": [
+   {
+    "point": "Sensitivity and specificity define the test",
+    "any": [
+     "sensitivity",
+     "specificity",
+     "test",
+     "disease",
+     "positive",
+     "negative"
+    ]
+   },
+   {
+    "point": "PPV is chance of disease given positive",
+    "any": [
+     "predictive",
+     "positive",
+     "chance",
+     "probab"
+    ]
+   },
+   {
+    "point": "2x2 table lists true and false results",
+    "any": [
+     "table",
+     "false",
+     "true",
+     "positives",
+     "negatives"
+    ]
+   },
+   {
+    "point": "Prevalence changes predictive values",
+    "any": [
+     "common",
+     "prevalence",
+     "rare",
+     "group",
+     "change"
+    ]
+   }
+  ],
+  "med-nnt-arr": [
+   {
+    "point": "ARR is control minus treated rate",
+    "any": [
+     "absolute",
+     "control",
+     "treated",
+     "minus",
+     "rate",
+     "difference"
+    ]
+   },
+   {
+    "point": "NNT equals 1 divided by ARR",
+    "any": [
+     "number",
+     "needed",
+     "divided",
+     "treat"
+    ]
+   },
+   {
+    "point": "Relative reduction exaggerates benefit",
+    "any": [
+     "relative",
+     "large",
+     "sound",
+     "small",
+     "exaggerat"
+    ]
+   },
+   {
+    "point": "Depends on baseline risk",
+    "any": [
+     "baseline",
+     "follow",
+     "depends",
+     "transfer",
+     "risk"
+    ]
+   }
+  ],
+  "med-pvalue-ci": [
+   {
+    "point": "P-value assumes null is true",
+    "any": [
+     "probability",
+     "null",
+     "extreme",
+     "hypothesis"
+    ]
+   },
+   {
+    "point": "Not size or importance of effect",
+    "any": [
+     "size",
+     "important",
+     "effect",
+     "trivial",
+     "clinical"
+    ]
+   },
+   {
+    "point": "Confidence interval shows range and precision",
+    "any": [
+     "interval",
+     "range",
+     "precision",
+     "compatible",
+     "confidence"
+    ]
+   },
+   {
+    "point": "Interval crossing null means not significant",
+    "any": [
+     "includes",
+     "significant",
+     "null",
+     "zero"
+    ]
+   }
+  ],
+  "med-sbar-handoff": [
+   {
+    "point": "Situation, Background, Assessment, Recommendation",
+    "any": [
+     "situation",
+     "background",
+     "assessment",
+     "recommendation"
+    ]
+   },
+   {
+    "point": "Situation states patient and problem now",
+    "any": [
+     "problem",
+     "patient",
+     "current",
+     "right"
+    ]
+   },
+   {
+    "point": "End with clear request and time",
+    "any": [
+     "request",
+     "recommendation",
+     "need",
+     "minutes"
+    ]
+   },
+   {
+    "point": "Structure keeps messages short",
+    "any": [
+     "short",
+     "complete",
+     "structure",
+     "busy",
+     "deteriorat"
+    ]
+   }
+  ],
+  "med-informed-consent": [
+   {
+    "point": "Capacity, disclosure, understanding, voluntariness",
+    "any": [
+     "capacity",
+     "disclosure",
+     "understand",
+     "voluntar",
+     "pressur"
+    ]
+   },
+   {
+    "point": "Disclose risks, benefits, alternatives",
+    "any": [
+     "risk",
+     "benefit",
+     "alternative",
+     "nothing",
+     "purpose"
+    ]
+   },
+   {
+    "point": "Consent is ongoing conversation",
+    "any": [
+     "conversation",
+     "ongoing",
+     "discussion",
+     "questions"
+    ]
+   },
+   {
+    "point": "Signature alone proves nothing",
+    "any": [
+     "signature",
+     "form",
+     "document",
+     "back"
+    ]
+   }
+  ],
+  "med-screening-vs-diagnostic": [
+   {
+    "point": "Screening is for people without symptoms",
+    "any": [
+     "screening",
+     "symptom",
+     "healthy",
+     "without"
+    ]
+   },
+   {
+    "point": "Diagnostic confirms positive screens",
+    "any": [
+     "diagnostic",
+     "confirm",
+     "evaluat",
+     "positive"
+    ]
+   },
+   {
+    "point": "Rare disease yields many false positives",
+    "any": [
+     "false",
+     "positive",
+     "rare",
+     "uncommon",
+     "healthy"
+    ]
+   },
+   {
+    "point": "Screening must improve outcomes",
+    "any": [
+     "outcome",
+     "earlier",
+     "worthwhile",
+     "improve"
+    ]
+   }
+  ],
+  "med-health-literacy-teachback": [
+   {
+    "point": "Health literacy is understanding information",
+    "any": [
+     "literacy",
+     "understand",
+     "information",
+     "difficulty"
+    ]
+   },
+   {
+    "point": "Teach-back: patient explains in own words",
+    "any": [
+     "teach",
+     "explain",
+     "words",
+     "repeat",
+     "back"
+    ]
+   },
+   {
+    "point": "Frames check on your explanation",
+    "any": [
+     "check",
+     "explained",
+     "test",
+     "blame",
+     "rather"
+    ]
+   },
+   {
+    "point": "Re-explain and recheck if missed",
+    "any": [
+     "missed",
+     "again",
+     "different",
+     "simpler"
+    ]
+   }
+  ]
+ },
+ "field-accounting": {
+  "prompt-basics": [
+   {
+    "point": "Role: who the AI acts as",
+    "any": [
+     "role",
+     "persona",
+     "acts",
+     "speaker",
+     "pretend"
+    ]
+   },
+   {
+    "point": "Task, context and format named",
+    "any": [
+     "task",
+     "context",
+     "format",
+     "audience",
+     "answer"
+    ]
+   },
+   {
+    "point": "Keep client data private",
+    "any": [
+     "private",
+     "identif",
+     "client",
+     "confiden",
+     "protect"
+    ]
+   }
+  ],
+  "acct-draft": [
+   {
+    "point": "Review AI draft before sending",
+    "any": [
+     "review",
+     "read",
+     "check",
+     "inaccurate",
+     "send"
+    ]
+   },
+   {
+    "point": "Never put client names or tax IDs",
+    "any": [
+     "never",
+     "client",
+     "names",
+     "taxes",
+     "records",
+     "financial"
+    ]
+   },
+   {
+    "point": "Use only firm-approved tools",
+    "any": [
+     "approve",
+     "firm",
+     "tool",
+     "system"
+    ]
+   },
+   {
+    "point": "Give role, audience, format in prompt",
+    "any": [
+     "role",
+     "audience",
+     "context",
+     "format",
+     "prompt"
+    ]
+   }
+  ],
+  "acct-summarize": [
+   {
+    "point": "Summaries can drop or invent details",
+    "any": [
+     "drop",
+     "invent",
+     "miss",
+     "detail",
+     "wrong"
+    ]
+   },
+   {
+    "point": "Open and read the original",
+    "any": [
+     "original",
+     "open",
+     "read",
+     "source"
+    ]
+   },
+   {
+    "point": "Verify date and scope first",
+    "any": [
+     "date",
+     "scope",
+     "effective",
+     "affected",
+     "confirm",
+     "verify"
+    ]
+   }
+  ],
+  "acct-verify": [
+   {
+    "point": "Recompute numbers yourself",
+    "any": [
+     "recompute",
+     "arithmetic",
+     "number",
+     "digits",
+     "calculate",
+     "transpos"
+    ]
+   },
+   {
+    "point": "Confirm rules in current standard",
+    "any": [
+     "rule",
+     "standard",
+     "code",
+     "confirm",
+     "current",
+     "section"
+    ]
+   },
+   {
+    "point": "Confident wording is not proof",
+    "any": [
+     "confident",
+     "sound",
+     "wrong",
+     "cite",
+     "exist"
+    ]
+   }
+  ],
+  "acct-current": [
+   {
+    "point": "Follow standard setters and tax authorities",
+    "any": [
+     "standard",
+     "setter",
+     "authorit",
+     "taxes",
+     "updates",
+     "follow"
+    ]
+   },
+   {
+    "point": "Professional bodies and CPE",
+    "any": [
+     "aicpa",
+     "professional",
+     "continuing",
+     "education",
+     "bodies"
+    ]
+   },
+   {
+    "point": "AI builds plan, source is authority",
+    "any": [
+     "plan",
+     "schedule",
+     "actual",
+     "source",
+     "official",
+     "read"
+    ]
+   }
+  ],
+  "acct-privacy": [
+   {
+    "point": "Client data is confidential",
+    "any": [
+     "confiden",
+     "client",
+     "financial",
+     "protect",
+     "taxes"
+    ]
+   },
+   {
+    "point": "Rewrite as generic scenario",
+    "any": [
+     "generic",
+     "scenario",
+     "remove",
+     "anonym",
+     "strip"
+    ]
+   },
+   {
+    "point": "Only firm-approved tools",
+    "any": [
+     "approve",
+     "firm",
+     "polic",
+     "tool",
+     "engagement"
+    ]
+   },
+   {
+    "point": "Apply ideas inside approved systems",
+    "any": [
+     "apply",
+     "inside",
+     "system",
+     "real",
+     "file"
+    ]
+   }
+  ],
+  "acct-reconcile": [
+   {
+    "point": "Compare bank and ledger until explained",
+    "any": [
+     "compare",
+     "bank",
+     "ledger",
+     "statement",
+     "explain",
+     "differ"
+    ]
+   },
+   {
+    "point": "Timing items: outstanding checks, deposits",
+    "any": [
+     "outstanding",
+     "deposit",
+     "transit",
+     "check",
+     "timing"
+    ]
+   },
+   {
+    "point": "Unrecorded fees adjust the ledger",
+    "any": [
+     "fees",
+     "unrecorded",
+     "adjust",
+     "ledger",
+     "book"
+    ]
+   },
+   {
+    "point": "Confirm AI flags against source documents",
+    "any": [
+     "confirm",
+     "source",
+     "document",
+     "flag",
+     "duplicate"
+    ]
+   }
+  ],
+  "acct-evidence": [
+   {
+    "point": "Show what was done and by whom",
+    "any": [
+     "done",
+     "prepared",
+     "initials",
+     "whom",
+     "what"
+    ]
+   },
+   {
+    "point": "Cite the evidence source",
+    "any": [
+     "evidence",
+     "source",
+     "statement",
+     "ledger"
+    ]
+   },
+   {
+    "point": "State a conclusion",
+    "any": [
+     "conclusion",
+     "conclude",
+     "result"
+    ]
+   },
+   {
+    "point": "Record AI use and verification",
+    "any": [
+     "record",
+     "verified",
+     "drafted",
+     "reviewer",
+     "note"
+    ]
+   }
+  ],
+  "acct-iterate": [
+   {
+    "point": "Specific follow-ups on length or content",
+    "any": [
+     "specific",
+     "shorter",
+     "table",
+     "length",
+     "sentences",
+     "example",
+     "beginner"
+    ]
+   },
+   {
+    "point": "Vague feedback gives vague results",
+    "any": [
+     "vague",
+     "better",
+     "weak",
+     "results",
+     "unclear"
+    ]
+   },
+   {
+    "point": "First answer is a draft",
+    "any": [
+     "draft",
+     "first",
+     "improve",
+     "answer"
+    ]
+   }
+  ],
+  "acct-workflow": [
+   {
+    "point": "Role, task, context, format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format",
+     "prompt"
+    ]
+   },
+   {
+    "point": "Remove client data, use approved tools",
+    "any": [
+     "remove",
+     "names",
+     "private",
+     "approve",
+     "client",
+     "tools"
+    ]
+   },
+   {
+    "point": "Recompute numbers, confirm rules",
+    "any": [
+     "recompute",
+     "number",
+     "confirm",
+     "rule",
+     "standard",
+     "verify"
+    ]
+   },
+   {
+    "point": "Note AI use in work paper",
+    "any": [
+     "note",
+     "work",
+     "paper",
+     "document",
+     "record"
+    ]
+   }
+  ],
+  "acct-ai-anomaly-spotting": [
+   {
+    "point": "Flag is a lead, not a finding",
+    "any": [
+     "lead",
+     "shortlist",
+     "finding",
+     "examine",
+     "conclude",
+     "flag"
+    ]
+   },
+   {
+    "point": "Trace flagged items to source record",
+    "any": [
+     "trace",
+     "source",
+     "record",
+     "invoice",
+     "pull",
+     "confirm"
+    ]
+   },
+   {
+    "point": "Anonymize data first",
+    "any": [
+     "anonym",
+     "remove",
+     "names",
+     "account",
+     "permit"
+    ]
+   },
+   {
+    "point": "Look for duplicates, outliers, round amounts",
+    "any": [
+     "duplicate",
+     "round",
+     "unusual",
+     "outlier",
+     "typical",
+     "median"
+    ]
+   }
+  ],
+  "acct-ai-memo-drafting": [
+   {
+    "point": "Supply role, audience, tone, length",
+    "any": [
+     "role",
+     "audience",
+     "tone",
+     "length",
+     "plain"
+    ]
+   },
+   {
+    "point": "Provide only verified facts",
+    "any": [
+     "verified",
+     "facts",
+     "figure",
+     "supply",
+     "checked"
+    ]
+   },
+   {
+    "point": "Do not let AI invent figures or rules",
+    "any": [
+     "invent",
+     "figures",
+     "rules",
+     "sound",
+     "refuse"
+    ]
+   },
+   {
+    "point": "Review line by line before sending",
+    "any": [
+     "review",
+     "line",
+     "confirm",
+     "number",
+     "date",
+     "workpaper"
+    ]
+   }
+  ],
+  "acct-ai-summarize-verify": [
+   {
+    "point": "Summary is not the authority",
+    "any": [
+     "authority",
+     "official",
+     "text",
+     "summary"
+    ]
+   },
+   {
+    "point": "AI may misstate or cite nonexistent paragraph",
+    "any": [
+     "misstate",
+     "cite",
+     "paragraph",
+     "exist",
+     "reject"
+    ]
+   },
+   {
+    "point": "Ask for paragraph references and compare",
+    "any": [
+     "paragraph",
+     "reference",
+     "compare",
+     "open",
+     "point"
+    ]
+   },
+   {
+    "point": "Record version and date checked",
+    "any": [
+     "version",
+     "date",
+     "record",
+     "updated"
+    ]
+   }
+  ],
+  "acct-ai-spreadsheet-help": [
+   {
+    "point": "Test formula on a known case",
+    "any": [
+     "test",
+     "known",
+     "answer",
+     "small",
+     "case",
+     "sample"
+    ]
+   },
+   {
+    "point": "Use made-up sample data",
+    "any": [
+     "made",
+     "sample",
+     "rows",
+     "fake",
+     "dummy",
+     "structure"
+    ]
+   },
+   {
+    "point": "Keep client data out",
+    "any": [
+     "client",
+     "data",
+     "prompt",
+     "private"
+    ]
+   },
+   {
+    "point": "Ask AI to explain each part",
+    "any": [
+     "explain",
+     "part",
+     "formula",
+     "describe",
+     "columns"
+    ]
+   }
+  ],
+  "acct-ai-review-by-risk": [
+   {
+    "point": "Review level matches risk",
+    "any": [
+     "risk",
+     "level",
+     "review",
+     "checking"
+    ]
+   },
+   {
+    "point": "Low risk: brainstorming, quick read",
+    "any": [
+     "brainstorm",
+     "quick",
+     "read",
+     "lower"
+    ]
+   },
+   {
+    "point": "High risk: figures and filings, source checks",
+    "any": [
+     "figures",
+     "rule",
+     "filed",
+     "filing",
+     "source",
+     "high"
+    ]
+   },
+   {
+    "point": "Second reviewer for highest tier",
+    "any": [
+     "second",
+     "reviewer",
+     "person",
+     "recompute",
+     "tier"
+    ]
+   }
+  ],
+  "acct-accrual-vs-cash": [
+   {
+    "point": "Cash records when cash moves",
+    "any": [
+     "cash",
+     "moves",
+     "paid",
+     "basis"
+    ]
+   },
+   {
+    "point": "Accrual records when earned or incurred",
+    "any": [
+     "accrual",
+     "earned",
+     "incurred",
+     "period",
+     "match"
+    ]
+   },
+   {
+    "point": "Adjusting entry debits expense, credits liability",
+    "any": [
+     "debit",
+     "credit",
+     "liability",
+     "payable",
+     "adjust",
+     "entry"
+    ]
+   },
+   {
+    "point": "Without it, expense understated, profit overstated",
+    "any": [
+     "understate",
+     "overstate",
+     "profit",
+     "expense",
+     "unpaid"
+    ]
+   }
+  ],
+  "acct-straight-line-depreciation": [
+   {
+    "point": "Spread cost over useful life",
+    "any": [
+     "spread",
+     "useful",
+     "life",
+     "years",
+     "cost"
+    ]
+   },
+   {
+    "point": "Cost minus salvage, divided by life",
+    "any": [
+     "salvage",
+     "divide",
+     "divided",
+     "minus",
+     "formula"
+    ]
+   },
+   {
+    "point": "Same expense each year",
+    "any": [
+     "same",
+     "each",
+     "year",
+     "annual",
+     "equal"
+    ]
+   },
+   {
+    "point": "Book value is cost less accumulated depreciation",
+    "any": [
+     "book",
+     "accumulated",
+     "value",
+     "market",
+     "less"
+    ]
+   }
+  ],
+  "acct-allowance-doubtful-accounts": [
+   {
+    "point": "Estimate uncollectible receivables up front",
+    "any": [
+     "estimate",
+     "uncollect",
+     "receivable",
+     "default",
+     "customers"
+    ]
+   },
+   {
+    "point": "Match to same period as sales",
+    "any": [
+     "period",
+     "sales",
+     "match",
+     "accrual",
+     "same"
+    ]
+   },
+   {
+    "point": "Contra asset reduces receivables",
+    "any": [
+     "contra",
+     "asset",
+     "reduce",
+     "allowance"
+    ]
+   },
+   {
+    "point": "Expense is amount to reach target",
+    "any": [
+     "target",
+     "expense",
+     "existing",
+     "balance",
+     "entry"
+    ]
+   }
+  ],
+  "acct-equation-double-entry": [
+   {
+    "point": "Assets equal liabilities plus equity",
+    "any": [
+     "assets",
+     "liabilities",
+     "equity",
+     "equation",
+     "balance"
+    ]
+   },
+   {
+    "point": "Each entry has equal debits and credits",
+    "any": [
+     "debit",
+     "credit",
+     "double",
+     "equal",
+     "entry"
+    ]
+   },
+   {
+    "point": "Example transaction keeps balance",
+    "any": [
+     "invest",
+     "equipment",
+     "cash",
+     "credit",
+     "purchase"
+    ]
+   },
+   {
+    "point": "Trial balance checks totals, not all errors",
+    "any": [
+     "trial",
+     "balance",
+     "totals",
+     "errors",
+     "check"
+    ]
+   }
+  ],
+  "acct-inventory-fifo-average": [
+   {
+    "point": "Need rule for which cost is sold",
+    "any": [
+     "rule",
+     "cost",
+     "sold",
+     "which",
+     "leaves",
+     "identical"
+    ]
+   },
+   {
+    "point": "FIFO sells oldest costs first",
+    "any": [
+     "fifo",
+     "oldest",
+     "first",
+     "recent",
+     "ending"
+    ]
+   },
+   {
+    "point": "Weighted average uses one unit cost",
+    "any": [
+     "average",
+     "weighted",
+     "total",
+     "units",
+     "divide"
+    ]
+   },
+   {
+    "point": "Different split changes profit",
+    "any": [
+     "split",
+     "profit",
+     "cost",
+     "goods",
+     "ending",
+     "prices"
+    ]
+   }
+  ],
+  "acct-current-ratio": [
+   {
+    "point": "Current assets over current liabilities",
+    "any": [
+     "current",
+     "assets",
+     "liabilities",
+     "divide",
+     "divided"
+    ]
+   },
+   {
+    "point": "Measures ability to pay near-term debts",
+    "any": [
+     "cover",
+     "obligations",
+     "liquidity",
+     "year",
+     "within"
+    ]
+   },
+   {
+    "point": "Asset quality matters, inventory is slow",
+    "any": [
+     "inventory",
+     "slow",
+     "cash",
+     "quality",
+     "asset"
+    ]
+   },
+   {
+    "point": "Compare with prior periods and peers",
+    "any": [
+     "compare",
+     "prior",
+     "similar",
+     "industry",
+     "period"
+    ]
+   }
+  ],
+  "acct-segregation-of-duties": [
+   {
+    "point": "No one person authorizes, records, holds asset",
+    "any": [
+     "authorize",
+     "record",
+     "asset",
+     "single",
+     "person"
+    ]
+   },
+   {
+    "point": "Splitting tasks helps catch errors or fraud",
+    "any": [
+     "noticed",
+     "error",
+     "fraud",
+     "improper",
+     "split",
+     "separate"
+    ]
+   },
+   {
+    "point": "Small firms use compensating controls",
+    "any": [
+     "compensat",
+     "owner",
+     "review",
+     "small",
+     "bank",
+     "statement"
+    ]
+   },
+   {
+    "point": "Example: separate vendor setup, entry, approval",
+    "any": [
+     "vendor",
+     "invoice",
+     "approve",
+     "payment",
+     "check",
+     "manager"
+    ]
+   }
+  ]
+ }
+}

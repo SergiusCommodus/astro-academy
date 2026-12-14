@@ -1,6 +1,6 @@
 // Small animated SVG diagrams for visual lessons. Every diagram is complete and readable as a static image;
 // animation is added by CSS classes (.dg-*) only when the user has not asked for reduced motion.
-import { REGIONS, regionByLesson } from '../src/anatomy-map.mjs';
+import { REGIONS, SILHOUETTE, regionByLesson, shapeAttr } from '../src/anatomy-map.mjs';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const wrap = (inner, label, vb = '0 0 300 180') => `<figure class="diagram"><svg class="wide" viewBox="${vb}" role="img" aria-label="${esc(label)}">${inner}</svg><figcaption class="muted">${esc(label)}</figcaption></figure>`;
 const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" fill="var(--muted)" font-size="11" text-anchor="middle" ${o}>${esc(s)}</text>`;
@@ -59,21 +59,21 @@ export const breakEven = () => wrap(`<path d="M30 150H270M30 30V150" stroke="var
   <circle cx="150" cy="80" r="5" fill="var(--amber)"/>${T(150, 70, 'break-even', 'fill="var(--amber)"')}${T(150, 168, 'Units sold')}${T(262, 112, 'fixed cost', 'fill="var(--danger)" font-size="9"')}${T(250, 36, 'revenue', 'fill="var(--free)" font-size="9"')}`, 'Break-even: where revenue crosses total cost');
 
 // Labeled body diagram (front and back silhouettes) with the region for this lesson highlighted.
-const LIMBS = [['M58 62L44 140', 16], ['M142 62L156 140', 16], ['M86 160L82 305', 26], ['M114 160L118 305', 26]];
-const FIG = x => `<g transform="translate(${x} 0)" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="28" r="18" fill="var(--surface2)" stroke="var(--line2)" stroke-width="2"/>
+const LIMBS = SILHOUETTE.limbs.map(([x1, y1, x2, y2, w]) => [`M${x1} ${y1}L${x2} ${y2}`, w]);
+const FIG = x => `<g transform="translate(${x} 0)" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="92" y="44" width="16" height="18" fill="var(--surface2)" stroke="var(--line2)" stroke-width="2"/><circle cx="100" cy="28" r="18" fill="var(--surface2)" stroke="var(--line2)" stroke-width="2"/>
   <path d="M64 60h72l-8 100H72z" fill="var(--surface2)" stroke="var(--line2)" stroke-width="2"/>
   ${LIMBS.map(([d, w]) => `<path d="${d}" stroke="var(--line2)" stroke-width="${w + 3}"/>`).join('')}${LIMBS.map(([d, w]) => `<path d="${d}" stroke="var(--surface2)" stroke-width="${w}"/>`).join('')}</g>`;
 export function body(regionId, highlightAll = false) {
   const r = regionByLesson(regionId); if (!r) return '';
   const view = r.view, off = view === 'front' ? 0 : 0;
-  const shapes = (reg, on) => reg.shapes.map(([cx, cy, rx, ry]) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" class="${on ? 'dg-pulse' : ''}" fill="${on ? 'var(--cyan)' : 'var(--line2)'}" opacity="${on ? 0.85 : 0.25}" stroke="${on ? 'var(--ink)' : 'none'}"/>`).join('');
+  const shapes = (reg, on) => reg.shapes.map(sh => `<ellipse ${shapeAttr(sh)} class="${on ? 'dg-pulse' : ''}" fill="${on ? 'var(--cyan)' : 'var(--line2)'}" opacity="${on ? 0.85 : 0.25}" stroke="${on ? 'var(--ink)' : 'none'}"/>`).join('');
   const all = REGIONS.filter(x => x.view === view);
   return `<figure class="diagram"><svg class="tall" viewBox="0 0 200 320" role="img" aria-label="${esc(r.label)} highlighted on the ${view} of the body">${FIG(0)}${all.filter(x => x.id !== r.id).map(x => shapes(x, false)).join('')}${shapes(r, true)}
     <text x="100" y="316" fill="var(--muted)" font-size="10" text-anchor="middle">${view === 'front' ? 'Front view' : 'Back view'}</text></svg><figcaption class="muted">${esc(r.label)} (${view} view)</figcaption></figure>`;
 }
 export const bodyPlain = (view, highlightId) => {
   const all = REGIONS.filter(x => x.view === view);
-  return `<svg class="tall" viewBox="0 0 200 320" role="img" aria-label="Body ${view} view">${FIG(0)}${all.map(x => x.shapes.map(([cx, cy, rx, ry]) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" class="${x.id === highlightId ? 'dg-pulse' : ''}" fill="${x.id === highlightId ? 'var(--cyan)' : 'var(--line2)'}" opacity="${x.id === highlightId ? 0.9 : 0.3}" stroke="${x.id === highlightId ? 'var(--ink)' : 'none'}"/>`).join('')).join('')}</svg>`;
+  return `<svg class="tall" viewBox="0 0 200 320" role="img" aria-label="Body ${view} view">${FIG(0)}${all.map(x => x.shapes.map(sh => `<ellipse ${shapeAttr(sh)} class="${x.id === highlightId ? 'dg-pulse' : ''}" fill="${x.id === highlightId ? 'var(--cyan)' : 'var(--line2)'}" opacity="${x.id === highlightId ? 0.9 : 0.3}" stroke="${x.id === highlightId ? 'var(--ink)' : 'none'}"/>`).join('')).join('')}</svg>`;
 };
 
 

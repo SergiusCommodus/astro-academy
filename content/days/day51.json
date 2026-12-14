@@ -1,0 +1,48 @@
+{
+  "id": "day51",
+  "day": 51,
+  "theme": "Influence",
+  "word": {
+    "term": "judicious",
+    "pos": "adj.",
+    "definition": "Showing good judgment and sound sense.",
+    "example": "She made a judicious choice by waiting for more information."
+  },
+  "drill": {
+    "title": "Tough question response",
+    "instructions": "Imagine a hard question like \"Why did this project run late?\" Answer it honestly in 40 seconds: own the facts, then say what you will do next.",
+    "seconds": 40
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Range and spread",
+    "explanation": "The range is the highest value minus the lowest, and it shows how spread out data is. Two groups can share the same average yet differ in spread. Scores of 60, 70 and 80 have a range of 20, while scores of 40, 70 and 100 have a range of 60, and both groups average 70.",
+    "check": {
+      "question": "Scores are 40, 55, 62 and 70. What is the range?",
+      "options": [
+        "15",
+        "30",
+        "70"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Finding the bottleneck",
+    "explanation": "A bottleneck is the slowest step in a process, and it sets the pace for the whole line. Speeding up any other step does not raise output. If a bakery bakes 50 loaves an hour but packs only 35, it can ship just 35 an hour.",
+    "check": {
+      "question": "A bakery bakes 50 loaves an hour but packs 35 an hour. How many loaves can it ship each hour?",
+      "options": [
+        "35",
+        "50",
+        "85"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 51 challenge",
+    "instructions": "Use the word judicious while answering a tough question about a slow step in a process. Name the bottleneck, then give one range-style number, such as \"between 20 and 35 an hour\"."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "day66",
+  "day": 66,
+  "theme": "Stories That Land",
+  "word": {
+    "term": "nostalgia",
+    "pos": "n.",
+    "definition": "A warm, wistful longing for a time or place in the past.",
+    "example": "The smell of fresh bread filled him with nostalgia for his grandmother's kitchen."
+  },
+  "drill": {
+    "title": "Say it with a metaphor",
+    "instructions": "Explain a hard idea, like stress, learning or saving money, using one extended metaphor. Name the comparison, then follow it through for three or four sentences.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "science",
+    "title": "How heat moves",
+    "explanation": "Heat moves three ways. Conduction passes through touch, like a spoon warming in hot soup. Convection moves in flowing liquid or air, like warm air rising. Radiation travels as waves with no contact, like the Sun warming your face.",
+    "check": {
+      "question": "How does the Sun's heat cross empty space to reach Earth?",
+      "options": [
+        "Radiation",
+        "Conduction",
+        "Convection"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Spotting fake media",
+    "explanation": "AI can make realistic fake images, voices and videos. Check where a clip came from, look for the original, and be careful with shocking posts that push you to share fast.",
+    "check": {
+      "question": "What is the best first step with a shocking video you cannot verify?",
+      "options": [
+        "Share it at once",
+        "Trust it if it looks real",
+        "Check the original source"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 66 challenge",
+    "instructions": "Compare nostalgia to heat in a metaphor: does it warm you like the Sun, through touch like a spoon, or by rising like air? Use the word nostalgia and carry the comparison for four sentences."
+  }
+}

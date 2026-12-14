@@ -1,5 +1,7 @@
 import { recordCompletion, currentStreak, scoreQuiz, load, save } from '../src/progress.mjs';
 import { completeLesson, trackProgress, nextLesson } from '../src/lessons.mjs';
+import { gradeExplanation } from '../src/explain.mjs';
+import { reviewStatus, buildReview, scoreReview, passedReview, recordReview } from '../src/review.mjs';
 import { certificateSvg, canIssueCertificate } from '../src/certificate.mjs';
 import { checkCode } from '../src/aura.mjs';
 import { GAMES } from './game.js';
@@ -10,7 +12,7 @@ import { playWordMatch, playScenario, playLabel } from './games2.js';
 const app = document.getElementById('app');
 const STEPS = ['word', 'drill', 'concept', 'business', 'game', 'combined'];
 const STEP_LABEL = { word: 'Word of the day', drill: 'Speaking drill', concept: 'Concept', business: 'Business and AI', game: 'Brain game', combined: 'Challenge' };
-const NUM_DAYS = 30;
+const NUM_DAYS = 90;
 const TRACK_IDS = ['space', 'us-history', 'business', 'anatomy', 'finance', 'field-pt', 'field-dentistry', 'field-medicine', 'field-accounting', 'field-business-ops', 'field-gov-defense', 'field-general-office'];
 const AURA_IDS = ['aura-styling', 'aura-fitness', 'aura-presence'];
 const NAV = [['home', 'Home', 'home'], ['daily', 'Daily', 'daily'], ['tracks', 'Tracks', 'tracks'], ['games', 'Games', 'game'], ['aura', 'Aura', 'aura']];
@@ -159,10 +161,13 @@ async function trackView(id, my, celebrate) {
   const t = await getTrack(id);
   if (my !== token) return;
   const l = nextLesson(state, t), p = trackProgress(state, t);
+  const due = reviewStatus(state, t).find(r => r.unlocked && r.best === null && !skippedReviews.has(`${t.id}:${r.index}`));
+  if (due) return offerReview(t, due);
   if (!l) {
     const cert = canIssueCertificate(t, p);
-    show(`<div class="card hero"><div class="badge">${icon('check', 'sm')} Complete</div><h2>${esc(t.title)}</h2>${cert ? '<p>Enter your name for your completion certificate (not an accredited credential).</p><div class="row"><input id="nm" placeholder="Your name" aria-label="Your name" autocomplete="name"><button id="mk">Make certificate</button></div><div id="cert"></div>' : '<p class="muted">All lessons done. Nice work.</p>'}<button class="ghost" data-go="tracks">Back to tracks</button></div>`);
+    show(`<div class="card hero"><div class="badge">${icon('check', 'sm')} Complete</div><h2>${esc(t.title)}</h2>${cert ? '<p>Enter your name for your completion certificate (not an accredited credential).</p><div class="row"><input id="nm" placeholder="Your name" aria-label="Your name" autocomplete="name"><button id="mk">Make certificate</button></div><div id="cert"></div>' : '<p class="muted">All lessons done. Nice work.</p>'}${reviewList(t)}<button class="ghost" data-go="tracks">Back to tracks</button></div>`);
     if (celebrate) safe(() => confetti());
+    wireReviews(t);
     if (cert) document.getElementById('mk').onclick = () => {
       const name = document.getElementById('nm').value.trim();
       if (!name) { document.getElementById('nm').focus(); return; }
@@ -185,13 +190,61 @@ function learnScreen(t, l, p) {
     ${l.example ? `<div class="learn-block ex"><div class="step">Worked example</div>${esc(l.example)}</div>` : ''}
     ${l.why ? `<div class="learn-block why"><div class="step">Why it matters</div>${esc(l.why)}</div>` : ''}
     ${t.disclaimer ? `<p class="muted"><em>${esc(t.disclaimer)}</em></p>` : ''}
-    ${l.explain ? `<div class="learn-block"><div class="step">Explain it back</div><label for="ex" class="muted" style="display:block">${esc(l.explain)} (optional, saved on this device)</label><textarea id="ex" rows="3">${esc(notes[noteKey(t, l)] || '')}</textarea></div>` : ''}
+    ${l.explain ? `<div class="learn-block"><div class="step">Explain it back</div><label for="ex" class="muted" style="display:block">${esc(l.explain)} (optional, saved on this device)</label><textarea id="ex" rows="3">${esc(notes[noteKey(t, l)] || '')}</textarea>${l.rubric ? `<button class="ghost" id="grade" type="button">Grade my answer</button><div id="graded" role="status" aria-live="polite">${gradedHtml(state.explain?.[noteKey(t, l)])}</div>` : ''}</div>` : ''}
     <button id="tocheck">Check my understanding ${icon('arrow', 'sm')}</button>
-    <button class="ghost" id="practice">${icon('game', 'sm')} Practice with a game</button></div>`);
+    <button class="ghost" id="practice">${icon('game', 'sm')} Practice with a game</button>${reviewList(t)}</div>`);
+  wireReviews(t);
   const ta = document.getElementById('ex');
   const saveNote = () => { if (ta) setState({ notes: { ...(state.notes || {}), [noteKey(t, l)]: ta.value } }); };
+  const gb = document.getElementById('grade');
+  if (gb) gb.onclick = () => {
+    const r = gradeExplanation(ta.value, l.rubric, { source: `${l.body} ${l.example || ''}` });
+    saveNote(); if (r.graded) setState({ explain: { ...(state.explain || {}), [noteKey(t, l)]: { passed: r.passed, score: r.score, total: r.total } } });
+    document.getElementById('graded').innerHTML = gradedHtml(r.graded ? { passed: r.passed, score: r.score, total: r.total } : null, r);
+  };
   document.getElementById('tocheck').onclick = () => { saveNote(); checkScreen(t, l, p); };
   document.getElementById('practice').onclick = () => { saveNote(); go('game', t.id === 'anatomy' ? 'label' : `scenario:${t.id}`); };
+}
+function gradedHtml(saved, r) {
+  if (r) {
+    const list = (arr, cls) => arr.length ? `<ul class="${cls}">${arr.map(x => `<li>${esc(x.point)}</li>`).join('')}</ul>` : '';
+    return `<div class="feedback ${r.passed ? 'ok' : 'no'}"><strong>${r.passed ? 'Nice explanation.' : 'Not there yet.'}</strong> ${esc(r.message || '')}${r.covered?.length ? '<div class="muted">You covered:</div>' + list(r.covered, 'cov') : ''}${r.missed?.length ? '<div class="muted">Try to include:</div>' + list(r.missed, 'mis') : ''}</div>`;
+  }
+  return saved ? `<p class="muted">Last graded: ${saved.score} of ${saved.total} ideas${saved.passed ? ', passed' : ''}.</p>` : '';
+}
+// Mixed review: a quiz per 10-lesson span, built from that span's own check questions.
+const skippedReviews = new Set();
+function reviewList(t) {
+  const rs = reviewStatus(state, t).filter(r => r.unlocked);
+  if (!rs.length) return '';
+  return `<div class="learn-block"><div class="step">Mixed review</div>${rs.map(r => `<div class="row" style="align-items:center;justify-content:space-between"><span>Lessons ${r.from} to ${r.to}${r.best !== null ? ` · best ${r.best}/${r.total}` : ''}</span><button class="ghost" data-review="${r.index}">${r.best === null ? 'Take review' : 'Retake'}</button></div>`).join('')}</div>`;
+}
+function wireReviews(t) {
+  app.querySelectorAll('[data-review]').forEach(b => b.onclick = () => { const span = reviewStatus(state, t)[+b.dataset.review]; reviewScreen(t, span); });
+}
+function offerReview(t, span) {
+  show(`<div class="card hero"><div class="badge">${icon('check', 'sm')} Review time</div><h2>Mixed review: lessons ${span.from} to ${span.to}</h2><p>${span.lessons.length} questions from the lessons you just finished in ${esc(t.title)}. It is quick and it locks the ideas in.</p><button id="rv">Start the review</button><button class="ghost" id="rvn">Not now</button></div>`);
+  document.getElementById('rv').onclick = () => reviewScreen(t, span);
+  document.getElementById('rvn').onclick = () => { skippedReviews.add(`${t.id}:${span.index}`); const my = ++token; trackView(t.id, my).catch(() => errorState(() => go('track', t.id))); };
+}
+function reviewScreen(t, span) {
+  const qs = buildReview(span), picks = [];
+  const ask = i => {
+    if (i >= qs.length) return reviewResult(t, span, qs, picks);
+    const q = qs[i];
+    show(`<div class="bar" aria-hidden="true"><i style="width:${(i / qs.length) * 100}%"></i></div><div class="card"><div class="step">Review · ${esc(t.title)} · question ${i + 1} of ${qs.length}</div><p><strong>${esc(q.question)}</strong></p><div id="opts">${q.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div></div>`);
+    const box = app.querySelector('.card');
+    box.querySelectorAll('.opt').forEach(b => b.onclick = () => { picks[i] = +b.dataset.k; answer(box, q, picks[i], () => ask(i + 1), i + 1 === qs.length ? 'See my score' : 'Next question'); });
+  };
+  ask(0);
+}
+function reviewResult(t, span, qs, picks) {
+  const score = scoreReview(qs, picks), total = qs.length, ok = passedReview(score, total);
+  setState(recordReview(state, t.id, span.index, score, total));
+  const missed = qs.filter((q, i) => picks[i] !== q.answer).map(q => q.lessonTitle);
+  show(`<div class="card hero"><div class="badge">${icon('check', 'sm')} ${ok ? 'Review passed' : 'Review done'}</div><h2>${score} of ${total}</h2><p>${ok ? 'Strong recall. Keep going.' : 'A few ideas are still shaky. Worth a second look.'}</p>${missed.length ? `<p class="muted">Revisit: ${missed.map(esc).join(', ')}</p>` : ''}<button id="rvc">Continue</button><button class="ghost" id="rvr">Retake</button></div>`);
+  document.getElementById('rvc').onclick = () => { skippedReviews.add(`${t.id}:${span.index}`); const my = ++token; trackView(t.id, my).catch(() => errorState(() => go('track', t.id))); };
+  document.getElementById('rvr').onclick = () => reviewScreen(t, span);
 }
 const safeStr = fn => { try { return fn() || ''; } catch { return ''; } };
 function checkScreen(t, l, p) {

@@ -1,0 +1,2158 @@
+{
+ "space": {
+  "light-year": [
+   {
+    "point": "Light-year measures distance not time",
+    "any": [
+     "distan",
+     "kilomet",
+     "length",
+     "trillion",
+     "farther",
+     "travels"
+    ]
+   },
+   {
+    "point": "Equals how far light goes in a year",
+    "any": [
+     "travel",
+     "year",
+     "light",
+     "trillion",
+     "kilomet",
+     "covers"
+    ]
+   },
+   {
+    "point": "Far stars are seen in the past",
+    "any": [
+     "past",
+     "back",
+     "earlier",
+     "takes",
+     "younger",
+     "ancient"
+    ]
+   }
+  ],
+  "sun": [
+   {
+    "point": "Sun is a star of hot plasma",
+    "any": [
+     "star",
+     "plasma",
+     "ball",
+     "heated",
+     "gaseous"
+    ]
+   },
+   {
+    "point": "Fusion turns hydrogen into helium",
+    "any": [
+     "fusion",
+     "hydrogen",
+     "helium",
+     "nuclear",
+     "energy",
+     "fused"
+    ]
+   },
+   {
+    "point": "Sun holds nearly all the mass",
+    "any": [
+     "mass",
+     "percent",
+     "dominat",
+     "heavi",
+     "pieces",
+     "gravity"
+    ]
+   }
+  ],
+  "planet-types": [
+   {
+    "point": "Rocky planets are small and solid",
+    "any": [
+     "rocky",
+     "solid",
+     "small",
+     "surface",
+     "mercury",
+     "venus",
+     "earth",
+     "mars"
+    ]
+   },
+   {
+    "point": "Gas giants made of hydrogen helium",
+    "any": [
+     "giant",
+     "gaseous",
+     "jupiter",
+     "saturn",
+     "hydrogen",
+     "helium"
+    ]
+   },
+   {
+    "point": "Ice giants are Uranus and Neptune",
+    "any": [
+     "uranus",
+     "neptune",
+     "frozen",
+     "giants",
+     "methane"
+    ]
+   }
+  ],
+  "black-holes": [
+   {
+    "point": "Gravity so strong light cannot escape",
+    "any": [
+     "gravity",
+     "escape",
+     "light",
+     "strong",
+     "even"
+    ]
+   },
+   {
+    "point": "Event horizon is the point of no return",
+    "any": [
+     "horizon",
+     "cross",
+     "boundary",
+     "beyond",
+     "outside",
+     "once"
+    ]
+   },
+   {
+    "point": "Formed from collapsing massive stars",
+    "any": [
+     "collapse",
+     "massive",
+     "star",
+     "form",
+     "dies",
+     "ending"
+    ]
+   }
+  ],
+  "escape-velocity": [
+   {
+    "point": "Speed needed to break free of gravity",
+    "any": [
+     "speed",
+     "velocity",
+     "break",
+     "free",
+     "gravity",
+     "leave"
+    ]
+   },
+   {
+    "point": "Earth needs about 11.2 km per second",
+    "any": [
+     "kilomet",
+     "second",
+     "11.2",
+     "40,320",
+     "hour",
+     "fast"
+    ]
+   },
+   {
+    "point": "Rockets need lots of fuel energy",
+    "any": [
+     "fuel",
+     "energy",
+     "propulsion",
+     "carry",
+     "push",
+     "propellant"
+    ]
+   }
+  ],
+  "moon": [
+   {
+    "point": "Phases come from sunlit half viewing angle",
+    "any": [
+     "phase",
+     "sunlit",
+     "lighted",
+     "half",
+     "different",
+     "amount",
+     "orbit"
+    ]
+   },
+   {
+    "point": "Earth shadow is not the cause",
+    "any": [
+     "shadow",
+     "earth",
+     "blocked",
+     "umbra",
+     "eclipse"
+    ]
+   },
+   {
+    "point": "Full Moon is far side from Sun",
+    "any": [
+     "full",
+     "opposite",
+     "side",
+     "behind",
+     "between",
+     "farther"
+    ]
+   }
+  ],
+  "galaxies": [
+   {
+    "point": "Galaxy is stars gas dust held by gravity",
+    "any": [
+     "star",
+     "gaseous",
+     "dust",
+     "gravity",
+     "system",
+     "dark",
+     "billion"
+    ]
+   },
+   {
+    "point": "Milky Way is a barred spiral",
+    "any": [
+     "spiral",
+     "barred",
+     "milky",
+     "disk",
+     "arms",
+     "hundreds"
+    ]
+   },
+   {
+    "point": "Sun sits in an arm away from center",
+    "any": [
+     "arms",
+     "center",
+     "edge",
+     "outskirt",
+     "located"
+    ]
+   }
+  ],
+  "star-life": [
+   {
+    "point": "Stars shine by fusion until fuel runs low",
+    "any": [
+     "fusion",
+     "fuel",
+     "shine",
+     "burn",
+     "hydrogen",
+     "running"
+    ]
+   },
+   {
+    "point": "Massive stars explode as supernovas",
+    "any": [
+     "supernova",
+     "explo",
+     "massive",
+     "neutron",
+     "black"
+    ]
+   },
+   {
+    "point": "Sun-like stars become red giant then white dwarf",
+    "any": [
+     "giant",
+     "dwarf",
+     "swell",
+     "shed",
+     "layers"
+    ]
+   }
+  ],
+  "exoplanets": [
+   {
+    "point": "Exoplanet orbits a star other than Sun",
+    "any": [
+     "exoplanet",
+     "orbit",
+     "another",
+     "planet",
+     "outside",
+     "star"
+    ]
+   },
+   {
+    "point": "Transit means planet crosses in front of star",
+    "any": [
+     "transit",
+     "cross",
+     "front",
+     "pass",
+     "block"
+    ]
+   },
+   {
+    "point": "Brightness dips repeatedly",
+    "any": [
+     "brightness",
+     "dips",
+     "dimm",
+     "light",
+     "repeat",
+     "fade"
+    ]
+   }
+  ],
+  "big-bang": [
+   {
+    "point": "Universe is about 13.8 billion years old",
+    "any": [
+     "billion",
+     "13.8",
+     "ages",
+     "older",
+     "years"
+    ]
+   },
+   {
+    "point": "Universe is expanding",
+    "any": [
+     "expand",
+     "expansion",
+     "stretch",
+     "growing",
+     "bigger"
+    ]
+   },
+   {
+    "point": "Cosmic background is leftover radiation",
+    "any": [
+     "microwave",
+     "background",
+     "radiation",
+     "leftover",
+     "faint",
+     "relic",
+     "heated"
+    ]
+   }
+  ],
+  "astronomical-unit": [
+   {
+    "point": "AU is Earth to Sun distance",
+    "any": [
+     "earth",
+     "average",
+     "distance",
+     "astronomical",
+     "measure"
+    ]
+   },
+   {
+    "point": "About 150 million kilometers",
+    "any": [
+     "million",
+     "kilomet",
+     "kilometers",
+     "away",
+     "sunlight"
+    ]
+   },
+   {
+    "point": "Handy for planets distances in solar system",
+    "any": [
+     "solar",
+     "planet",
+     "mercury",
+     "jupiter",
+     "neptune",
+     "convenient",
+     "measure",
+     "large"
+    ]
+   }
+  ],
+  "seasons": [
+   {
+    "point": "Earth axis is tilted",
+    "any": [
+     "tilt",
+     "axis",
+     "degrees",
+     "lean",
+     "angle"
+    ]
+   },
+   {
+    "point": "Tilt toward Sun gives summer",
+    "any": [
+     "summer",
+     "winter",
+     "hemisphere",
+     "direct",
+     "daylight",
+     "longer"
+    ]
+   },
+   {
+    "point": "Distance from Sun is not the cause",
+    "any": [
+     "distance",
+     "closer",
+     "farther",
+     "january",
+     "july"
+    ]
+   }
+  ],
+  "eclipses": [
+   {
+    "point": "Solar eclipse Moon blocks Sun",
+    "any": [
+     "solar",
+     "moon",
+     "between",
+     "shadow",
+     "sunlight"
+    ]
+   },
+   {
+    "point": "Lunar eclipse Earth shadow on Moon",
+    "any": [
+     "lunar",
+     "earth",
+     "shadow",
+     "moon",
+     "between"
+    ]
+   },
+   {
+    "point": "Tilted orbit prevents monthly eclipses",
+    "any": [
+     "tilt",
+     "orbit",
+     "line",
+     "align",
+     "usually",
+     "month",
+     "degrees"
+    ]
+   }
+  ],
+  "asteroids-comets": [
+   {
+    "point": "Asteroids are rocky or metallic",
+    "any": [
+     "asteroid",
+     "rocky",
+     "metal",
+     "belt",
+     "leftover"
+    ]
+   },
+   {
+    "point": "Comets are ice and dust",
+    "any": [
+     "comet",
+     "dust",
+     "frozen",
+     "ices",
+     "coma"
+    ]
+   },
+   {
+    "point": "Tail points away from Sun",
+    "any": [
+     "tail",
+     "away",
+     "wind",
+     "sunlight",
+     "pushed"
+    ]
+   }
+  ],
+  "star-colors": [
+   {
+    "point": "Color shows surface temperature",
+    "any": [
+     "temperature",
+     "hotter",
+     "cooler",
+     "kelvin",
+     "heat"
+    ]
+   },
+   {
+    "point": "Red stars are cooler",
+    "any": [
+     "reddish",
+     "cooler",
+     "orange",
+     "coolest"
+    ]
+   },
+   {
+    "point": "Blue stars are hotter",
+    "any": [
+     "blue",
+     "hottest",
+     "hotter",
+     "white"
+    ]
+   }
+  ],
+  "parallax": [
+   {
+    "point": "Star shifts against distant background",
+    "any": [
+     "shift",
+     "apparent",
+     "background",
+     "distant",
+     "move"
+    ]
+   },
+   {
+    "point": "View from opposite sides of orbit",
+    "any": [
+     "opposite",
+     "orbit",
+     "months",
+     "earth",
+     "sides",
+     "positions"
+    ]
+   },
+   {
+    "point": "Smaller shift means farther star",
+    "any": [
+     "smaller",
+     "farther",
+     "parsec",
+     "arcsecond",
+     "distance"
+    ]
+   }
+  ],
+  "dark-matter": [
+   {
+    "point": "Fast outer orbits need unseen mass",
+    "any": [
+     "orbit",
+     "fast",
+     "unseen",
+     "extra",
+     "mass",
+     "gravity",
+     "invisible"
+    ]
+   },
+   {
+    "point": "Dark matter gives off no light",
+    "any": [
+     "light",
+     "detect",
+     "invisible",
+     "dark",
+     "matter"
+    ]
+   },
+   {
+    "point": "Dark energy speeds up expansion",
+    "any": [
+     "energy",
+     "expansion",
+     "accelerat",
+     "speed",
+     "faster",
+     "universe"
+    ]
+   }
+  ],
+  "redshift-hubble": [
+   {
+    "point": "Receding light stretches toward red",
+    "any": [
+     "stretch",
+     "wavelength",
+     "reddish",
+     "away",
+     "longer"
+    ]
+   },
+   {
+    "point": "Farther galaxies recede faster",
+    "any": [
+     "faster",
+     "farther",
+     "distant",
+     "recede",
+     "galaxies"
+    ]
+   },
+   {
+    "point": "Space itself is expanding",
+    "any": [
+     "expand",
+     "space",
+     "expansion",
+     "evidence"
+    ]
+   }
+  ],
+  "orbits": [
+   {
+    "point": "Orbit is constant falling",
+    "any": [
+     "fall",
+     "falling",
+     "pulled",
+     "gravity",
+     "drop"
+    ]
+   },
+   {
+    "point": "Sideways speed matches Earth curve",
+    "any": [
+     "sideways",
+     "speed",
+     "curved",
+     "ground",
+     "fast",
+     "moves"
+    ]
+   },
+   {
+    "point": "Higher orbits are slower",
+    "any": [
+     "higher",
+     "slower",
+     "longer",
+     "laps",
+     "altitude"
+    ]
+   }
+  ],
+  "rocket-staging": [
+   {
+    "point": "Rockets push by throwing gas back",
+    "any": [
+     "gases",
+     "backward",
+     "thrust",
+     "push",
+     "propel",
+     "exhaust"
+    ]
+   },
+   {
+    "point": "Fuel and tanks make most of mass",
+    "any": [
+     "fuel",
+     "propellant",
+     "tanks",
+     "heavy",
+     "mass",
+     "carry"
+    ]
+   },
+   {
+    "point": "Dropping empty stages lightens rocket",
+    "any": [
+     "drop",
+     "shed",
+     "stage",
+     "empty",
+     "lighter",
+     "lessen"
+    ]
+   }
+  ],
+  "space-race": [
+   {
+    "point": "Sputnik was first satellite 1957",
+    "any": [
+     "sputnik",
+     "satellite",
+     "1957",
+     "soviet"
+    ]
+   },
+   {
+    "point": "Gagarin was first human in space",
+    "any": [
+     "gagarin",
+     "human",
+     "vostok",
+     "1961",
+     "orbit"
+    ]
+   },
+   {
+    "point": "Apollo 11 landed on Moon 1969",
+    "any": [
+     "apollo",
+     "moon",
+     "1969",
+     "armstrong",
+     "landed"
+    ]
+   }
+  ],
+  "telescopes": [
+   {
+    "point": "Bigger aperture collects more light",
+    "any": [
+     "aperture",
+     "mirror",
+     "lens",
+     "bigger",
+     "larger",
+     "collect",
+     "light"
+    ]
+   },
+   {
+    "point": "Area grows with diameter squared",
+    "any": [
+     "area",
+     "square",
+     "diameter",
+     "times",
+     "grows",
+     "doubles"
+    ]
+   },
+   {
+    "point": "Space avoids atmosphere blurring",
+    "any": [
+     "atmosphere",
+     "blur",
+     "space",
+     "hubble",
+     "webb",
+     "infrared",
+     "absorption"
+    ]
+   }
+  ]
+ },
+ "us-history": {
+  "declaration": [
+   {
+    "point": "Adopted July 4 1776",
+    "any": [
+     "1776",
+     "july",
+     "adopted",
+     "congress"
+    ]
+   },
+   {
+    "point": "Jefferson was principal author",
+    "any": [
+     "jefferson",
+     "author",
+     "wrote",
+     "drafted"
+    ]
+   },
+   {
+    "point": "Explained separation from Britain",
+    "any": [
+     "britain",
+     "separat",
+     "independ",
+     "colonies",
+     "explain",
+     "thirteen"
+    ]
+   }
+  ],
+  "constitution": [
+   {
+    "point": "Three branches of government",
+    "any": [
+     "branch",
+     "legislative",
+     "executive",
+     "judicial"
+    ]
+   },
+   {
+    "point": "Congress president and courts roles",
+    "any": [
+     "congress",
+     "president",
+     "courts",
+     "bill",
+     "laws"
+    ]
+   },
+   {
+    "point": "Division prevents concentrated power",
+    "any": [
+     "power",
+     "split",
+     "divid",
+     "group",
+     "single",
+     "separate"
+    ]
+   }
+  ],
+  "bill-of-rights": [
+   {
+    "point": "First ten amendments",
+    "any": [
+     "amendment",
+     "first",
+     "1791",
+     "amendments"
+    ]
+   },
+   {
+    "point": "First Amendment freedoms",
+    "any": [
+     "religion",
+     "speech",
+     "press",
+     "assembly",
+     "petition",
+     "freedom"
+    ]
+   },
+   {
+    "point": "Limits what government can do",
+    "any": [
+     "government",
+     "punish",
+     "protect",
+     "cannot"
+    ]
+   }
+  ],
+  "louisiana": [
+   {
+    "point": "Bought from France in 1803",
+    "any": [
+     "france",
+     "1803",
+     "bought",
+     "purchase",
+     "paid"
+    ]
+   },
+   {
+    "point": "Jefferson was president then",
+    "any": [
+     "jefferson",
+     "president",
+     "presidency",
+     "administration"
+    ]
+   },
+   {
+    "point": "Doubled the country size",
+    "any": [
+     "doubled",
+     "size",
+     "territory",
+     "million",
+     "land"
+    ]
+   }
+  ],
+  "emancipation": [
+   {
+    "point": "Emancipation Proclamation Lincoln 1863",
+    "any": [
+     "proclamation",
+     "emancipation",
+     "lincoln",
+     "1863"
+    ]
+   },
+   {
+    "point": "13th Amendment abolished slavery 1865",
+    "any": [
+     "amendment",
+     "abolish",
+     "slavery",
+     "1865",
+     "ratified"
+    ]
+   },
+   {
+    "point": "Civil War timeline 1861 to 1865",
+    "any": [
+     "civil",
+     "wartime",
+     "1861",
+     "began",
+     "ended"
+    ]
+   }
+  ],
+  "articles": [
+   {
+    "point": "Articles were first national government",
+    "any": [
+     "first",
+     "national",
+     "confederation",
+     "1781",
+     "articles"
+    ]
+   },
+   {
+    "point": "Congress could not tax or regulate trade",
+    "any": [
+     "taxes",
+     "levy",
+     "trade",
+     "regulate",
+     "weak",
+     "money"
+    ]
+   },
+   {
+    "point": "Weakness led to Constitutional Convention",
+    "any": [
+     "convention",
+     "1787",
+     "leading",
+     "constitution"
+    ]
+   }
+  ],
+  "federalist": [
+   {
+    "point": "Hamilton Madison and Jay wrote them",
+    "any": [
+     "hamilton",
+     "madison",
+     "publius",
+     "essays",
+     "pseudonym"
+    ]
+   },
+   {
+    "point": "85 essays explained Constitution",
+    "any": [
+     "essays",
+     "explained",
+     "constitution",
+     "proposed",
+     "argued"
+    ]
+   },
+   {
+    "point": "Argued for ratification in New York",
+    "any": [
+     "ratif",
+     "argued",
+     "persuade",
+     "support",
+     "york"
+    ]
+   }
+  ],
+  "marbury": [
+   {
+    "point": "Supreme Court can strike down laws",
+    "any": [
+     "strike",
+     "invalid",
+     "unconstitutional",
+     "declare",
+     "court",
+     "laws"
+    ]
+   },
+   {
+    "point": "Judicial review power established",
+    "any": [
+     "review",
+     "judicial",
+     "power",
+     "established"
+    ]
+   },
+   {
+    "point": "Marbury v Madison 1803 Marshall",
+    "any": [
+     "marbury",
+     "madison",
+     "marshall",
+     "1803"
+    ]
+   }
+  ],
+  "railroads": [
+   {
+    "point": "Connected East and West coasts",
+    "any": [
+     "union",
+     "central",
+     "pacific",
+     "lines",
+     "joining",
+     "coast",
+     "across"
+    ]
+   },
+   {
+    "point": "Completed 1869 at Promontory Summit",
+    "any": [
+     "1869",
+     "promontory",
+     "utah",
+     "completed"
+    ]
+   },
+   {
+    "point": "Travel time cut to about a week",
+    "any": [
+     "week",
+     "months",
+     "faster",
+     "travel",
+     "trade",
+     "settlement"
+    ]
+   }
+  ],
+  "reconstruction-amendments": [
+   {
+    "point": "13th Amendment abolished slavery",
+    "any": [
+     "13th",
+     "abolished",
+     "slavery",
+     "1865"
+    ]
+   },
+   {
+    "point": "14th gave citizenship equal protection",
+    "any": [
+     "14th",
+     "citizenship",
+     "equal",
+     "protection",
+     "1868"
+    ]
+   },
+   {
+    "point": "15th barred race voting denial",
+    "any": [
+     "15th",
+     "vote",
+     "voting",
+     "race",
+     "1870"
+    ]
+   }
+  ],
+  "jacksonian-era": [
+   {
+    "point": "More white men could vote",
+    "any": [
+     "white",
+     "male",
+     "voters",
+     "property",
+     "vote",
+     "democracy"
+    ]
+   },
+   {
+    "point": "Indian Removal Act of 1830",
+    "any": [
+     "removal",
+     "indian",
+     "1830",
+     "native",
+     "relocation"
+    ]
+   },
+   {
+    "point": "Cherokee forced march and deaths",
+    "any": [
+     "cherokee",
+     "march",
+     "forced",
+     "died",
+     "thousands"
+    ]
+   }
+  ],
+  "mexican-american-war": [
+   {
+    "point": "Manifest destiny and Texas annexation",
+    "any": [
+     "manifest",
+     "destiny",
+     "texas",
+     "annex",
+     "1845"
+    ]
+   },
+   {
+    "point": "Treaty gave California and Southwest",
+    "any": [
+     "treaty",
+     "california",
+     "southwest",
+     "guadalupe",
+     "1848",
+     "mexico"
+    ]
+   },
+   {
+    "point": "New land raised slavery dispute",
+    "any": [
+     "slavery",
+     "territory",
+     "dispute",
+     "free",
+     "expansion"
+    ]
+   }
+  ],
+  "gilded-age": [
+   {
+    "point": "Rapid industrialization created fortunes",
+    "any": [
+     "industrial",
+     "steel",
+     "petroleum",
+     "railroad",
+     "fortune"
+    ]
+   },
+   {
+    "point": "Giant companies and monopolies",
+    "any": [
+     "monopol",
+     "carnegie",
+     "rockefeller",
+     "dominat",
+     "standard",
+     "giant"
+    ]
+   },
+   {
+    "point": "Antitrust laws and unions responded",
+    "any": [
+     "sherman",
+     "antitrust",
+     "union",
+     "labor",
+     "broken",
+     "limit"
+    ]
+   }
+  ],
+  "progressive-era": [
+   {
+    "point": "Reformers fixed industrial problems",
+    "any": [
+     "reformer",
+     "progressive",
+     "child",
+     "corruption",
+     "unsafe",
+     "muckraker"
+    ]
+   },
+   {
+    "point": "Jungle led to meat inspection law",
+    "any": [
+     "jungle",
+     "sinclair",
+     "meat",
+     "inspect",
+     "food",
+     "1906"
+    ]
+   },
+   {
+    "point": "17th Amendment direct election of senators",
+    "any": [
+     "17th",
+     "senator",
+     "amendment",
+     "1913",
+     "direct"
+    ]
+   }
+  ],
+  "womens-suffrage": [
+   {
+    "point": "Began at Seneca Falls 1848",
+    "any": [
+     "seneca",
+     "falls",
+     "1848",
+     "convention"
+    ]
+   },
+   {
+    "point": "Activists campaigned for decades",
+    "any": [
+     "anthony",
+     "stanton",
+     "campaign",
+     "marches",
+     "lobby",
+     "activist"
+    ]
+   },
+   {
+    "point": "19th Amendment ratified 1920",
+    "any": [
+     "19th",
+     "1920",
+     "amendment",
+     "ratified",
+     "vote"
+    ]
+   }
+  ],
+  "world-war-one": [
+   {
+    "point": "Submarine warfare threatened American ships",
+    "any": [
+     "submarine",
+     "unrestricted",
+     "germany",
+     "ships"
+    ]
+   },
+   {
+    "point": "Zimmermann Telegram proposed Mexico alliance",
+    "any": [
+     "zimmermann",
+     "telegram",
+     "mexico",
+     "alliance"
+    ]
+   },
+   {
+    "point": "War declared 1917 ended 1918 armistice",
+    "any": [
+     "1917",
+     "april",
+     "1918",
+     "armistice",
+     "november",
+     "wilson"
+    ]
+   }
+  ],
+  "great-depression-new-deal": [
+   {
+    "point": "1929 crash and bank failures",
+    "any": [
+     "crash",
+     "1929",
+     "bank",
+     "failed",
+     "stock",
+     "unemployment"
+    ]
+   },
+   {
+    "point": "Unemployment reached about 25 percent",
+    "any": [
+     "unemployment",
+     "percent",
+     "1933",
+     "worst"
+    ]
+   },
+   {
+    "point": "New Deal relief recovery reform programs",
+    "any": [
+     "roosevelt",
+     "programs",
+     "social",
+     "security",
+     "relief",
+     "recovery",
+     "reform"
+    ]
+   }
+  ],
+  "world-war-two": [
+   {
+    "point": "Pearl Harbor attack brought US in",
+    "any": [
+     "pearl",
+     "harbor",
+     "japan",
+     "1941",
+     "december"
+    ]
+   },
+   {
+    "point": "Fought in Europe and Pacific",
+    "any": [
+     "europe",
+     "pacific",
+     "fronts",
+     "germany",
+     "italy"
+    ]
+   },
+   {
+    "point": "D-Day and Germany surrender 1945",
+    "any": [
+     "d-day",
+     "normandy",
+     "1945",
+     "surrender",
+     "germany"
+    ]
+   }
+  ],
+  "cold-war": [
+   {
+    "point": "US and Soviet rivalry without direct fighting",
+    "any": [
+     "soviet",
+     "rival",
+     "superpower",
+     "arms",
+     "communism"
+    ]
+   },
+   {
+    "point": "Containment means stopping communism spread",
+    "any": [
+     "containment",
+     "stop",
+     "spread",
+     "communism"
+    ]
+   },
+   {
+    "point": "Truman Doctrine or Marshall Plan example",
+    "any": [
+     "truman",
+     "marshall",
+     "doctrine",
+     "plan",
+     "assistance",
+     "europe",
+     "rebuild"
+    ]
+   }
+  ],
+  "civil-rights-movement": [
+   {
+    "point": "Courts challenged segregation Brown ruling",
+    "any": [
+     "brown",
+     "court",
+     "ruled",
+     "segregat",
+     "schools",
+     "supreme",
+     "unconstitutional"
+    ]
+   },
+   {
+    "point": "Boycotts and marches used pressure",
+    "any": [
+     "boycott",
+     "march",
+     "montgomery",
+     "protest",
+     "disobedience"
+    ]
+   },
+   {
+    "point": "Public action and law changed together",
+    "any": [
+     "buses",
+     "1955",
+     "carpool",
+     "decision",
+     "change"
+    ]
+   }
+  ],
+  "vietnam-watergate": [
+   {
+    "point": "Vietnam War divided Americans",
+    "any": [
+     "vietnam",
+     "troops",
+     "tonkin",
+     "divided",
+     "saigon",
+     "peace"
+    ]
+   },
+   {
+    "point": "Watergate break-in and scandal",
+    "any": [
+     "watergate",
+     "break-in",
+     "democratic",
+     "scandal",
+     "nixon"
+    ]
+   },
+   {
+    "point": "Trust in government declined",
+    "any": [
+     "trust",
+     "government",
+     "doubt",
+     "distrust",
+     "credib",
+     "confidence"
+    ]
+   }
+  ],
+  "september-11-aftermath": [
+   {
+    "point": "Hijacked planes attacked 2001",
+    "any": [
+     "hijack",
+     "planes",
+     "world",
+     "trade",
+     "pentagon",
+     "2001"
+    ]
+   },
+   {
+    "point": "Afghanistan war on al-Qaeda",
+    "any": [
+     "afghanistan",
+     "qaeda",
+     "terrorist",
+     "invasion",
+     "forces"
+    ]
+   },
+   {
+    "point": "New security agencies like TSA",
+    "any": [
+     "transportation",
+     "security",
+     "airport",
+     "screening",
+     "federal",
+     "homeland"
+    ]
+   }
+  ]
+ },
+ "business": {
+  "unit-economics": [
+   {
+    "point": "Contribution is price minus variable cost",
+    "any": [
+     "price",
+     "variable",
+     "minus",
+     "contribution",
+     "profit",
+     "each"
+    ]
+   },
+   {
+    "point": "Each sale covers fixed costs",
+    "any": [
+     "fixed",
+     "rent",
+     "salaries",
+     "cover",
+     "chips",
+     "sale"
+    ]
+   },
+   {
+    "point": "Positive contribution needed to profit",
+    "any": [
+     "positive",
+     "contribution",
+     "profit",
+     "help"
+    ]
+   }
+  ],
+  "cash-flow": [
+   {
+    "point": "Profit differs from actual cash movement",
+    "any": [
+     "profit",
+     "accounting",
+     "cash",
+     "money",
+     "moving"
+    ]
+   },
+   {
+    "point": "Late payments leave bills unpaid",
+    "any": [
+     "late",
+     "customers",
+     "payment",
+     "paid",
+     "invoice",
+     "days"
+    ]
+   },
+   {
+    "point": "Profitable firms can still fail",
+    "any": [
+     "fail",
+     "profitable",
+     "broke",
+     "cash",
+     "bills"
+    ]
+   }
+  ],
+  "funnel": [
+   {
+    "point": "Four stages awareness to retention",
+    "any": [
+     "awareness",
+     "consideration",
+     "conversion",
+     "retention",
+     "stage"
+    ]
+   },
+   {
+    "point": "Each stage loses some people",
+    "any": [
+     "lose",
+     "drop",
+     "percent",
+     "buyers",
+     "people"
+    ]
+   },
+   {
+    "point": "Improving one stage raises sales",
+    "any": [
+     "improv",
+     "raise",
+     "lift",
+     "increase",
+     "checkout",
+     "better"
+    ]
+   }
+  ],
+  "supply-demand": [
+   {
+    "point": "Demand rising pushes prices up",
+    "any": [
+     "demand",
+     "rises",
+     "price",
+     "rise"
+    ]
+   },
+   {
+    "point": "Supply rising pushes prices down",
+    "any": [
+     "supply",
+     "fall",
+     "price",
+     "tends",
+     "drop"
+    ]
+   },
+   {
+    "point": "Market settles where quantities match",
+    "any": [
+     "settles",
+     "equal",
+     "quantity",
+     "balance",
+     "equilibrium"
+    ]
+   }
+  ],
+  "margins": [
+   {
+    "point": "Revenue minus cost of goods sold",
+    "any": [
+     "revenue",
+     "cost",
+     "goods",
+     "subtract",
+     "minus"
+    ]
+   },
+   {
+    "point": "Divide that profit by revenue",
+    "any": [
+     "divide",
+     "revenue",
+     "percent",
+     "ratio"
+    ]
+   },
+   {
+    "point": "Shows what is left for other costs",
+    "any": [
+     "left",
+     "remains",
+     "other",
+     "costs",
+     "gross",
+     "profit"
+    ]
+   }
+  ],
+  "swot": [
+   {
+    "point": "Strengths and weaknesses are internal",
+    "any": [
+     "strength",
+     "weakness",
+     "internal",
+     "inside",
+     "skilled"
+    ]
+   },
+   {
+    "point": "Opportunities and threats are external",
+    "any": [
+     "opportunit",
+     "threat",
+     "external",
+     "outside",
+     "market",
+     "competitor"
+    ]
+   },
+   {
+    "point": "Concrete example for each box",
+    "any": [
+     "bakery",
+     "baker",
+     "chain",
+     "building",
+     "cash"
+    ]
+   }
+  ],
+  "cac-ltv": [
+   {
+    "point": "CAC is cost to win a customer",
+    "any": [
+     "acquisition",
+     "marketing",
+     "spend",
+     "divided",
+     "newly",
+     "customers"
+    ]
+   },
+   {
+    "point": "LTV is lifetime profit per customer",
+    "any": [
+     "lifetime",
+     "profit",
+     "customer",
+     "relationship",
+     "value"
+    ]
+   },
+   {
+    "point": "LTV should be about three times CAC",
+    "any": [
+     "ratio",
+     "times",
+     "three",
+     "rule",
+     "thumb"
+    ]
+   }
+  ],
+  "break-even": [
+   {
+    "point": "Fixed costs divided by contribution per unit",
+    "any": [
+     "fixed",
+     "costs",
+     "divide",
+     "contribution",
+     "price",
+     "variable"
+    ]
+   },
+   {
+    "point": "Break-even is units needed to cover costs",
+    "any": [
+     "units",
+     "volume",
+     "point",
+     "break-even",
+     "stall"
+    ]
+   },
+   {
+    "point": "Below loses money above profits",
+    "any": [
+     "below",
+     "loss",
+     "lose",
+     "above",
+     "profit"
+    ]
+   }
+  ],
+  "pricing": [
+   {
+    "point": "Cost-plus adds markup to cost",
+    "any": [
+     "cost",
+     "markup",
+     "adds",
+     "plus"
+    ]
+   },
+   {
+    "point": "Value-based uses worth to customer",
+    "any": [
+     "value",
+     "worth",
+     "customer",
+     "saves",
+     "benefit"
+    ]
+   },
+   {
+    "point": "Value-based earns more when benefit high",
+    "any": [
+     "earn",
+     "more",
+     "higher",
+     "gain",
+     "knowledge"
+    ]
+   }
+  ],
+  "moat": [
+   {
+    "point": "Moat is a lasting advantage",
+    "any": [
+     "lasting",
+     "advantage",
+     "protect",
+     "competitor",
+     "profit"
+    ]
+   },
+   {
+    "point": "Examples brand switching costs scale",
+    "any": [
+     "brand",
+     "switching",
+     "scale",
+     "cost",
+     "advantage"
+    ]
+   },
+   {
+    "point": "Network effects grow with users",
+    "any": [
+     "network",
+     "users",
+     "value",
+     "connections",
+     "pairs"
+    ]
+   }
+  ],
+  "income-statement": [
+   {
+    "point": "Starts with revenue minus cost of goods",
+    "any": [
+     "revenue",
+     "goods",
+     "gross",
+     "cost",
+     "subtract"
+    ]
+   },
+   {
+    "point": "Operating expenses leave operating profit",
+    "any": [
+     "operating",
+     "expenses",
+     "rent",
+     "salaries"
+    ]
+   },
+   {
+    "point": "Interest and taxes leave net profit",
+    "any": [
+     "interest",
+     "taxes",
+     "bottom",
+     "profit"
+    ]
+   }
+  ],
+  "balance-sheet": [
+   {
+    "point": "Snapshot of one day",
+    "any": [
+     "snapshot",
+     "single",
+     "moment",
+     "owns",
+     "owes"
+    ]
+   },
+   {
+    "point": "Assets liabilities and equity defined",
+    "any": [
+     "assets",
+     "owns",
+     "liabilities",
+     "owes",
+     "equity",
+     "owners"
+    ]
+   },
+   {
+    "point": "Assets equal liabilities plus equity",
+    "any": [
+     "equal",
+     "plus",
+     "assets",
+     "rule",
+     "minus"
+    ]
+   }
+  ],
+  "working-capital": [
+   {
+    "point": "Current assets minus current liabilities",
+    "any": [
+     "current",
+     "assets",
+     "liabilities",
+     "minus"
+    ]
+   },
+   {
+    "point": "Positive covers short-term bills",
+    "any": [
+     "positive",
+     "cover",
+     "short-term",
+     "bills"
+    ]
+   },
+   {
+    "point": "Negative signals trouble paying",
+    "any": [
+     "negative",
+     "warning",
+     "trouble",
+     "paying",
+     "owes"
+    ]
+   }
+  ],
+  "market-sizing": [
+   {
+    "point": "Count potential buyers",
+    "any": [
+     "people",
+     "buyers",
+     "customers",
+     "could",
+     "population"
+    ]
+   },
+   {
+    "point": "Multiply by share and spend",
+    "any": [
+     "multiply",
+     "share",
+     "percent",
+     "spend"
+    ]
+   },
+   {
+    "point": "Bottom-up beats vague top-down",
+    "any": [
+     "believable",
+     "checked",
+     "data",
+     "rough",
+     "percent"
+    ]
+   }
+  ],
+  "business-models": [
+   {
+    "point": "One-time sale pays once",
+    "any": [
+     "one-time",
+     "once",
+     "sale",
+     "single"
+    ]
+   },
+   {
+    "point": "Subscription gives steady recurring income",
+    "any": [
+     "subscription",
+     "steady",
+     "predictable",
+     "recurring",
+     "monthly"
+    ]
+   },
+   {
+    "point": "Choose by customer lifetime revenue",
+    "any": [
+     "month",
+     "stays",
+     "lifetime",
+     "customer",
+     "earns"
+    ]
+   }
+  ],
+  "funding-stages": [
+   {
+    "point": "Pre-money is value before cash",
+    "any": [
+     "pre-money",
+     "before",
+     "value",
+     "valuation"
+    ]
+   },
+   {
+    "point": "Post-money adds new investment",
+    "any": [
+     "post-money",
+     "plus",
+     "adds",
+     "cash"
+    ]
+   },
+   {
+    "point": "Investor share is investment over post-money",
+    "any": [
+     "investor",
+     "share",
+     "owns",
+     "percent",
+     "divided"
+    ]
+   }
+  ],
+  "hiring-delegation": [
+   {
+    "point": "Opportunity cost of your time",
+    "any": [
+     "opportunity",
+     "time",
+     "worth",
+     "hour"
+    ]
+   },
+   {
+    "point": "Delegate to cheaper helper",
+    "any": [
+     "helper",
+     "cheaper",
+     "bookkeeper",
+     "hour",
+     "pays"
+    ]
+   },
+   {
+    "point": "Freed time earns more",
+    "any": [
+     "freed",
+     "earn",
+     "higher",
+     "value",
+     "gain"
+    ]
+   }
+  ],
+  "operations-bottleneck": [
+   {
+    "point": "Slowest step sets the speed",
+    "any": [
+     "slowest",
+     "step",
+     "speed",
+     "chain"
+    ]
+   },
+   {
+    "point": "Improving other steps adds nothing",
+    "any": [
+     "other",
+     "speeding",
+     "nothing",
+     "change",
+     "output"
+    ]
+   },
+   {
+    "point": "Fix bottleneck then recheck",
+    "any": [
+     "bottleneck",
+     "improve",
+     "appears",
+     "next",
+     "oven"
+    ]
+   }
+  ],
+  "project-planning": [
+   {
+    "point": "Critical path is longest chain",
+    "any": [
+     "longest",
+     "chain",
+     "dependent",
+     "critical",
+     "path"
+    ]
+   },
+   {
+    "point": "Sets minimum project time",
+    "any": [
+     "minimum",
+     "finish",
+     "time",
+     "delays"
+    ]
+   },
+   {
+    "point": "Other tasks have slack",
+    "any": [
+     "slack",
+     "slip",
+     "elsewhere",
+     "path"
+    ]
+   }
+  ],
+  "kpis-okrs": [
+   {
+    "point": "Objective is bold goal in words",
+    "any": [
+     "objective",
+     "goal",
+     "bold",
+     "direction"
+    ]
+   },
+   {
+    "point": "Key result is measurable target",
+    "any": [
+     "measurable",
+     "target",
+     "result",
+     "number"
+    ]
+   },
+   {
+    "point": "Progress is distance moved over range",
+    "any": [
+     "progress",
+     "moved",
+     "divided",
+     "percent",
+     "baseline"
+    ]
+   }
+  ],
+  "negotiation": [
+   {
+    "point": "Walk-away is worst acceptable deal",
+    "any": [
+     "walk-away",
+     "worst",
+     "accept",
+     "alternative"
+    ]
+   },
+   {
+    "point": "Zone is overlap of ranges",
+    "any": [
+     "zone",
+     "overlap",
+     "range",
+     "agreement",
+     "between"
+    ]
+   },
+   {
+    "point": "No overlap means no deal",
+    "any": [
+     "overlap",
+     "deal",
+     "width",
+     "range"
+    ]
+   }
+  ],
+  "risk-ethics": [
+   {
+    "point": "Chance times cost is expected loss",
+    "any": [
+     "chance",
+     "cost",
+     "multiply",
+     "expected",
+     "loss"
+    ]
+   },
+   {
+    "point": "Accept reduce insure or avoid",
+    "any": [
+     "accept",
+     "reduce",
+     "insure",
+     "avoid"
+    ]
+   },
+   {
+    "point": "Ethics asks if it is fair and honest",
+    "any": [
+     "ethics",
+     "fair",
+     "honest",
+     "customers",
+     "staff"
+    ]
+   }
+  ]
+ }
+}

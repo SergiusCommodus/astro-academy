@@ -1,0 +1,482 @@
+[
+  {
+    "id": "day71",
+    "day": 71,
+    "theme": "Explaining",
+    "word": {
+      "term": "quantify",
+      "pos": "verb",
+      "definition": "To express or measure something as a number.",
+      "example": "She tried to quantify how much time the new tool saved each week."
+    },
+    "drill": {
+      "title": "Analogy builder",
+      "instructions": "Explain how the internet works using one analogy from everyday life, such as roads or mail. Keep it clear and simple.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Tip calculation",
+      "explanation": "To find a 15% tip, take 10% by moving the decimal one place, then add half of that. On a $48 bill, 10% is $4.80 and half of that is $2.40, so the tip is $7.20.",
+      "check": {
+        "question": "What is a 20% tip on a $35 bill?",
+        "options": [
+          "$5",
+          "$7",
+          "$9"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Anchoring",
+      "explanation": "The first number on the table pulls the rest of the talk toward it. If you sell a used bike and name $200 first, the final price usually lands closer to $200 than if you had opened at $120.",
+      "check": {
+        "question": "Why name a well researched number first?",
+        "options": [
+          "It ends the talk at once",
+          "It makes you look rude",
+          "It sets the reference point for the talk"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 71 challenge: Quantify the analogy",
+      "instructions": "Use the word quantify while explaining, with an analogy, why a 15% tip on a $48 bill is $7.20."
+    }
+  },
+  {
+    "id": "day72",
+    "day": 72,
+    "theme": "Explaining",
+    "word": {
+      "term": "rationale",
+      "pos": "noun",
+      "definition": "The reasons behind a decision or action.",
+      "example": "He shared the rationale for moving the meeting to the morning."
+    },
+    "drill": {
+      "title": "Skill walkthrough",
+      "instructions": "Teach someone how to make a cup of tea in clear numbered steps. Say what to do first, next and last.",
+      "seconds": 90
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Spaced repetition",
+      "explanation": "Memory fades quickly after learning, but each review slows the fading. Reviewing a fact after 1 day, 3 days and then 7 days keeps it far longer than reading it 3 times in one night.",
+      "check": {
+        "question": "Which plan helps memory the most?",
+        "options": [
+          "Read it 3 times tonight",
+          "Read it once and never again",
+          "Review after 1, 3 and 7 days"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Email reply templates",
+      "explanation": "Write a template for questions you answer again and again, then ask AI to fill in the names and details for each case. This can turn a 5 minute reply into a 1 minute one, as long as you read the draft first.",
+      "check": {
+        "question": "What should you do before sending an AI filled reply?",
+        "options": [
+          "Read and check it",
+          "Send it right away",
+          "Delete the names"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 72 challenge: Teach the review plan",
+      "instructions": "Teach the 1, 3 and 7 day review plan step by step, and give the rationale for each step."
+    }
+  },
+  {
+    "id": "day73",
+    "day": 73,
+    "theme": "Explaining",
+    "word": {
+      "term": "reconcile",
+      "pos": "verb",
+      "definition": "To make two things that seem to disagree fit together.",
+      "example": "The accountant worked late to reconcile the two sets of numbers."
+    },
+    "drill": {
+      "title": "Beginner translator",
+      "instructions": "Explain what Wi-Fi is to someone who has never used a computer. Avoid every technical term you can.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Dollar-cost averaging",
+      "explanation": "Investing the same amount on a fixed schedule means you buy more shares when prices are low and fewer when they are high. Put in $100 at $10, $20 and $10 and you get 10 + 5 + 10 = 25 shares for $300, an average cost of $12 a share.",
+      "check": {
+        "question": "How many shares does $100 buy at a price of $20?",
+        "options": [
+          "5",
+          "10",
+          "20"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Best alternative",
+      "explanation": "Before you negotiate, work out your best option if there is no deal. If you already hold another job offer at $60,000, you should not accept $55,000 here without a strong reason.",
+      "check": {
+        "question": "What is your best alternative?",
+        "options": [
+          "The price you hope for",
+          "Your best option if the talk fails",
+          "The other side's first offer"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 73 challenge: Averages that agree",
+      "instructions": "Explain dollar-cost averaging to a beginner and use the word reconcile to show why the prices 10, 20 and 10 still give an average cost of $12."
+    }
+  },
+  {
+    "id": "day74",
+    "day": 74,
+    "theme": "Explaining",
+    "word": {
+      "term": "rigorous",
+      "pos": "adj.",
+      "definition": "Done with great care and attention to detail.",
+      "example": "The lab ran a rigorous test before approving the design."
+    },
+    "drill": {
+      "title": "Why it matters talk",
+      "instructions": "Explain why sleep matters to a friend who stays up late. Give one clear reason and one example.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Market versus limit order",
+      "explanation": "A market order buys or sells right away at the best price available. A limit order sets the worst price you will accept, so it may never fill. A limit buy at $50 will not pay $51, but the price may never fall to $50.",
+      "check": {
+        "question": "A limit buy order at $50 can fill at which price?",
+        "options": [
+          "Any price",
+          "$50 or lower",
+          "Only above $50"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Sorting messages",
+      "explanation": "Give AI a short list of rules, such as invoices go to Finance, questions go to Support, and everything else gets flagged. It can then label each message so you read only what needs you. Test the rules on 20 old messages first.",
+      "check": {
+        "question": "What is the best first step before trusting the sorting?",
+        "options": [
+          "Let it delete mail",
+          "Skip the rules",
+          "Test it on old messages"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 74 challenge: Rigorous order choice",
+      "instructions": "In 60 seconds, explain why a rigorous trader might pick a limit order, using the $50 example, and say why it matters."
+    }
+  },
+  {
+    "id": "day75",
+    "day": 75,
+    "theme": "Explaining",
+    "word": {
+      "term": "rapport",
+      "pos": "noun",
+      "definition": "A friendly connection in which people understand each other well.",
+      "example": "The teacher built rapport with the class in the first week."
+    },
+    "drill": {
+      "title": "Directions guide",
+      "instructions": "Give spoken directions from your front door to the nearest shop. Use landmarks and say left or right at each turn.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Stacked discounts",
+      "explanation": "Two discounts do not simply add up. Take 20% off a $100 item, then 10% off the new price: $100 x 0.80 = $80, then $80 x 0.90 = $72. That is 28% off in total, not 30%.",
+      "check": {
+        "question": "A $50 item is 20% off, then an extra 10% off. What is the final price?",
+        "options": [
+          "$35",
+          "$40",
+          "$36"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Trading concessions",
+      "explanation": "Never give something for nothing. When you give ground, ask for something back, such as lowering the price in return for a two year contract. The best trade costs you little and means a lot to them.",
+      "check": {
+        "question": "When you lower your price, what should you do?",
+        "options": [
+          "Ask for something in return",
+          "Apologize",
+          "Lower it again"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 75 challenge: Directions to the sale",
+      "instructions": "Give directions to a store having a sale, in a friendly tone that builds rapport. Then say the price of a $50 item after 20% off and 10% off ($36)."
+    }
+  },
+  {
+    "id": "day76",
+    "day": 76,
+    "theme": "Teaching",
+    "word": {
+      "term": "streamline",
+      "pos": "verb",
+      "definition": "To make a process simpler and faster by removing extra steps.",
+      "example": "They streamlined the sign up form from ten fields to three."
+    },
+    "drill": {
+      "title": "Define and illustrate",
+      "instructions": "Define the word budget in one sentence, then give one real example from daily life.",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Working memory",
+      "explanation": "Working memory is your mental notepad, and it holds only about 4 new items at once. Chunking helps: 5550142899 is hard to hold, but 555 014 2899 is just three chunks.",
+      "check": {
+        "question": "What is chunking?",
+        "options": [
+          "Grouping items into larger units",
+          "Repeating a fact 10 times",
+          "Studying while asleep"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Data entry from text",
+      "explanation": "AI can pull names, dates and amounts out of messy emails and place them in a table. Ask for a fixed column layout so every row looks the same, and spot check 5 rows against the originals.",
+      "check": {
+        "question": "Why spot check the rows?",
+        "options": [
+          "AI never makes errors",
+          "To catch extraction mistakes",
+          "To make it faster"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 76 challenge: Chunking made simple",
+      "instructions": "Define chunking in one sentence, give the phone number example, and say how it can streamline remembering."
+    }
+  },
+  {
+    "id": "day77",
+    "day": 77,
+    "theme": "Teaching",
+    "word": {
+      "term": "substantiate",
+      "pos": "verb",
+      "definition": "To back up a claim with evidence.",
+      "example": "She used survey data to substantiate her claim."
+    },
+    "drill": {
+      "title": "Lesson recap",
+      "instructions": "Summarize in three sentences something you learned today. State the main point, one detail and why it is useful.",
+      "seconds": 45
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Unit conversion",
+      "explanation": "To convert units, multiply by a ratio that equals 1. One mile is about 1.6 kilometers, so 10 miles is about 10 x 1.6 = 16 kilometers.",
+      "check": {
+        "question": "About how many kilometers is 5 miles?",
+        "options": [
+          "3",
+          "8",
+          "16"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Setting a limit",
+      "explanation": "A real limit protects you. Decide your lowest acceptable deal before you talk. If a buyer offers $250 and your floor is $300, a polite no keeps the door open and saves you from a deal you will regret.",
+      "check": {
+        "question": "What should you decide before you negotiate?",
+        "options": [
+          "The weather",
+          "A friend's opinion",
+          "Your lowest acceptable deal"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 77 challenge: Recap with proof",
+      "instructions": "Recap the miles to kilometers rule in three sentences and substantiate it with the 10 miles equals 16 kilometers example."
+    }
+  },
+  {
+    "id": "day78",
+    "day": 78,
+    "theme": "Teaching",
+    "word": {
+      "term": "sustain",
+      "pos": "verb",
+      "definition": "To keep something going over a long time.",
+      "example": "It is hard to sustain a habit without a simple routine."
+    },
+    "drill": {
+      "title": "Myth buster",
+      "instructions": "Name one common mistake people make, such as thinking you only use 10% of your brain, and correct it calmly in 45 seconds.",
+      "seconds": 45
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Loss aversion",
+      "explanation": "People feel a loss about twice as strongly as an equal gain, so losing $100 stings more than gaining $100 pleases. This can push investors to sell in a panic or to hold losing choices too long.",
+      "check": {
+        "question": "What does loss aversion mean?",
+        "options": [
+          "Gains feel stronger than losses",
+          "Losses never matter",
+          "Losses feel stronger than equal gains"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Meeting notes",
+      "explanation": "Give AI a transcript and ask for decisions, owners and deadlines in a short list. A good prompt is: list each decision, who owns it and the due date. Then confirm the names and dates yourself.",
+      "check": {
+        "question": "What should the notes list?",
+        "options": [
+          "Decisions, owners and dates",
+          "Every joke told",
+          "Only the first minute"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 78 challenge: Calm correction",
+      "instructions": "Correct the mistake that gains and losses feel equal, and explain how an investor can sustain calm when prices drop."
+    }
+  },
+  {
+    "id": "day79",
+    "day": 79,
+    "theme": "Teaching",
+    "word": {
+      "term": "salient",
+      "pos": "adj.",
+      "definition": "Most noticeable or important.",
+      "example": "The salient point of the report was the sharp drop in costs."
+    },
+    "drill": {
+      "title": "Graph narrator",
+      "instructions": "Describe aloud a line graph that rises for three months, then falls. Say what the axes show and what the main takeaway is.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Reading the spread",
+      "explanation": "The bid is the highest price a buyer will pay, and the ask is the lowest price a seller will take. With a bid of $49.90 and an ask of $50.10 the spread is $0.20. A tight spread usually means the stock is easy to trade.",
+      "check": {
+        "question": "The bid is $49.90 and the ask is $50.10. What is the spread?",
+        "options": [
+          "$0.20",
+          "$0.10",
+          "$50.00"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Using silence",
+      "explanation": "After you state your price, stop talking. Silence feels long, and the other side often fills it with a concession or useful information. Count to 5 in your head before you speak again.",
+      "check": {
+        "question": "After you name your price, what often helps?",
+        "options": [
+          "Explaining it again and again",
+          "Waiting quietly",
+          "Dropping it"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 79 challenge: Narrate the spread",
+      "instructions": "Narrate a day's chart of bid and ask prices and point out the salient feature, the $0.20 spread."
+    }
+  },
+  {
+    "id": "day80",
+    "day": 80,
+    "theme": "Teaching",
+    "word": {
+      "term": "rectify",
+      "pos": "verb",
+      "definition": "To correct something that is wrong.",
+      "example": "The store moved quickly to rectify the billing error."
+    },
+    "drill": {
+      "title": "One minute lesson",
+      "instructions": "Teach one useful idea in exactly one minute. Open with a hook, give the idea, and close with one thing to try.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Sleep and memory",
+      "explanation": "During sleep the brain replays and stores what you learned that day. This is why an all night study session before a test often backfires compared with a review followed by a full night of rest.",
+      "check": {
+        "question": "What is a good plan for the night before a test?",
+        "options": [
+          "Study all night",
+          "Review, then sleep",
+          "Skip the review"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Weekly report draft",
+      "explanation": "Give AI your weekly numbers and a past report as a model, then ask it to write the summary in the same style. You still check each figure, because one wrong number can cost you trust.",
+      "check": {
+        "question": "Who checks the numbers in an AI drafted report?",
+        "options": [
+          "The AI alone",
+          "Nobody",
+          "You"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 80 challenge: Lesson and fix",
+      "instructions": "Teach in one minute why sleep helps memory, and show how a student can rectify the all nighter mistake."
+    }
+  }
+]

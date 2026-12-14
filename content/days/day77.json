@@ -1,0 +1,48 @@
+{
+  "id": "day77",
+  "day": 77,
+  "theme": "Teaching",
+  "word": {
+    "term": "substantiate",
+    "pos": "verb",
+    "definition": "To back up a claim with evidence.",
+    "example": "She used survey data to substantiate her claim."
+  },
+  "drill": {
+    "title": "Lesson recap",
+    "instructions": "Summarize in three sentences something you learned today. State the main point, one detail and why it is useful.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Unit conversion",
+    "explanation": "To convert units, multiply by a ratio that equals 1. One mile is about 1.6 kilometers, so 10 miles is about 10 x 1.6 = 16 kilometers.",
+    "check": {
+      "question": "About how many kilometers is 5 miles?",
+      "options": [
+        "3",
+        "8",
+        "16"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Setting a limit",
+    "explanation": "A real limit protects you. Decide your lowest acceptable deal before you talk. If a buyer offers $250 and your floor is $300, a polite no keeps the door open and saves you from a deal you will regret.",
+    "check": {
+      "question": "What should you decide before you negotiate?",
+      "options": [
+        "The weather",
+        "A friend's opinion",
+        "Your lowest acceptable deal"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 77 challenge: Recap with proof",
+    "instructions": "Recap the miles to kilometers rule in three sentences and substantiate it with the 10 miles equals 16 kilometers example."
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "anatomy": [
+    {
+      "id": "sartorius",
+      "title": "Sartorius",
+      "body": "Origin: anterior superior iliac spine (ASIS). Insertion: upper medial surface of the tibia, where its tendon joins gracilis and semitendinosus as the pes anserinus. Actions: flexes, abducts and laterally rotates the hip; flexes the knee and medially rotates the flexed leg. Nerve: femoral nerve (L2 and L3). Clinical note: it is the longest muscle in the body, forms the lateral border of the femoral triangle and produces the cross legged (tailor's) sitting position.",
+      "check": {
+        "question": "Which nerve supplies sartorius?",
+        "options": ["Obturator", "Femoral", "Superior gluteal"],
+        "answer": 1
+      },
+      "why": "Sartorius is the longest muscle and a femoral triangle landmark, and its pes anserinus insertion is a common exam and knee pain topic.",
+      "example": "A person sits with one ankle resting on the opposite knee. Sartorius arises from the ASIS and crosses the thigh to the medial tibia, so it flexes, abducts and laterally rotates the hip while flexing the knee. Its femoral nerve supply (L2 and L3) is shared with the quadriceps, and its tendon joins gracilis and semitendinosus at the pes anserinus.",
+      "explain": "Explain how sartorius produces the cross legged sitting position, where it attaches, and which nerve supplies it.",
+      "rubric": [
+        { "point": "Starts at the ASIS", "any": ["anter", "superior", "iliac", "asis"] },
+        { "point": "Ends on the medial tibia", "any": ["tibia", "medial", "anserinus", "gracilis", "semitend"] },
+        { "point": "Flexes and rotates the hip and knee", "any": ["flex", "abduct", "rotat", "bend"] },
+        { "point": "Femoral nerve L2 and L3", "any": ["femoral", "nerve", "femoral", "supplie", "quadric"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: ASIS",
+          "Ins: medial tibia",
+          "Action: flexes hip/knee",
+          "Nerve: femoral L2-L3"
+        ],
+        "caption": "Sartorius crosses the thigh from the pelvis to the medial tibia."
+      }
+    },
+    {
+      "id": "adductor-longus",
+      "title": "Adductor longus",
+      "body": "Origin: the body of the pubis, below the pubic crest, in the angle between the crest and the symphysis. Insertion: the middle third of the linea aspera of the femur. Actions: adducts the thigh and assists hip flexion. Nerve: anterior division of the obturator nerve (L2 to L4). Clinical note: it forms part of the medial border of the femoral triangle, and a strain of its origin is a common groin injury in kicking and sprinting sports.",
+      "check": {
+        "question": "Which nerve supplies adductor longus?",
+        "options": ["Femoral nerve", "Tibial nerve", "Obturator nerve"],
+        "answer": 2
+      },
+      "why": "Adductor longus is the classic obturator nerve muscle and the usual site of groin strain, so origin, insertion and nerve are frequent exam points.",
+      "example": "A footballer feels sudden pain high on the inner thigh when sidestepping and kicking across the body. Adductor longus arises from the pubis and inserts on the middle third of the linea aspera, so it adducts the thigh and a strain at its origin hurts near the groin. The obturator nerve (L2 to L4) supplies it, so an obturator nerve injury would weaken squeezing the thighs together.",
+      "explain": "Explain where adductor longus starts and ends, what it does to the thigh, and which nerve supplies it.",
+      "rubric": [
+        { "point": "Starts on the pubis", "any": ["pubi", "symphysis", "crest", "groin"] },
+        { "point": "Ends on the linea aspera", "any": ["linea", "aspera", "femur", "middle"] },
+        { "point": "Adducts the thigh", "any": ["adduct", "inner", "squeez", "medial"] },
+        { "point": "Obturator nerve L2 to L4", "any": ["obturator", "nerve", "supplie", "obturator", "weaken"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: body of pubis",
+          "Ins: linea aspera",
+          "Action: adducts thigh",
+          "Nerve: obturator"
+        ],
+        "caption": "Adductor longus runs from the pubis to the back of the femur."
+      }
+    },
+    {
+      "id": "tensor-fasciae-latae",
+      "title": "Tensor fasciae latae",
+      "body": "Origin: the anterior superior iliac spine and the anterior part of the outer lip of the iliac crest. Insertion: the iliotibial tract, which runs down to the lateral condyle of the tibia. Actions: abducts, medially rotates and flexes the hip, and tenses the iliotibial tract to steady the knee when standing. Nerve: superior gluteal nerve (L4, L5 and S1). Clinical note: it lies at the front of the hip beside sartorius, and a tight iliotibial tract is linked to lateral knee pain in runners.",
+      "check": {
+        "question": "Which nerve supplies tensor fasciae latae?",
+        "options": ["Superior gluteal", "Inferior gluteal", "Femoral"],
+        "answer": 0
+      },
+      "why": "Tensor fasciae latae shares its nerve with gluteus medius and minimus and tensions the iliotibial tract, so it features in hip abduction and runner's knee questions.",
+      "example": "A runner develops pain on the outer side of the knee. Tensor fasciae latae arises from the ASIS and iliac crest and pulls on the iliotibial tract, which attaches below the knee on the lateral tibia, so a tight tract can rub at the knee. The muscle abducts, medially rotates and flexes the hip and is supplied by the superior gluteal nerve (L4, L5 and S1).",
+      "explain": "Explain how tensor fasciae latae acts on the hip and the knee through the iliotibial tract, and name its nerve.",
+      "rubric": [
+        { "point": "Starts at ASIS and iliac crest", "any": ["anter", "iliac", "crest", "asis"] },
+        { "point": "Pulls on the iliotibial tract", "any": ["iliotibial", "tract", "tibia", "lateral"] },
+        { "point": "Abducts and flexes the hip", "any": ["abduct", "flex", "rotat", "medially"] },
+        { "point": "Superior gluteal nerve L4 to S1", "any": ["superior", "gluteal", "nerve", "supplie", "gluteal"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: ASIS, crest",
+          "Ins: iliotibial tract",
+          "Action: abducts hip",
+          "Nerve: sup. gluteal"
+        ],
+        "caption": "Tensor fasciae latae tightens the iliotibial tract."
+      }
+    },
+    {
+      "id": "soleus",
+      "title": "Soleus",
+      "body": "Origin: the posterior surface of the head and upper shaft of the fibula, and the soleal line and medial border of the tibia, with a tendinous arch between them. Insertion: the posterior calcaneus through the calcaneal (Achilles) tendon, joining the gastrocnemius tendon. Action: plantar flexes the ankle; it crosses only the ankle joint, so it works with the knee bent or straight. Nerve: tibial nerve (S1 and S2). Clinical note: it is a postural muscle that stops the body tipping forward in standing, and it acts as a calf muscle pump returning venous blood to the heart.",
+      "check": {
+        "question": "What makes soleus different from gastrocnemius?",
+        "options": [
+          "It flexes the knee strongly",
+          "It acts only at the ankle",
+          "It is supplied by the femoral nerve"
+        ],
+        "answer": 1
+      },
+      "why": "Soleus is the postural plantar flexor and calf venous pump, and its tibial nerve supply and knee bent testing are standard exam points.",
+      "example": "A person does calf raises with the knee bent, which slackens gastrocnemius and leaves soleus to do most of the work. Soleus arises from the fibula and tibia and pulls on the calcaneus through the Achilles tendon, so it plantar flexes the ankle. The tibial nerve (S1 and S2) supplies it, and standing still relies on it to hold the body from tipping forward.",
+      "explain": "Explain why soleus plantar flexes the ankle with the knee bent or straight, where it attaches, and which nerve supplies it.",
+      "rubric": [
+        { "point": "Starts on fibula and tibia", "any": ["fibula", "tibia", "soleal", "shaft"] },
+        { "point": "Ends on the calcaneus", "any": ["calcane", "achilles", "tendon", "heel"] },
+        { "point": "Plantar flexes the ankle", "any": ["plantar", "flex", "ankle", "calf"] },
+        { "point": "Tibial nerve S1 and S2", "any": ["tibial", "nerve", "supplie", "posterior"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: fibula, tibia",
+          "Ins: calcaneus",
+          "Action: plantar flexes",
+          "Nerve: tibial S1-S2"
+        ],
+        "caption": "Soleus lies deep to gastrocnemius and acts only at the ankle."
+      }
+    },
+    {
+      "id": "fibularis-longus",
+      "title": "Fibularis (peroneus) longus",
+      "body": "Origin: the head and upper two thirds of the lateral surface of the fibula. Insertion: the medial cuneiform and the base of the first metatarsal, reached by a tendon that passes behind the lateral malleolus and under the foot. Actions: everts the foot, weakly plantar flexes the ankle and supports the arches of the foot. Nerve: superficial fibular nerve (L5, S1 and S2). Clinical note: damage to the common fibular nerve at the neck of the fibula weakens eversion as well as dorsiflexion.",
+      "check": {
+        "question": "What is the main action of fibularis longus?",
+        "options": ["Inversion of the foot", "Dorsiflexion", "Eversion of the foot"],
+        "answer": 2
+      },
+      "why": "Fibularis longus everts the foot and supports its arches, and its superficial fibular nerve supply helps localize lateral leg nerve injuries in exams.",
+      "example": "A patient with an injury to the common fibular nerve at the neck of the fibula cannot turn the sole of the foot outward. Fibularis longus arises from the lateral fibula and its tendon runs behind the lateral malleolus to the medial cuneiform and first metatarsal, so it everts the foot. Its nerve, the superficial fibular (L5, S1 and S2), is a branch of the common fibular nerve.",
+      "explain": "Explain how fibularis longus everts the foot, where its tendon runs and ends, and which nerve supplies it.",
+      "rubric": [
+        { "point": "Starts on the lateral fibula", "any": ["fibula", "lateral", "head", "shaft"] },
+        { "point": "Ends on cuneiform and first metatarsal", "any": ["cuneiform", "metatarsal", "medial", "foot"] },
+        { "point": "Everts the foot", "any": ["evert", "evers", "outward", "plantar"] },
+        { "point": "Superficial fibular nerve", "any": ["superficial", "fibular", "nerve", "supplie", "branch"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: lateral fibula",
+          "Ins: cuneiform, MT1",
+          "Action: everts foot",
+          "Nerve: superf. fibular"
+        ],
+        "caption": "Fibularis longus loops under the foot to evert it."
+      }
+    },
+    {
+      "id": "levator-scapulae",
+      "title": "Levator scapulae",
+      "body": "Origin: the transverse processes of C1 to C4 (posterior tubercles). Insertion: the superior angle and upper part of the medial border of the scapula. Actions: elevates the scapula and rotates it downward, so the glenoid faces down; it also helps tilt the neck to the same side. Nerve: the cervical nerves C3 and C4 together with the dorsal scapular nerve (C5). Clinical note: it lies deep to sternocleidomastoid and trapezius, and tightness here is a common cause of a stiff neck.",
+      "check": {
+        "question": "Which part of the scapula does levator scapulae insert onto?",
+        "options": ["Superior angle", "Inferior angle", "Acromion"],
+        "answer": 0
+      },
+      "why": "Levator scapulae links the cervical spine to the scapula, and its dorsal scapular nerve supply is a common exam question on back and neck muscles.",
+      "example": "A person shrugs the shoulders toward the ears while carrying a heavy bag. Levator scapulae, from the transverse processes of C1 to C4 to the superior angle of the scapula, helps lift the scapula, and it also rotates it downward. Its supply from C3 and C4 and the dorsal scapular nerve (C5) means a neck injury can weaken this muscle and cause a stiff, sore neck.",
+      "explain": "Explain how levator scapulae moves the scapula, where it starts and ends, and which nerves supply it.",
+      "rubric": [
+        { "point": "Starts on cervical transverse processes", "any": ["transverse", "cervical", "neck", "vertebra"] },
+        { "point": "Ends on the superior angle", "any": ["superior", "angle", "scapula", "medial"] },
+        { "point": "Elevates the scapula", "any": ["elevat", "shrug", "lift", "rotat"] },
+        { "point": "Dorsal scapular nerve and C3 C4", "any": ["dorsal", "nerve", "cervical", "supply"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: C1-C4 TPs",
+          "Ins: superior angle",
+          "Action: elevates",
+          "Nerve: C3-C4, dorsal"
+        ],
+        "caption": "Levator scapulae lifts the scapula from the upper neck."
+      }
+    },
+    {
+      "id": "platysma",
+      "title": "Platysma",
+      "body": "Origin: the fascia over the upper parts of pectoralis major and deltoid. Insertion: the inferior border of the mandible, and the skin and muscles around the lower lip and angle of the mouth. Actions: depresses the mandible and lower lip and tenses the skin of the neck, which makes the neck skin look taut when the jaw is opened against resistance. Nerve: the cervical branch of the facial nerve (cranial nerve VII). Clinical note: it is a thin sheet in the superficial fascia, so it is cut during surgical neck incisions and its nerve is a facial nerve branch, not a cervical spinal nerve.",
+      "check": {
+        "question": "Which nerve supplies platysma?",
+        "options": ["Spinal accessory nerve", "Cervical branch of the facial nerve", "Mandibular nerve"],
+        "answer": 1
+      },
+      "why": "Platysma is a facial expression muscle in the neck, and its facial nerve supply separates it from the muscles of mastication and the neck muscles.",
+      "example": "A patient is asked to clench the teeth and pull the corners of the mouth downward. Platysma contracts, tightening the skin of the neck and drawing the lower lip down because it runs from the fascia over pectoralis major and deltoid up to the mandible. Because its cervical branch of the facial nerve is cranial nerve VII, weakness there points to the facial nerve rather than the trigeminal or accessory nerves.",
+      "explain": "Explain what platysma does to the neck and lower face, where it attaches, and why its nerve is the facial nerve.",
+      "rubric": [
+        { "point": "Starts in fascia over chest and shoulder", "any": ["fascia", "pectoral", "deltoid", "chest"] },
+        { "point": "Ends on the mandible and lower lip", "any": ["mandible", "border", "lower", "mouth"] },
+        { "point": "Tenses neck skin and depresses lip", "any": ["tense", "tight", "skin", "depress"] },
+        { "point": "Cervical branch of facial nerve", "any": ["facial", "cervical", "nerve", "cranial"] }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Origin: chest fascia",
+          "Ins: mandible, lip",
+          "Action: tenses neck",
+          "Nerve: facial CN VII"
+        ],
+        "caption": "Platysma is a thin neck sheet supplied by the facial nerve."
+      }
+    }
+  ]
+}

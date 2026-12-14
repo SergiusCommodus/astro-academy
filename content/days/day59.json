@@ -1,0 +1,48 @@
+{
+  "id": "day59",
+  "day": 59,
+  "theme": "Composure",
+  "word": {
+    "term": "imminent",
+    "pos": "adj.",
+    "definition": "About to happen very soon.",
+    "example": "Dark clouds warned that rain was imminent."
+  },
+  "drill": {
+    "title": "One clear recommendation",
+    "instructions": "Someone asks what to eat tonight, watch or read. Recommend exactly one option in 30 seconds: your pick, one reason, and one honest drawback.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Price to sales ratio",
+    "explanation": "The price to sales ratio is a company's market cap divided by its yearly revenue. A company worth 300 million dollars with 100 million dollars of sales has a ratio of 3. It is useful for firms with no profit yet, but it ignores their costs.",
+    "check": {
+      "question": "Market cap is 600 million dollars and yearly sales are 200 million dollars. What is the price to sales ratio?",
+      "options": [
+        "3",
+        "0.3",
+        "400"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Saying no to protect focus",
+    "explanation": "Every yes to a new request uses time you cannot spend on your main goals. Decline or delay requests that do not fit your priorities, and offer a later date or another person when you can. Protecting focus helps you finish important work.",
+    "check": {
+      "question": "What is a good way to protect focus when asked for an extra task?",
+      "options": [
+        "Accept everything to be nice",
+        "Ignore the message",
+        "Decline or offer a later date, based on your priorities"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 59 challenge",
+    "instructions": "Recommend one company metric to a friend in 45 seconds, with one reason. Use the word imminent, and mention the price to sales ratio with a number."
+  }
+}

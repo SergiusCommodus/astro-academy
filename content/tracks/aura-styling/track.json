@@ -20,7 +20,50 @@
       },
       "why": "Choosing colors that suit your skin makes outfits look more polished and helps you shop with less guesswork.",
       "example": "Stand by a window in daylight and hold a navy shirt, then an olive one, then a soft white one under your chin. Look at whether your skin looks even and healthy or tired and shadowed with each one. Keep notes or photos of the top two or three so you can reuse them as a base when shopping.",
-      "explain": "Describe how you would test which colors work for you and why natural light and holding them near your face matter."
+      "explain": "Describe how you would test which colors work for you and why natural light and holding them near your face matter.",
+      "rubric": [
+        {
+          "point": "undertone and colors that suit you",
+          "any": [
+            "undertone",
+            "warm",
+            "cool",
+            "neutral",
+            "flatter",
+            "complement"
+          ]
+        },
+        {
+          "point": "test with natural daylight",
+          "any": [
+            "natural",
+            "daylight",
+            "window",
+            "sunlight",
+            "outdoors"
+          ]
+        },
+        {
+          "point": "hold colors near your face",
+          "any": [
+            "face",
+            "chin",
+            "hold",
+            "held",
+            "skin"
+          ]
+        },
+        {
+          "point": "look for even healthy skin",
+          "any": [
+            "healthy",
+            "tired",
+            "shadow",
+            "glow",
+            "balanced"
+          ]
+        }
+      ]
     },
     {
       "id": "fit-first",
@@ -37,7 +80,50 @@
       },
       "why": "Good fit is the fastest way to look sharp on any budget, and small tailoring fixes cost far less than replacing a garment.",
       "example": "You try on a jacket in a store and check three things. The shoulder seams sit at the edge of your shoulders, the sleeves end near your wrist bone, and the front closes without pulling. If the sleeves are slightly long, a tailor can shorten them, but wrong shoulders are very hard to fix, so you pass on that jacket.",
-      "explain": "Explain why fit matters more than price and which fit points you would check first on a jacket."
+      "explain": "Explain why fit matters more than price and which fit points you would check first on a jacket.",
+      "rubric": [
+        {
+          "point": "fit beats price",
+          "any": [
+            "fits",
+            "fitting",
+            "price",
+            "expensive",
+            "cheap",
+            "costly"
+          ]
+        },
+        {
+          "point": "shoulder seams at shoulder edge",
+          "any": [
+            "shoulder",
+            "seam",
+            "edge",
+            "sits"
+          ]
+        },
+        {
+          "point": "sleeves end near wrist bone",
+          "any": [
+            "sleeve",
+            "wrist",
+            "bone",
+            "length",
+            "cuff"
+          ]
+        },
+        {
+          "point": "tailor fixes hems and sleeves",
+          "any": [
+            "tailor",
+            "alter",
+            "shorten",
+            "hemmed",
+            "tailored",
+            "fixed"
+          ]
+        }
+      ]
     },
     {
       "id": "grooming-routine",
@@ -54,7 +140,52 @@
       },
       "why": "A short, steady grooming routine makes you look and feel put together without needing lots of products.",
       "example": "A simple morning might be washing your face, applying moisturizer, then sunscreen of SPF 30 or higher, which takes about three minutes. Once a week you trim your nails, and every four to six weeks you book a haircut. Doing this daily and on schedule beats trying many products now and then.",
-      "explain": "Describe your own minimal daily grooming routine and explain why consistency matters more than product count."
+      "explain": "Describe your own minimal daily grooming routine and explain why consistency matters more than product count.",
+      "rubric": [
+        {
+          "point": "cleanse and moisturize face",
+          "any": [
+            "cleanse",
+            "wash",
+            "moisturize",
+            "moisturizer",
+            "face",
+            "skincare"
+          ]
+        },
+        {
+          "point": "daily sunscreen SPF 30",
+          "any": [
+            "sunscreen",
+            "sunblock",
+            "morning",
+            "protection",
+            "protect",
+            "spf30"
+          ]
+        },
+        {
+          "point": "regular nails and haircut upkeep",
+          "any": [
+            "nails",
+            "trim",
+            "haircut",
+            "hair",
+            "weekly"
+          ]
+        },
+        {
+          "point": "consistency over many products",
+          "any": [
+            "consistent",
+            "consistency",
+            "daily",
+            "schedule",
+            "regular",
+            "routine"
+          ]
+        }
+      ]
     },
     {
       "id": "color-contrast-levels",
@@ -77,7 +208,49 @@
         "before": "Heavy dark top, low contrast face",
         "after": "Soft matching tone near face",
         "caption": "Match the lightness near your face to your natural contrast."
-      }
+      },
+      "rubric": [
+        {
+          "point": "contrast is lightness difference",
+          "any": [
+            "difference",
+            "lightness",
+            "contrast",
+            "skin",
+            "hair",
+            "eyes"
+          ]
+        },
+        {
+          "point": "low, medium or high levels",
+          "any": [
+            "medium",
+            "high",
+            "level",
+            "levels"
+          ]
+        },
+        {
+          "point": "match outfit to your contrast",
+          "any": [
+            "match",
+            "harmonious",
+            "balanced",
+            "soft",
+            "crisp",
+            "pairing"
+          ]
+        },
+        {
+          "point": "choose pieces near face first",
+          "any": [
+            "closest",
+            "face",
+            "collar",
+            "layer"
+          ]
+        }
+      ]
     },
     {
       "id": "capsule-wardrobe-count",
@@ -117,7 +290,46 @@
         ],
         "unit": "count",
         "caption": "10 items can combine into 45 outfits."
-      }
+      },
+      "rubric": [
+        {
+          "point": "small set of versatile pieces",
+          "any": [
+            "capsule",
+            "versatile",
+            "fewer",
+            "limited"
+          ]
+        },
+        {
+          "point": "base colors plus accents",
+          "any": [
+            "base",
+            "accent",
+            "neutral",
+            "palette"
+          ]
+        },
+        {
+          "point": "every top pairs with every bottom",
+          "any": [
+            "multiply",
+            "multiplies",
+            "combination",
+            "pair",
+            "outfits"
+          ]
+        },
+        {
+          "point": "chosen for real life",
+          "any": [
+            "lifestyle",
+            "faster",
+            "dressed",
+            "suit"
+          ]
+        }
+      ]
     },
     {
       "id": "fabric-and-care",
@@ -144,7 +356,49 @@
           "Dry as labeled"
         ],
         "caption": "A simple laundry routine."
-      }
+      },
+      "rubric": [
+        {
+          "point": "natural versus synthetic fibers",
+          "any": [
+            "cotton",
+            "linen",
+            "wool",
+            "polyester",
+            "synthetic",
+            "natural"
+          ]
+        },
+        {
+          "point": "care label gives instructions",
+          "any": [
+            "label",
+            "instructions",
+            "temperature",
+            "tumble",
+            "follow"
+          ]
+        },
+        {
+          "point": "following care protects clothes",
+          "any": [
+            "protect",
+            "shrink",
+            "color",
+            "last",
+            "damage"
+          ]
+        },
+        {
+          "point": "wash cold and less often",
+          "any": [
+            "cold",
+            "wash",
+            "gentle",
+            "hand"
+          ]
+        }
+      ]
     },
     {
       "id": "tailoring-fix-or-skip",
@@ -171,7 +425,51 @@
           "Buy or pass"
         ],
         "caption": "Check hard-to-fix areas before easy ones."
-      }
+      },
+      "rubric": [
+        {
+          "point": "hems and sleeves are easy fixes",
+          "any": [
+            "sleeve",
+            "trouser",
+            "length",
+            "cheap"
+          ]
+        },
+        {
+          "point": "waist can be taken in",
+          "any": [
+            "waist",
+            "seam",
+            "taken",
+            "tapered",
+            "narrow",
+            "sides"
+          ]
+        },
+        {
+          "point": "shoulders and chest cannot be fixed",
+          "any": [
+            "shoulder",
+            "chest",
+            "structure",
+            "impossible",
+            "difficult",
+            "pass"
+          ]
+        },
+        {
+          "point": "check hard parts before buying",
+          "any": [
+            "skip",
+            "should",
+            "pass",
+            "difficult",
+            "shoulders",
+            "structure"
+          ]
+        }
+      ]
     },
     {
       "id": "occasion-dress-codes",
@@ -210,7 +508,50 @@
           }
         ],
         "caption": "Dress codes from relaxed to formal."
-      }
+      },
+      "rubric": [
+        {
+          "point": "dress code signals formality",
+          "any": [
+            "formal",
+            "formality",
+            "casual",
+            "business",
+            "black",
+            "suit"
+          ]
+        },
+        {
+          "point": "ask host or check venue",
+          "any": [
+            "host",
+            "venue",
+            "message",
+            "invitation"
+          ]
+        },
+        {
+          "point": "lean slightly smarter if unsure",
+          "any": [
+            "smarter",
+            "dressier",
+            "unsure",
+            "safe",
+            "upgrade"
+          ]
+        },
+        {
+          "point": "comfort and fit still matter",
+          "any": [
+            "comfort",
+            "comfortable",
+            "fits",
+            "neatly",
+            "condition",
+            "pressed"
+          ]
+        }
+      ]
     },
     {
       "id": "barber-and-stylist-talk",
@@ -237,7 +578,49 @@
           "Review before finishing"
         ],
         "caption": "Four steps to a better haircut."
-      }
+      },
+      "rubric": [
+        {
+          "point": "bring reference photos",
+          "any": [
+            "photo",
+            "photos",
+            "pictures",
+            "picture",
+            "reference",
+            "examples"
+          ]
+        },
+        {
+          "point": "describe length in numbers",
+          "any": [
+            "length",
+            "inch",
+            "numbers",
+            "short",
+            "sides"
+          ]
+        },
+        {
+          "point": "mention texture and styling time",
+          "any": [
+            "texture",
+            "styling",
+            "minutes",
+            "cowlick",
+            "parting"
+          ]
+        },
+        {
+          "point": "ask for less and trim later",
+          "any": [
+            "trim",
+            "regrow",
+            "conservative",
+            "cautious"
+          ]
+        }
+      ]
     },
     {
       "id": "cost-per-wear",
@@ -269,6 +652,681 @@
         ],
         "unit": "per wear",
         "caption": "Higher price can mean lower cost per wear."
+      },
+      "rubric": [
+        {
+          "point": "price divided by wears",
+          "any": [
+            "price",
+            "divided",
+            "divide",
+            "wears",
+            "cost"
+          ]
+        },
+        {
+          "point": "cheap worn rarely costs more",
+          "any": [
+            "cheap",
+            "twice",
+            "rarely",
+            "pricier",
+            "expensive"
+          ]
+        },
+        {
+          "point": "avoids impulse buys with budget",
+          "any": [
+            "impulse",
+            "budget",
+            "compare",
+            "honest",
+            "honestly",
+            "shopping"
+          ]
+        },
+        {
+          "point": "test with three outfits",
+          "any": [
+            "three",
+            "outfits",
+            "outfit",
+            "combine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "face-shapes-eyewear",
+      "title": "Face shapes and eyewear",
+      "body": "Face shape is often described as round, oval, square, heart or oblong, though most faces are a mix. Frames that contrast with your strongest lines tend to look balanced, such as rounder frames for an angular face and more angular frames for a rounder face. Frame width should roughly match the width of your face without extending far past your temples. Comfort matters most, so check that the nose pads sit well and the frames do not slide.",
+      "check": {
+        "question": "What is a useful guideline for choosing frames?",
+        "options": [
+          "Choose the thickest frames available",
+          "Choose frames that contrast with your strongest lines",
+          "Choose frames narrower than your face"
+        ],
+        "answer": 1
+      },
+      "why": "Frames sit in the middle of your face, so a balanced shape and width make the whole look more harmonious and comfortable to wear every day.",
+      "example": "Someone with a strong square jaw tries sharp rectangular frames and a pair of softly rounded ones. The rounded pair softens the jawline and looks more balanced. Their face is about 14 centimeters wide at the temples and the frames are 14.5 centimeters wide, so the width is a good match.",
+      "explain": "Explain how you would choose glasses frames for your face and which points you would check before buying.",
+      "rubric": [
+        {
+          "point": "Contrast with face lines",
+          "any": [
+            "contra",
+            "oppos",
+            "balan",
+            "soft"
+          ]
+        },
+        {
+          "point": "Match frame width",
+          "any": [
+            "width",
+            "wide",
+            "match",
+            "temple"
+          ]
+        },
+        {
+          "point": "Check comfort",
+          "any": [
+            "comfo",
+            "slid",
+            "pads",
+            "sits"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Sharp frames on sharp jaw",
+        "after": "Rounded frames soften jaw",
+        "caption": "Contrast the frame shape with your strongest lines."
+      }
+    },
+    {
+      "id": "color-wheel-combinations",
+      "title": "The color wheel and combinations",
+      "body": "The color wheel arranges hues in a circle. Analogous colors sit next to each other, such as blue and green, and look calm together. Complementary colors sit opposite each other, such as blue and orange, and create strong contrast. A simple outfit rule is to use one dominant color, a quieter neutral, and a small accent. Neutrals like black, white, gray, navy and beige pair with almost everything.",
+      "check": {
+        "question": "What are complementary colors?",
+        "options": [
+          "Colors next to each other on the wheel",
+          "Colors that have the same lightness",
+          "Colors opposite each other on the wheel"
+        ],
+        "answer": 2
+      },
+      "why": "Understanding how colors relate lets you build outfits on purpose, so combinations feel deliberate and you stop second guessing what goes together.",
+      "example": "You wear a navy sweater as the dominant color, with beige trousers as the neutral. For an accent you add an orange scarf, which sits opposite blue on the wheel. The scarf is only a small part of the outfit, so the contrast stands out without overwhelming it.",
+      "explain": "Describe how you would build an outfit using the color wheel, a neutral and one accent.",
+      "rubric": [
+        {
+          "point": "Analogous colors sit together",
+          "any": [
+            "analo",
+            "next",
+            "adjac",
+            "neighb"
+          ]
+        },
+        {
+          "point": "Complementary colors contrast",
+          "any": [
+            "compl",
+            "oppos",
+            "contr",
+            "across"
+          ]
+        },
+        {
+          "point": "Dominant, neutral, accent split",
+          "any": [
+            "domin",
+            "accen",
+            "neutr",
+            "small"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Red",
+          "Orange",
+          "Yellow",
+          "Green",
+          "Blue",
+          "Purple"
+        ],
+        "caption": "Colors opposite on the wheel contrast most."
+      }
+    },
+    {
+      "id": "pattern-scale-mixing",
+      "title": "Mixing patterns by scale",
+      "body": "Patterns can be mixed when they differ in scale. Pair one large pattern with one small pattern, such as wide stripes with a fine check, so they do not compete. Keep a shared color across both patterns to tie them together. Add a solid piece to give the eye a place to rest. When starting out, mix only two patterns and let the rest of the outfit stay plain.",
+      "check": {
+        "question": "What helps two patterns work together?",
+        "options": [
+          "A different scale and a shared color",
+          "Using as many patterns as possible",
+          "Identical scale and no shared color"
+        ],
+        "answer": 0
+      },
+      "why": "Scale and a shared color keep patterns from clashing, which lets you wear prints with confidence and get more outfits from the pieces you own.",
+      "example": "You wear a navy shirt with wide white stripes under a cardigan with a tiny navy and white check. The stripes are large and the check is small, and both share navy. Adding plain gray trousers gives the eye a rest, so the outfit looks interesting rather than busy.",
+      "explain": "Explain how you would combine two patterns in one outfit so they look intentional.",
+      "rubric": [
+        {
+          "point": "Vary the pattern scale",
+          "any": [
+            "scale",
+            "large",
+            "small",
+            "size"
+          ]
+        },
+        {
+          "point": "Share a color",
+          "any": [
+            "share",
+            "color",
+            "ties",
+            "navy"
+          ]
+        },
+        {
+          "point": "Add a solid piece",
+          "any": [
+            "solid",
+            "plain",
+            "rest",
+            "simple"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Two big patterns clash",
+        "after": "Big plus small, shared color",
+        "caption": "Vary the scale and repeat one color."
+      }
+    },
+    {
+      "id": "layering-basics",
+      "title": "Layering for comfort and style",
+      "body": "Layering builds an outfit in three parts: a base layer next to the skin, a middle layer for warmth, and an outer layer for wind and rain. Each layer should be slightly bigger than the one under it so nothing bunches. Vary the lengths so edges show, such as a shirt hem below a sweater. Choose breathable fabrics at the base, and remove a layer when you start to sweat, since damp clothes cool you down.",
+      "check": {
+        "question": "What is the main job of the middle layer?",
+        "options": [
+          "Block rain and wind",
+          "Provide warmth",
+          "Sit next to the skin"
+        ],
+        "answer": 1
+      },
+      "why": "Thin layers let you adjust to changing temperatures through the day, which keeps you comfortable and gives you more outfits from the same pieces.",
+      "example": "On a cool morning you wear a cotton tee as the base, a wool sweater as the middle layer, and a rain jacket as the outer layer. By midday the temperature rises from 8 to 16 degrees Celsius, so you take off the jacket and keep the sweater on. You adjusted in seconds without changing your whole outfit.",
+      "explain": "Describe the three layers of an outfit and how you would adjust them as the weather changes.",
+      "rubric": [
+        {
+          "point": "Base layer next to skin",
+          "any": [
+            "base",
+            "skin",
+            "inner",
+            "cotto"
+          ]
+        },
+        {
+          "point": "Middle layer adds warmth",
+          "any": [
+            "warm",
+            "middle",
+            "wool",
+            "sweat"
+          ]
+        },
+        {
+          "point": "Outer layer shields weather",
+          "any": [
+            "outer",
+            "rain",
+            "wind",
+            "jacket"
+          ]
+        },
+        {
+          "point": "Adjust as temperature changes",
+          "any": [
+            "adjus",
+            "remov",
+            "tempe",
+            "take"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Base layer",
+          "Middle layer",
+          "Outer layer",
+          "Adjust as needed"
+        ],
+        "caption": "Build from the skin outward."
+      }
+    },
+    {
+      "id": "shoes-fit-and-care",
+      "title": "Shoes: fit and care",
+      "body": "Shoes should fit with about a thumb's width of space beyond your longest toe, and they are best tried on in the afternoon when feet are slightly larger. A few versatile pairs, such as clean white sneakers, a dark leather shoe or boot, and a comfortable walking shoe, cover most situations. Rotate pairs so each can dry for a day between wears. Wipe off dirt, use shoe trees or stuffing to hold shape, and polish or condition leather to extend its life.",
+      "check": {
+        "question": "Why is it helpful to rotate your shoes?",
+        "options": [
+          "It makes the soles thinner",
+          "It uses up polish faster",
+          "Each pair can dry out between wears"
+        ],
+        "answer": 2
+      },
+      "why": "Well fitting, well kept shoes are comfortable, look sharp and last for years, so a little care saves money and keeps outfits polished.",
+      "example": "A pair of leather boots costs 150 and you wear them about 3 days a week. By alternating with another pair, each boot gets a rest day and keeps its shape. Wiping them after wet days and conditioning them every month or two lets them last 5 years, which is well under 1 per wear.",
+      "explain": "Explain how you would check the fit of new shoes and keep them in good condition.",
+      "rubric": [
+        {
+          "point": "Check fit and space",
+          "any": [
+            "fits",
+            "thumb",
+            "longe",
+            "afternoon"
+          ]
+        },
+        {
+          "point": "Rotate so shoes dry",
+          "any": [
+            "rotat",
+            "drie",
+            "alter",
+            "rest"
+          ]
+        },
+        {
+          "point": "Clean and condition",
+          "any": [
+            "wipe",
+            "polis",
+            "condi",
+            "clean"
+          ]
+        },
+        {
+          "point": "Choose versatile pairs",
+          "any": [
+            "versat",
+            "pairs",
+            "sneak",
+            "cover"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Check fit",
+          "Rotate pairs",
+          "Wipe and dry",
+          "Polish or condition"
+        ],
+        "caption": "Fit first, then simple care."
+      }
+    },
+    {
+      "id": "seasonal-wardrobe-rotation",
+      "title": "Seasonal wardrobe rotation",
+      "body": "A seasonal rotation means keeping the clothes you need now within easy reach and storing the rest. Swap items twice a year, usually in spring and autumn, and wash everything before storing, since stains and odors can set and attract pests. Store clean clothes in breathable containers, away from damp and direct sun, and fold heavy knits instead of hanging them so they do not stretch. Keep year round basics, such as jeans and tees, in the main space.",
+      "check": {
+        "question": "Why should you wash clothes before storing them?",
+        "options": [
+          "Stains and odors can set and attract pests",
+          "It makes storage boxes lighter",
+          "It shrinks them to a better size"
+        ],
+        "answer": 0
+      },
+      "why": "A small, current wardrobe makes dressing faster, and good storage protects your clothes from damage so they last more seasons.",
+      "example": "In October you pack away 6 short sleeve tops and 2 pairs of shorts, and bring out 5 sweaters and a coat. You wash them first, fold the sweaters in a breathable box, and keep the 8 year round basics hanging. Your closet now holds only about 20 items that suit the weather, so choosing an outfit takes less time.",
+      "explain": "Describe how you would swap your clothes between seasons and store the off season pieces.",
+      "rubric": [
+        {
+          "point": "Swap twice a year",
+          "any": [
+            "swap",
+            "twice",
+            "spring",
+            "autum"
+          ]
+        },
+        {
+          "point": "Wash before storing",
+          "any": [
+            "wash",
+            "clean",
+            "stain",
+            "pests"
+          ]
+        },
+        {
+          "point": "Store and fold knits",
+          "any": [
+            "fold",
+            "hang",
+            "stretch",
+            "breath"
+          ]
+        },
+        {
+          "point": "Keep basics accessible",
+          "any": [
+            "basic",
+            "year",
+            "main",
+            "jeans"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Spring swap",
+          "Summer wear",
+          "Autumn swap",
+          "Winter wear"
+        ],
+        "caption": "Swap twice a year."
+      }
+    },
+    {
+      "id": "travel-capsule-count",
+      "title": "Packing a travel capsule",
+      "body": "A travel capsule is a small set of clothes where nearly every top works with every bottom. Choose one color palette so pieces mix freely, and wear your bulkiest shoes and jacket on the trip. Plan for laundry instead of packing a fresh outfit for every day, since you can wash a few items in a sink or use a laundromat. A common rule is to pack enough for about one week, then wash and repeat for longer trips.",
+      "check": {
+        "question": "How can you pack less for a long trip?",
+        "options": [
+          "Pack a fresh outfit for every day",
+          "Choose one palette and plan to do laundry",
+          "Bring several pairs of shoes"
+        ],
+        "answer": 1
+      },
+      "why": "Packing fewer, matching pieces makes luggage lighter and dressing easier, because each item works in many combinations and laundry fills the gaps.",
+      "example": "For a 14 day trip you pack 4 tops, 2 bottoms, 1 sweater and 1 jacket, all in navy, white and gray, and you wear your bulkiest shoes while packing a second pair. That is 4 x 2 = 8 top and bottom pairs, and with or without the sweater it becomes 16 outfits. You wash once at the midpoint, so 8 clothing items cover 14 days.",
+      "explain": "Explain how you would plan a one week or two week packing list using a single palette and laundry.",
+      "rubric": [
+        {
+          "point": "Use one color palette",
+          "any": [
+            "palet",
+            "color",
+            "freel",
+            "match"
+          ]
+        },
+        {
+          "point": "Plan laundry stops",
+          "any": [
+            "laund",
+            "wash",
+            "sink",
+            "repea"
+          ]
+        },
+        {
+          "point": "Count the combinations",
+          "any": [
+            "pairs",
+            "outfi",
+            "combi",
+            "count"
+          ]
+        },
+        {
+          "point": "Wear bulky items",
+          "any": [
+            "bulki",
+            "wear",
+            "shoes",
+            "jacke"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Tops",
+            "value": 4
+          },
+          {
+            "label": "Bottoms",
+            "value": 2
+          },
+          {
+            "label": "Pairs",
+            "value": 8
+          },
+          {
+            "label": "Outfits",
+            "value": 16
+          }
+        ],
+        "unit": "count",
+        "caption": "8 clothing items can make 16 outfits."
+      }
+    },
+    {
+      "id": "wardrobe-audit-count",
+      "title": "Doing a wardrobe audit",
+      "body": "A wardrobe audit is a one time review of everything you own. Take out all items, try each on, and sort them into keep, repair or alter, donate or sell, and recycle. Keep what fits, suits your life and has been worn in the past year. Donate items in good condition that you no longer wear, and recycle those that are worn out. Afterward, list the gaps so you only buy what the remaining pieces truly need.",
+      "check": {
+        "question": "What is a good test for keeping an item?",
+        "options": [
+          "It was expensive",
+          "It was a gift",
+          "It fits and you have worn it recently"
+        ],
+        "answer": 2
+      },
+      "why": "An audit shows what you really wear, which reduces clutter, stops duplicate purchases and makes it easy to see what is truly missing.",
+      "example": "You own 60 items. After trying everything on, 30 fit and were worn this year, so you keep them. 8 need a small repair or hem, 14 are in good condition but unworn so you donate them, and 8 are worn out and go to textile recycling. That leaves 38 items, and you note that you lack a warm coat.",
+      "explain": "Describe how you would audit your wardrobe and decide what to keep, donate or recycle.",
+      "rubric": [
+        {
+          "point": "Sort into piles",
+          "any": [
+            "sort",
+            "keep",
+            "pile",
+            "categ"
+          ]
+        },
+        {
+          "point": "Donate or recycle the rest",
+          "any": [
+            "donat",
+            "sell",
+            "recyc",
+            "unwor"
+          ]
+        },
+        {
+          "point": "Use fit and wear tests",
+          "any": [
+            "fits",
+            "worn",
+            "wear",
+            "suit"
+          ]
+        },
+        {
+          "point": "List what is missing",
+          "any": [
+            "gaps",
+            "list",
+            "missi",
+            "lack"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Keep",
+            "value": 30
+          },
+          {
+            "label": "Repair",
+            "value": 8
+          },
+          {
+            "label": "Donate",
+            "value": 14
+          },
+          {
+            "label": "Recycle",
+            "value": 8
+          }
+        ],
+        "unit": "items",
+        "caption": "60 items sorted into four piles."
+      }
+    },
+    {
+      "id": "fragrance-basics",
+      "title": "Fragrance basics",
+      "body": "Fragrance is built in layers: top notes are the first impression and fade within minutes, middle notes form the body, and base notes linger for hours. Eau de parfum has a higher concentration of oils than eau de toilette, so it usually lasts longer. Apply to clean, moisturized skin on pulse points such as the wrists and neck, and do not rub them together. Use one or two sprays, since your own nose adapts and you may smell it less than others do. Test on skin and wait before buying, and take care in shared spaces where others may be sensitive.",
+      "check": {
+        "question": "Why is it wise to use only one or two sprays?",
+        "options": [
+          "Your nose adapts, so it seems weaker to you than to others",
+          "Extra sprays damage the bottle",
+          "More sprays always make it last longer"
+        ],
+        "answer": 0
+      },
+      "why": "Light, thoughtful use keeps fragrance pleasant for you and the people around you, and a careful test avoids spending on a scent you regret.",
+      "example": "You like two scents in a shop. You spray each on a different wrist, wait 30 minutes, and notice that one turns sharp while the other settles into a warm base. You buy the second and use two sprays on your neck instead of five, so it stays pleasant at the office.",
+      "explain": "Explain how you would test a new fragrance and how much you would wear day to day.",
+      "rubric": [
+        {
+          "point": "Notes unfold in layers",
+          "any": [
+            "notes",
+            "layer",
+            "base",
+            "middle"
+          ]
+        },
+        {
+          "point": "Apply to pulse points",
+          "any": [
+            "appl",
+            "pulse",
+            "wrist",
+            "neck"
+          ]
+        },
+        {
+          "point": "Use few sprays",
+          "any": [
+            "spray",
+            "nose",
+            "adapt",
+            "less"
+          ]
+        },
+        {
+          "point": "Test and wait first",
+          "any": [
+            "test",
+            "wait",
+            "settl",
+            "skin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interview-outfit",
+      "title": "Dressing for an interview",
+      "body": "For an interview, dress one step smarter than the daily dress at the workplace. Research the company, look at photos or ask the recruiter about the dress code. Choose a clean, well fitted outfit in solid, calm colors, and check shoes, hair, nails and accessories too. Try the whole outfit a few days ahead so you can fix any problem, and pick something you can sit and move in comfortably. Feeling comfortable helps you focus on the conversation instead of your clothes.",
+      "check": {
+        "question": "What is a sound rule for interview dress?",
+        "options": [
+          "Wear the boldest outfit you own",
+          "Dress one step smarter than the workplace norm",
+          "Wear casual weekend clothes"
+        ],
+        "answer": 1
+      },
+      "why": "A tidy, comfortable outfit removes distractions and lets your skills and answers take center stage, while preparation reduces stress on the day.",
+      "example": "The company is a design studio where staff wear jeans and sweaters. You step up with dark trousers, a plain knit top and clean leather shoes, and a blazer you can remove if the room is warm. Three days before, you try it on and sit down, and you find the waistband digs in, so you swap to a looser pair.",
+      "explain": "Explain how you would choose and prepare an outfit for a job interview at an unfamiliar company.",
+      "rubric": [
+        {
+          "point": "Research the dress code",
+          "any": [
+            "resea",
+            "recru",
+            "photo",
+            "code"
+          ]
+        },
+        {
+          "point": "Dress one step smarter",
+          "any": [
+            "smart",
+            "step",
+            "tidy",
+            "neat"
+          ]
+        },
+        {
+          "point": "Clean, fitted, calm colors",
+          "any": [
+            "clean",
+            "fitte",
+            "solid",
+            "calm"
+          ]
+        },
+        {
+          "point": "Try it on ahead",
+          "any": [
+            "ahead",
+            "comfo",
+            "move",
+            "prob"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Research dress code",
+          "Pick outfit",
+          "Try it on early",
+          "Check details"
+        ],
+        "caption": "Prepare your interview outfit days ahead."
       }
     }
   ]

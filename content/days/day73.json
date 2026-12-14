@@ -1,0 +1,48 @@
+{
+  "id": "day73",
+  "day": 73,
+  "theme": "Explaining",
+  "word": {
+    "term": "reconcile",
+    "pos": "verb",
+    "definition": "To make two things that seem to disagree fit together.",
+    "example": "The accountant worked late to reconcile the two sets of numbers."
+  },
+  "drill": {
+    "title": "Beginner translator",
+    "instructions": "Explain what Wi-Fi is to someone who has never used a computer. Avoid every technical term you can.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Dollar-cost averaging",
+    "explanation": "Investing the same amount on a fixed schedule means you buy more shares when prices are low and fewer when they are high. Put in $100 at $10, $20 and $10 and you get 10 + 5 + 10 = 25 shares for $300, an average cost of $12 a share.",
+    "check": {
+      "question": "How many shares does $100 buy at a price of $20?",
+      "options": [
+        "5",
+        "10",
+        "20"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Best alternative",
+    "explanation": "Before you negotiate, work out your best option if there is no deal. If you already hold another job offer at $60,000, you should not accept $55,000 here without a strong reason.",
+    "check": {
+      "question": "What is your best alternative?",
+      "options": [
+        "The price you hope for",
+        "Your best option if the talk fails",
+        "The other side's first offer"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 73 challenge: Averages that agree",
+    "instructions": "Explain dollar-cost averaging to a beginner and use the word reconcile to show why the prices 10, 20 and 10 still give an average cost of $12."
+  }
+}

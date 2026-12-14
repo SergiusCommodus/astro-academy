@@ -1,0 +1,48 @@
+{
+  "id": "day53",
+  "day": 53,
+  "theme": "Influence",
+  "word": {
+    "term": "inevitable",
+    "pos": "adj.",
+    "definition": "Certain to happen and impossible to avoid.",
+    "example": "Some delays are inevitable on a big project."
+  },
+  "drill": {
+    "title": "Polite no",
+    "instructions": "Think of a request you would rather decline. Say no in 20 seconds using three parts: a thanks, a clear no, and a helpful alternative.",
+    "seconds": 20
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Gross pay versus net pay",
+    "explanation": "Gross pay is the total you earn before anything is taken out. Net pay, or take-home pay, is what is left after items such as taxes are subtracted. If gross pay is 2,000 dollars and 300 dollars is withheld, net pay is 1,700 dollars.",
+    "check": {
+      "question": "Gross pay is 3,000 dollars and 450 dollars is taken out. What is net pay?",
+      "options": [
+        "2,550 dollars",
+        "3,450 dollars",
+        "450 dollars"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Writing a checklist",
+    "explanation": "A checklist lists the steps of a repeating task so nothing is skipped. It works best with short steps that start with an action word, in order. A 5 step opening checklist for a shop lets any employee open it the same way each day.",
+    "check": {
+      "question": "What is the main benefit of a checklist?",
+      "options": [
+        "It makes every task take longer",
+        "It replaces all training",
+        "It helps steps get done the same way every time"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 53 challenge",
+    "instructions": "Say a polite no in 30 seconds to a request to work unpaid overtime. Use the word inevitable, and mention the difference between gross and net, such as \"my take-home pay is what is left, not the gross\"."
+  }
+}

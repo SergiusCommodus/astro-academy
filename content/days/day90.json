@@ -1,0 +1,48 @@
+{
+  "id": "day90",
+  "day": 90,
+  "theme": "Legacy",
+  "word": {
+    "term": "thrive",
+    "pos": "verb",
+    "definition": "To grow strongly and do very well.",
+    "example": "Plants thrive when they get light, water and patient care."
+  },
+  "drill": {
+    "title": "Hundred day reflection",
+    "instructions": "Look back on this journey in a two minute talk: what you could not do on day 1, what you can do now, one lesson you will keep, and one goal for the next 100 days.",
+    "seconds": 120
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Expected value and independent events",
+    "explanation": "Expected value is the average result over many tries. A game that pays 8 dollars with probability 1/4 and nothing otherwise has an expected value of 8 x 1/4 = 2 dollars. Independent events do not affect each other, so two heads in a row is 1/2 x 1/2 = 1/4.",
+    "check": {
+      "question": "A game pays 8 dollars with probability 1/4 and nothing otherwise. What is the expected value?",
+      "options": [
+        "$4",
+        "$2",
+        "$8"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Compare AI to a quick estimate",
+    "explanation": "Before trusting an AI answer, do a rough estimate. For 48 x 21, round to 50 x 20 = 1,000, so an answer near 1,008 makes sense and 10,080 does not. Estimates catch big mistakes fast.",
+    "check": {
+      "question": "AI says 48 x 21 = 10,080. What does a quick estimate of 50 x 20 show?",
+      "options": [
+        "The answer is about right",
+        "The answer is too big by about ten times",
+        "The answer is too small"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 90 challenge: graduation",
+    "instructions": "Congratulations, you reached day 90. Celebrate with a short graduation speech: say you will thrive, thank someone who helped, share the chance of two heads in a row (1/4), and finish by telling the world one thing you can do now."
+  }
+}

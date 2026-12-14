@@ -1,0 +1,48 @@
+{
+  "id": "day69",
+  "day": 69,
+  "theme": "Stories That Land",
+  "word": {
+    "term": "orchestrate",
+    "pos": "v.",
+    "definition": "To plan and coordinate many parts so they work together.",
+    "example": "She orchestrated the whole event, from catering to the schedule."
+  },
+  "drill": {
+    "title": "Lessons from a failure",
+    "instructions": "Tell about a time something did not work out. Describe what you tried, what went wrong and what you now do differently, without blaming anyone.",
+    "seconds": 90
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Interest rates and bond prices",
+    "explanation": "When market interest rates rise, existing bonds with lower coupons look less attractive, so their prices usually fall. When rates fall, prices usually rise. A 3% bond looks weak when new bonds pay 5%. This is general education, not advice.",
+    "check": {
+      "question": "When market interest rates rise, what do existing bond prices usually do?",
+      "options": [
+        "Fall",
+        "Rise",
+        "Never move"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Owning a mistake as a leader",
+    "explanation": "When a leader admits an error early, states the fix and shares what will change, the team learns it is safe to report problems. Hiding or blaming makes problems surface late.",
+    "check": {
+      "question": "What should a leader do after a mistake?",
+      "options": [
+        "Blame the newest hire",
+        "Say nothing and hope",
+        "Admit it, fix it, and share what will change"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 69 challenge",
+    "instructions": "Tell a failure story in which you failed to orchestrate something. Use the word orchestrate, and end by owning the mistake in one sentence, the way a leader would."
+  }
+}

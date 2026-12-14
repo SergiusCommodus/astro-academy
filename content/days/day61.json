@@ -1,0 +1,48 @@
+{
+  "id": "day61",
+  "day": 61,
+  "theme": "Vivid Description",
+  "word": {
+    "term": "mitigate",
+    "pos": "v.",
+    "definition": "To make something less severe, harmful or painful.",
+    "example": "Planting trees along the street helped mitigate the summer heat."
+  },
+  "drill": {
+    "title": "Paint a place",
+    "instructions": "Describe a place you know well, such as a kitchen, a street or a park, so clearly that a listener could picture it. Cover what is near, what is far and what stands out most.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Arithmetic sequences",
+    "explanation": "An arithmetic sequence adds the same step each time. In 5, 8, 11, 14 the step is 3, so the 10th term is 5 + 9 x 3 = 32.",
+    "check": {
+      "question": "What is the next term in 2, 6, 10, 14?",
+      "options": [
+        "16",
+        "18",
+        "20"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Clear expectations",
+    "explanation": "A team works better when each person knows what done looks like, by when, and who decides. Vague asks like handle it soon cause rework and quiet frustration.",
+    "check": {
+      "question": "Which request sets a clear expectation?",
+      "options": [
+        "Handle the report soon",
+        "Send the finished report to Dana by Friday at 3 pm",
+        "Do your best on the report"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 61 challenge",
+    "instructions": "Describe a place in exactly four sentences. Use the word mitigate once, and give the places in your description a count that follows a pattern, like 3, 6, 9 windows, then name the step."
+  }
+}

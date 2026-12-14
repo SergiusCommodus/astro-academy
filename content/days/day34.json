@@ -1,0 +1,48 @@
+{
+  "id": "day34",
+  "day": 34,
+  "theme": "Presence",
+  "word": {
+    "term": "cogent",
+    "pos": "adj.",
+    "definition": "Clear, logical and convincing.",
+    "example": "Her cogent reply settled the debate."
+  },
+  "drill": {
+    "title": "Volume ladder",
+    "instructions": "Say the sentence Thank you for your time at five volumes, from a whisper to a strong room filling voice, 5 seconds each. Then give a 30 second talk about a goal at the middle volume, rising one step on the most important sentence.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Pythagorean theorem",
+    "explanation": "In a right triangle, a squared plus b squared equals c squared, where c is the longest side, opposite the right angle. With short sides 3 and 4, 9 + 16 = 25, so the long side is 5.",
+    "check": {
+      "question": "A right triangle has short sides 6 and 8. How long is the longest side?",
+      "options": [
+        "10",
+        "14",
+        "12"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Asking AI to show steps",
+    "explanation": "Asking AI to show each step, such as solve this and explain every step, makes errors easier to spot, especially in math. You can then check each step yourself. Showing steps does not make the answer correct, so verify the final number too.",
+    "check": {
+      "question": "Why ask AI to show its steps?",
+      "options": [
+        "To make the AI always right",
+        "To make mistakes easier for you to find",
+        "To shorten the answer"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 34 challenge",
+    "instructions": "Give a cogent 60 second explanation of the 3, 4, 5 triangle. Use your volume ladder, and say the final answer at the loudest step. Mention that you would ask AI to show steps."
+  }
+}

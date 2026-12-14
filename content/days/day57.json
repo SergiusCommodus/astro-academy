@@ -1,0 +1,48 @@
+{
+  "id": "day57",
+  "day": 57,
+  "theme": "Composure",
+  "word": {
+    "term": "legitimate",
+    "pos": "adj.",
+    "definition": "Valid, reasonable or allowed by the rules.",
+    "example": "That is a legitimate concern worth discussing."
+  },
+  "drill": {
+    "title": "Respectful disagreement",
+    "instructions": "Choose a mild opinion, such as the best way to start the day. Imagine a friend disagrees and respond for 45 seconds: acknowledge their view, then give your reason.",
+    "seconds": 45
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Deductions and withholding",
+    "explanation": "A deduction is an amount that lowers the income a tax is based on. Withholding is the portion of each paycheck an employer sends toward taxes in advance. If 40,000 dollars of income has a 5,000 dollar deduction, tax is figured on 35,000 dollars.",
+    "check": {
+      "question": "Income is 50,000 dollars with a 6,000 dollar deduction. What amount is left to be taxed?",
+      "options": [
+        "56,000 dollars",
+        "44,000 dollars",
+        "6,000 dollars"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Weekly review",
+    "explanation": "A weekly review is a short, regular session to check what got done, what slipped and what comes next. Use it to clear loose notes and pick your top three priorities for the coming week. Thirty minutes every Friday is enough for most people.",
+    "check": {
+      "question": "What is a weekly review mainly for?",
+      "options": [
+        "Looking back and setting next week's priorities",
+        "Doing the hardest task of the week",
+        "Skipping daily planning forever"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 57 challenge",
+    "instructions": "Disagree respectfully in 50 seconds with the idea that a deduction means free money. Use the word legitimate and one worked number."
+  }
+}

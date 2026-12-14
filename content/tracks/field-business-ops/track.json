@@ -21,7 +21,52 @@
       },
       "why": "Operations managers write procedures, updates and requests constantly, and a clear prompt saves editing time on every one of them.",
       "example": "Weak: 'Write a vendor checklist.' Strong: 'Role: operations manager. Task: write a checklist for onboarding a new packaging supplier. Context: a 40-person company, no real vendor names or prices. Format: numbered list of 6 steps with an owner for each.' The strong version gives the AI who it is, what to do, what situation it is in and the shape of the answer.",
-      "explain": "Describe the four parts of a prompt and show how you would use them to ask for a checklist for a task in your own operation."
+      "explain": "Describe the four parts of a prompt and show how you would use them to ask for a checklist for a task in your own operation.",
+      "rubric": [
+        {
+          "point": "Names role, task, context and format",
+          "any": [
+            "role",
+            "task",
+            "context",
+            "format",
+            "parts",
+            "four"
+          ]
+        },
+        {
+          "point": "Role and task say who and what",
+          "any": [
+            "role",
+            "persona",
+            "task",
+            "instruct",
+            "request"
+          ]
+        },
+        {
+          "point": "Keeps private identifying data out",
+          "any": [
+            "private",
+            "confidential",
+            "identif",
+            "sensitive",
+            "personal",
+            "privacy"
+          ]
+        },
+        {
+          "point": "Applies parts to a checklist request",
+          "any": [
+            "checklist",
+            "steps",
+            "onboard",
+            "vendor",
+            "supplier",
+            "numbered"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-draft",
@@ -38,7 +83,55 @@
       },
       "why": "SOPs and routine emails take hours to write from nothing, and AI can give you a structured draft to correct against how work is really done.",
       "example": "Prompt: 'Role: operations manager. Task: write a 6-step checklist for onboarding a vendor. Context: small business, general description only. Format: numbered list, one line per step.' The draft might list steps such as collecting tax forms and setting payment terms. You then edit it to match your real approval chain and have the process owner confirm it.",
-      "explain": "Explain how you would use AI to draft a new SOP and what you would do before sharing it with your team."
+      "explain": "Explain how you would use AI to draft a new SOP and what you would do before sharing it with your team.",
+      "rubric": [
+        {
+          "point": "Prompt with role, task and format",
+          "any": [
+            "role",
+            "task",
+            "format",
+            "prompt",
+            "context",
+            "specific"
+          ]
+        },
+        {
+          "point": "Edit draft to match real process",
+          "any": [
+            "edit",
+            "review",
+            "adjust",
+            "revise",
+            "match",
+            "real",
+            "tailor",
+            "actual"
+          ]
+        },
+        {
+          "point": "Process owner confirms before sharing",
+          "any": [
+            "owner",
+            "confirm",
+            "approv",
+            "verify",
+            "validate",
+            "sign"
+          ]
+        },
+        {
+          "point": "Keep confidential data out",
+          "any": [
+            "confidential",
+            "private",
+            "sensitive",
+            "approved",
+            "general",
+            "personal"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-summarize",
@@ -55,7 +148,46 @@
       },
       "why": "Reports and meeting notes pile up, and a summary lets you decide what needs your attention first.",
       "example": "Weak: 'Summarize this report.' Strong: 'Summarize the pasted weekly operations report in 5 bullets for the plant manager. List open risks first and keep every number exactly as written.' Then compare the bullets with the report, since a summary could drop a delay or change a figure.",
-      "explain": "Describe how you would ask AI to summarize a meeting and how you would check that nothing important was lost or invented."
+      "explain": "Describe how you would ask AI to summarize a meeting and how you would check that nothing important was lost or invented.",
+      "rubric": [
+        {
+          "point": "Specify audience and length",
+          "any": [
+            "audience",
+            "length",
+            "bullet",
+            "colleague",
+            "manager",
+            "short",
+            "format"
+          ]
+        },
+        {
+          "point": "Compare summary with the original",
+          "any": [
+            "compare",
+            "original",
+            "source",
+            "check",
+            "against",
+            "verify",
+            "cross"
+          ]
+        },
+        {
+          "point": "Summaries can drop or invent details",
+          "any": [
+            "drop",
+            "invent",
+            "miss",
+            "omit",
+            "fabricat",
+            "wrong",
+            "detail",
+            "figure"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-verify",
@@ -72,7 +204,47 @@
       },
       "why": "Decisions on staffing, inventory and cost rest on numbers, and an unchecked AI error can quietly steer them the wrong way.",
       "example": "AI says your average order time fell 15% from 20 hours to 17. You check: 15% of 20 is 3, so 17 is correct. But when it says the drop was 'caused by the new scanner,' you ask for its assumptions and find it had no data on that, so you treat the cause as a guess to test.",
-      "explain": "Explain what you would spot check in an AI analysis and why asking the AI to show its assumptions helps."
+      "explain": "Explain what you would spot check in an AI analysis and why asking the AI to show its assumptions helps.",
+      "rubric": [
+        {
+          "point": "Check facts and numbers against source",
+          "any": [
+            "check",
+            "verify",
+            "spot",
+            "source",
+            "recalculat",
+            "number",
+            "fact",
+            "trusted"
+          ]
+        },
+        {
+          "point": "AI sounds confident but may be wrong",
+          "any": [
+            "confident",
+            "wrong",
+            "invent",
+            "mistake",
+            "error",
+            "hallucin",
+            "fabricat"
+          ]
+        },
+        {
+          "point": "Assumptions reveal unsupported claims",
+          "any": [
+            "assumption",
+            "guess",
+            "cause",
+            "evidence",
+            "data",
+            "reasoning",
+            "basis",
+            "unsupported"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-current",
@@ -89,7 +261,53 @@
       },
       "why": "Supply chains, tools and best practices change quickly, and a steady reading habit keeps your decisions from going stale.",
       "example": "Set a 30 minute weekly slot. Paste public articles you are allowed to use and ask: 'Summarize each in 3 bullets and tag it: supplier, logistics, quality or software.' Keep the links so you can open the original when something affects a decision. Compare what you read against your own metrics before acting.",
-      "explain": "Describe your weekly reading habit for operations and explain how you would use AI to sort it without losing the original sources."
+      "explain": "Describe your weekly reading habit for operations and explain how you would use AI to sort it without losing the original sources.",
+      "rubric": [
+        {
+          "point": "Regular weekly reading habit",
+          "any": [
+            "weekly",
+            "habit",
+            "routine",
+            "minute",
+            "schedule",
+            "regular",
+            "time"
+          ]
+        },
+        {
+          "point": "Use AI to sort and summarize",
+          "any": [
+            "sort",
+            "summar",
+            "categor",
+            "organiz",
+            "bullet",
+            "filter"
+          ]
+        },
+        {
+          "point": "Keep source documents and links",
+          "any": [
+            "source",
+            "original",
+            "link",
+            "document",
+            "keep",
+            "reference"
+          ]
+        },
+        {
+          "point": "Compare reading with own metrics",
+          "any": [
+            "metric",
+            "compare",
+            "decision",
+            "data",
+            "measure"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-privacy",
@@ -106,7 +324,42 @@
       },
       "why": "Pricing, customer lists and contracts give your company its edge, and leaking them to an unapproved tool can harm customers and the business.",
       "example": "Weak: pasting a supplier contract with prices and asking for a risk review. Strong: 'Role: procurement analyst. Task: list common risks in a 12-month supply contract. Context: general question, no company data. Format: 6 bullets.' You then compare the list to the real contract inside a tool your company has approved.",
-      "explain": "Explain how you can still get AI help on a sensitive problem by describing it generally, and give one example from your work."
+      "explain": "Explain how you can still get AI help on a sensitive problem by describing it generally, and give one example from your work.",
+      "rubric": [
+        {
+          "point": "Contracts, pricing, customer data are confidential",
+          "any": [
+            "confidential",
+            "sensitive",
+            "contract",
+            "pricing",
+            "customer",
+            "private",
+            "secret"
+          ]
+        },
+        {
+          "point": "Describe the problem generally",
+          "any": [
+            "general",
+            "describe",
+            "hypothetic",
+            "without",
+            "abstract",
+            "anonym"
+          ]
+        },
+        {
+          "point": "Use only company-approved tools",
+          "any": [
+            "approved",
+            "company",
+            "sanction",
+            "policy",
+            "permitted"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-bottleneck",
@@ -123,7 +376,51 @@
       },
       "why": "Money spent speeding up the wrong step does nothing, so finding the real constraint is the fastest way to raise output.",
       "example": "An order process handles 10 orders an hour at intake, 4 an hour at review and 12 an hour at packing. Review is the bottleneck, so the whole line produces 4 an hour. Adding a second packer still gives 4. Adding a second reviewer lifts review to 8, so output becomes 8, and now you check whether intake at 10 is next.",
-      "explain": "Using a process you know, name its steps, identify the bottleneck and explain why improving another step would not raise output."
+      "explain": "Using a process you know, name its steps, identify the bottleneck and explain why improving another step would not raise output.",
+      "rubric": [
+        {
+          "point": "Bottleneck is the slowest step",
+          "any": [
+            "bottleneck",
+            "slowest",
+            "constraint",
+            "limit",
+            "slow"
+          ]
+        },
+        {
+          "point": "It caps whole process output",
+          "any": [
+            "output",
+            "throughput",
+            "whole",
+            "capacity",
+            "produce",
+            "rate"
+          ]
+        },
+        {
+          "point": "Improving other steps does not help",
+          "any": [
+            "improv",
+            "adding",
+            "extra",
+            "faster",
+            "useless",
+            "pointless"
+          ]
+        },
+        {
+          "point": "Map the steps in order",
+          "any": [
+            "step",
+            "order",
+            "sequence",
+            "process",
+            "flow"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-kpis",
@@ -140,7 +437,45 @@
       },
       "why": "Lagging numbers tell you what already happened, while leading numbers give you time to fix a problem before the month ends.",
       "example": "Monthly revenue is a lagging indicator. Qualified sales calls booked is a leading one. Suppose past data shows about 1 in 5 qualified calls becomes a $2,000 order, so 40 calls should mean roughly 8 orders, or $16,000. At mid-month only 10 calls are booked, so you act now rather than wait for the revenue report.",
-      "explain": "Pick a goal in your area, name one leading and one lagging indicator for it, and explain how the leading one lets you act sooner."
+      "explain": "Pick a goal in your area, name one leading and one lagging indicator for it, and explain how the leading one lets you act sooner.",
+      "rubric": [
+        {
+          "point": "Lagging indicator measures past results",
+          "any": [
+            "lagging",
+            "after",
+            "result",
+            "revenue",
+            "past",
+            "outcome",
+            "history"
+          ]
+        },
+        {
+          "point": "Leading indicator predicts results",
+          "any": [
+            "leading",
+            "predict",
+            "forecast",
+            "early",
+            "indicator",
+            "signal",
+            "upcoming"
+          ]
+        },
+        {
+          "point": "Act sooner before results arrive",
+          "any": [
+            "sooner",
+            "early",
+            "before",
+            "adjust",
+            "correct",
+            "proactiv",
+            "react"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-iterate",
@@ -157,7 +492,46 @@
       },
       "why": "A first AI draft of a procedure or update is rarely final, and targeted follow-ups get you there in minutes.",
       "example": "AI returns a long onboarding checklist. Weak follow-up: 'Make it better.' Strong follow-up: 'Turn it into a table with columns for step, owner and due day, and cut it to 6 steps.' The next draft changes in exactly the way you asked, which you can then check against how onboarding really works.",
-      "explain": "Give two specific follow-ups you would send on an AI-written operations document and explain why vague feedback fails."
+      "explain": "Give two specific follow-ups you would send on an AI-written operations document and explain why vague feedback fails.",
+      "rubric": [
+        {
+          "point": "First answer is only a draft",
+          "any": [
+            "draft",
+            "first",
+            "initial",
+            "refine",
+            "improv",
+            "iterat",
+            "revise"
+          ]
+        },
+        {
+          "point": "Use specific follow-up instructions",
+          "any": [
+            "specific",
+            "follow",
+            "shorter",
+            "table",
+            "example",
+            "column",
+            "beginner",
+            "trim"
+          ]
+        },
+        {
+          "point": "Vague feedback gives vague results",
+          "any": [
+            "vague",
+            "unclear",
+            "generic",
+            "better",
+            "unfocused",
+            "imprecise",
+            "ambigu"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-workflow",
@@ -174,7 +548,58 @@
       },
       "why": "A short written routine makes safe, consistent AI use the default for you and your team instead of a matter of memory.",
       "example": "A sample checklist: 1) State role, task, context and format. 2) Leave out customer lists, pricing and contracts. 3) Use only company-approved tools. 4) Check any data the AI summarizes against the source. 5) Verify facts before they go in a plan or report. Post it in your team's shared notes.",
-      "explain": "Write your own AI checklist for operations in 4 to 6 steps and explain which step protects the company most."
+      "explain": "Write your own AI checklist for operations in 4 to 6 steps and explain which step protects the company most.",
+      "rubric": [
+        {
+          "point": "State role, task, context, format",
+          "any": [
+            "role",
+            "task",
+            "context",
+            "format",
+            "prompt",
+            "state",
+            "structure"
+          ]
+        },
+        {
+          "point": "Keep private data out of tools",
+          "any": [
+            "private",
+            "confidential",
+            "customer",
+            "pricing",
+            "contract",
+            "approved",
+            "sensitive"
+          ]
+        },
+        {
+          "point": "Verify facts and check against source",
+          "any": [
+            "verify",
+            "check",
+            "source",
+            "fact",
+            "summariz",
+            "validate",
+            "confirm"
+          ]
+        },
+        {
+          "point": "Written checklist builds safe habits",
+          "any": [
+            "checklist",
+            "habit",
+            "routine",
+            "written",
+            "automatic",
+            "consisten",
+            "team",
+            "shared"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-action-items",
@@ -202,7 +627,45 @@
           "Send the list"
         ],
         "caption": "AI extracts, people confirm."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Extract decisions, actions, open questions",
+          "any": [
+            "decision",
+            "action",
+            "question",
+            "task",
+            "owner",
+            "table",
+            "commitment"
+          ]
+        },
+        {
+          "point": "Mark missing owners as not stated",
+          "any": [
+            "guess",
+            "invent",
+            "missing",
+            "stated",
+            "owner",
+            "assum",
+            "accountab"
+          ]
+        },
+        {
+          "point": "Compare with notes and confirm owners",
+          "any": [
+            "compare",
+            "confirm",
+            "check",
+            "attendee",
+            "notes",
+            "verify",
+            "review"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-vendor-compare",
@@ -219,7 +682,48 @@
       },
       "why": "Vendor choices lock in cost and risk for years, so a tidy AI table is only useful once its claims are confirmed in writing.",
       "example": "Prompt: 'Role: procurement analyst. Task: score three vendors using weights price 50%, delivery 30%, quality 20%, each rated 1 to 5. Context: ratings are mine, no real names. Format: table with the working shown.' Vendor A rated 4, 3, 5 scores 2.0 + 0.9 + 1.0 = 3.9 and Vendor B rated 5, 2, 3 scores 2.5 + 0.6 + 0.6 = 3.7. You recompute each score by hand and confirm every rating against the quotes.",
-      "explain": "Describe how you would use AI to compare vendors and list the facts you would verify before recommending one."
+      "explain": "Describe how you would use AI to compare vendors and list the facts you would verify before recommending one.",
+      "rubric": [
+        {
+          "point": "Agree criteria and weights first",
+          "any": [
+            "criteria",
+            "weight",
+            "before",
+            "bias",
+            "favorite",
+            "priorit",
+            "score",
+            "fair"
+          ]
+        },
+        {
+          "point": "Supply your own quotes, not AI memory",
+          "any": [
+            "outdated",
+            "invented",
+            "memory",
+            "quote",
+            "document",
+            "supply",
+            "provide",
+            "unreliable"
+          ]
+        },
+        {
+          "point": "Verify claims and recompute scores",
+          "any": [
+            "verify",
+            "check",
+            "recompute",
+            "recalculat",
+            "confirm",
+            "written",
+            "rating",
+            "quote"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-data-cleanup",
@@ -247,7 +751,56 @@
           "Keep the original"
         ],
         "caption": "Never clean the only copy."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Work on a copy, keep original",
+          "any": [
+            "copy",
+            "original",
+            "backup",
+            "untouched",
+            "undo",
+            "preserve"
+          ]
+        },
+        {
+          "point": "Test on sample, compare row counts",
+          "any": [
+            "sample",
+            "test",
+            "count",
+            "rows",
+            "before",
+            "after",
+            "spot",
+            "compare"
+          ]
+        },
+        {
+          "point": "Ask AI for a rule, not data",
+          "any": [
+            "rule",
+            "formula",
+            "script",
+            "paste",
+            "pasting",
+            "instead",
+            "consistent"
+          ]
+        },
+        {
+          "point": "Fix names, dates and duplicates",
+          "any": [
+            "messy",
+            "duplicate",
+            "spelled",
+            "format",
+            "inconsisten",
+            "merge"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-automation-candidates",
@@ -269,7 +822,56 @@
         "type": "beforeAfter",
         "before": "20 minutes by hand, 5 times a week",
         "after": "Automated, 5 minute weekly check"
-      }
+      },
+      "rubric": [
+        {
+          "point": "Good candidates: frequent, rule-based, stable",
+          "any": [
+            "frequen",
+            "often",
+            "recurring",
+            "rule",
+            "stable",
+            "predictab",
+            "repeat"
+          ]
+        },
+        {
+          "point": "Poor candidates: rare, judgment, high stakes",
+          "any": [
+            "rare",
+            "judgment",
+            "stakes",
+            "risk",
+            "harm",
+            "complex",
+            "critical"
+          ]
+        },
+        {
+          "point": "Compare hours saved to build time",
+          "any": [
+            "hours",
+            "saved",
+            "build",
+            "pays",
+            "minutes",
+            "payback",
+            "cost"
+          ]
+        },
+        {
+          "point": "Keep a person checking output",
+          "any": [
+            "person",
+            "human",
+            "check",
+            "review",
+            "monitor",
+            "verify"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-ai-governance",
@@ -296,7 +898,57 @@
           "Log and audit"
         ],
         "caption": "Governance is a repeating loop."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Risks: leaks, errors, bias, over-reliance",
+          "any": [
+            "leak",
+            "confidential",
+            "error",
+            "bias",
+            "reliance",
+            "risk",
+            "wrong"
+          ]
+        },
+        {
+          "point": "Approved tools and data rules",
+          "any": [
+            "approved",
+            "tool",
+            "data",
+            "rules",
+            "policy",
+            "enter",
+            "restrict",
+            "allowed"
+          ]
+        },
+        {
+          "point": "Human review before customer or money",
+          "any": [
+            "human",
+            "review",
+            "before",
+            "customer",
+            "approv",
+            "money",
+            "check"
+          ]
+        },
+        {
+          "point": "Named owner and usage record",
+          "any": [
+            "owner",
+            "record",
+            "accountab",
+            "track",
+            "responsib",
+            "audit"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-littles-law",
@@ -322,7 +974,44 @@
           "= Items in system"
         ],
         "caption": "L = arrival rate x time."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Items equal arrival rate times time",
+          "any": [
+            "items",
+            "average",
+            "arrival",
+            "multipl",
+            "times",
+            "equals",
+            "formula"
+          ]
+        },
+        {
+          "point": "Rearrange to find the third measure",
+          "any": [
+            "rearrang",
+            "divid",
+            "find",
+            "solve",
+            "missing",
+            "unknown"
+          ]
+        },
+        {
+          "point": "Longer wait means work piles up",
+          "any": [
+            "queue",
+            "pile",
+            "piling",
+            "backlog",
+            "longer",
+            "wait",
+            "grew"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-reorder-point",
@@ -357,7 +1046,57 @@
           }
         ],
         "unit": "units"
-      }
+      },
+      "rubric": [
+        {
+          "point": "Demand per day times lead time",
+          "any": [
+            "demand",
+            "lead",
+            "daily",
+            "sells",
+            "multipl",
+            "times",
+            "usage"
+          ]
+        },
+        {
+          "point": "Add safety stock buffer",
+          "any": [
+            "safety",
+            "buffer",
+            "extra",
+            "cushion",
+            "reserve",
+            "spare",
+            "plus"
+          ]
+        },
+        {
+          "point": "Variable demand or delays need more buffer",
+          "any": [
+            "variab",
+            "delay",
+            "uncertain",
+            "cost",
+            "hold",
+            "stockout",
+            "shortage"
+          ]
+        },
+        {
+          "point": "Order when stock hits the trigger level",
+          "any": [
+            "trigger",
+            "order",
+            "level",
+            "drops",
+            "place",
+            "threshold",
+            "reorder"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-raci",
@@ -379,7 +1118,42 @@
         "type": "beforeAfter",
         "before": "Everyone owns it, so no one does",
         "after": "One A, clear R, with C and I named"
-      }
+      },
+      "rubric": [
+        {
+          "point": "Four roles: R, A, C, I",
+          "any": [
+            "responsible",
+            "accountable",
+            "consulted",
+            "informed",
+            "roles"
+          ]
+        },
+        {
+          "point": "Only one Accountable person",
+          "any": [
+            "single",
+            "approv",
+            "sign",
+            "charge",
+            "accountab",
+            "answer"
+          ]
+        },
+        {
+          "point": "Faults: no one or two accountable",
+          "any": [
+            "nobody",
+            "confus",
+            "fault",
+            "missing",
+            "both",
+            "conflict",
+            "unclear"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-root-cause",
@@ -406,7 +1180,53 @@
           "No shift-start check"
         ],
         "caption": "Stop at a cause you can fix."
-      }
+      },
+      "rubric": [
+        {
+          "point": "Fix root cause, not symptom",
+          "any": [
+            "symptom",
+            "root",
+            "cause",
+            "return",
+            "recur",
+            "underlying"
+          ]
+        },
+        {
+          "point": "Ask why repeatedly (5 whys)",
+          "any": [
+            "whys",
+            "repeat",
+            "chain",
+            "deeper",
+            "question",
+            "drill"
+          ]
+        },
+        {
+          "point": "Cause is a process gap, not blame",
+          "any": [
+            "process",
+            "blame",
+            "person",
+            "data",
+            "fixabl"
+          ]
+        },
+        {
+          "point": "Fishbone sorts causes into groups",
+          "any": [
+            "fishbone",
+            "categor",
+            "group",
+            "people",
+            "equipment",
+            "materials",
+            "environment"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-critical-path",
@@ -437,7 +1257,53 @@
           }
         ],
         "unit": "days"
-      }
+      },
+      "rubric": [
+        {
+          "point": "Longest dependent chain sets finish time",
+          "any": [
+            "longest",
+            "chain",
+            "finish",
+            "shortest",
+            "total",
+            "duration",
+            "path"
+          ]
+        },
+        {
+          "point": "Delay on critical task delays project",
+          "any": [
+            "delay",
+            "push",
+            "move",
+            "shift",
+            "late",
+            "slip",
+            "directly"
+          ]
+        },
+        {
+          "point": "Off-path tasks have slack",
+          "any": [
+            "slack",
+            "float",
+            "slip",
+            "spare",
+            "flexib",
+            "buffer"
+          ]
+        },
+        {
+          "point": "Add durations along each path",
+          "any": [
+            "durations",
+            "dependent",
+            "paths",
+            "calculate"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-queue-utilization",
@@ -472,7 +1338,48 @@
           }
         ],
         "unit": "minutes"
-      }
+      },
+      "rubric": [
+        {
+          "point": "Utilization is share of time busy",
+          "any": [
+            "busy",
+            "share",
+            "arrival",
+            "service",
+            "rate",
+            "divid",
+            "percent",
+            "capacity"
+          ]
+        },
+        {
+          "point": "Delays grow sharply near 100 percent",
+          "any": [
+            "fast",
+            "exponent",
+            "nonlinear",
+            "sharp",
+            "skyrocket",
+            "grow",
+            "explod",
+            "disproportion"
+          ]
+        },
+        {
+          "point": "Spare capacity protects response times",
+          "any": [
+            "spare",
+            "buffer",
+            "capacity",
+            "variab",
+            "vary",
+            "protect",
+            "response",
+            "headroom"
+          ]
+        }
+      ]
     },
     {
       "id": "ops-sla-vendors",
@@ -507,6 +1414,1023 @@
           }
         ],
         "unit": "hours down"
+      },
+      "rubric": [
+        {
+          "point": "SLA states promise, measure, report, remedy",
+          "any": [
+            "promise",
+            "measure",
+            "report",
+            "remed",
+            "credit",
+            "penalt",
+            "metric",
+            "consequence"
+          ]
+        },
+        {
+          "point": "Small percent gap means big downtime",
+          "any": [
+            "downtime",
+            "uptime",
+            "percent",
+            "hours",
+            "tenfold",
+            "minutes",
+            "allowed"
+          ]
+        },
+        {
+          "point": "Review regularly and legal checks wording",
+          "any": [
+            "review",
+            "schedule",
+            "regular",
+            "legal",
+            "contract",
+            "wording",
+            "monitor",
+            "track"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bo-eight-wastes",
+      "title": "Lean: the eight wastes",
+      "body": "Lean thinking sorts waste into eight kinds, often remembered as DOWNTIME: defects, overproduction, waiting, non-utilized talent, transportation, inventory, motion and extra processing. Waste is any activity the customer would not pay for. Most of it hides in handoffs, queues and rework rather than in the work itself. Naming the type of waste points to a fix, such as better checks for defects or smaller batches for waiting. The aim is to remove waste from the process, not effort from people.",
+      "check": {
+        "question": "Orders sit for two days waiting for a signature before anything else happens. Which waste is this?",
+        "options": [
+          "Defects",
+          "Waiting",
+          "Motion"
+        ],
+        "answer": 1
+      },
+      "why": "Most operations time goes to steps customers do not value, so naming the waste shows where improvement is cheapest.",
+      "example": "An order takes 10 working days from entry to dispatch, but hands-on work totals only 2 days. The other 8 days are spent waiting in queues, which is 80% of the elapsed time. Cutting a 2 day approval queue to 1 day saves more than shaving 10 minutes off a data entry step.",
+      "explain": "Pick a process you know and name two of the eight wastes in it, then say what you would change first.",
+      "rubric": [
+        {
+          "point": "Waste means no customer value",
+          "any": [
+            "custom",
+            "activit",
+            "value",
+            "wast"
+          ]
+        },
+        {
+          "point": "Eight kinds of waste",
+          "any": [
+            "eight",
+            "kinds",
+            "types",
+            "defect",
+            "downtime"
+          ]
+        },
+        {
+          "point": "Waiting fills elapsed time",
+          "any": [
+            "wait",
+            "queue",
+            "elapsed",
+            "hands"
+          ]
+        },
+        {
+          "point": "Name the type to pick a fix",
+          "any": [
+            "remov",
+            "type",
+            "name",
+            "batch",
+            "check"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Hands-on work",
+            "value": 2
+          },
+          {
+            "label": "Waiting",
+            "value": 8
+          }
+        ],
+        "unit": "days",
+        "caption": "Most of the 10 days is waiting."
+      }
+    },
+    {
+      "id": "bo-value-stream-map",
+      "title": "Value stream mapping",
+      "body": "A value stream map follows one product or request from customer order to delivery, recording each step with its process time (hands-on work) and the waiting time between steps. Adding the times gives the total lead time, and dividing process time by lead time gives the share of time that adds value. The map usually shows that waiting, not work, fills most of the lead time. Walk the real process and time it yourself rather than asking people to estimate.",
+      "check": {
+        "question": "A request has 3 hours of hands-on work inside a 48 hour lead time. What does this suggest?",
+        "options": [
+          "People are working far too slowly",
+          "The process is already efficient",
+          "Most of the time is waiting between steps, so look there first"
+        ],
+        "answer": 2
+      },
+      "why": "Mapping real times replaces opinion with evidence, so teams fix the long waits instead of speeding up steps that barely matter.",
+      "example": "A purchase request has entry 0.5 hours, approval 1 hour and ordering 1.5 hours, so process time is 3 hours. Waiting between steps adds 45 hours, so lead time is 48 hours, or 6 working days of 8 hours. Process time divided by lead time is 3 / 48 = 6.25%, so about 94% of the time is waiting.",
+      "explain": "Describe how you would build a value stream map for one request in your work and what you expect it to show.",
+      "rubric": [
+        {
+          "point": "Maps order to delivery",
+          "any": [
+            "order",
+            "deliver",
+            "follow",
+            "request"
+          ]
+        },
+        {
+          "point": "Process time versus waiting",
+          "any": [
+            "process",
+            "wait",
+            "hands",
+            "work"
+          ]
+        },
+        {
+          "point": "Lead time is the total",
+          "any": [
+            "lead",
+            "total",
+            "adding",
+            "elapsed"
+          ]
+        },
+        {
+          "point": "Share that adds value",
+          "any": [
+            "share",
+            "divid",
+            "value",
+            "percent"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Process time",
+            "value": 3
+          },
+          {
+            "label": "Waiting time",
+            "value": 45
+          }
+        ],
+        "unit": "hours",
+        "caption": "Lead time is 48 hours."
+      }
+    },
+    {
+      "id": "bo-kanban-wip",
+      "title": "Kanban and WIP limits",
+      "body": "Kanban shows work as cards on a board with columns such as To do, Doing and Done. A work in progress (WIP) limit caps how many cards a column may hold, so the team finishes items before starting new ones. Too much WIP spreads attention, hides blockages and lengthens waiting. When a column is full, people help clear the next step rather than start something new. Little's Law shows why: with the same completion rate, less WIP means a shorter average time per item.",
+      "check": {
+        "question": "A board column has reached its WIP limit. What should the team do?",
+        "options": [
+          "Help finish the cards already in progress",
+          "Raise the limit immediately",
+          "Start new cards in another column"
+        ],
+        "answer": 0
+      },
+      "why": "Limiting work in progress shortens the time items take to finish and exposes the blockages that overloaded teams never see.",
+      "example": "A team finishes 5 items a week and has 20 in progress, so the average item takes 20 / 5 = 4 weeks. With a WIP limit of 10 and the same 5 a week, the average falls to 10 / 5 = 2 weeks. Nothing was sped up; the team simply stopped starting work it could not finish.",
+      "explain": "Explain how a WIP limit can make a team faster even though nobody works harder.",
+      "rubric": [
+        {
+          "point": "Cards show work on a board",
+          "any": [
+            "card",
+            "board",
+            "column",
+            "stage"
+          ]
+        },
+        {
+          "point": "Limit caps started work",
+          "any": [
+            "limit",
+            "caps",
+            "hold",
+            "progress"
+          ]
+        },
+        {
+          "point": "Finish before starting",
+          "any": [
+            "finish",
+            "start",
+            "clear",
+            "complet"
+          ]
+        },
+        {
+          "point": "Less WIP means shorter time",
+          "any": [
+            "shorter",
+            "averag",
+            "littl",
+            "falls"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "To do",
+          "Doing (limit 3)",
+          "Review (limit 2)",
+          "Done"
+        ],
+        "caption": "Full column? Finish before starting."
+      }
+    },
+    {
+      "id": "bo-theory-constraints",
+      "title": "Theory of constraints: five steps",
+      "body": "The theory of constraints says every system has one constraint that limits its output, so improving anywhere else gains little. Its five focusing steps are: identify the constraint, exploit it (make sure it never idles or works on poor input), subordinate everything else to it, elevate it by adding capacity, and then repeat, because the constraint moves. Time lost at the constraint is lost for the whole system, while time lost elsewhere often is not. Look at where work queues up to find it.",
+      "check": {
+        "question": "You have just raised the capacity of the constraint. What is the next step?",
+        "options": [
+          "Stop, the system is now fixed",
+          "Look again, because the constraint may have moved",
+          "Cut capacity at the other stations"
+        ],
+        "answer": 1
+      },
+      "why": "Improving anywhere but the constraint wastes money, and a repeatable method keeps effort pointed at the one step that limits output.",
+      "example": "A line has three stations making 60, 40 and 50 units an hour, so the 40 station is the constraint and output is 40. You exploit it by keeping it running through breaks and feeding it only good parts. Elevating it to 55 with a second shift lifts output to 50, because the 50 station is now the constraint.",
+      "explain": "Walk through the five focusing steps for a process in your work and say which step you would do first.",
+      "rubric": [
+        {
+          "point": "One constraint limits output",
+          "any": [
+            "constraint",
+            "limit",
+            "output",
+            "queue"
+          ]
+        },
+        {
+          "point": "Exploit before adding capacity",
+          "any": [
+            "exploit",
+            "idle",
+            "poor",
+            "good"
+          ]
+        },
+        {
+          "point": "Other steps support the constraint",
+          "any": [
+            "subordinate",
+            "else",
+            "other",
+            "elsewhere"
+          ]
+        },
+        {
+          "point": "Constraint moves, so repeat",
+          "any": [
+            "repeat",
+            "moves",
+            "again",
+            "next"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "steps": [
+          "Identify",
+          "Exploit",
+          "Subordinate",
+          "Elevate",
+          "Repeat"
+        ],
+        "caption": "The constraint moves, so loop."
+      }
+    },
+    {
+      "id": "bo-oee",
+      "title": "OEE in plain terms",
+      "body": "Overall equipment effectiveness (OEE) shows how much of planned production time a machine is truly productive. It multiplies three ratios: availability (the share of planned time it runs), performance (actual speed against ideal speed) and quality (good units out of all units). A result of 100% means perfect production, and many plants sit well below it. Multiplying exposes losses that a single figure hides, and it points to which loss to attack first. Compare it with your own past results, since definitions of ideal speed vary.",
+      "check": {
+        "question": "A machine runs 90% of planned time, at 80% of ideal speed, with 95% good units. What is its OEE?",
+        "options": [
+          "About 88%, the average",
+          "About 90%",
+          "About 68%, the product"
+        ],
+        "answer": 2
+      },
+      "why": "OEE splits lost output into stoppages, slow running and defects, so you can see which loss costs the most.",
+      "example": "A machine is planned for 480 minutes and runs 432, so availability is 432 / 480 = 90%. It makes 3,456 units against an ideal 4,320 in that run time, so performance is 80%. Of those, 3,283 are good, so quality is about 95%. OEE is 0.90 x 0.80 x 0.95 = 0.684, about 68%.",
+      "explain": "Explain what the three parts of OEE measure and why you multiply them instead of averaging them.",
+      "rubric": [
+        {
+          "point": "Three ratios multiplied",
+          "any": [
+            "multipl",
+            "three",
+            "product",
+            "ratios"
+          ]
+        },
+        {
+          "point": "Availability is run time",
+          "any": [
+            "availab",
+            "runs",
+            "planned",
+            "share"
+          ]
+        },
+        {
+          "point": "Performance is speed",
+          "any": [
+            "perform",
+            "speed",
+            "ideal",
+            "actual"
+          ]
+        },
+        {
+          "point": "Quality is good units",
+          "any": [
+            "quality",
+            "good",
+            "units",
+            "defect"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Availability",
+            "value": 90
+          },
+          {
+            "label": "Performance",
+            "value": 80
+          },
+          {
+            "label": "Quality",
+            "value": 95
+          },
+          {
+            "label": "OEE",
+            "value": 68
+          }
+        ],
+        "unit": "percent",
+        "caption": "OEE is the product, not the average."
+      }
+    },
+    {
+      "id": "bo-abc-inventory",
+      "title": "ABC inventory analysis",
+      "body": "ABC analysis ranks inventory items by annual usage value, which is yearly units used times unit cost. A items are the few at the top that make up most of the value, often about 80% of it from roughly 20% of items. B items are the middle group, and C items are the many low value items. A items get tight control, frequent counts and careful forecasting, while C items get simple rules and larger buffers. The cut-offs are a judgment, so set them with your own data.",
+      "check": {
+        "question": "Which item is most likely an A item?",
+        "options": [
+          "Used 500 times a year at $40 each",
+          "Used 20,000 times a year at $0.05 each",
+          "Used 2,000 times a year at $0.25 each"
+        ],
+        "answer": 0
+      },
+      "why": "A few items drive most of the inventory value, so focusing counting and forecasting effort there protects money without drowning staff in detail.",
+      "example": "A store stocks 200 items with a total annual usage value of $500,000. The top 30 items (15% of items) are worth $400,000, which is 80% of value, so they are A items and counted monthly. The next 70 items are worth $80,000 and the last 100 items, half the range, are worth only $20,000 (4%), so they are C items counted once a year.",
+      "explain": "Explain how you would rank a stock list into A, B and C items and how you would treat each group differently.",
+      "rubric": [
+        {
+          "point": "Rank by annual usage value",
+          "any": [
+            "rank",
+            "usage",
+            "annual",
+            "yearly"
+          ]
+        },
+        {
+          "point": "A items are few but valuable",
+          "any": [
+            "roughly",
+            "often",
+            "most",
+            "value"
+          ]
+        },
+        {
+          "point": "C items get simple rules",
+          "any": [
+            "simple",
+            "many",
+            "buffer",
+            "once"
+          ]
+        },
+        {
+          "point": "Control effort matches class",
+          "any": [
+            "tight",
+            "count",
+            "frequent",
+            "forecast"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "A: 30 items",
+            "value": 400
+          },
+          {
+            "label": "B: 70 items",
+            "value": 80
+          },
+          {
+            "label": "C: 100 items",
+            "value": 20
+          }
+        ],
+        "unit": "$ thousands",
+        "caption": "Few items hold most value."
+      }
+    },
+    {
+      "id": "bo-eoq",
+      "title": "Economic order quantity",
+      "body": "Economic order quantity (EOQ) is the order size that minimizes the total of ordering cost and holding cost for steady demand. The formula is EOQ = square root of (2 x D x S / H), where D is annual demand, S is the cost of placing one order and H is the holding cost per unit per year. Bigger orders mean fewer orders but more stock to hold, and smaller orders do the opposite. It assumes steady demand and constant costs, so treat it as a starting point and round to practical pack sizes.",
+      "check": {
+        "question": "If the cost of placing each order rises, what happens to the EOQ?",
+        "options": [
+          "It falls",
+          "It rises, because fewer larger orders spread the fixed cost",
+          "It stays the same"
+        ],
+        "answer": 1
+      },
+      "why": "Ordering too often wastes effort and ordering too rarely ties up cash in stock, and EOQ finds the balance point.",
+      "example": "Annual demand is 4,800 units, each order costs $50 to place and holding costs $6 per unit per year. EOQ = square root of (2 x 4,800 x 50 / 6) = square root of 80,000, about 283 units. That means about 4,800 / 283 = 17 orders a year, with ordering cost near $850 and holding cost near (283 / 2) x 6 = $849, which are almost equal at the best size.",
+      "explain": "Explain the trade-off behind EOQ and how a higher holding cost would change the best order size.",
+      "rubric": [
+        {
+          "point": "Balances ordering and holding cost",
+          "any": [
+            "ordering",
+            "holding",
+            "minimiz",
+            "total"
+          ]
+        },
+        {
+          "point": "Formula uses demand and costs",
+          "any": [
+            "demand",
+            "formula",
+            "square",
+            "cost"
+          ]
+        },
+        {
+          "point": "Larger orders mean fewer orders",
+          "any": [
+            "bigger",
+            "fewer",
+            "larger",
+            "smaller"
+          ]
+        },
+        {
+          "point": "Assumes steady demand",
+          "any": [
+            "steady",
+            "assumes",
+            "constant",
+            "starting"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Ordering cost",
+            "value": 850
+          },
+          {
+            "label": "Holding cost",
+            "value": 849
+          }
+        ],
+        "unit": "$ a year",
+        "caption": "At the EOQ the two costs balance."
+      }
+    },
+    {
+      "id": "bo-moving-average",
+      "title": "Forecasting with a moving average",
+      "body": "A moving average forecast predicts the next period as the average of the last few periods, such as the last three months. It smooths random ups and downs and is easy to explain and check. It lags behind real trends and seasonal peaks, so it under-predicts when demand is rising and over-predicts when it is falling. A longer window is smoother but slower to react. Measure its error, for example the average gap between forecast and actual, before relying on it.",
+      "check": {
+        "question": "Demand has risen every month. A moving average forecast will tend to be...",
+        "options": [
+          "Too high",
+          "Exactly right",
+          "Too low"
+        ],
+        "answer": 2
+      },
+      "why": "A simple forecast you can explain and check beats a complicated one nobody trusts, and knowing its lag tells you when to doubt it.",
+      "example": "Sales for the last four months were 100, 120, 110 and 130. The 3-month moving average forecast for month 5 is (120 + 110 + 130) / 3 = 120. If actual sales turn out to be 140, the error is 20, which shows how the average lagged behind the rising trend.",
+      "explain": "Explain how a moving average works, why it lags a rising trend and how you would measure whether it is good enough.",
+      "rubric": [
+        {
+          "point": "Average of recent periods",
+          "any": [
+            "averag",
+            "last",
+            "recent",
+            "window"
+          ]
+        },
+        {
+          "point": "Smooths random swings",
+          "any": [
+            "smooth",
+            "random",
+            "explain",
+            "easy"
+          ]
+        },
+        {
+          "point": "Lags behind trends",
+          "any": [
+            "lags",
+            "trend",
+            "rising",
+            "behind"
+          ]
+        },
+        {
+          "point": "Measure the forecast error",
+          "any": [
+            "error",
+            "before",
+            "measure",
+            "actual"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "timeline",
+        "events": [
+          {
+            "when": "Month 1",
+            "what": "Sales 100"
+          },
+          {
+            "when": "Month 2",
+            "what": "Sales 120"
+          },
+          {
+            "when": "Month 3",
+            "what": "Sales 110"
+          },
+          {
+            "when": "Month 4",
+            "what": "Sales 130"
+          },
+          {
+            "when": "Month 5",
+            "what": "Forecast 120, actual 140"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo-risk-register",
+      "title": "Risk registers",
+      "body": "A risk register is a living list of things that could go wrong, with one row per risk. Each row records a description, likelihood, impact, an owner, a planned response and a status. A simple score multiplies likelihood by impact on 1 to 5 scales, so the highest scores get attention first. Responses include avoid, reduce, transfer (such as insurance) and accept. Review the register on a schedule, because scores change and unreviewed lists go stale.",
+      "check": {
+        "question": "On 1 to 5 scales, which risk should be reviewed first?",
+        "options": [
+          "Likelihood 2, impact 5",
+          "Likelihood 3, impact 3",
+          "Likelihood 4, impact 2"
+        ],
+        "answer": 0
+      },
+      "why": "Writing risks down with owners and scores turns vague worry into a ranked list that people can act on and review.",
+      "example": "Risk A, a key supplier fails, has likelihood 2 and impact 5, so the score is 10. Risk B, a printer breaks, has likelihood 4 and impact 2, so the score is 8. Risk A ranks higher despite being less likely, so you assign an owner and a response such as qualifying a second supplier.",
+      "explain": "List two risks in your work, score each by likelihood and impact, and say who should own the response.",
+      "rubric": [
+        {
+          "point": "One row per risk",
+          "any": [
+            "each",
+            "list",
+            "records",
+            "describ"
+          ]
+        },
+        {
+          "point": "Score is likelihood times impact",
+          "any": [
+            "likelihood",
+            "impact",
+            "multipl",
+            "score"
+          ]
+        },
+        {
+          "point": "Owner and response",
+          "any": [
+            "owner",
+            "respons",
+            "assign",
+            "planned"
+          ]
+        },
+        {
+          "point": "Review on a schedule",
+          "any": [
+            "review",
+            "schedule",
+            "stale",
+            "status"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Supplier fails",
+            "value": 10
+          },
+          {
+            "label": "Printer breaks",
+            "value": 8
+          }
+        ],
+        "unit": "score",
+        "caption": "Impact can outweigh likelihood."
+      }
+    },
+    {
+      "id": "bo-adkar",
+      "title": "Change management: ADKAR",
+      "body": "ADKAR is a model for the people side of change. It names five steps each person goes through: Awareness of why change is needed, Desire to take part, Knowledge of how to change, Ability to do it in practice and Reinforcement to make it stick. Change often fails at one missing step, not all five. If staff know the reason but still do not act, the gap is likely Desire or Ability, and a training session alone will not fix it. Ask people where they are stuck instead of assuming.",
+      "check": {
+        "question": "Staff understand why a change is needed but refuse to try it. Which step is most likely missing?",
+        "options": [
+          "Awareness",
+          "Desire",
+          "Knowledge"
+        ],
+        "answer": 1
+      },
+      "why": "Projects fail more often because people do not adopt a change than because the plan was wrong, so finding the stuck step saves effort.",
+      "example": "A new ordering system launches and 30 of 50 staff still use the old spreadsheet. A quick survey shows 48 understand the reason and 47 know the steps, but only 20 feel able to use the system quickly. The gap is Ability, so you add hands-on practice with a coach rather than another announcement.",
+      "explain": "Describe how you would use ADKAR to find out why a team is not adopting a new tool.",
+      "rubric": [
+        {
+          "point": "Five steps for each person",
+          "any": [
+            "five",
+            "steps",
+            "person",
+            "each"
+          ]
+        },
+        {
+          "point": "Change fails at a missing step",
+          "any": [
+            "missing",
+            "fails",
+            "stuck",
+            "reason"
+          ]
+        },
+        {
+          "point": "Desire and ability gaps",
+          "any": [
+            "desire",
+            "knowledge",
+            "ability",
+            "training"
+          ]
+        },
+        {
+          "point": "Diagnose by asking people",
+          "any": [
+            "where",
+            "survey",
+            "assuming",
+            "announcement"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Awareness",
+          "Desire",
+          "Knowledge",
+          "Ability",
+          "Reinforcement"
+        ],
+        "caption": "Find the first step that is missing."
+      }
+    },
+    {
+      "id": "bo-ai-forecast-check",
+      "title": "AI as a forecast sanity check",
+      "body": "AI can help sanity check a forecast, but it should challenge your numbers rather than create them. Give it your own historical figures and ask for the growth between periods, outliers, a simple benchmark such as the trend or last year's same month, and the assumptions the forecast needs. A forecast that jumps far above recent growth needs a stated reason. Recalculate any figure the AI reports, because language tools can make arithmetic mistakes, and do not paste confidential data into unapproved tools.",
+      "check": {
+        "question": "The AI says your forecast is within 5% of trend. What is the best next step?",
+        "options": [
+          "Accept it, because the AI checked it",
+          "Ignore AI checks entirely",
+          "Recalculate the gap yourself from your own figures"
+        ],
+        "answer": 2
+      },
+      "why": "Forecasts drive staffing and stock, and a quick structured challenge catches wild jumps before they become expensive decisions.",
+      "example": "Prompt: 'Role: operations analyst. Task: sanity check this forecast and list anything unrealistic. Context: fictional monthly units 1,000, 1,050, 1,100 and 1,150, forecast next month 1,600. Format: 3 bullets plus questions for the planner.' The AI should flag that growth is about 50 units a month, so the trend is 1,200 and 1,600 is a 450 unit jump of 39%. You recalculate it yourself and ask the planner what justifies the difference.",
+      "explain": "Explain how you would use AI to challenge a forecast without letting it replace your own checking.",
+      "rubric": [
+        {
+          "point": "AI challenges, does not create",
+          "any": [
+            "challenge",
+            "check",
+            "sanity",
+            "review"
+          ]
+        },
+        {
+          "point": "Compare with trend or benchmark",
+          "any": [
+            "trend",
+            "benchmark",
+            "growth",
+            "historical"
+          ]
+        },
+        {
+          "point": "Recalculate the figures",
+          "any": [
+            "recalculate",
+            "arithmetic",
+            "mistakes",
+            "figures"
+          ]
+        },
+        {
+          "point": "Ask what justifies the jump",
+          "any": [
+            "justif",
+            "reason",
+            "assumptions",
+            "planner"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Give your own data",
+          "Ask for outliers",
+          "Recalculate figures",
+          "Ask planner why"
+        ],
+        "caption": "AI challenges; you verify."
+      }
+    },
+    {
+      "id": "bo-ai-process-map",
+      "title": "AI-drafted process maps",
+      "body": "AI can turn a plain description of a process into a draft map, such as a numbered step list, a swimlane table by role or text that a diagramming tool can read. It only knows what you tell it, so it fills gaps with typical steps that may not exist in your business. Ask it to mark each assumed step and to list questions for the people who do the work. Walk the real process with them, add the times and handoffs, then correct the map.",
+      "check": {
+        "question": "What should you do with an AI-drafted process map?",
+        "options": [
+          "Walk the real process with the people who do it and correct the map",
+          "Publish it, because it follows best practice",
+          "Use it only if it has more than five steps"
+        ],
+        "answer": 0
+      },
+      "why": "A draft map solves the blank page problem, but only people doing the work know the real steps, delays and workarounds.",
+      "example": "Prompt: 'Role: process analyst. Task: draft a swimlane table for handling a customer return. Context: small online shop, general description, no customer data. Format: table with step, role and questions, marking any step you assumed.' The draft has 8 steps, and in a walk-through you find 2 do not exist and one real step, a manual refund check, is missing, so the corrected map has 7 steps.",
+      "explain": "Describe how you would use AI to draft a process map and how you would make sure the final map shows what really happens.",
+      "rubric": [
+        {
+          "point": "AI drafts from a description",
+          "any": [
+            "draft",
+            "description",
+            "plain",
+            "swimlane"
+          ]
+        },
+        {
+          "point": "AI fills gaps with assumptions",
+          "any": [
+            "assumed",
+            "gaps",
+            "typical",
+            "fills"
+          ]
+        },
+        {
+          "point": "Mark assumptions and ask questions",
+          "any": [
+            "mark",
+            "questions",
+            "list",
+            "assumed"
+          ]
+        },
+        {
+          "point": "Walk the real process",
+          "any": [
+            "walk",
+            "real",
+            "correct",
+            "people"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Describe the process",
+          "AI drafts a map",
+          "Mark assumed steps",
+          "Walk it with staff",
+          "Correct the map"
+        ],
+        "caption": "People confirm what is real."
+      }
+    },
+    {
+      "id": "bo-human-in-loop",
+      "title": "Human-in-the-loop design",
+      "body": "Human-in-the-loop design decides where a person must review or approve an AI output before it takes effect. Set the level of review by the stakes and the cost of an error: low stakes tasks may be sampled, while payments, legal wording and customer commitments need approval of every item. The reviewer needs the source data and enough time, otherwise approval becomes a rubber stamp. Track how often reviewers change the output, since that rate shows whether the AI is improving or the check is being skipped.",
+      "check": {
+        "question": "Which output most needs review of every item before it is sent?",
+        "options": [
+          "A meeting reminder",
+          "A reply that commits the company to a new price",
+          "An internal lunch poll"
+        ],
+        "answer": 1
+      },
+      "why": "AI errors are cheap to catch before they act and costly after, so review effort should follow the cost of being wrong.",
+      "example": "Prompt: 'Role: operations manager. Task: propose which AI outputs need review. Context: supplier replies, no real data. Format: table of output type, risk and review level.' An AI drafts 200 supplier replies a week; delivery date replies are low stakes, so you review a 10% sample of 20, and the 15 or so that change prices or terms are all reviewed. If reviewers fix 6 of the 20 sampled drafts, a 30% change rate, you tighten the check instead of trusting it.",
+      "explain": "Explain how you would decide which AI outputs in your work need full review and which only need sampling.",
+      "rubric": [
+        {
+          "point": "Review level matches stakes",
+          "any": [
+            "stakes",
+            "level",
+            "cost",
+            "error"
+          ]
+        },
+        {
+          "point": "High stakes need every item",
+          "any": [
+            "every",
+            "approval",
+            "payments",
+            "legal"
+          ]
+        },
+        {
+          "point": "Reviewers need data and time",
+          "any": [
+            "source",
+            "enough",
+            "rubber",
+            "stamp"
+          ]
+        },
+        {
+          "point": "Track how often reviewers change output",
+          "any": [
+            "track",
+            "rate",
+            "change",
+            "tighten"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "AI drafts",
+          "Rate the risk",
+          "Human review",
+          "Send or fix"
+        ],
+        "caption": "Review effort follows the stakes."
+      }
+    },
+    {
+      "id": "bo-ai-tool-eval",
+      "title": "Evaluating an AI tool before you buy",
+      "body": "When a vendor offers an AI tool, test it on your own tasks before buying. Define the task, collect 20 to 50 realistic examples with known good answers, and score the tool on accuracy, time saved and how it fails. Ask the vendor where data is stored, whether your inputs train its models, who can see them and what happens at contract end. A demo on the vendor's chosen examples proves little, and legal and security teams should review the terms.",
+      "check": {
+        "question": "A vendor demo shows 95% accuracy. What is the best way to check the claim?",
+        "options": [
+          "Ask only other customers for opinions",
+          "Trust it, because the demo was impressive",
+          "Test it on your own examples with known answers"
+        ],
+        "answer": 2
+      },
+      "why": "Vendor demos show the best cases, so your own tests and data questions reveal what the tool will really do in your work.",
+      "example": "Prompt: 'Role: procurement analyst. Task: list 10 questions to ask an AI vendor about data handling and accuracy. Context: we classify invoices, no company data in this request. Format: numbered list grouped by topic.' A vendor claims 95% accuracy, but on 40 of your own approved test invoices the tool gets 34 right, so accuracy is 34 / 40 = 85%. It fails mostly on handwritten invoices, which are 25% of your volume, so you report this before any purchase.",
+      "explain": "Describe how you would test an AI tool from a vendor on your own work and what questions you would ask about data.",
+      "rubric": [
+        {
+          "point": "Test on your own examples",
+          "any": [
+            "test",
+            "define",
+            "examples",
+            "realistic"
+          ]
+        },
+        {
+          "point": "Score accuracy and failures",
+          "any": [
+            "accuracy",
+            "score",
+            "fails",
+            "saved"
+          ]
+        },
+        {
+          "point": "Ask data handling questions",
+          "any": [
+            "data",
+            "stored",
+            "train",
+            "contract"
+          ]
+        },
+        {
+          "point": "A demo proves little",
+          "any": [
+            "demo",
+            "claims",
+            "vendor",
+            "chosen"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Vendor claim",
+            "value": 95
+          },
+          {
+            "label": "Your test",
+            "value": 85
+          }
+        ],
+        "unit": "% accuracy",
+        "caption": "Own data tells the truth."
       }
     }
   ]

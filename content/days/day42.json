@@ -1,0 +1,48 @@
+{
+  "id": "day42",
+  "day": 42,
+  "theme": "Precision",
+  "word": {
+    "term": "elaborate",
+    "pos": "verb",
+    "definition": "To add detail to something you have already said.",
+    "example": "Could you elaborate on why the first option costs more?"
+  },
+  "drill": {
+    "title": "STAR story drill",
+    "instructions": "Tell a real story using STAR: Situation, Task, Action, Result. Spend about 15 seconds on each part and end on a clear result.",
+    "seconds": 90
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Atoms and elements",
+    "explanation": "Everything is made of atoms. An atom has a nucleus of protons and neutrons, with electrons around it. The number of protons decides the element: every carbon atom has 6 protons, and every oxygen atom has 8.",
+    "check": {
+      "question": "What number decides which element an atom is?",
+      "options": [
+        "Number of neutrons",
+        "Number of protons",
+        "Number of shells"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Verify with a second source",
+    "explanation": "When AI gives you a fact for research, confirm it in a second, independent source before you rely on it. If two unrelated, trustworthy sources agree, your confidence rises.",
+    "check": {
+      "question": "AI says a law passed in 2019. What is the best next step?",
+      "options": [
+        "Repeat it in your report as stated",
+        "Ask the AI to say it again more firmly",
+        "Find an independent source that confirms it"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 42 challenge",
+    "instructions": "Tell a STAR story about a time you had to check a fact. Use the word elaborate once, and compare it to how every element is confirmed by its proton count: one clear test settles the question."
+  }
+}

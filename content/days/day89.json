@@ -1,0 +1,48 @@
+{
+  "id": "day89",
+  "day": 89,
+  "theme": "Legacy",
+  "word": {
+    "term": "zeal",
+    "pos": "noun",
+    "definition": "Great energy and enthusiasm for a cause or goal.",
+    "example": "She taught fractions with such zeal that the whole class wanted more."
+  },
+  "drill": {
+    "title": "Full speech",
+    "instructions": "Deliver a two minute speech with a clear opening, a body of two or three points, and a closing. Name your opening, body and closing aloud as you go for practice.",
+    "seconds": 120
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Series and parallel circuits",
+    "explanation": "In a series circuit there is one path, so if one bulb breaks they all go out, and resistances add. In a parallel circuit each branch has its own path and stays on if another fails. Two 4 ohm resistors in series total 8 ohms, but in parallel they total 4 x 4 / (4 + 4) = 2 ohms.",
+    "check": {
+      "question": "Two 4 ohm resistors are connected in series. What is the total resistance?",
+      "options": [
+        "8 ohms",
+        "2 ohms",
+        "4 ohms"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Close with a call to action",
+    "explanation": "A strong ending tells people exactly what to do next, such as sign up, try one habit this week, or share the idea. Keep it to one clear action. Ending with thanks only leaves the audience unsure of the next step.",
+    "check": {
+      "question": "Which is a clear call to action?",
+      "options": [
+        "Well, that is about it",
+        "Try this tip once tomorrow and tell a friend",
+        "I hope you liked it"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 89 challenge",
+    "instructions": "Give your full speech with zeal, compare your points to a parallel circuit where each branch keeps working, and end with one clear call to action."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "day49",
+  "day": 49,
+  "theme": "Impact",
+  "word": {
+    "term": "enumerate",
+    "pos": "verb",
+    "definition": "To list items one by one.",
+    "example": "Please enumerate the three main risks before we vote."
+  },
+  "drill": {
+    "title": "Land the final line",
+    "instructions": "Give any 30 second mini talk and finish with a strong closing line: a short sentence, no new information, and no trailing off with 'so yeah'. Pause for two seconds after your last word.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Inequalities",
+    "explanation": "An inequality compares two values with symbols like <, >, at most or at least, and it has many solutions instead of one. Solve it like an equation: for 2x < 12, divide both sides by 2 to get x < 6. If you ever multiply or divide by a negative number, flip the sign.",
+    "check": {
+      "question": "Solve 2x < 12.",
+      "options": [
+        "x > 6",
+        "x < 24",
+        "x < 6"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Follow up cadence",
+    "explanation": "A follow up cadence is a planned rhythm of contacts after a first meeting. Space them out by a few days and give new value each time, such as a helpful tip, rather than repeating the same message.",
+    "check": {
+      "question": "Which is the best follow up approach?",
+      "options": [
+        "Call ten times in one day",
+        "Never follow up",
+        "Follow up after a few days with something new and useful"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 49 challenge",
+    "instructions": "Enumerate three reasons to follow up with a customer, then close with a strong final line. Use the word enumerate once, and include the statement 'x < 6 has many answers' as a comparison to how many good follow ups exist."
+  }
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "day81",
+    "day": 81,
+    "theme": "Presence",
+    "word": {
+      "term": "tenacious",
+      "pos": "adj.",
+      "definition": "Holding firmly to a goal and refusing to give up easily.",
+      "example": "The tenacious student rewrote her speech five times until it felt right."
+    },
+    "drill": {
+      "title": "Random word talk",
+      "instructions": "Ask a friend or open a dictionary to pick a random word. Speak for two minutes about it with an opening, one example and a closing line, and do not stop.",
+      "seconds": 120
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Permutations",
+      "explanation": "A permutation counts the ways to arrange items when order matters. Three books on a shelf can be ordered in 3 x 2 x 1 = 6 ways. Choosing a president and then a vice president from 5 people gives 5 x 4 = 20 ways, because the two jobs are different.",
+      "check": {
+        "question": "In how many ways can 4 friends stand in a line?",
+        "options": [
+          "12",
+          "24",
+          "16"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Open with a hook",
+      "explanation": "The first ten seconds of a talk decide whether people listen. A hook can be a surprising number, a short question or a tiny story. It should make the audience want the next sentence, not just say hello and your topic.",
+      "check": {
+        "question": "Which opening is the strongest hook?",
+        "options": [
+          "Hello, today I will talk about sleep",
+          "Teenagers who sleep 8 hours score about a grade higher on tests",
+          "Thank you for having me here"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 81 challenge",
+      "instructions": "In your random word talk, use the word tenacious once, and tell the audience how many ways 3 things could be ordered (6) as a hook before you begin your main point."
+    }
+  },
+  {
+    "id": "day82",
+    "day": 82,
+    "theme": "Presence",
+    "word": {
+      "term": "tactful",
+      "pos": "adj.",
+      "definition": "Careful to say difficult things in a way that does not hurt or offend.",
+      "example": "He gave tactful feedback that helped the team without embarrassing anyone."
+    },
+    "drill": {
+      "title": "Argue the other side",
+      "instructions": "Pick an opinion you hold, such as homework should be shorter. Now argue the opposite for 90 seconds with two real reasons, and sound like you believe it.",
+      "seconds": 90
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Simple machines",
+      "explanation": "Levers, pulleys, ramps and wheels trade force for distance. Lifting a 200 N load straight up 1 m takes 200 x 1 = 200 J of work. Pushing it up a 4 m ramp needs only about 200 / 4 = 50 N of force, ignoring friction, but you push four times as far.",
+      "check": {
+        "question": "Ignoring friction, what force pushes a 200 N load up a 4 m ramp that rises 1 m?",
+        "options": [
+          "200 N",
+          "100 N",
+          "50 N"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Check AI math yourself",
+      "explanation": "AI tools can make arithmetic slips while sounding confident. Recompute any important number by hand or with a calculator. For example, 15% of 80 is 0.15 x 80 = 12, so an answer of 15 is wrong.",
+      "check": {
+        "question": "An AI says 15% of 80 is 15. What should you do?",
+        "options": [
+          "Trust it because it sounded sure",
+          "Recompute it, which gives 12",
+          "Round it to 20"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 82 challenge",
+      "instructions": "While arguing the other side, be tactful toward the view you disagree with, and use a ramp or lever as an example of getting a big result from a smaller push."
+    }
+  },
+  {
+    "id": "day83",
+    "day": 83,
+    "theme": "Presence",
+    "word": {
+      "term": "versatile",
+      "pos": "adj.",
+      "definition": "Able to adapt to many different uses or situations.",
+      "example": "A versatile speaker can inform a classroom in the morning and inspire a crowd at night."
+    },
+    "drill": {
+      "title": "Rebuttal round",
+      "instructions": "Imagine an opponent says, Phones should be banned in school. Restate their claim fairly in one sentence, then rebut it with one reason and one example in 60 seconds.",
+      "seconds": 60
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Startup costs",
+      "explanation": "Startup costs are what you pay to begin a business. Some are one time, like a $600 oven and tools, and some repeat, like $200 a month of ingredients. For a first year of baking, the total is 600 + 12 x 200 = 3,000 dollars.",
+      "check": {
+        "question": "A stand needs $500 of equipment once and $100 a month of supplies. What is the cost of the first 6 months?",
+        "options": [
+          "$1,100",
+          "$600",
+          "$1,600"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Signpost your talk",
+      "explanation": "Signposts are short phrases that tell listeners where you are, such as first, second, and finally. They work like road signs and help people follow a talk without getting lost. Say your plan early, then name each step as you reach it.",
+      "check": {
+        "question": "What is the job of a signpost phrase?",
+        "options": [
+          "To fill time",
+          "To hide mistakes",
+          "To show listeners where you are in the talk"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 83 challenge",
+      "instructions": "Deliver your rebuttal using signposts first and second, be versatile by giving one personal example and one number, and mention a startup cost of $500 once plus $100 a month as your number."
+    }
+  },
+  {
+    "id": "day84",
+    "day": 84,
+    "theme": "Presence",
+    "word": {
+      "term": "vivid",
+      "pos": "adj.",
+      "definition": "Producing clear, strong pictures in the mind; bright and full of life.",
+      "example": "Her vivid description of the sunrise made everyone feel they were there."
+    },
+    "drill": {
+      "title": "Raise a glass",
+      "instructions": "Give a 45 second toast for a friend or family member. Start with a short story, name two things you admire, and end with Cheers to you.",
+      "seconds": 45
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Volatility",
+      "explanation": "Volatility describes how much a price swings up and down. Share A that moves between 98 and 102 is calm, while share B that moves between 70 and 130 is much more volatile. High volatility means bigger swings in both directions, not a guaranteed loss. This is general education, not advice.",
+      "check": {
+        "question": "Which describes high volatility?",
+        "options": [
+          "Small steady price moves",
+          "Large price swings up and down",
+          "A price that never changes"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Does the total add up",
+      "explanation": "When AI summarizes a table, add the parts yourself. If it says sales were 120, 80 and 50 for three months and a total of 240, the true total is 120 + 80 + 50 = 250. Parts that do not match the total are a clear warning sign.",
+      "check": {
+        "question": "AI lists three months of 120, 80 and 50 and a total of 240. What is the true total?",
+        "options": [
+          "240",
+          "250",
+          "260"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 84 challenge",
+      "instructions": "In your toast, use the word vivid to describe one memory, and compare your friend to a steady calm share instead of a wildly volatile one."
+    }
+  },
+  {
+    "id": "day85",
+    "day": 85,
+    "theme": "Presence",
+    "word": {
+      "term": "unbiased",
+      "pos": "adj.",
+      "definition": "Fair and not favoring one side over another.",
+      "example": "A good referee must be unbiased, even when their own team is playing."
+    },
+    "drill": {
+      "title": "Farewell speech",
+      "instructions": "Pretend you are leaving a team or class you love. Speak for 90 seconds: thank two people, share one memory, and give one piece of advice for those staying.",
+      "seconds": 90
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Combinations",
+      "explanation": "A combination counts the ways to choose items when order does not matter. Choosing 2 friends from 4 gives 4 x 3 = 12 ordered picks, but each pair is counted twice, so there are 12 / 2 = 6 pairs. The same group in a different order is still the same group.",
+      "check": {
+        "question": "How many different pairs can be chosen from 5 people?",
+        "options": [
+          "5",
+          "20",
+          "10"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "One idea per slide",
+      "explanation": "A slide is a backup for your voice, not a script. Give each slide one idea, a few words and one picture or number. If people read a crowded slide, they stop listening to you.",
+      "check": {
+        "question": "What makes a strong slide?",
+        "options": [
+          "One clear idea with few words",
+          "Every sentence you plan to say",
+          "As many charts as will fit"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 85 challenge",
+      "instructions": "In your farewell, be unbiased and thank everyone fairly, and say that from 5 people there were 10 possible pairs, so you are grateful for each pairing you had."
+    }
+  },
+  {
+    "id": "day86",
+    "day": 86,
+    "theme": "Legacy",
+    "word": {
+      "term": "wary",
+      "pos": "adj.",
+      "definition": "Careful because you think there may be a danger or problem.",
+      "example": "Be wary of any offer that sounds too good to be true."
+    },
+    "drill": {
+      "title": "Pitch and question time",
+      "instructions": "Give a 90 second pitch for an invention or club. Then ask a friend to throw two tough questions at you and answer each in one calm sentence.",
+      "seconds": 90
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Efficiency",
+      "explanation": "Efficiency compares useful energy out to total energy in, times 100. A machine that takes in 500 J and gives 400 J of useful work is 400 / 500 x 100 = 80% efficient. The missing 100 J is not destroyed, it leaves mostly as heat.",
+      "check": {
+        "question": "A device takes in 200 J and gives 50 J of useful work. What is its efficiency?",
+        "options": [
+          "25%",
+          "50%",
+          "75%"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Check the chart axis",
+      "explanation": "A chart can mislead if its axis does not start at zero. A bar that goes from 98 to 102 can look like a huge jump when the axis begins at 97, though the real change is about 4%. Always read the axis numbers before trusting the picture.",
+      "check": {
+        "question": "Why check the axis of an AI made chart?",
+        "options": [
+          "A cut off axis can make a small change look huge",
+          "Axes decide the color",
+          "Charts always start at 100"
+        ],
+        "answer": 0
+      }
+    },
+    "combined": {
+      "title": "Day 86 challenge",
+      "instructions": "In your pitch, include one efficiency claim such as 80%, then during questions show you are wary by saying how you would check it before anyone relies on it."
+    }
+  },
+  {
+    "id": "day87",
+    "day": 87,
+    "theme": "Legacy",
+    "word": {
+      "term": "yield",
+      "pos": "verb",
+      "definition": "To produce a result or return, or to give way to something stronger.",
+      "example": "The small garden will yield enough tomatoes for the whole street."
+    },
+    "drill": {
+      "title": "Introduce a guest",
+      "instructions": "Introduce a real or imaginary guest speaker in 30 seconds. Say who they are, one achievement, why the audience will care, and end by inviting them up.",
+      "seconds": 30
+    },
+    "concept": {
+      "subject": "finance",
+      "title": "Revenue versus profit",
+      "explanation": "Revenue is all the money coming in, and profit is what is left after costs. If a side business earns 1,000 dollars and spends 700, profit is 1,000 - 700 = 300. A simple budget lists expected revenue and each cost so you can see profit before you start.",
+      "check": {
+        "question": "Revenue is 800 dollars and costs are 650. What is the profit?",
+        "options": [
+          "$800",
+          "$150",
+          "$1,450"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Answer tough questions",
+      "explanation": "When someone asks a hard question, pause, restate it in a few words, then answer. If you do not know, say so and offer to find out. A calm honest answer builds more trust than a rushed guess.",
+      "check": {
+        "question": "What should you do if you do not know the answer?",
+        "options": [
+          "Make something up",
+          "Say so and offer to find out",
+          "Change the subject"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 87 challenge",
+      "instructions": "Introduce your guest as someone whose work will yield real results, and mention a business that turned 1,000 dollars of revenue into 300 dollars of profit."
+    }
+  },
+  {
+    "id": "day88",
+    "day": 88,
+    "theme": "Legacy",
+    "word": {
+      "term": "undermine",
+      "pos": "verb",
+      "definition": "To weaken something slowly or secretly, often from underneath.",
+      "example": "Constant interruptions can undermine a speaker's confidence."
+    },
+    "drill": {
+      "title": "Motivational talk",
+      "instructions": "Give a 75 second talk to encourage someone facing a hard challenge. Name the challenge, share one setback you survived, and finish with a clear first step.",
+      "seconds": 75
+    },
+    "concept": {
+      "subject": "stock",
+      "title": "Drawdown",
+      "explanation": "A drawdown is the fall from a high point to a later low point. If a price peaks at 50 and drops to 40, the drawdown is 10 / 50 = 20%. Bigger drops need bigger gains to recover: a 25% fall from 200 to 150 needs a 50 / 150, about 33%, gain. This is general education, not advice.",
+      "check": {
+        "question": "A price peaks at 50 and falls to 40. What is the drawdown?",
+        "options": [
+          "10%",
+          "40%",
+          "20%"
+        ],
+        "answer": 2
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Ask where numbers come from",
+      "explanation": "A number without a source is only a guess. Ask AI which report, year and group the figure comes from, then open that source yourself. If it cannot name one, treat the number as unverified.",
+      "check": {
+        "question": "AI gives a statistic with no source. What is the best next step?",
+        "options": [
+          "Repeat it as fact",
+          "Delete the question",
+          "Ask for the source and check it"
+        ],
+        "answer": 2
+      }
+    },
+    "combined": {
+      "title": "Day 88 challenge",
+      "instructions": "In your motivational talk, say that doubt can undermine progress, and use a drawdown such as 50 down to 40 as a picture of a setback that you can recover from."
+    }
+  },
+  {
+    "id": "day89",
+    "day": 89,
+    "theme": "Legacy",
+    "word": {
+      "term": "zeal",
+      "pos": "noun",
+      "definition": "Great energy and enthusiasm for a cause or goal.",
+      "example": "She taught fractions with such zeal that the whole class wanted more."
+    },
+    "drill": {
+      "title": "Full speech",
+      "instructions": "Deliver a two minute speech with a clear opening, a body of two or three points, and a closing. Name your opening, body and closing aloud as you go for practice.",
+      "seconds": 120
+    },
+    "concept": {
+      "subject": "science",
+      "title": "Series and parallel circuits",
+      "explanation": "In a series circuit there is one path, so if one bulb breaks they all go out, and resistances add. In a parallel circuit each branch has its own path and stays on if another fails. Two 4 ohm resistors in series total 8 ohms, but in parallel they total 4 x 4 / (4 + 4) = 2 ohms.",
+      "check": {
+        "question": "Two 4 ohm resistors are connected in series. What is the total resistance?",
+        "options": [
+          "8 ohms",
+          "2 ohms",
+          "4 ohms"
+        ],
+        "answer": 0
+      }
+    },
+    "business": {
+      "kind": "business",
+      "title": "Close with a call to action",
+      "explanation": "A strong ending tells people exactly what to do next, such as sign up, try one habit this week, or share the idea. Keep it to one clear action. Ending with thanks only leaves the audience unsure of the next step.",
+      "check": {
+        "question": "Which is a clear call to action?",
+        "options": [
+          "Well, that is about it",
+          "Try this tip once tomorrow and tell a friend",
+          "I hope you liked it"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 89 challenge",
+      "instructions": "Give your full speech with zeal, compare your points to a parallel circuit where each branch keeps working, and end with one clear call to action."
+    }
+  },
+  {
+    "id": "day90",
+    "day": 90,
+    "theme": "Legacy",
+    "word": {
+      "term": "thrive",
+      "pos": "verb",
+      "definition": "To grow strongly and do very well.",
+      "example": "Plants thrive when they get light, water and patient care."
+    },
+    "drill": {
+      "title": "Hundred day reflection",
+      "instructions": "Look back on this journey in a two minute talk: what you could not do on day 1, what you can do now, one lesson you will keep, and one goal for the next 100 days.",
+      "seconds": 120
+    },
+    "concept": {
+      "subject": "math",
+      "title": "Expected value and independent events",
+      "explanation": "Expected value is the average result over many tries. A game that pays 8 dollars with probability 1/4 and nothing otherwise has an expected value of 8 x 1/4 = 2 dollars. Independent events do not affect each other, so two heads in a row is 1/2 x 1/2 = 1/4.",
+      "check": {
+        "question": "A game pays 8 dollars with probability 1/4 and nothing otherwise. What is the expected value?",
+        "options": [
+          "$4",
+          "$2",
+          "$8"
+        ],
+        "answer": 1
+      }
+    },
+    "business": {
+      "kind": "ai",
+      "title": "Compare AI to a quick estimate",
+      "explanation": "Before trusting an AI answer, do a rough estimate. For 48 x 21, round to 50 x 20 = 1,000, so an answer near 1,008 makes sense and 10,080 does not. Estimates catch big mistakes fast.",
+      "check": {
+        "question": "AI says 48 x 21 = 10,080. What does a quick estimate of 50 x 20 show?",
+        "options": [
+          "The answer is about right",
+          "The answer is too big by about ten times",
+          "The answer is too small"
+        ],
+        "answer": 1
+      }
+    },
+    "combined": {
+      "title": "Day 90 challenge: graduation",
+      "instructions": "Congratulations, you reached day 90. Celebrate with a short graduation speech: say you will thrive, thank someone who helped, share the chance of two heads in a row (1/4), and finish by telling the world one thing you can do now."
+    }
+  }
+]

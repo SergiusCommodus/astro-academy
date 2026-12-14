@@ -1,0 +1,48 @@
+{
+  "id": "day70",
+  "day": 70,
+  "theme": "Stories That Land",
+  "word": {
+    "term": "paramount",
+    "pos": "adj.",
+    "definition": "More important than anything else.",
+    "example": "Safety is paramount on a building site."
+  },
+  "drill": {
+    "title": "Picture the future",
+    "instructions": "Paint a picture of an ordinary day ten years from now in the best realistic version of your life. Use the present tense and make the details concrete.",
+    "seconds": 75
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Magnets and poles",
+    "explanation": "Magnets have north and south poles. Opposite poles attract and like poles repel. A moving electric current also makes a magnetic field, which is how electromagnets and motors work. Earth acts like a giant magnet, so a compass needle points north.",
+    "check": {
+      "question": "Two north poles of magnets are brought together. What happens?",
+      "options": [
+        "They attract",
+        "They repel",
+        "Nothing"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Keep a human in the loop",
+    "explanation": "For decisions that affect health, money, jobs or safety, a person should review AI output before action and stay accountable. AI is a helper, not the decider.",
+    "check": {
+      "question": "Who should make the final call on an important decision with AI help?",
+      "options": [
+        "A responsible person who reviews it",
+        "The AI alone",
+        "A coin flip"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 70 challenge",
+    "instructions": "Describe your future day in the present tense and name the one thing that is paramount in it. Use the word paramount, and mention one human check you would keep in place even if AI did most of the work."
+  }
+}

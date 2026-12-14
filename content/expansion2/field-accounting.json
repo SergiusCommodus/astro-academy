@@ -1,0 +1,929 @@
+{
+  "field-accounting": [
+    {
+      "id": "acct-materiality",
+      "title": "Materiality: what is big enough to matter",
+      "body": "Materiality is the size of a misstatement that could reasonably change the decisions of a user of the financial statements. Accountants often set a starting threshold with a benchmark, such as a percentage of profit or revenue, then adjust it with judgment. Qualitative factors matter too: a small error that hides a covenant breach or turns a loss into a profit can still be material. Materiality guides how much work to do and which misstatements to correct or report.",
+      "check": {
+        "question": "A $3,000 error is well below the overall threshold but turns a small loss into a profit. What is the best view?",
+        "options": [
+          "It may still be material because of its nature",
+          "It is immaterial because it is below the threshold",
+          "It is only material if the client agrees"
+        ],
+        "answer": 0
+      },
+      "why": "Materiality focuses effort on what could change a reader's decisions, so you neither chase trivial items nor ignore small errors with big consequences.",
+      "example": "A company reports profit before tax of $400,000. Using a 5% benchmark, overall materiality is 400,000 x 0.05 = $20,000. A $3,000 misclassification is far below that and is probably immaterial. A $3,000 overstatement that turns a $1,000 loss into a $2,000 profit still deserves a closer look because of its nature.",
+      "explain": "Explain materiality and why a number below the threshold is not always safe to ignore.",
+      "rubric": [
+        {
+          "point": "Reader decisions",
+          "any": [
+            "decision",
+            "reader",
+            "user",
+            "influenc"
+          ]
+        },
+        {
+          "point": "Benchmark and threshold",
+          "any": [
+            "benchmark",
+            "threshold",
+            "percent",
+            "calculat"
+          ]
+        },
+        {
+          "point": "Qualitative factors",
+          "any": [
+            "qualitat",
+            "nature",
+            "judgment",
+            "context"
+          ]
+        },
+        {
+          "point": "Guides audit effort",
+          "any": [
+            "effort",
+            "correct",
+            "guide",
+            "scope"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Threshold",
+            "value": 20000
+          },
+          {
+            "label": "Small error",
+            "value": 3000
+          }
+        ],
+        "unit": "dollars"
+      }
+    },
+    {
+      "id": "acct-trial-balance-errors",
+      "title": "Trial balance and finding errors",
+      "body": "A trial balance lists every ledger account balance and checks that total debits equal total credits. If the totals differ, there is an error to find, such as a one-sided entry, a posting slip, or an addition mistake. A difference divisible by 9 often points to a transposition, where two digits were swapped. A difference equal to a single entry may mean that entry was posted on one side only. Equal totals do not prove the books are right, because posting to the wrong account, or omitting an entry entirely, leaves debits and credits equal.",
+      "check": {
+        "question": "A trial balance is in balance. What does that show?",
+        "options": [
+          "Every entry is correct",
+          "Total debits equal total credits, but some errors could remain",
+          "The financial statements are free of fraud"
+        ],
+        "answer": 1
+      },
+      "why": "Knowing what a balanced trial balance does and does not prove helps you hunt errors efficiently and avoid false comfort.",
+      "example": "Debits total $125,400 and credits total $124,500, a difference of $900. Since 900 / 9 = 100, a transposition is likely. Scanning for 5,400 versus 4,500, which differ by 900, finds the slip: a $5,400 credit was posted as $4,500.",
+      "explain": "Explain how you would track down a trial balance difference of $900, and what a balanced trial balance cannot prove.",
+      "rubric": [
+        {
+          "point": "Debits must equal credits",
+          "any": [
+            "debit",
+            "credit",
+            "equal",
+            "total"
+          ]
+        },
+        {
+          "point": "Transposition clue",
+          "any": [
+            "transpos",
+            "divisib",
+            "swap",
+            "digit"
+          ]
+        },
+        {
+          "point": "One-sided entries",
+          "any": [
+            "post",
+            "single",
+            "side",
+            "entry"
+          ]
+        },
+        {
+          "point": "Limits of a balanced result",
+          "any": [
+            "wrong",
+            "omit",
+            "prove",
+            "remain"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Total the debits",
+          "Total the credits",
+          "Find the gap",
+          "Trace the cause"
+        ],
+        "caption": "A gap tells you where to start looking."
+      }
+    },
+    {
+      "id": "acct-revenue-five-steps",
+      "title": "Revenue recognition: the five-step idea",
+      "body": "The core revenue model has five steps: identify the contract, identify the separate promises (performance obligations), determine the transaction price, allocate that price to each promise, and recognize revenue when or as each promise is satisfied. The idea is that revenue follows the transfer of goods or services to the customer, not the receipt of cash. When a contract bundles items, the price is split in proportion to their standalone selling prices. A product handed over at one point is recognized then, while a service delivered over time is recognized as it is delivered.",
+      "check": {
+        "question": "A customer pays upfront for a device plus a year of support. When is revenue recognized?",
+        "options": [
+          "All at once when cash is received",
+          "All at once when the contract is signed",
+          "Device when delivered, support gradually over the year"
+        ],
+        "answer": 2
+      },
+      "why": "Revenue recognition ties income to delivery, which prevents overstating results when cash arrives before the work is done.",
+      "example": "A bundle costs $1,000 paid upfront: a laptop with a standalone price of $900 and 12 months of support with a standalone price of $300. Standalone prices total $1,200, so the laptop gets 1,000 x 900/1,200 = $750 and support gets 1,000 x 300/1,200 = $250. Revenue of $750 is recognized at delivery, and the $250 of support is recognized at about $20.83 per month.",
+      "explain": "Walk through the five steps for a bundled sale and explain when each piece of revenue is recognized.",
+      "rubric": [
+        {
+          "point": "Contract and promises",
+          "any": [
+            "contract",
+            "promise",
+            "obligation",
+            "bundle"
+          ]
+        },
+        {
+          "point": "Transaction price",
+          "any": [
+            "price",
+            "amount",
+            "pric"
+          ]
+        },
+        {
+          "point": "Allocation by standalone price",
+          "any": [
+            "alloc",
+            "standalone",
+            "proportion",
+            "split"
+          ]
+        },
+        {
+          "point": "Recognize when satisfied",
+          "any": [
+            "recogni",
+            "deliver",
+            "transfer",
+            "satisf"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Identify the contract",
+          "Find the promises",
+          "Set the price",
+          "Allocate the price",
+          "Recognize revenue"
+        ],
+        "caption": "Revenue follows delivery, not cash."
+      }
+    },
+    {
+      "id": "acct-bank-rec-adjusted",
+      "title": "Bank reconciliation with a worked example",
+      "body": "A bank reconciliation explains the difference between the bank statement balance and the book (ledger) balance. On the bank side, add deposits in transit and subtract outstanding checks to reach an adjusted balance. On the book side, subtract items the bank recorded that you have not, such as fees and returned (NSF) checks, and add items like interest earned. When both sides reach the same adjusted figure, the cash account is reconciled. Only the book-side items need journal entries, since the bank-side items are timing differences that will clear on their own.",
+      "check": {
+        "question": "Which item needs a journal entry in your books after reconciliation?",
+        "options": [
+          "A bank fee shown on the statement",
+          "A deposit in transit",
+          "An outstanding check"
+        ],
+        "answer": 0
+      },
+      "why": "Reconciling cash catches errors, missed fees, and possible fraud, and tells you which differences are timing and which need entries.",
+      "example": "Bank balance is $12,450. Add a deposit in transit of $1,800 and subtract outstanding checks of $2,350 to get an adjusted bank balance of $11,900. The books show $12,020. Subtract a $30 bank fee and a $90 NSF check to get $11,900. Both sides match, and the fee and NSF check need journal entries.",
+      "explain": "Explain how to reconcile a bank statement to the books and which adjustments need journal entries.",
+      "rubric": [
+        {
+          "point": "Bank side timing items",
+          "any": [
+            "deposit",
+            "transit",
+            "outstanding",
+            "timing"
+          ]
+        },
+        {
+          "point": "Book side adjustments",
+          "any": [
+            "fees",
+            "interest",
+            "book",
+            "returned"
+          ]
+        },
+        {
+          "point": "Adjusted balances match",
+          "any": [
+            "adjusted",
+            "match",
+            "agree",
+            "reconcil"
+          ]
+        },
+        {
+          "point": "Journal entries",
+          "any": [
+            "journal",
+            "entries",
+            "entry"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Start with balances",
+          "Adjust the bank side",
+          "Adjust the book side",
+          "Compare the totals"
+        ],
+        "caption": "Both adjusted balances must agree."
+      }
+    },
+    {
+      "id": "acct-prepaid-accrued",
+      "title": "Prepaid expenses and accruals",
+      "body": "Prepaid expenses and accrued expenses are timing adjustments under accrual accounting. A prepaid expense is cash paid before the benefit is used, so it starts as an asset and moves to expense as time passes. An accrued expense is a cost already incurred but not yet paid, so you record the expense and a liability at period end. Both adjustments make each period show the costs that belong to it, regardless of when cash moved.",
+      "check": {
+        "question": "At month end, employees have earned wages that will be paid next month. What is recorded?",
+        "options": [
+          "Nothing until payday",
+          "A reduction to prepaid expenses",
+          "Wage expense and a wages payable liability"
+        ],
+        "answer": 2
+      },
+      "why": "Matching costs to the period they belong to keeps profit from being distorted by payment dates.",
+      "example": "On January 1 a business pays $2,400 for 12 months of insurance, recorded as a prepaid asset. At January 31, 2,400 / 12 = $200 moves to expense, leaving a $2,200 prepaid balance. Separately, employees earn $200 per day and have worked 3 unpaid days at month end, so wages expense of $600 and wages payable of $600 are accrued.",
+      "explain": "Contrast a prepaid expense with an accrued expense and describe the month end entry for each.",
+      "rubric": [
+        {
+          "point": "Prepaid starts as an asset",
+          "any": [
+            "asset",
+            "prepaid",
+            "benefit",
+            "before"
+          ]
+        },
+        {
+          "point": "Moves to expense over time",
+          "any": [
+            "expense",
+            "time",
+            "period",
+            "passes"
+          ]
+        },
+        {
+          "point": "Accrued is incurred but unpaid",
+          "any": [
+            "accrued",
+            "incurred",
+            "unpaid",
+            "liabilit"
+          ]
+        },
+        {
+          "point": "Matching to the period",
+          "any": [
+            "match",
+            "period",
+            "regardless",
+            "belong"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "Jan 1: prepaid asset of $2,400",
+        "after": "Jan 31: prepaid $2,200 and expense $200"
+      }
+    },
+    {
+      "id": "acct-cash-flow-methods",
+      "title": "Cash flow statement: direct versus indirect",
+      "body": "The statement of cash flows explains why cash changed, grouped into operating, investing, and financing activities. Operating cash flow can be shown two ways. The direct method lists cash received from customers and cash paid to suppliers and employees. The indirect method starts with net income, adds back non-cash items such as depreciation, and adjusts for changes in working capital. Both methods give the same operating cash flow, and the indirect method is more common because it links profit to cash.",
+      "check": {
+        "question": "Accounts receivable increased during the year. In the indirect method, how does this affect operating cash flow?",
+        "options": [
+          "It is added, because sales rose",
+          "It is subtracted, because those sales were not yet collected in cash",
+          "It is ignored, because it is not cash"
+        ],
+        "answer": 1
+      },
+      "why": "Profit and cash differ, and this statement shows why a profitable business can still run short of cash.",
+      "example": "Net income is $50,000. Add back depreciation of $8,000. Receivables rose by $5,000, so subtract $5,000, and payables rose by $2,000, so add $2,000. Operating cash flow is 50,000 + 8,000 - 5,000 + 2,000 = $55,000.",
+      "explain": "Explain the difference between the direct and indirect methods and why both reach the same operating cash flow.",
+      "rubric": [
+        {
+          "point": "Three activity groups",
+          "any": [
+            "operating",
+            "investing",
+            "financing",
+            "group"
+          ]
+        },
+        {
+          "point": "Direct method",
+          "any": [
+            "direct",
+            "received",
+            "customers",
+            "suppliers"
+          ]
+        },
+        {
+          "point": "Indirect starts with income",
+          "any": [
+            "indirect",
+            "profit",
+            "income",
+            "start"
+          ]
+        },
+        {
+          "point": "Adjust for non-cash and working capital",
+          "any": [
+            "depreciation",
+            "adjust",
+            "working",
+            "receivable"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Start with net income",
+          "Add back depreciation",
+          "Adjust working capital",
+          "Operating cash flow"
+        ],
+        "caption": "The indirect method bridges profit to cash."
+      }
+    },
+    {
+      "id": "acct-margins",
+      "title": "Gross margin and operating margin",
+      "body": "Gross margin and operating margin show how much of each sales dollar is left at different stages. Gross profit is revenue minus cost of goods sold, and gross margin is gross profit divided by revenue. Operating income is gross profit minus operating expenses such as wages, rent, and marketing, and operating margin is operating income divided by revenue. A falling gross margin points to pricing or direct cost problems, while a falling operating margin with a steady gross margin points to overhead.",
+      "check": {
+        "question": "Gross margin is steady but operating margin fell. Where should you look first?",
+        "options": [
+          "The selling price of products",
+          "The cost of materials",
+          "Operating expenses such as rent and wages"
+        ],
+        "answer": 2
+      },
+      "why": "Comparing the two margins helps you tell whether a profit problem sits in pricing and direct costs or in overhead.",
+      "example": "Revenue is $500,000 and cost of goods sold is $300,000, so gross profit is $200,000 and gross margin is 200,000 / 500,000 = 40%. Operating expenses are $150,000, so operating income is $50,000 and operating margin is 50,000 / 500,000 = 10%.",
+      "explain": "Explain how gross margin and operating margin differ and what each tells you when it changes.",
+      "rubric": [
+        {
+          "point": "Gross profit definition",
+          "any": [
+            "gross",
+            "revenue",
+            "goods",
+            "minus"
+          ]
+        },
+        {
+          "point": "Operating expenses",
+          "any": [
+            "operating",
+            "expenses",
+            "overhead",
+            "rent"
+          ]
+        },
+        {
+          "point": "Margin as a share of revenue",
+          "any": [
+            "divided",
+            "percent",
+            "margin",
+            "share"
+          ]
+        },
+        {
+          "point": "Diagnose by comparing",
+          "any": [
+            "pricing",
+            "direct",
+            "falling",
+            "steady"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Revenue",
+            "value": 500000
+          },
+          {
+            "label": "Cost of goods",
+            "value": 300000
+          },
+          {
+            "label": "Gross profit",
+            "value": 200000
+          },
+          {
+            "label": "Operating income",
+            "value": 50000
+          }
+        ],
+        "unit": "dollars"
+      }
+    },
+    {
+      "id": "acct-quick-ratio",
+      "title": "Working capital and the quick ratio",
+      "body": "Working capital is current assets minus current liabilities, and it shows the cushion available to meet near-term obligations. The quick ratio is a stricter test: it uses only the most liquid current assets, usually cash and receivables, divided by current liabilities. Inventory is left out because it may take time to sell and may sell below cost. A quick ratio below 1.0 means liquid assets alone do not cover current liabilities, which warrants a look at collections and financing, though norms vary by industry.",
+      "check": {
+        "question": "Why does the quick ratio exclude inventory?",
+        "options": [
+          "Inventory may be slow to convert to cash",
+          "Inventory is not an asset",
+          "Inventory is a long-term item"
+        ],
+        "answer": 0
+      },
+      "why": "The quick ratio shows whether a business can pay bills from cash and receivables without relying on selling stock.",
+      "example": "Current assets are $300,000: cash $60,000, receivables $90,000, and inventory $150,000. Current liabilities are $200,000. Working capital is 300,000 - 200,000 = $100,000. The quick ratio is (60,000 + 90,000) / 200,000 = 0.75, so liquid assets cover 75% of current liabilities.",
+      "explain": "Explain working capital and why the quick ratio leaves out inventory.",
+      "rubric": [
+        {
+          "point": "Working capital definition",
+          "any": [
+            "working",
+            "minus",
+            "cushion",
+            "current"
+          ]
+        },
+        {
+          "point": "Liquid assets only",
+          "any": [
+            "liquid",
+            "cash",
+            "receivable",
+            "quick"
+          ]
+        },
+        {
+          "point": "Inventory excluded",
+          "any": [
+            "inventory",
+            "slow",
+            "sell",
+            "below"
+          ]
+        },
+        {
+          "point": "Reading a ratio below one",
+          "any": [
+            "cover",
+            "industry",
+            "liabilit",
+            "warrants"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Current assets",
+            "value": 300000
+          },
+          {
+            "label": "Quick assets",
+            "value": 150000
+          },
+          {
+            "label": "Current liabilities",
+            "value": 200000
+          }
+        ],
+        "unit": "dollars"
+      }
+    },
+    {
+      "id": "acct-declining-balance",
+      "title": "Depreciation: declining balance method",
+      "body": "Declining balance depreciation is an accelerated method: it records more expense in early years and less later. Each year, a fixed rate is applied to the asset's opening book value, not to cost minus salvage value. Double declining balance uses twice the straight-line rate, so a 5-year life gives 2 x 20% = 40%. The asset is never depreciated below its salvage value, so the final year is usually capped. Accelerated methods suit assets that lose value or usefulness faster early on.",
+      "check": {
+        "question": "How does double declining balance expense change from year to year?",
+        "options": [
+          "It stays the same each year",
+          "It falls because the rate applies to a shrinking book value",
+          "It rises as the asset ages"
+        ],
+        "answer": 1
+      },
+      "why": "The method changes how profit is spread over time even though total depreciation over the asset life stays the same.",
+      "example": "A machine costs $20,000 with $2,000 salvage and a 5-year life, so the double rate is 40%. Year 1 depreciation is 20,000 x 40% = $8,000, leaving a book value of $12,000. Year 2 is 12,000 x 40% = $4,800, leaving $7,200. Year 3 is 7,200 x 40% = $2,880, leaving $4,320.",
+      "explain": "Explain how double declining balance works and how it differs from straight-line depreciation.",
+      "rubric": [
+        {
+          "point": "Accelerated early expense",
+          "any": [
+            "accelerat",
+            "early",
+            "front",
+            "more"
+          ]
+        },
+        {
+          "point": "Rate applied to book value",
+          "any": [
+            "book",
+            "opening",
+            "rate",
+            "applied"
+          ]
+        },
+        {
+          "point": "Double the straight-line rate",
+          "any": [
+            "double",
+            "twice",
+            "straight",
+            "percent"
+          ]
+        },
+        {
+          "point": "Salvage value floor",
+          "any": [
+            "salvage",
+            "capped",
+            "below",
+            "never"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "bars",
+        "bars": [
+          {
+            "label": "Start",
+            "value": 20000
+          },
+          {
+            "label": "Year 1",
+            "value": 12000
+          },
+          {
+            "label": "Year 2",
+            "value": 7200
+          },
+          {
+            "label": "Year 3",
+            "value": 4320
+          }
+        ],
+        "unit": "book value, dollars"
+      }
+    },
+    {
+      "id": "acct-skepticism-evidence",
+      "title": "Professional skepticism and audit evidence",
+      "body": "Professional skepticism is a questioning mindset that stays alert to conditions suggesting a misstatement and critically assesses the evidence you receive. Audit evidence varies in reliability: evidence obtained directly from outside sources, such as a bank confirmation, is generally more reliable than evidence from inside the client, such as an internal schedule. Common types include inspection of documents, observation, external confirmation, recalculation, reperformance, and inquiry. Inquiry alone is rarely enough, so corroborate what people tell you with documents or independent sources.",
+      "check": {
+        "question": "Which evidence is generally the most reliable?",
+        "options": [
+          "A confirmation received directly from the bank",
+          "A manager's verbal explanation",
+          "A spreadsheet prepared by the client"
+        ],
+        "answer": 0
+      },
+      "why": "Weighing the reliability of evidence stops you from accepting a confident explanation as proof.",
+      "example": "A client says accounts receivable is $90,000. A manager's explanation alone is weak, so you send confirmations to customers, which come back directly from outside parties, and recalculate the list total. One customer replies that it owes $8,200, while the ledger shows $9,200, so you investigate the $1,000 gap rather than accept the explanation.",
+      "explain": "Explain what professional skepticism means and how you would rank different kinds of audit evidence.",
+      "rubric": [
+        {
+          "point": "Questioning mindset",
+          "any": [
+            "question",
+            "alert",
+            "critical",
+            "skeptic"
+          ]
+        },
+        {
+          "point": "Reliability of sources",
+          "any": [
+            "reliab",
+            "external",
+            "outside",
+            "independ"
+          ]
+        },
+        {
+          "point": "Types of evidence",
+          "any": [
+            "inspect",
+            "observ",
+            "confirm",
+            "recalcul"
+          ]
+        },
+        {
+          "point": "Corroborate inquiry",
+          "any": [
+            "inquir",
+            "corrobor",
+            "documents",
+            "explanation"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Gather evidence",
+          "Judge reliability",
+          "Corroborate",
+          "Conclude"
+        ],
+        "caption": "Skepticism means testing claims, not just collecting them."
+      }
+    },
+    {
+      "id": "acct-ai-variance-narrative",
+      "title": "Explain variances to clients with AI",
+      "body": "Clients often want to know why a figure moved, not just that it did. AI can turn a variance table into plain language and suggest clear structure, but it cannot know the real cause. Give it the numbers and the drivers you have already confirmed, and tell it to use only those, so it does not invent explanations. Then check every number in the draft against your schedule and remove any claim you cannot support.",
+      "check": {
+        "question": "AI drafts 'sales fell because of a competitor launch', but you never gave it that. What do you do?",
+        "options": [
+          "Keep it, since it sounds plausible",
+          "Remove it unless you can support it",
+          "Add more detail to it"
+        ],
+        "answer": 1
+      },
+      "why": "A confident but invented cause in client communication damages trust and may be wrong, so you supply the facts and the AI supplies the wording.",
+      "example": "Sample prompt: 'Role: accountant writing to a small business owner. Task: explain this variance in 3 sentences. Context: revenue was $82,000 versus a $90,000 budget, a shortfall of $8,000 or 8.9%; the only confirmed driver is one delayed delivery worth $6,000. Use only that driver. Format: plain language, no jargon.' You check: 90,000 - 82,000 = 8,000, and 8,000 / 90,000 = 8.9%. The remaining $2,000 is unexplained, so the draft must say so.",
+      "explain": "Describe how you would prompt AI to explain a variance to a client and how you would check the draft.",
+      "rubric": [
+        {
+          "point": "Supply confirmed drivers",
+          "any": [
+            "driver",
+            "confirm",
+            "facts",
+            "numbers"
+          ]
+        },
+        {
+          "point": "Restrict to supplied facts",
+          "any": [
+            "only",
+            "invent",
+            "support",
+            "unsupported"
+          ]
+        },
+        {
+          "point": "Check numbers against schedule",
+          "any": [
+            "check",
+            "schedule",
+            "compare",
+            "recompute"
+          ]
+        },
+        {
+          "point": "Plain language for the client",
+          "any": [
+            "plain",
+            "language",
+            "clear",
+            "structure"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Confirm the drivers",
+          "Prompt with facts",
+          "Check the draft",
+          "Send to client"
+        ],
+        "caption": "You supply facts, AI supplies wording."
+      }
+    },
+    {
+      "id": "acct-ai-formula-audit",
+      "title": "Audit an AI formula for hidden errors",
+      "body": "A formula that works on the first row can still fail on the whole sheet. When AI writes a formula, look for ranges that stop short of the last row, relative references that shift when copied down, and blanks or text that break the math. Add a check total that you calculate another way, such as a manual sum of a few rows. Then test with an edge case, such as a zero or an empty cell, before you rely on the result.",
+      "check": {
+        "question": "An AI formula sums B2:B11, but your data runs to row 12. Which problem is this?",
+        "options": [
+          "A formatting choice",
+          "A correct formula with a wrong label",
+          "A range that omits the last row"
+        ],
+        "answer": 2
+      },
+      "why": "Spreadsheet errors flow silently into reports, so checking AI formulas against an independent total protects the numbers you deliver.",
+      "example": "Sample prompt: 'Role: spreadsheet expert. Task: total column B. Context: made up sample amounts of 100 in each of B2 to B12, which is 11 rows. Format: the formula only.' The AI returns =SUM(B2:B11), which gives 1,000, but your check total is 11 x 100 = 1,100. The range stops one row short, so you correct it to =SUM(B2:B12).",
+      "explain": "Explain three checks you would run on a formula that AI wrote before using it in a client workpaper.",
+      "rubric": [
+        {
+          "point": "Range stops short",
+          "any": [
+            "range",
+            "omit",
+            "short",
+            "last"
+          ]
+        },
+        {
+          "point": "Relative references shift",
+          "any": [
+            "relative",
+            "reference",
+            "shift",
+            "copied"
+          ]
+        },
+        {
+          "point": "Independent check total",
+          "any": [
+            "check",
+            "total",
+            "manual",
+            "calculate"
+          ]
+        },
+        {
+          "point": "Edge case tests",
+          "any": [
+            "edge",
+            "zero",
+            "empty",
+            "blanks"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "beforeAfter",
+        "before": "AI formula sums B2:B11 and returns 1,000",
+        "after": "Fixed to B2:B12, check total 1,100 matches"
+      }
+    },
+    {
+      "id": "acct-ai-anonymize-sample",
+      "title": "Anonymize sample data before prompting",
+      "body": "When you want AI help with a messy file, you can often describe the problem with a small made up sample instead of the real data. Replace names with labels such as Client A and Vendor 1, change identifiers, and alter amounts while keeping the structure and the issue you want solved. Check that nothing identifying remains in column headers, notes, or file properties. Keep the real file in your firm's approved systems, and apply the suggested method there. Follow firm policy and engagement terms first.",
+      "check": {
+        "question": "Which sample is safest to paste into an unapproved AI tool?",
+        "options": [
+          "Five invented rows with the same column layout",
+          "Five real rows with the client name removed",
+          "Five real rows with only the tax ID removed"
+        ],
+        "answer": 0
+      },
+      "why": "A realistic but invented sample lets you get useful help without exposing confidential client information.",
+      "example": "Real issue: a client ledger has duplicate invoices. Sample prompt: 'Role: senior accountant. Task: suggest a formula to flag duplicate invoice numbers. Context: column A holds Vendor 1 to Vendor 3, column B the invoice number, column C the amount; 6 invented rows where invoice INV-102 appears twice. Format: formula plus a 2 line explanation.' The real vendor names, amounts, and file stay out of the prompt, and you run the suggested formula on the real file inside approved systems.",
+      "explain": "Describe how you would turn a real client problem into a safe sample prompt.",
+      "rubric": [
+        {
+          "point": "Replace identifying details",
+          "any": [
+            "replace",
+            "label",
+            "identif",
+            "invent"
+          ]
+        },
+        {
+          "point": "Keep the structure",
+          "any": [
+            "structure",
+            "layout",
+            "column",
+            "issue"
+          ]
+        },
+        {
+          "point": "Check hidden identifiers",
+          "any": [
+            "header",
+            "notes",
+            "propert",
+            "remains"
+          ]
+        },
+        {
+          "point": "Real file stays in approved systems",
+          "any": [
+            "approved",
+            "policy",
+            "firm",
+            "systems"
+          ]
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "steps": [
+          "Spot the problem",
+          "Invent a sample",
+          "Strip identifiers",
+          "Apply in firm systems"
+        ],
+        "caption": "Only the method leaves your approved systems."
+      }
+    },
+    {
+      "id": "acct-ai-second-reviewer",
+      "title": "Use AI as a second reviewer of your own work",
+      "body": "After you finish a memo or analysis, AI can act as a critical reviewer. Ask it to list assumptions, missing steps, and ways a skeptical reader might challenge the conclusion, using a reviewer role in your prompt. Treat its list as questions to consider, not findings: some points will be irrelevant or wrong. You decide which ones matter and fix the work, and you remain responsible for the conclusion. Do not include client data.",
+      "check": {
+        "question": "AI's review lists five concerns about your analysis. How should you treat them?",
+        "options": [
+          "Fix all five without checking",
+          "Judge each one and act only on those that hold up",
+          "Ignore them since you wrote the work"
+        ],
+        "answer": 1
+      },
+      "why": "A reviewer prompt can reveal blind spots before a human reviewer does, but only your judgment decides what is valid.",
+      "example": "Sample prompt: 'Role: skeptical reviewer. Task: challenge this conclusion. Context: a generic memo says an allowance for doubtful accounts of 4% on $250,000 of receivables, or $10,000, is adequate because last year's write-offs were 3.5%. Format: 4 questions.' The AI asks whether the aging has worsened and whether write-offs were unusually low last year. You check: 250,000 x 4% = 10,000 and 250,000 x 3.5% = 8,750, then pull the aging report to answer the first question.",
+      "explain": "Explain how you would use AI to challenge your own analysis and who decides what to act on.",
+      "rubric": [
+        {
+          "point": "Reviewer role prompt",
+          "any": [
+            "role",
+            "reviewer",
+            "skeptic",
+            "critical"
+          ]
+        },
+        {
+          "point": "Assumptions and gaps",
+          "any": [
+            "assumption",
+            "missing",
+            "challenge",
+            "steps"
+          ]
+        },
+        {
+          "point": "Judge each point",
+          "any": [
+            "judge",
+            "irrelevant",
+            "decide",
+            "questions"
+          ]
+        },
+        {
+          "point": "You stay responsible",
+          "any": [
+            "responsible",
+            "conclusion",
+            "remain",
+            "decide"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "day43",
+  "day": 43,
+  "theme": "Precision",
+  "word": {
+    "term": "fundamental",
+    "pos": "adj.",
+    "definition": "Forming the basic foundation of something; essential.",
+    "example": "Trust is fundamental to any long term customer relationship."
+  },
+  "drill": {
+    "title": "Problem then solution",
+    "instructions": "Name a small everyday problem, such as always losing your keys. In 60 seconds, describe the problem and why it matters, then give one solution and the first step to start it.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "The credit score idea",
+    "explanation": "A credit score is a number, often between 300 and 850, that estimates how reliably you repay borrowed money. Paying bills on time is the biggest factor, and using only a small part of your available credit also helps. Lenders use the score to decide whether to lend to you and at what rate.",
+    "check": {
+      "question": "Which habit most helps a credit score?",
+      "options": [
+        "Paying bills on time",
+        "Closing every old account",
+        "Using all of your available credit"
+      ],
+      "answer": 0
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Handling an objection",
+    "explanation": "An objection is usually a request for more information, not a refusal. Listen fully, acknowledge the worry, ask a question to find the real concern, and only then respond.",
+    "check": {
+      "question": "A customer says 'This is too expensive.' What is the best first move?",
+      "options": [
+        "Cut the price immediately",
+        "Ask what they are comparing it to",
+        "End the call politely"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 43 challenge",
+    "instructions": "Use problem then solution to describe a customer who hesitates because of cost. Use the word fundamental once, and weave in the idea that a good credit habit, paying on time, is a fundamental first step."
+  }
+}

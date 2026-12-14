@@ -1,0 +1,48 @@
+{
+  "id": "day41",
+  "day": 41,
+  "theme": "Precision",
+  "word": {
+    "term": "discern",
+    "pos": "verb",
+    "definition": "To notice or recognize something that is not obvious.",
+    "example": "A careful reader can discern the main argument beneath all the details."
+  },
+  "drill": {
+    "title": "PREP in one minute",
+    "instructions": "Pick an opinion, such as 'Everyone should learn to cook'. Give it in PREP order: Point, Reason, Example, then restate the Point. Keep it to 60 seconds.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Solving one step equations",
+    "explanation": "An equation says two sides are equal, and a variable such as x stands for the unknown number. To solve it, do the opposite operation on both sides. For x + 7 = 19, subtract 7 from both sides to get x = 12.",
+    "check": {
+      "question": "Solve x - 5 = 11.",
+      "options": [
+        "6",
+        "16",
+        "55"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Discovery questions",
+    "explanation": "In sales, discovery questions are open questions that get the customer talking about their situation before you pitch. They begin with words like what, how or why, not with yes or no.",
+    "check": {
+      "question": "Which is the best open discovery question?",
+      "options": [
+        "What slows your team down each week?",
+        "Do you like our product?",
+        "Is price important?"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 41 challenge",
+    "instructions": "Use PREP to explain why asking good questions beats talking more in a sales call. Use the word discern once, and include one tiny equation such as x + 2 = 5 as your example of finding the unknown."
+  }
+}

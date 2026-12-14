@@ -1,0 +1,2787 @@
+{
+ "anatomy": {
+  "biceps": [
+   {
+    "point": "Attaches to radius and scapula",
+    "any": [
+     "radial",
+     "tuberosity",
+     "coracoid",
+     "supraglenoid",
+     "scapula",
+     "aponeurosis"
+    ]
+   },
+   {
+    "point": "Flexes elbow and supinates forearm",
+    "any": [
+     "supinat",
+     "flex",
+     "palm",
+     "elbow",
+     "forearm"
+    ]
+   },
+   {
+    "point": "Supplied by musculocutaneous nerve",
+    "any": [
+     "musculocutaneous",
+     "reflex",
+     "nerve",
+     "innervat"
+    ]
+   },
+   {
+    "point": "Injury weakens flexion and reflex",
+    "any": [
+     "reflex",
+     "weak",
+     "injured",
+     "nerve"
+    ]
+   }
+  ],
+  "deltoid": [
+   {
+    "point": "Attaches clavicle, acromion, scapular spine",
+    "any": [
+     "clavicle",
+     "acromion",
+     "spine",
+     "scapula",
+     "tuberosity",
+     "humerus"
+    ]
+   },
+   {
+    "point": "Thirds flex, abduct, extend arm",
+    "any": [
+     "abduct",
+     "anterior",
+     "middle",
+     "posterior",
+     "extend",
+     "medial"
+    ]
+   },
+   {
+    "point": "Axillary nerve supplies whole muscle",
+    "any": [
+     "axillary",
+     "numb",
+     "nerve",
+     "suppl"
+    ]
+   },
+   {
+    "point": "Injury loses abduction beyond start",
+    "any": [
+     "dislocat",
+     "degrees",
+     "supraspinatus",
+     "lift"
+    ]
+   }
+  ],
+  "quadriceps": [
+   {
+    "point": "Rectus femoris arises from iliac spine",
+    "any": [
+     "rectus",
+     "iliac",
+     "spine",
+     "anterior"
+    ]
+   },
+   {
+    "point": "Vasti originate from femur",
+    "any": [
+     "vasti",
+     "femur",
+     "tibial",
+     "tuberosity"
+    ]
+   },
+   {
+    "point": "Extends knee; rectus also flexes hip",
+    "any": [
+     "extens",
+     "extend",
+     "flex",
+     "thigh",
+     "kick"
+    ]
+   },
+   {
+    "point": "Femoral nerve; buckling and reflex",
+    "any": [
+     "femoral",
+     "reflex",
+     "patellar",
+     "buckle"
+    ]
+   }
+  ],
+  "gluteus-maximus": [
+   {
+    "point": "Attaches ilium, sacrum, femur, iliotibial tract",
+    "any": [
+     "ilium",
+     "sacrum",
+     "coccyx",
+     "femur",
+     "gluteal",
+     "iliotibial",
+     "tuberosity"
+    ]
+   },
+   {
+    "point": "Extends and laterally rotates hip",
+    "any": [
+     "extens",
+     "extend",
+     "rotat",
+     "femur",
+     "squat",
+     "stand"
+    ]
+   },
+   {
+    "point": "Inferior gluteal nerve supplies it",
+    "any": [
+     "inferior",
+     "superior",
+     "medius",
+     "nerve"
+    ]
+   },
+   {
+    "point": "Weak rising from chair or stairs",
+    "any": [
+     "chair",
+     "stair",
+     "climb",
+     "struggl",
+     "rise",
+     "weak"
+    ]
+   }
+  ],
+  "rotator-cuff": [
+   {
+    "point": "Names the four SITS muscles",
+    "any": [
+     "supraspinatus",
+     "infraspinatus",
+     "teres",
+     "subscapularis",
+     "sits"
+    ]
+   },
+   {
+    "point": "Stabilizes humeral head in glenoid",
+    "any": [
+     "stabil",
+     "glenohumeral",
+     "humeral",
+     "glenoid",
+     "center"
+    ]
+   },
+   {
+    "point": "Supraspinatus initiates abduction",
+    "any": [
+     "abduct",
+     "initiat",
+     "start",
+     "suprascapular",
+     "lift"
+    ]
+   },
+   {
+    "point": "Subscapularis medially rotates arm",
+    "any": [
+     "medial",
+     "inward",
+     "rotat",
+     "behind"
+    ]
+   }
+  ],
+  "pectoralis-major": [
+   {
+    "point": "Two heads originate clavicle and sternum",
+    "any": [
+     "clavicle",
+     "clavicular",
+     "sternum",
+     "sternocostal",
+     "costal",
+     "cartilage"
+    ]
+   },
+   {
+    "point": "Shared insertion on humeral groove",
+    "any": [
+     "humerus",
+     "groove",
+     "lateral",
+     "intertubercular",
+     "bicipital",
+     "insert",
+     "converge"
+    ]
+   },
+   {
+    "point": "Adducts and medially rotates; clavicular flexes",
+    "any": [
+     "adduct",
+     "medial",
+     "flex",
+     "bench",
+     "incline",
+     "press"
+    ]
+   },
+   {
+    "point": "Medial and lateral pectoral nerves",
+    "any": [
+     "pectoral",
+     "nerve",
+     "suppl",
+     "innervat"
+    ]
+   }
+  ],
+  "latissimus-dorsi": [
+   {
+    "point": "Attaches spine, iliac crest to humerus",
+    "any": [
+     "spinous",
+     "thoracolumbar",
+     "iliac",
+     "crest",
+     "ribs",
+     "humerus",
+     "groove",
+     "intertubercular"
+    ]
+   },
+   {
+    "point": "Extends, adducts, medially rotates arm",
+    "any": [
+     "extend",
+     "adduct",
+     "medial",
+     "rotat",
+     "pull",
+     "climb"
+    ]
+   },
+   {
+    "point": "Thoracodorsal nerve supplies it",
+    "any": [
+     "thoracodorsal",
+     "nerve",
+     "suppl",
+     "weaken"
+    ]
+   },
+   {
+    "point": "Distinct from long thoracic and axillary",
+    "any": [
+     "long",
+     "thoracic",
+     "serratus",
+     "axillary"
+    ]
+   }
+  ],
+  "hamstrings": [
+   {
+    "point": "Arise from ischial tuberosity",
+    "any": [
+     "ischial",
+     "tuberosity",
+     "sitting",
+     "linea",
+     "aspera",
+     "buttock"
+    ]
+   },
+   {
+    "point": "Extend hip and flex knee",
+    "any": [
+     "extend",
+     "flex",
+     "cross",
+     "both",
+     "thigh",
+     "knee"
+    ]
+   },
+   {
+    "point": "Short head of biceps is exception",
+    "any": [
+     "short",
+     "exception",
+     "head",
+     "linea",
+     "aspera"
+    ]
+   },
+   {
+    "point": "Sciatic nerve divisions supply them",
+    "any": [
+     "sciatic",
+     "tibial",
+     "fibular",
+     "division"
+    ]
+   }
+  ],
+  "gastrocnemius": [
+   {
+    "point": "Attaches femoral condyles to calcaneus",
+    "any": [
+     "femur",
+     "condyle",
+     "calcaneus",
+     "calcaneal",
+     "achilles",
+     "tendon",
+     "heel"
+    ]
+   },
+   {
+    "point": "Plantar flexes ankle",
+    "any": [
+     "plantar",
+     "ankle",
+     "calf",
+     "raise"
+    ]
+   },
+   {
+    "point": "Crosses knee; bent knee shifts to soleus",
+    "any": [
+     "knee",
+     "bend",
+     "bent",
+     "soleus",
+     "shorten",
+     "deeper"
+    ]
+   },
+   {
+    "point": "Tibial nerve supplies it",
+    "any": [
+     "tibial",
+     "reflex",
+     "jerk",
+     "nerve",
+     "root"
+    ]
+   }
+  ],
+  "iliopsoas": [
+   {
+    "point": "Psoas from lumbar, iliacus from iliac fossa",
+    "any": [
+     "psoas",
+     "lumbar",
+     "vertebra",
+     "iliacus",
+     "fossa",
+     "iliac"
+    ]
+   },
+   {
+    "point": "Shared insertion lesser trochanter",
+    "any": [
+     "lesser",
+     "trochanter",
+     "femur",
+     "join",
+     "share",
+     "converge"
+    ]
+   },
+   {
+    "point": "Hip flexion main action",
+    "any": [
+     "flex",
+     "lift",
+     "thigh",
+     "bend"
+    ]
+   },
+   {
+    "point": "Femoral nerve and L1-L3 rami",
+    "any": [
+     "femoral",
+     "ventral",
+     "rami",
+     "nerve"
+    ]
+   }
+  ],
+  "triceps-brachii": [
+   {
+    "point": "Three heads arise scapula and humerus",
+    "any": [
+     "infraglenoid",
+     "tubercle",
+     "scapula",
+     "humerus",
+     "posterior",
+     "groove"
+    ]
+   },
+   {
+    "point": "Inserts on olecranon of ulna",
+    "any": [
+     "olecranon",
+     "ulna",
+     "elbow",
+     "insert"
+    ]
+   },
+   {
+    "point": "Extends elbow; long head acts at shoulder",
+    "any": [
+     "extens",
+     "extend",
+     "straighten",
+     "shoulder",
+     "adduct"
+    ]
+   },
+   {
+    "point": "Radial nerve; humeral fracture risk",
+    "any": [
+     "radial",
+     "fractur",
+     "reflex",
+     "wrist",
+     "nerve"
+    ]
+   }
+  ],
+  "trapezius": [
+   {
+    "point": "Attaches skull and spine to clavicle, scapula",
+    "any": [
+     "occipital",
+     "nuchal",
+     "spinous",
+     "clavicle",
+     "acromion",
+     "scapula"
+    ]
+   },
+   {
+    "point": "Upper elevates, middle retracts, lower depresses",
+    "any": [
+     "elevat",
+     "retract",
+     "depress",
+     "shrug",
+     "upward",
+     "upper",
+     "lower"
+    ]
+   },
+   {
+    "point": "Spinal accessory nerve supplies it",
+    "any": [
+     "accessory",
+     "spinal",
+     "cranial",
+     "eleventh",
+     "nerve"
+    ]
+   },
+   {
+    "point": "Nerve injury causes weak shrug",
+    "any": [
+     "droop",
+     "biopsy",
+     "triangle",
+     "shrug",
+     "superficial",
+     "posterior"
+    ]
+   }
+  ],
+  "serratus-anterior": [
+   {
+    "point": "Attaches ribs to medial scapular border",
+    "any": [
+     "ribs",
+     "scapula",
+     "border",
+     "costal",
+     "medial"
+    ]
+   },
+   {
+    "point": "Protracts and holds scapula to chest",
+    "any": [
+     "protract",
+     "hold",
+     "against",
+     "wall",
+     "upward",
+     "horizontal",
+     "punch"
+    ]
+   },
+   {
+    "point": "Long thoracic nerve supplies it",
+    "any": [
+     "long",
+     "thoracic",
+     "nerve",
+     "lateral"
+    ]
+   },
+   {
+    "point": "Injury causes winged scapula",
+    "any": [
+     "wing",
+     "surgery",
+     "axillary",
+     "lymph",
+     "medial"
+    ]
+   }
+  ],
+  "rhomboids": [
+   {
+    "point": "Originate from spinous processes C7-T5",
+    "any": [
+     "spinous",
+     "process",
+     "vertebra",
+     "minor",
+     "major",
+     "spine"
+    ]
+   },
+   {
+    "point": "Insert on medial scapular border",
+    "any": [
+     "medial",
+     "border",
+     "scapula",
+     "spine",
+     "above",
+     "below"
+    ]
+   },
+   {
+    "point": "Retract scapula toward spine",
+    "any": [
+     "retract",
+     "squeez",
+     "together",
+     "downward",
+     "rotat",
+     "pull",
+     "chest"
+    ]
+   },
+   {
+    "point": "Dorsal scapular nerve supplies them",
+    "any": [
+     "dorsal",
+     "scapular",
+     "levator",
+     "nerve",
+     "weak"
+    ]
+   }
+  ],
+  "rectus-abdominis": [
+   {
+    "point": "Pubic symphysis to xiphoid and ribs",
+    "any": [
+     "pubic",
+     "symphysis",
+     "xiphoid",
+     "costal",
+     "cartilage",
+     "crest",
+     "ribs"
+    ]
+   },
+   {
+    "point": "Flexes trunk and stabilizes pelvis",
+    "any": [
+     "flex",
+     "trunk",
+     "crunch",
+     "compress",
+     "stabil",
+     "pelvis"
+    ]
+   },
+   {
+    "point": "Thoracoabdominal and subcostal nerves",
+    "any": [
+     "thoracoabdominal",
+     "subcostal",
+     "thoracic",
+     "lower",
+     "nerve"
+    ]
+   },
+   {
+    "point": "Tendinous intersections, rectus sheath, linea alba",
+    "any": [
+     "tendinous",
+     "intersection",
+     "segment",
+     "linea",
+     "alba",
+     "sheath"
+    ]
+   }
+  ],
+  "diaphragm": [
+   {
+    "point": "Contracts, flattens, enlarges thorax",
+    "any": [
+     "inspir",
+     "flatten",
+     "contract",
+     "volume",
+     "breath",
+     "thorax",
+     "central"
+    ]
+   },
+   {
+    "point": "Attaches xiphoid, ribs, lumbar to central tendon",
+    "any": [
+     "xiphoid",
+     "costal",
+     "lumbar",
+     "crura",
+     "arcuate",
+     "central",
+     "tendon"
+    ]
+   },
+   {
+    "point": "Phrenic nerve from cervical roots",
+    "any": [
+     "phrenic",
+     "cervical",
+     "neck",
+     "injury",
+     "nerve"
+    ]
+   },
+   {
+    "point": "Openings for vena cava, esophagus, aorta",
+    "any": [
+     "vena",
+     "cava",
+     "esophag",
+     "aorta",
+     "hiatus",
+     "opening"
+    ]
+   }
+  ],
+  "gluteus-medius-minimus": [
+   {
+    "point": "Attach ilium to greater trochanter",
+    "any": [
+     "ilium",
+     "trochanter",
+     "greater",
+     "gluteal",
+     "outer"
+    ]
+   },
+   {
+    "point": "Abduct hip, level pelvis in single stance",
+    "any": [
+     "abduct",
+     "level",
+     "pelvis",
+     "stance",
+     "single",
+     "hold"
+    ]
+   },
+   {
+    "point": "Superior gluteal nerve supplies them",
+    "any": [
+     "superior",
+     "gluteal",
+     "nerve",
+     "suppl"
+    ]
+   },
+   {
+    "point": "Trendelenburg: pelvis drops opposite side",
+    "any": [
+     "trendelenburg",
+     "opposite",
+     "positive",
+     "sags",
+     "drop",
+     "side"
+    ]
+   }
+  ],
+  "tibialis-anterior": [
+   {
+    "point": "Attaches tibia to cuneiform and metatarsal",
+    "any": [
+     "tibia",
+     "cuneiform",
+     "metatarsal",
+     "interosseous",
+     "condyle",
+     "membrane"
+    ]
+   },
+   {
+    "point": "Dorsiflexes and inverts foot",
+    "any": [
+     "dorsiflex",
+     "invert",
+     "lift",
+     "pull",
+     "toes"
+    ]
+   },
+   {
+    "point": "Deep fibular nerve supplies it",
+    "any": [
+     "fibular",
+     "peroneal",
+     "deep",
+     "common",
+     "neck",
+     "nerve"
+    ]
+   },
+   {
+    "point": "Nerve damage causes foot drop",
+    "any": [
+     "drop",
+     "toes",
+     "catch",
+     "knee",
+     "clear",
+     "weak"
+    ]
+   }
+  ],
+  "sternocleidomastoid": [
+   {
+    "point": "Sternum and clavicle to mastoid",
+    "any": [
+     "manubrium",
+     "clavicle",
+     "mastoid",
+     "temporal",
+     "sternal",
+     "nuchal"
+    ]
+   },
+   {
+    "point": "One side turns face opposite way",
+    "any": [
+     "rotat",
+     "opposite",
+     "tilt",
+     "turn",
+     "flex",
+     "neck"
+    ]
+   },
+   {
+    "point": "Spinal accessory nerve supplies it",
+    "any": [
+     "accessory",
+     "spinal",
+     "cranial",
+     "nerve"
+    ]
+   },
+   {
+    "point": "Torticollis from shortened muscle",
+    "any": [
+     "torticollis",
+     "shorten",
+     "congenital",
+     "flatter",
+     "weak"
+    ]
+   }
+  ],
+  "masseter-temporalis": [
+   {
+    "point": "Attach zygomatic arch and fossa to mandible",
+    "any": [
+     "zygomatic",
+     "ramus",
+     "angle",
+     "temporal",
+     "fossa",
+     "coronoid",
+     "mandible"
+    ]
+   },
+   {
+    "point": "Elevate mandible to close jaw",
+    "any": [
+     "elevat",
+     "close",
+     "clench",
+     "retract",
+     "chew",
+     "teeth"
+    ]
+   },
+   {
+    "point": "Mandibular division of trigeminal supplies",
+    "any": [
+     "trigeminal",
+     "mandibular",
+     "masseteric",
+     "cranial",
+     "nerve"
+    ]
+   },
+   {
+    "point": "Feel bulge when clenching teeth",
+    "any": [
+     "bulge",
+     "feel",
+     "palpat",
+     "weaker",
+     "clench"
+    ]
+   }
+  ],
+  "knee-ligaments": [
+   {
+    "point": "ACL stops forward tibial sliding",
+    "any": [
+     "cruciate",
+     "forward",
+     "pivot",
+     "lachman",
+     "drawer",
+     "twist"
+    ]
+   },
+   {
+    "point": "PCL stops backward tibial sliding",
+    "any": [
+     "posterior",
+     "backward",
+     "bent",
+     "front",
+     "blow"
+    ]
+   },
+   {
+    "point": "MCL resists valgus force",
+    "any": [
+     "medial",
+     "valgus",
+     "collateral",
+     "outer",
+     "tackle",
+     "strain"
+    ]
+   },
+   {
+    "point": "LCL resists varus force",
+    "any": [
+     "varus",
+     "fibula",
+     "lateral",
+     "epicondyle",
+     "head"
+    ]
+   }
+  ],
+  "pelvis-femur-landmarks": [
+   {
+    "point": "ASIS at front of pelvis",
+    "any": [
+     "anterior",
+     "superior",
+     "inguinal",
+     "sartorius",
+     "tensor",
+     "front",
+     "iliac"
+    ]
+   },
+   {
+    "point": "Ischial tuberosity is sitting bone",
+    "any": [
+     "ischial",
+     "sitting",
+     "hamstring",
+     "buttock",
+     "tuberosity"
+    ]
+   },
+   {
+    "point": "Greater trochanter is lateral femur bump",
+    "any": [
+     "trochanter",
+     "greater",
+     "lateral",
+     "medius",
+     "minimus",
+     "bump"
+    ]
+   },
+   {
+    "point": "Linea aspera ridge on femoral shaft",
+    "any": [
+     "linea",
+     "aspera",
+     "adductor",
+     "vasti",
+     "shaft",
+     "ridge",
+     "femoral"
+    ]
+   }
+  ]
+ },
+ "finance": {
+  "compound": [
+   {
+    "point": "Interest earns interest",
+    "any": [
+     "earn",
+     "itself",
+     "previous",
+     "accumul",
+     "compound",
+     "grow"
+    ]
+   },
+   {
+    "point": "Multiplied each year, not added",
+    "any": [
+     "1210",
+     "multipl",
+     "second",
+     "each",
+     "year"
+    ]
+   },
+   {
+    "point": "Beats simple interest",
+    "any": [
+     "simple",
+     "principal",
+     "base",
+     "extra",
+     "larger"
+    ]
+   }
+  ],
+  "budget-50-30-20": [
+   {
+    "point": "Shares: needs, wants, saving",
+    "any": [
+     "needs",
+     "wants",
+     "saving",
+     "debt",
+     "half"
+    ]
+   },
+   {
+    "point": "Trim wants when needs run high",
+    "any": [
+     "trim",
+     "reduce",
+     "cuts",
+     "adjust",
+     "shrink",
+     "shift"
+    ]
+   },
+   {
+    "point": "Still protect saving",
+    "any": [
+     "saving",
+     "keep",
+     "protect",
+     "priorit",
+     "still",
+     "minimum"
+    ]
+   },
+   {
+    "point": "Guideline is flexible, not rule",
+    "any": [
+     "guideline",
+     "starting",
+     "flexib",
+     "situation",
+     "rule"
+    ]
+   }
+  ],
+  "emergency-fund": [
+   {
+    "point": "Essential expenses: rent, food, bills",
+    "any": [
+     "rent",
+     "utilit",
+     "grocer",
+     "insurance",
+     "transport",
+     "essential"
+    ]
+   },
+   {
+    "point": "Three to six months target",
+    "any": [
+     "three",
+     "months",
+     "target",
+     "multipl",
+     "7200"
+    ]
+   },
+   {
+    "point": "Kept in easy-to-reach safe cash",
+    "any": [
+     "reach",
+     "cash",
+     "safe",
+     "liquid",
+     "access",
+     "quick"
+    ]
+   },
+   {
+    "point": "Covers job loss or repairs",
+    "any": [
+     "surpris",
+     "layoff",
+     "repair",
+     "unexpect",
+     "emergenc",
+     "loss"
+    ]
+   }
+  ],
+  "index-funds": [
+   {
+    "point": "Holds many stocks tracking an index",
+    "any": [
+     "track",
+     "index",
+     "stocks",
+     "hundreds",
+     "basket",
+     "percent"
+    ]
+   },
+   {
+    "point": "Spreads risk across companies",
+    "any": [
+     "spread",
+     "single",
+     "diversif",
+     "small",
+     "falls",
+     "drop"
+    ]
+   },
+   {
+    "point": "Usually low fees",
+    "any": [
+     "fees",
+     "cheap",
+     "cost",
+     "expens"
+    ]
+   }
+  ],
+  "apr": [
+   {
+    "point": "APR is yearly cost of borrowing",
+    "any": [
+     "yearly",
+     "borrow",
+     "cost",
+     "rate",
+     "percentage"
+    ]
+   },
+   {
+    "point": "Higher APR costs far more interest",
+    "any": [
+     "times",
+     "higher",
+     "expens",
+     "interest",
+     "percent"
+    ]
+   },
+   {
+    "point": "Carrying balance accrues charges monthly",
+    "any": [
+     "carry",
+     "balance",
+     "month",
+     "charg",
+     "time",
+     "accrue"
+    ]
+   },
+   {
+    "point": "Paying statement in full avoids interest",
+    "any": [
+     "full",
+     "statement",
+     "avoid",
+     "paying",
+     "every"
+    ]
+   }
+  ],
+  "credit-score": [
+   {
+    "point": "Payment history largest factor",
+    "any": [
+     "payment",
+     "history",
+     "largest",
+     "late",
+     "reliabl",
+     "bills"
+    ]
+   },
+   {
+    "point": "Keep credit utilization low",
+    "any": [
+     "utiliz",
+     "utilis",
+     "limit",
+     "available",
+     "balances",
+     "percent"
+    ]
+   },
+   {
+    "point": "Score estimates reliability to lenders",
+    "any": [
+     "repay",
+     "reliabl",
+     "lender",
+     "trust",
+     "risk",
+     "estimat"
+    ]
+   }
+  ],
+  "inflation": [
+   {
+    "point": "Prices rise over time",
+    "any": [
+     "price",
+     "rise",
+     "increas",
+     "general",
+     "cost",
+     "time"
+    ]
+   },
+   {
+    "point": "Purchasing power falls",
+    "any": [
+     "purchas",
+     "buying",
+     "power",
+     "real",
+     "afford",
+     "worth"
+    ]
+   },
+   {
+    "point": "Balance grows slower than prices",
+    "any": [
+     "balance",
+     "earn",
+     "grew",
+     "1010",
+     "1030",
+     "paying",
+     "less"
+    ]
+   }
+  ],
+  "diversification": [
+   {
+    "point": "Spread money across many investments",
+    "any": [
+     "spread",
+     "many",
+     "companies",
+     "different",
+     "investments",
+     "basket"
+    ]
+   },
+   {
+    "point": "Reduces single company or sector risk",
+    "any": [
+     "single",
+     "company",
+     "sector",
+     "specific",
+     "failure",
+     "fail"
+    ]
+   },
+   {
+    "point": "Cannot remove whole market risk",
+    "any": [
+     "market",
+     "whole",
+     "systemic",
+     "cannot",
+     "fall",
+     "remain"
+    ]
+   }
+  ],
+  "marginal-tax": [
+   {
+    "point": "Progressive brackets tax slices",
+    "any": [
+     "progressive",
+     "bracket",
+     "slice",
+     "portion",
+     "threshold",
+     "tier"
+    ]
+   },
+   {
+    "point": "Higher rate applies only above threshold",
+    "any": [
+     "above",
+     "excess",
+     "extra",
+     "additional",
+     "only",
+     "portion"
+    ]
+   },
+   {
+    "point": "A raise still leaves more take-home",
+    "any": [
+     "raise",
+     "keep",
+     "1600",
+     "home",
+     "extra"
+    ]
+   }
+  ],
+  "debt-payoff": [
+   {
+    "point": "Avalanche targets highest interest rate",
+    "any": [
+     "avalanche",
+     "highest",
+     "rate",
+     "minimiz",
+     "fastest",
+     "interest"
+    ]
+   },
+   {
+    "point": "Snowball clears smallest balance first",
+    "any": [
+     "snowball",
+     "smallest",
+     "motivat",
+     "reward",
+     "quick",
+     "clear"
+    ]
+   },
+   {
+    "point": "Avalanche saves interest; snowball motivates",
+    "any": [
+     "total",
+     "motivat",
+     "prefer",
+     "depend",
+     "momentum"
+    ]
+   },
+   {
+    "point": "Keep paying every minimum",
+    "any": [
+     "minimum",
+     "every",
+     "keep",
+     "extra",
+     "paying"
+    ]
+   }
+  ],
+  "net-worth": [
+   {
+    "point": "Assets minus liabilities",
+    "any": [
+     "asset",
+     "liabilit",
+     "owing",
+     "minus",
+     "subtract",
+     "debt"
+    ]
+   },
+   {
+    "point": "Savings and debt both fall equally",
+    "any": [
+     "assets",
+     "liabilit",
+     "drop",
+     "fall",
+     "reduc",
+     "1000",
+     "12500"
+    ]
+   },
+   {
+    "point": "Net worth stays the same",
+    "any": [
+     "5500",
+     "stays",
+     "unchanged",
+     "remain",
+     "same",
+     "still"
+    ]
+   }
+  ],
+  "risk-and-return": [
+   {
+    "point": "Higher return comes with higher risk",
+    "any": [
+     "higher",
+     "risk",
+     "swings",
+     "volatil",
+     "safer",
+     "slower",
+     "bigger"
+    ]
+   },
+   {
+    "point": "Loss needs larger percentage gain",
+    "any": [
+     "larger",
+     "bigger",
+     "gain",
+     "recover",
+     "even",
+     "back",
+     "percentage"
+    ]
+   },
+   {
+    "point": "Smaller base after loss",
+    "any": [
+     "smaller",
+     "base",
+     "1200",
+     "remaining",
+     "lower"
+    ]
+   }
+  ],
+  "asset-allocation": [
+   {
+    "point": "Divides money among stocks, bonds, cash",
+    "any": [
+     "stocks",
+     "bonds",
+     "cash",
+     "divide",
+     "split",
+     "categor"
+    ]
+   },
+   {
+    "point": "Assets grow at different speeds",
+    "any": [
+     "drift",
+     "speed",
+     "faster",
+     "grow",
+     "different",
+     "rise"
+    ]
+   },
+   {
+    "point": "Rebalancing shifts back to target",
+    "any": [
+     "rebalanc",
+     "target",
+     "shift",
+     "adjust",
+     "sell",
+     "back"
+    ]
+   },
+   {
+    "point": "Mix drives how bumpy results are",
+    "any": [
+     "bumpy",
+     "risk",
+     "volatil",
+     "results"
+    ]
+   }
+  ],
+  "bonds-basics": [
+   {
+    "point": "Bond is a loan to borrower",
+    "any": [
+     "loan",
+     "lend",
+     "borrow",
+     "government",
+     "company",
+     "issuer"
+    ]
+   },
+   {
+    "point": "Pays coupon and returns face value",
+    "any": [
+     "coupon",
+     "interest",
+     "face",
+     "maturity",
+     "principal",
+     "return"
+    ]
+   },
+   {
+    "point": "Price falls when rates rise",
+    "any": [
+     "opposite",
+     "inverse",
+     "valuable",
+     "rates",
+     "price",
+     "older",
+     "fall"
+    ]
+   },
+   {
+    "point": "Borrower may fail to pay",
+    "any": [
+     "default",
+     "fail",
+     "risk",
+     "credit",
+     "repay"
+    ]
+   }
+  ],
+  "stock-pe-ratio": [
+   {
+    "point": "Price divided by earnings per share",
+    "any": [
+     "price",
+     "earnings",
+     "divid",
+     "share",
+     "profit",
+     "ratio"
+    ]
+   },
+   {
+    "point": "High P/E may mean growth expectations",
+    "any": [
+     "growth",
+     "expect",
+     "faster",
+     "strong",
+     "growing",
+     "future"
+    ]
+   },
+   {
+    "point": "Compare similar companies, not a signal",
+    "any": [
+     "compar",
+     "similar",
+     "industry",
+     "clue",
+     "signal",
+     "alone"
+    ]
+   }
+  ],
+  "etf-mutual-fund-fees": [
+   {
+    "point": "Expense ratio is yearly percent fee",
+    "any": [
+     "expense",
+     "ratio",
+     "fees",
+     "yearly",
+     "percent",
+     "charge"
+    ]
+   },
+   {
+    "point": "Fees compound over decades",
+    "any": [
+     "compound",
+     "decades",
+     "years",
+     "growth",
+     "reduc",
+     "cumulat"
+    ]
+   },
+   {
+    "point": "Dollar gap becomes large",
+    "any": [
+     "12600",
+     "55800",
+     "43200",
+     "difference",
+     "costs",
+     "dollar"
+    ]
+   }
+  ],
+  "401k-employer-match": [
+   {
+    "point": "Employer adds share of contributions",
+    "any": [
+     "employer",
+     "adds",
+     "match",
+     "share",
+     "contribut",
+     "extra",
+     "free"
+    ]
+   },
+   {
+    "point": "Match has a limit or cap",
+    "any": [
+     "limit",
+     "maximum",
+     "ceiling",
+     "budget",
+     "stops",
+     "percent"
+    ]
+   },
+   {
+    "point": "Match is immediate return",
+    "any": [
+     "3600",
+     "1800",
+     "5400",
+     "immediate",
+     "gain",
+     "return"
+    ]
+   },
+   {
+    "point": "Vesting may require staying",
+    "any": [
+     "vesting",
+     "stay",
+     "yours",
+     "fully",
+     "years"
+    ]
+   }
+  ],
+  "ira-traditional-roth": [
+   {
+    "point": "Traditional: deduct now, taxed later",
+    "any": [
+     "deduct",
+     "defer",
+     "withdraw",
+     "income",
+     "later",
+     "retire"
+    ]
+   },
+   {
+    "point": "Roth: taxed now, tax free later",
+    "any": [
+     "roth",
+     "already",
+     "free",
+     "qualified",
+     "first",
+     "upfront"
+    ]
+   },
+   {
+    "point": "Choice depends on tax rates",
+    "any": [
+     "rates",
+     "depend",
+     "equal",
+     "same",
+     "versus",
+     "bracket"
+    ]
+   }
+  ],
+  "insurance-basics": [
+   {
+    "point": "Premiums transfer large-loss risk",
+    "any": [
+     "premium",
+     "insurer",
+     "risk",
+     "payments",
+     "loss",
+     "protect"
+    ]
+   },
+   {
+    "point": "Deductible is paid first",
+    "any": [
+     "deductible",
+     "before",
+     "first",
+     "1000",
+     "cover",
+     "upfront"
+    ]
+   },
+   {
+    "point": "Coinsurance shares remaining bill percentage",
+    "any": [
+     "coinsurance",
+     "percentage",
+     "share",
+     "after",
+     "remaining",
+     "split"
+    ]
+   },
+   {
+    "point": "Out-of-pocket maximum caps cost",
+    "any": [
+     "maximum",
+     "pocket",
+     "4000",
+     "ceiling",
+     "limit",
+     "stops"
+    ]
+   }
+  ],
+  "rent-vs-buy": [
+   {
+    "point": "Property tax, insurance, maintenance costs",
+    "any": [
+     "property",
+     "insurance",
+     "maintenance",
+     "upkeep",
+     "repairs"
+    ]
+   },
+   {
+    "point": "Down payment ties up money",
+    "any": [
+     "down",
+     "payment",
+     "opportunity",
+     "60000",
+     "elsewhere"
+    ]
+   },
+   {
+    "point": "Mortgage payments build equity",
+    "any": [
+     "equity",
+     "build",
+     "loan",
+     "principal",
+     "paydown",
+     "ownership"
+    ]
+   },
+   {
+    "point": "Owning favors staying several years",
+    "any": [
+     "stay",
+     "several",
+     "sell",
+     "closing",
+     "transaction",
+     "costs"
+    ]
+   }
+  ],
+  "student-loans": [
+   {
+    "point": "Interest accrues during school",
+    "any": [
+     "accru",
+     "builds",
+     "school",
+     "unpaid",
+     "during",
+     "while"
+    ]
+   },
+   {
+    "point": "Capitalization adds interest to balance",
+    "any": [
+     "capitaliz",
+     "capitalis",
+     "added",
+     "larger",
+     "bigger",
+     "principal"
+    ]
+   },
+   {
+    "point": "Larger balance means more interest",
+    "any": [
+     "24000",
+     "1200",
+     "owing",
+     "start",
+     "repayment",
+     "more"
+    ]
+   }
+  ],
+  "avoiding-scams": [
+   {
+    "point": "Pressure to act fast",
+    "any": [
+     "pressure",
+     "fast",
+     "rush",
+     "hurry",
+     "urgent",
+     "immediate"
+    ]
+   },
+   {
+    "point": "Guaranteed high returns",
+    "any": [
+     "guarante",
+     "promis",
+     "returns",
+     "high",
+     "good",
+     "unrealistic"
+    ]
+   },
+   {
+    "point": "Unusual payments or sharing codes",
+    "any": [
+     "gift",
+     "crypto",
+     "wire",
+     "codes",
+     "passwords",
+     "verification"
+    ]
+   },
+   {
+    "point": "Stop and verify via official number",
+    "any": [
+     "stop",
+     "contact",
+     "official",
+     "number",
+     "verify",
+     "doubt"
+    ]
+   }
+  ]
+ },
+ "field-pt": {
+  "prompt-basics": [
+   {
+    "point": "Role, task, context, format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format"
+    ]
+   },
+   {
+    "point": "Keep patient identifiers out",
+    "any": [
+     "identif",
+     "private",
+     "names",
+     "privacy",
+     "confiden",
+     "paste",
+     "record"
+    ]
+   },
+   {
+    "point": "Structure beats a vague request",
+    "any": [
+     "vague",
+     "structur",
+     "specific",
+     "review",
+     "draft",
+     "clear"
+    ]
+   }
+  ],
+  "pt-home-program": [
+   {
+    "point": "Draft handout from a general prompt",
+    "any": [
+     "draft",
+     "prompt",
+     "plain",
+     "general",
+     "reading",
+     "numbered"
+    ]
+   },
+   {
+    "point": "Remove names and identifiers first",
+    "any": [
+     "identif",
+     "names",
+     "remove",
+     "privacy",
+     "private",
+     "strip"
+    ]
+   },
+   {
+    "point": "Add missing guidance like stop signals",
+    "any": [
+     "guidance",
+     "stop",
+     "mild",
+     "tailor",
+     "individual",
+     "precaut",
+     "adds"
+    ]
+   },
+   {
+    "point": "Clinically review before giving patient",
+    "any": [
+     "review",
+     "clinical",
+     "check",
+     "verify",
+     "judg",
+     "training",
+     "fits"
+    ]
+   }
+  ],
+  "pt-summarize": [
+   {
+    "point": "Summaries can drop or invent details",
+    "any": [
+     "drop",
+     "invent",
+     "detail",
+     "leaves",
+     "omit",
+     "miss",
+     "accura"
+    ]
+   },
+   {
+    "point": "Read original paper to confirm",
+    "any": [
+     "original",
+     "paper",
+     "read",
+     "confirm",
+     "verify",
+     "open"
+    ]
+   },
+   {
+    "point": "Check sample size and follow-up",
+    "any": [
+     "sample",
+     "follow",
+     "population",
+     "intervention",
+     "comparison",
+     "length",
+     "small"
+    ]
+   }
+  ],
+  "pt-verify": [
+   {
+    "point": "AI can invent citations",
+    "any": [
+     "invent",
+     "fabricat",
+     "citation",
+     "fake",
+     "confident",
+     "wrong",
+     "hallucin"
+    ]
+   },
+   {
+    "point": "Check sources and guidelines yourself",
+    "any": [
+     "search",
+     "check",
+     "guideline",
+     "trusted",
+     "source",
+     "verify"
+    ]
+   },
+   {
+    "point": "Clinician remains professionally responsible",
+    "any": [
+     "responsib",
+     "judgment",
+     "professional",
+     "accountab",
+     "draft",
+     "exam"
+    ]
+   }
+  ],
+  "pt-current": [
+   {
+    "point": "Journals and clinical guidelines",
+    "any": [
+     "journal",
+     "guideline",
+     "peer",
+     "apta",
+     "literature",
+     "reading"
+    ]
+   },
+   {
+    "point": "Continuing education for licensure",
+    "any": [
+     "continuing",
+     "education",
+     "licens",
+     "board",
+     "state",
+     "hours"
+    ]
+   },
+   {
+    "point": "AI organizes reading, not replaces it",
+    "any": [
+     "organiz",
+     "organis",
+     "scan",
+     "plan",
+     "sort",
+     "topic",
+     "replace"
+    ]
+   }
+  ],
+  "pt-soap": [
+   {
+    "point": "Subjective: what patient reports",
+    "any": [
+     "subjective",
+     "reports",
+     "says",
+     "aches",
+     "symptom",
+     "complain",
+     "stairs"
+    ]
+   },
+   {
+    "point": "Objective: measurements and observations",
+    "any": [
+     "objective",
+     "measur",
+     "observ",
+     "range",
+     "strength",
+     "record"
+    ]
+   },
+   {
+    "point": "Assessment: clinical interpretation",
+    "any": [
+     "assessment",
+     "interpret",
+     "impression",
+     "diagnos",
+     "limited",
+     "weakness"
+    ]
+   },
+   {
+    "point": "Plan: next steps and follow-up",
+    "any": [
+     "plan",
+     "next",
+     "steps",
+     "follow",
+     "progress",
+     "exercises"
+    ]
+   }
+  ],
+  "pt-hipaa": [
+   {
+    "point": "Names, dates, contacts, record numbers",
+    "any": [
+     "names",
+     "dates",
+     "contact",
+     "record",
+     "number",
+     "birth"
+    ]
+   },
+   {
+    "point": "Removing identifiers is not guarantee",
+    "any": [
+     "guarantee",
+     "step",
+     "still",
+     "rare",
+     "condition",
+     "identif"
+    ]
+   },
+   {
+    "point": "Use only approved tools per policy",
+    "any": [
+     "approved",
+     "organiz",
+     "policy",
+     "tools",
+     "authoriz",
+     "protected"
+    ]
+   }
+  ],
+  "pt-outcomes": [
+   {
+    "point": "Measures track change over time",
+    "any": [
+     "track",
+     "change",
+     "repeat",
+     "baseline",
+     "later",
+     "progress",
+     "mobility"
+    ]
+   },
+   {
+    "point": "Berg and TUG assess balance",
+    "any": [
+     "berg",
+     "balance",
+     "timed",
+     "fall",
+     "older",
+     "risk"
+    ]
+   },
+   {
+    "point": "LEFS reports lower limb function",
+    "any": [
+     "lower",
+     "extremity",
+     "functional",
+     "limb",
+     "reported",
+     "legs"
+    ]
+   },
+   {
+    "point": "Clinician chooses and interprets score",
+    "any": [
+     "choose",
+     "interpret",
+     "depend",
+     "relevant",
+     "goals",
+     "patient",
+     "problem"
+    ]
+   }
+  ],
+  "pt-iterate": [
+   {
+    "point": "First AI answer is a draft",
+    "any": [
+     "draft",
+     "first",
+     "iterat",
+     "refine",
+     "improve",
+     "revis"
+    ]
+   },
+   {
+    "point": "Specific follow-ups state change wanted",
+    "any": [
+     "specific",
+     "length",
+     "format",
+     "audience",
+     "shorter",
+     "bullets",
+     "table"
+    ]
+   },
+   {
+    "point": "Vague feedback gives vague results",
+    "any": [
+     "vague",
+     "better",
+     "generic",
+     "unclear",
+     "guess",
+     "tell"
+    ]
+   }
+  ],
+  "pt-workflow": [
+   {
+    "point": "Role, task, context, format prompt",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "format",
+     "prompt"
+    ]
+   },
+   {
+    "point": "Keep identifiers and private data out",
+    "any": [
+     "identif",
+     "names",
+     "private",
+     "privacy",
+     "approved",
+     "data"
+    ]
+   },
+   {
+    "point": "Verify facts with trusted source",
+    "any": [
+     "verify",
+     "check",
+     "facts",
+     "source",
+     "trusted",
+     "accura"
+    ]
+   },
+   {
+    "point": "Clinician reviews, routine becomes habit",
+    "any": [
+     "review",
+     "clinician",
+     "habit",
+     "routine",
+     "automatic",
+     "checklist"
+    ]
+   }
+  ],
+  "pt-ai-hep-constraints": [
+   {
+    "point": "Role, task, context, constraints, format",
+    "any": [
+     "role",
+     "task",
+     "context",
+     "constraints",
+     "format"
+    ]
+   },
+   {
+    "point": "Constraints protect patient safety",
+    "any": [
+     "equipment",
+     "avoid",
+     "movements",
+     "protect",
+     "jumping",
+     "floor"
+    ]
+   },
+   {
+    "point": "AI does not know the patient",
+    "any": [
+     "know",
+     "examin",
+     "appropriate",
+     "decide",
+     "prescrib",
+     "edit"
+    ]
+   },
+   {
+    "point": "Ask AI to flag uncertainty; remove unsafe items",
+    "any": [
+     "flag",
+     "unsure",
+     "remove",
+     "swap",
+     "check",
+     "uncertain"
+    ]
+   }
+  ],
+  "pt-ai-reading-level": [
+   {
+    "point": "Plain language about sixth grade",
+    "any": [
+     "plain",
+     "reading",
+     "grade",
+     "jargon",
+     "simpl",
+     "everyday",
+     "shorten"
+    ]
+   },
+   {
+    "point": "Rewriting can change meaning",
+    "any": [
+     "meaning",
+     "chang",
+     "drop",
+     "caution",
+     "quietly",
+     "facts"
+    ]
+   },
+   {
+    "point": "Compare new version with original",
+    "any": [
+     "compar",
+     "original",
+     "confirm",
+     "match",
+     "check",
+     "against"
+    ]
+   },
+   {
+    "point": "Patient says it back",
+    "any": [
+     "teach",
+     "back",
+     "words",
+     "understand",
+     "comprehen"
+    ]
+   }
+  ],
+  "pt-ai-evidence-appraisal": [
+   {
+    "point": "AI turns question into PICO search terms",
+    "any": [
+     "pico",
+     "search",
+     "terms",
+     "population",
+     "intervention",
+     "synonym",
+     "outcome"
+    ]
+   },
+   {
+    "point": "AI offers appraisal checklist questions",
+    "any": [
+     "apprais",
+     "checklist",
+     "questions",
+     "sample",
+     "blinding",
+     "dropouts",
+     "randomiz"
+    ]
+   },
+   {
+    "point": "AI is not the evidence source",
+    "any": [
+     "invent",
+     "reference",
+     "fabricat",
+     "source",
+     "evidence",
+     "fake"
+    ]
+   },
+   {
+    "point": "You search PubMed and read papers",
+    "any": [
+     "pubmed",
+     "database",
+     "read",
+     "yourself",
+     "papers",
+     "trial"
+    ]
+   }
+  ],
+  "pt-ai-bias-transparency": [
+   {
+    "point": "Training data bias and gaps",
+    "any": [
+     "bias",
+     "gaps",
+     "represent",
+     "reflect",
+     "images",
+     "learn",
+     "skew"
+    ]
+   },
+   {
+    "point": "Cannot examine the individual patient",
+    "any": [
+     "individual",
+     "examin",
+     "know",
+     "limit",
+     "context",
+     "front"
+    ]
+   },
+   {
+    "point": "Be open about AI use per policy",
+    "any": [
+     "open",
+     "disclos",
+     "transparen",
+     "policy",
+     "assisted",
+     "organiz"
+    ]
+   },
+   {
+    "point": "Obligations stay with the clinician",
+    "any": [
+     "obligation",
+     "accountab",
+     "review",
+     "professional",
+     "responsib",
+     "transfer",
+     "checked"
+    ]
+   }
+  ],
+  "pt-ai-prompt-library": [
+   {
+    "point": "Reusable saved template",
+    "any": [
+     "template",
+     "reusable",
+     "repeat",
+     "saved",
+     "library",
+     "tested",
+     "collection"
+    ]
+   },
+   {
+    "point": "Blanks like audience, level, length",
+    "any": [
+     "blanks",
+     "fill",
+     "placeholder",
+     "topic",
+     "audience",
+     "length"
+    ]
+   },
+   {
+    "point": "No identifiers in templates",
+    "any": [
+     "identif",
+     "names",
+     "private",
+     "privacy",
+     "keep",
+     "patient"
+    ]
+   },
+   {
+    "point": "Review and retire prompts regularly",
+    "any": [
+     "review",
+     "retire",
+     "months",
+     "policy",
+     "updated",
+     "regular",
+     "works"
+    ]
+   }
+  ],
+  "pt-gait-phases": [
+   {
+    "point": "Stance and swing phases",
+    "any": [
+     "stance",
+     "swing",
+     "ground",
+     "contact",
+     "initial",
+     "terminal",
+     "phases"
+    ]
+   },
+   {
+    "point": "About 60 and 40 percent",
+    "any": [
+     "percent",
+     "sixty",
+     "forty",
+     "about",
+     "roughly",
+     "approx"
+    ]
+   },
+   {
+    "point": "Double support: both feet on ground",
+    "any": [
+     "double",
+     "support",
+     "both",
+     "feet",
+     "ground",
+     "periods"
+    ]
+   }
+  ],
+  "pt-mmt-grades": [
+   {
+    "point": "Grade 2: gravity eliminated",
+    "any": [
+     "eliminat",
+     "supported",
+     "gravity",
+     "range",
+     "without",
+     "horizontal"
+    ]
+   },
+   {
+    "point": "Grade 3: against gravity, no resistance",
+    "any": [
+     "against",
+     "gravity",
+     "alone",
+     "resistance",
+     "full",
+     "lift"
+    ]
+   },
+   {
+    "point": "Grade 4: moderate resistance",
+    "any": [
+     "moderate",
+     "resistance",
+     "holds",
+     "gives",
+     "strong",
+     "light"
+    ]
+   },
+   {
+    "point": "Grade 3 is key threshold",
+    "any": [
+     "threshold",
+     "limb",
+     "alone",
+     "against",
+     "crucial"
+    ]
+   }
+  ],
+  "pt-goniometry": [
+   {
+    "point": "Fulcrum on joint axis, arms aligned",
+    "any": [
+     "fulcrum",
+     "axis",
+     "center",
+     "stationary",
+     "moving",
+     "proximal",
+     "distal",
+     "align"
+    ]
+   },
+   {
+    "point": "Same landmarks, position, device",
+    "any": [
+     "same",
+     "landmark",
+     "position",
+     "device",
+     "consisten",
+     "repeat",
+     "comparable"
+    ]
+   },
+   {
+    "point": "Allow for measurement error",
+    "any": [
+     "error",
+     "vary",
+     "variab",
+     "degrees",
+     "several",
+     "convincing",
+     "allow"
+    ]
+   }
+  ],
+  "pt-icf-framework": [
+   {
+    "point": "Body function and structure impairments",
+    "any": [
+     "body",
+     "function",
+     "structure",
+     "impairment",
+     "strength",
+     "weakness"
+    ]
+   },
+   {
+    "point": "Activity limitations",
+    "any": [
+     "activit",
+     "stairs",
+     "difficult",
+     "tasks",
+     "limitation",
+     "climbing"
+    ]
+   },
+   {
+    "point": "Participation restrictions",
+    "any": [
+     "participat",
+     "family",
+     "event",
+     "restriction",
+     "social",
+     "community",
+     "situation"
+    ]
+   },
+   {
+    "point": "Environmental and personal factors",
+    "any": [
+     "environment",
+     "personal",
+     "factor",
+     "lift",
+     "building",
+     "barrier"
+    ]
+   }
+  ],
+  "pt-red-flags": [
+   {
+    "point": "Findings suggesting serious pathology",
+    "any": [
+     "serious",
+     "pathology",
+     "referral",
+     "concern",
+     "warning",
+     "sign",
+     "physician"
+    ]
+   },
+   {
+    "point": "Examples: weight loss, cancer, fever, saddle numbness",
+    "any": [
+     "weight",
+     "cancer",
+     "fever",
+     "constant",
+     "saddle",
+     "bladder",
+     "bowel",
+     "cauda"
+    ]
+   },
+   {
+    "point": "One flag alone is not diagnosis",
+    "any": [
+     "pattern",
+     "alone",
+     "together",
+     "context",
+     "diagnosis",
+     "combination"
+    ]
+   },
+   {
+    "point": "Document and refer through pathway",
+    "any": [
+     "refer",
+     "document",
+     "physician",
+     "pathway",
+     "scope",
+     "urgent",
+     "explain"
+    ]
+   }
+  ],
+  "pt-progressive-loading": [
+   {
+    "point": "Tissues adapt to imposed demands",
+    "any": [
+     "adapt",
+     "demand",
+     "specific",
+     "tissue",
+     "imposed"
+    ]
+   },
+   {
+    "point": "Gradually raise load or reps",
+    "any": [
+     "gradual",
+     "raise",
+     "load",
+     "repetit",
+     "speed",
+     "complex",
+     "overload"
+    ]
+   },
+   {
+    "point": "Change one variable at a time",
+    "any": [
+     "variable",
+     "tolerat",
+     "cause",
+     "single",
+     "isolat",
+     "time"
+    ]
+   },
+   {
+    "point": "Use response and recovery to guide",
+    "any": [
+     "recover",
+     "response",
+     "symptom",
+     "flare",
+     "paced",
+     "guide"
+    ]
+   }
+  ],
+  "pt-pain-science": [
+   {
+    "point": "Nociception detects potentially harmful stimuli",
+    "any": [
+     "nocicept",
+     "detect",
+     "harmful",
+     "stimuli",
+     "signal",
+     "danger"
+    ]
+   },
+   {
+    "point": "Pain is nervous system output",
+    "any": [
+     "output",
+     "nervous",
+     "brain",
+     "beliefs",
+     "mood",
+     "sleep",
+     "context",
+     "influenc"
+    ]
+   },
+   {
+    "point": "Pain does not match tissue damage",
+    "any": [
+     "match",
+     "damage",
+     "sensitiz",
+     "sensitis",
+     "volume",
+     "persistent",
+     "sensitive"
+    ]
+   },
+   {
+    "point": "Explain in non-threatening language",
+    "any": [
+     "plain",
+     "threaten",
+     "explain",
+     "safe",
+     "graded",
+     "language",
+     "reassur"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "day88",
+  "day": 88,
+  "theme": "Legacy",
+  "word": {
+    "term": "undermine",
+    "pos": "verb",
+    "definition": "To weaken something slowly or secretly, often from underneath.",
+    "example": "Constant interruptions can undermine a speaker's confidence."
+  },
+  "drill": {
+    "title": "Motivational talk",
+    "instructions": "Give a 75 second talk to encourage someone facing a hard challenge. Name the challenge, share one setback you survived, and finish with a clear first step.",
+    "seconds": 75
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Drawdown",
+    "explanation": "A drawdown is the fall from a high point to a later low point. If a price peaks at 50 and drops to 40, the drawdown is 10 / 50 = 20%. Bigger drops need bigger gains to recover: a 25% fall from 200 to 150 needs a 50 / 150, about 33%, gain. This is general education, not advice.",
+    "check": {
+      "question": "A price peaks at 50 and falls to 40. What is the drawdown?",
+      "options": [
+        "10%",
+        "40%",
+        "20%"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Ask where numbers come from",
+    "explanation": "A number without a source is only a guess. Ask AI which report, year and group the figure comes from, then open that source yourself. If it cannot name one, treat the number as unverified.",
+    "check": {
+      "question": "AI gives a statistic with no source. What is the best next step?",
+      "options": [
+        "Repeat it as fact",
+        "Delete the question",
+        "Ask for the source and check it"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 88 challenge",
+    "instructions": "In your motivational talk, say that doubt can undermine progress, and use a drawdown such as 50 down to 40 as a picture of a setback that you can recover from."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "day55",
+  "day": 55,
+  "theme": "Influence",
+  "word": {
+    "term": "integrity",
+    "pos": "n.",
+    "definition": "Honesty and strong moral principles.",
+    "example": "Her integrity made people trust her word."
+  },
+  "drill": {
+    "title": "Taking criticism",
+    "instructions": "Imagine someone says your presentation was too long. In 40 seconds, respond by thanking them, restating the point, and naming one change you will make.",
+    "seconds": 40
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Plate tectonics",
+    "explanation": "Earth's outer shell is broken into large moving pieces called tectonic plates. They drift a few centimeters a year, about as fast as fingernails grow. Where plates collide, pull apart or slide past each other, earthquakes and volcanoes are common.",
+    "check": {
+      "question": "About how fast do tectonic plates move?",
+      "options": [
+        "Several meters per day",
+        "Several kilometers per hour",
+        "A few centimeters per year"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Time blocking",
+    "explanation": "Time blocking means giving each task a set slot on your calendar instead of working from a loose list. Group demanding work into blocks and protect them from interruptions. For example, a 2 hour morning block for writing leaves the afternoon for email and meetings.",
+    "check": {
+      "question": "What is time blocking?",
+      "options": [
+        "Checking email every few minutes",
+        "Giving tasks set slots on your calendar",
+        "Stopping coworkers from messaging you"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 55 challenge",
+    "instructions": "Respond to the criticism \"you talk about science too fast\" in 50 seconds. Use the word integrity, and explain plate movement slowly, with one number, as proof you took the feedback."
+  }
+}

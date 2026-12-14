@@ -1,0 +1,48 @@
+{
+  "id": "day71",
+  "day": 71,
+  "theme": "Explaining",
+  "word": {
+    "term": "quantify",
+    "pos": "verb",
+    "definition": "To express or measure something as a number.",
+    "example": "She tried to quantify how much time the new tool saved each week."
+  },
+  "drill": {
+    "title": "Analogy builder",
+    "instructions": "Explain how the internet works using one analogy from everyday life, such as roads or mail. Keep it clear and simple.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Tip calculation",
+    "explanation": "To find a 15% tip, take 10% by moving the decimal one place, then add half of that. On a $48 bill, 10% is $4.80 and half of that is $2.40, so the tip is $7.20.",
+    "check": {
+      "question": "What is a 20% tip on a $35 bill?",
+      "options": [
+        "$5",
+        "$7",
+        "$9"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Anchoring",
+    "explanation": "The first number on the table pulls the rest of the talk toward it. If you sell a used bike and name $200 first, the final price usually lands closer to $200 than if you had opened at $120.",
+    "check": {
+      "question": "Why name a well researched number first?",
+      "options": [
+        "It ends the talk at once",
+        "It makes you look rude",
+        "It sets the reference point for the talk"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 71 challenge: Quantify the analogy",
+    "instructions": "Use the word quantify while explaining, with an analogy, why a 15% tip on a $48 bill is $7.20."
+  }
+}

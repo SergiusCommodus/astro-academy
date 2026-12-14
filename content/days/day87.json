@@ -1,0 +1,48 @@
+{
+  "id": "day87",
+  "day": 87,
+  "theme": "Legacy",
+  "word": {
+    "term": "yield",
+    "pos": "verb",
+    "definition": "To produce a result or return, or to give way to something stronger.",
+    "example": "The small garden will yield enough tomatoes for the whole street."
+  },
+  "drill": {
+    "title": "Introduce a guest",
+    "instructions": "Introduce a real or imaginary guest speaker in 30 seconds. Say who they are, one achievement, why the audience will care, and end by inviting them up.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Revenue versus profit",
+    "explanation": "Revenue is all the money coming in, and profit is what is left after costs. If a side business earns 1,000 dollars and spends 700, profit is 1,000 - 700 = 300. A simple budget lists expected revenue and each cost so you can see profit before you start.",
+    "check": {
+      "question": "Revenue is 800 dollars and costs are 650. What is the profit?",
+      "options": [
+        "$800",
+        "$150",
+        "$1,450"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Answer tough questions",
+    "explanation": "When someone asks a hard question, pause, restate it in a few words, then answer. If you do not know, say so and offer to find out. A calm honest answer builds more trust than a rushed guess.",
+    "check": {
+      "question": "What should you do if you do not know the answer?",
+      "options": [
+        "Make something up",
+        "Say so and offer to find out",
+        "Change the subject"
+      ],
+      "answer": 1
+    }
+  },
+  "combined": {
+    "title": "Day 87 challenge",
+    "instructions": "Introduce your guest as someone whose work will yield real results, and mention a business that turned 1,000 dollars of revenue into 300 dollars of profit."
+  }
+}

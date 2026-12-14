@@ -1,0 +1,48 @@
+{
+  "id": "day33",
+  "day": 33,
+  "theme": "Presence",
+  "word": {
+    "term": "convey",
+    "pos": "verb",
+    "definition": "To communicate an idea or feeling clearly to someone.",
+    "example": "A calm voice can convey confidence even when the news is hard."
+  },
+  "drill": {
+    "title": "Grounded stance",
+    "instructions": "Stand with feet shoulder width apart, weight even on both feet, shoulders relaxed, and arms loose. Speak for 30 seconds about your weekend plans without shifting your weight or crossing your arms.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "finance",
+    "title": "Emergency fund",
+    "explanation": "An emergency fund is cash kept for surprises like a car repair or lost income. A common goal is 3 to 6 months of essential expenses. If essentials cost 1,500 a month, then 3 months is 4,500.",
+    "check": {
+      "question": "Essentials cost 2,000 a month. How much is a 3 month emergency fund?",
+      "options": [
+        "2,003",
+        "5,000",
+        "6,000"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "business",
+    "title": "Call to action",
+    "explanation": "A call to action tells the audience the one next step to take, such as Book your free trial today. Without one, interested people drift away. Use a clear verb and one main action per message.",
+    "check": {
+      "question": "Which is the strongest call to action?",
+      "options": [
+        "Reserve your seat before Friday",
+        "We have been open for years",
+        "Our team is friendly"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 33 challenge",
+    "instructions": "Standing in your grounded stance, use the word convey in a 30 second call to action that asks listeners to start an emergency fund. Include the number for 3 months of 1,200 in essentials."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "day60",
+  "day": 60,
+  "theme": "Composure",
+  "word": {
+    "term": "harness",
+    "pos": "v.",
+    "definition": "To control and use something for a purpose.",
+    "example": "Engineers harness wind to produce electricity."
+  },
+  "drill": {
+    "title": "Thank and acknowledge",
+    "instructions": "Thank someone who helped you in 30 seconds. Name what they did, the effect it had, and how you will use it, without using the word \"just\".",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "math",
+    "title": "Sampling a population",
+    "explanation": "A sample is a smaller group chosen to represent a larger population. A random sample gives everyone an equal chance of being picked, so it is less biased. Surveying only gym members about exercise would give a skewed picture of a whole town.",
+    "check": {
+      "question": "Which sample best represents a whole town?",
+      "options": [
+        "People at the town gym",
+        "Residents chosen at random from the town list",
+        "Friends of the person running the survey"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Rewriting for a new audience",
+    "explanation": "The same facts can be explained differently to a child, a manager or an expert. Tell AI the audience, reading level and length, then compare the versions. Check that simplified text is still accurate.",
+    "check": {
+      "question": "What should you tell AI when rewriting a report for new readers?",
+      "options": [
+        "Only the topic",
+        "Nothing, it will guess",
+        "The audience, reading level and length"
+      ],
+      "answer": 2
+    }
+  },
+  "combined": {
+    "title": "Day 60 challenge",
+    "instructions": "Thank a teacher in 60 seconds for helping you learn. Use the word harness, and explain in one sentence why a random sample is a fair way to harness data."
+  }
+}

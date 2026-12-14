@@ -1,0 +1,48 @@
+{
+  "id": "day44",
+  "day": 44,
+  "theme": "Precision",
+  "word": {
+    "term": "gist",
+    "pos": "noun",
+    "definition": "The main point or general meaning of something.",
+    "example": "I missed the details, but I understood the gist of her talk."
+  },
+  "drill": {
+    "title": "Same and different",
+    "instructions": "Choose two similar things, such as trains and buses. Compare and contrast them in 75 seconds: two ways they are alike, two ways they differ, then say which you prefer and why.",
+    "seconds": 75
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "What an ETF is",
+    "explanation": "An ETF, or exchange traded fund, is a single fund that holds many investments, such as many stocks, in one package. You buy and sell its shares on a stock exchange during the day, like a share of one company. For example, one ETF share priced at $50 gives you a small slice of every holding inside the fund. This is general education, not advice.",
+    "check": {
+      "question": "What does a typical ETF hold?",
+      "options": [
+        "Only cash",
+        "Only one company's stock",
+        "A basket of many investments"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Research question first",
+    "explanation": "Before asking AI to help with research, write down a specific question and what a good answer must include. A vague prompt gets a vague answer. A sharp prompt also names the kind of sources you expect and asks for each one to be listed.",
+    "check": {
+      "question": "Which is the stronger research prompt?",
+      "options": [
+        "Summarize what three named studies say about remote work and productivity, and list each source",
+        "Tell me about work",
+        "Remote work"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 44 challenge",
+    "instructions": "Compare and contrast an ETF with a single company's share in 60 seconds. Use the word gist once, and finish with a one sentence gist a beginner could repeat."
+  }
+}

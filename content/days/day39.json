@@ -1,0 +1,48 @@
+{
+  "id": "day39",
+  "day": 39,
+  "theme": "Delivery",
+  "word": {
+    "term": "concede",
+    "pos": "verb",
+    "definition": "To admit that something is true or that the other side has a point.",
+    "example": "I concede that the first draft was too long."
+  },
+  "drill": {
+    "title": "Belly breath opening",
+    "instructions": "Before speaking, breathe in through your nose for 4 seconds with your belly expanding, then out through your mouth for 6 seconds. Repeat three times, then speak for 30 seconds on a topic you know well, taking a quiet breath at each pause.",
+    "seconds": 60
+  },
+  "concept": {
+    "subject": "science",
+    "title": "Lungs and breathing",
+    "explanation": "Air travels through the windpipe to tiny air sacs called alveoli. There oxygen passes into the blood and carbon dioxide passes out to be exhaled. The diaphragm, a dome shaped muscle under the lungs, pulls down to draw air in. A resting adult breathes about 12 to 20 times a minute.",
+    "check": {
+      "question": "Where does oxygen pass into the blood?",
+      "options": [
+        "Windpipe",
+        "Stomach",
+        "Alveoli"
+      ],
+      "answer": 2
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Prompt templates",
+    "explanation": "A prompt template is a reusable prompt with blanks, like Summarize [text] in [number] bullets for [audience]. It saves time and gives consistent results. Fill the blanks fresh each time and still check the output.",
+    "check": {
+      "question": "What is the main benefit of a prompt template?",
+      "options": [
+        "Reusable structure that gives consistent results",
+        "It guarantees no errors",
+        "It removes the need to read the output"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 39 challenge",
+    "instructions": "After your belly breath routine, give a 45 second talk where you concede one fair weakness of an AI summary. Explain how the diaphragm helps your voice carry, and breathe quietly at each pause."
+  }
+}

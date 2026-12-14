@@ -1,0 +1,48 @@
+{
+  "id": "day54",
+  "day": 54,
+  "theme": "Influence",
+  "word": {
+    "term": "hinder",
+    "pos": "v.",
+    "definition": "To make something slower or harder to do.",
+    "example": "Noisy rooms can hinder clear thinking."
+  },
+  "drill": {
+    "title": "Clarifying question drill",
+    "instructions": "Pretend a boss gives you a vague task, such as \"Make the report better.\" Ask three short clarifying questions about goal, audience and deadline in 30 seconds.",
+    "seconds": 30
+  },
+  "concept": {
+    "subject": "stock",
+    "title": "Market capitalization",
+    "explanation": "Market capitalization is the total market value of a company's shares: share price times number of shares. A company with 5 million shares priced at 40 dollars has a market cap of 200 million dollars. It measures a company's size, not whether the stock is cheap or expensive.",
+    "check": {
+      "question": "A company has 5 million shares priced at 40 dollars each. What is its market capitalization?",
+      "options": [
+        "45 million dollars",
+        "200 million dollars",
+        "8 million dollars"
+      ],
+      "answer": 1
+    }
+  },
+  "business": {
+    "kind": "ai",
+    "title": "Editing for concision with AI",
+    "explanation": "Paste your draft and ask AI to cut it by a third without losing the key points. Compare the result with the original, because AI sometimes drops a detail you needed. A 300 word draft cut by a third lands near 200 words.",
+    "check": {
+      "question": "A 450 word draft is cut by one third. About how many words remain?",
+      "options": [
+        "300",
+        "150",
+        "350"
+      ],
+      "answer": 0
+    }
+  },
+  "combined": {
+    "title": "Day 54 challenge",
+    "instructions": "Ask a clarifying question about what market cap means, then answer it yourself in 45 seconds. Use the word hinder, such as \"a vague question can hinder a good answer\"."
+  }
+}
