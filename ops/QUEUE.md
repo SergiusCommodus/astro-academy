@@ -270,3 +270,44 @@ do not rush past this loop to make it look fast.
       commit locally in small batches the whole way through
 - [x] Update ops/STATUS.md with what changed and any rough edges when this
       phase is done or time runs out
+
+## Phase 13: Full review, bug fixes, content read-through (George priority, Dec 15 2026 10:44)
+This phase is correctness and polish only, not new features. Go slow and
+be thorough, this is the pass that decides if it looks and reads like a
+finished, professional product.
+
+### Live motion review (resolve the two Phase 12 needs George items)
+- [ ] Open the app with the browser pane visible, not hidden, so animation
+      actually runs at real frame rate. Watch every transition, hover,
+      celebration and game interaction in real time, not frame-stepped
+- [ ] Fix anything that looks janky, too fast, too slow, or still like a
+      generic CSS transition now that it can be judged properly
+
+### Full content read-through, every track
+- [ ] Read every lesson in all 15 tracks end to end (not just the ones
+      flagged before): check for typos, grammar, awkward phrasing, and
+      internal consistency (an example should match its own explanation)
+- [ ] Resolve the specific unresolved fact items from Phase 12: third
+      molar eruption age range, the Berg Balance Scale cutoff of 45, and
+      the nerve root ranges that differed between textbooks; pick the most
+      commonly taught value, note which source you used
+- [ ] Re-check every track's worked examples and check-question answer
+      keys for correctness, the way the accounting AI-memo key error was
+      found in Phase 12; that was a real bug, assume there may be more
+- [ ] Check every diagram's labels and data against its lesson's own text
+
+### Full bug hunt
+- [ ] Click through every screen, every track, every game, and the
+      achievements/badges screen; open the browser console and fix any
+      error or warning you see, not just the ones that visibly break
+      something
+- [ ] Check every game for edge cases: finishing with a perfect score,
+      finishing with a zero score, restarting mid-game, and navigating
+      away mid-game
+- [ ] Re-run the full 375px mobile sweep on anything touched this phase
+
+### Final pass
+- [ ] Keep npm test and the content validator green after every batch,
+      commit locally in small batches
+- [ ] Update ops/STATUS.md with a clear list of what was fixed, and flag
+      anything you chose not to change with your reasoning

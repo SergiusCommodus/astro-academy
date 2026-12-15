@@ -96,3 +96,16 @@ professional. Do not stop for George's input on anything in Phase 12.
 The standing no-push order from Dec 13 2026 23:01 is still in effect and is
 not lifted by this order: commit locally only, no GitHub push, no pull
 request, no Actions trigger. Stop before any push and wait for George.
+
+## Current order, Dec 15 2026 10:44, from George directly
+George wants a full review: fix every bug, make sure everything looks
+polished and reads correctly, re-check all content. Work Phase 13 in
+ops/QUEUE.md top to bottom. Keep the browser pane visible this time for
+the motion review, a hidden pane throttles animation and cannot be judged
+in real time, that was the gap left in Phase 12. Treat this as a quality
+bar pass, not a race; it is fine if it takes a while. Do not stop for
+George's input on anything in Phase 13.
+
+The standing no-push order from Dec 13 2026 23:01 is still in effect and is
+not lifted by this order: commit locally only, no GitHub push, no pull
+request, no Actions trigger. Stop before any push and wait for George.
