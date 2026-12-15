@@ -124,8 +124,8 @@ function home() {
   const mode = state.mode, n = currentStreak(state), done = (state.completed || []).length, got = state.achievements || {};
   const earned = BADGES.filter(b => got[b.id]), next = BADGES.filter(b => !got[b.id]).map(b => ({ b, p: badgeProgress(b, state) })).sort((x, y) => y.p.have / y.p.need - x.p.have / x.p.need)[0];
   show(`<div class="card hero"><div class="eyebrow">${n ? `${n} day streak` : 'Welcome back'}</div><h2>How do you want to learn?</h2><p class="lead">Your call, you can switch any time.</p>
-    <button class="opt ${mode === 'habit' ? 'good' : ''}" data-mode="habit">${icon('daily', 'sm')} Daily habit<span class="meta">One short session a day, with a streak.</span></button>
-    <button class="opt ${mode === 'deep' ? 'good' : ''}" data-mode="deep">${icon('tracks', 'sm')} Dive in<span class="meta">Browse tracks and go deep.</span></button></div>
+    <button class="opt ${mode === 'habit' ? 'picked' : ''}" data-mode="habit">${icon('daily', 'sm')} Daily habit<span class="meta">One short session a day, with a streak.</span></button>
+    <button class="opt ${mode === 'deep' ? 'picked' : ''}" data-mode="deep">${icon('tracks', 'sm')} Dive in<span class="meta">Browse tracks and go deep.</span></button></div>
     <div class="card"><div class="step">Your progress</div><div class="tiles"><div class="tile"><b>${n}</b><span>Streak</span></div><div class="tile"><b>${done}</b><span>Sessions</span></div><div class="tile"><b>${lessonCount(state)}</b><span>Lessons</span></div></div>${weekStrip()}</div>
     <div class="card"><div class="step">Badges · ${earned.length} of ${BADGES.length}</div>${earned.length ? `<div class="shelf">${earned.slice(0, 8).map(b => `<span title="${esc(b.title)}">${badgeIcon(b)}</span>`).join('')}</div>` : '<p class="muted">Finish a session or a lesson to earn your first badge.</p>'}
     ${next ? `<p class="muted">Next: <strong style="color:var(--ink)">${esc(next.b.title)}</strong> · ${next.p.have} of ${next.p.need}</p>${barHtml((next.p.have / next.p.need) * 100, 0, 'mini')}` : '<p class="muted">Every badge earned. Legend.</p>'}
@@ -401,4 +401,5 @@ function done(day, answers) {
   setTimeout(() => safe(() => { const r = flame.getBoundingClientRect(); if (milestone) celebrate('streak', { from: { x: r.left + r.width / 2, y: r.top + r.height / 2 } }); else if (score === 2) celebrate('badge', { at: { x: r.left + r.width / 2, y: r.top + r.height / 2 } }); }), 500);
 }
 
+{ const r0 = evaluate(state); if (r0.fresh.length) { state = r0.state; save(localStorage, state); } } // existing progress earns its badges silently
 go(state.mode ? (state.mode === 'habit' ? 'daily' : 'tracks') : 'home');

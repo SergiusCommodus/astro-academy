@@ -49,11 +49,12 @@ export function playTimeline(container, sets, onDone, api = {}) {
         let startY = e.clientY; li.classList.add('drag');
         const move = ev => {
           li.style.transform = `translateY(${ev.clientY - startY}px)`;
-          const me = li.getBoundingClientRect(), mid = me.top + me.height / 2;
-          const prev = li.previousElementSibling, next = li.nextElementSibling;
-          const hop = sib => { const oldTop = li.getBoundingClientRect().top, before = tops(list); sib === prev ? list.insertBefore(li, prev) : list.insertBefore(next, li); startY += li.getBoundingClientRect().top - oldTop; li.style.transform = `translateY(${ev.clientY - startY}px)`; renumber(list); flip(list, before); };
-          if (prev) { const pr = prev.getBoundingClientRect(); if (mid < pr.top + pr.height / 2) hop(prev); }
-          if (next) { const nr = next.getBoundingClientRect(); if (mid > nr.top + nr.height / 2) hop(next); }
+          const ctr = el => { const r = el.getBoundingClientRect(); return r.top + r.height / 2; };
+          const hop = (sib, upward) => { const oldTop = li.getBoundingClientRect().top, before = tops(list); upward ? list.insertBefore(li, sib) : list.insertBefore(sib, li); startY += li.getBoundingClientRect().top - oldTop; li.style.transform = `translateY(${ev.clientY - startY}px)`; renumber(list); flip(list, before); };
+          for (let guard = 0; guard < 8; guard++) { // a fast drag can pass several rows in one event
+            const mid = ctr(li), prev = li.previousElementSibling, next = li.nextElementSibling;
+            if (prev && mid < ctr(prev)) hop(prev, true); else if (next && mid > ctr(next)) hop(next, false); else break;
+          }
         };
         const up = () => {
           grip.removeEventListener('pointermove', move); grip.removeEventListener('pointerup', up); grip.removeEventListener('pointercancel', up);
@@ -88,7 +89,7 @@ export function playTimeline(container, sets, onDone, api = {}) {
 export function playSprint(container, words, onDone, api = {}) {
   if (words.length < 4) { container.innerHTML = gameShell('Vocab sprint', 'Finish a few daily sessions to unlock the sprint.', ''); container.querySelector('#gquit').onclick = () => onDone(0); return; }
   let score = 0, streak = 0, asked = 0, right = 0, left = SPRINT_SECONDS, last = null, q = null, running = false, raf = 0, t0 = 0, alive = true, locked = false;
-  container.innerHTML = gameShell('Vocab sprint', `${SPRINT_SECONDS} seconds. Pick the word for the meaning or the sentence. Wrong answers cost ${WRONG_PENALTY}s.`, '<div class="timer" aria-hidden="true"><i id="tbar"></i></div><div id="stage"><button id="go">Start sprint</button></div>');
+  container.innerHTML = gameShell('Vocab sprint', `${SPRINT_SECONDS} seconds. Pick the word for the meaning or the sentence. Wrong answers cost ${WRONG_PENALTY}s.`, '<div class="timer" aria-hidden="true"><i id="tbar"></i></div><div id="stage" class="fast"><button id="go">Start sprint</button></div>');
   const stage = container.querySelector('#stage'), msg = container.querySelector('#gmsg'), stats = container.querySelector('#gstats'), bar = container.querySelector('#tbar'), timer = container.querySelector('.timer');
   const hud = bump => { stats.innerHTML = `<span>Score <b>${score}</b></span><span>Combo <b class="combo ${bump ? 'pulse' : ''}">x${comboMultiplier(streak)}</b></span><span>Time <b>${Math.ceil(left)}</b></span>`; };
   container.querySelector('#gquit').onclick = () => { alive = false; cancelAnimationFrame(raf); onDone(score); };
@@ -114,7 +115,7 @@ export function playSprint(container, words, onDone, api = {}) {
   container.querySelector('#go').onclick = () => { running = true; msg.textContent = 'Go!'; t0 = performance.now(); ask(); hud(); raf = requestAnimationFrame(tick); };
   function end() {
     running = false; alive = false; document.removeEventListener('keydown', key); const rec = api.record ? api.record(score) : {};
-    showResult(container, { title: 'Vocab sprint', score, max: Math.max(score, 400), rec, again: api.again, onDone, doneLabel: api.again ? 'Back to games' : 'Continue', lines: [`${right} of ${asked} right in ${SPRINT_SECONDS} seconds`] });
+    showResult(container, { title: 'Vocab sprint', score, max: Math.max(score, 250), rec, again: api.again, onDone, doneLabel: api.again ? 'Back to games' : 'Continue', lines: [`${right} of ${asked} right in ${SPRINT_SECONDS} seconds`] });
   }
   const observer = new MutationObserver(() => { if (!document.body.contains(container.firstElementChild) || !container.isConnected) { alive = false; cancelAnimationFrame(raf); document.removeEventListener('keydown', key); observer.disconnect(); } });
   observer.observe(container, { childList: true });
