@@ -13,11 +13,11 @@
       "check": {
         "question": "Which is NOT one of the four parts?",
         "options": [
-          "Role",
-          "Context",
-          "Password"
+          "Billing",
+          "Format",
+          "Context"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Physical therapists write handouts, summaries and notes all day, and a structured prompt turns a vague AI request into a draft that is quick to review.",
       "example": "Weak prompt: 'Write about knee exercises.' Strong prompt: 'Role: physical therapist. Task: draft a 5 step explanation of a straight leg raise. Context: adult beginner after a general knee strengthening referral. Format: numbered list, 6th grade reading level.' The strong version tells the AI who it is, what to produce, who it is for and how to shape it, and it contains no name, date or record number.",
@@ -64,9 +64,9 @@
       "check": {
         "question": "Before using AI on a patient handout you should...",
         "options": [
-          "Include the patient's name",
-          "Remove identifiers and review it clinically",
-          "Skip review"
+          "Add the patient's name, then trust the draft",
+          "Remove identifiers, then review clinically",
+          "Remove identifiers, then send it as is"
         ],
         "answer": 1
       },
@@ -129,11 +129,11 @@
       "check": {
         "question": "What should you do with an AI summary of a study that will change your practice?",
         "options": [
-          "Trust it fully",
-          "Read the original paper",
-          "Delete the paper"
+          "Ask the AI to summarize it again",
+          "Share the summary with your colleagues",
+          "Compare it with the original paper"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Clinicians rarely have time to read every paper, so a quick summary helps decide which studies deserve a close read before changing practice.",
       "example": "You paste a study abstract and ask: 'Summarize in 5 bullets for a busy colleague, listing population, intervention, comparison and main result.' The summary says the intervention 'significantly improved function' but leaves out that the sample was small and followed for a short time. A good follow-up is 'What were the sample size and follow-up length?', then you open the paper to confirm the answer.",
@@ -183,11 +183,11 @@
       "check": {
         "question": "Who is responsible for clinical content you give a patient?",
         "options": [
-          "The AI tool",
           "You, the clinician",
-          "Nobody"
+          "The AI company",
+          "The software vendor"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "A confident but wrong exercise progression or invented citation given to a patient can cause harm, and the clinician carries the responsibility.",
       "example": "AI drafts a progression plan and cites a study to support it. You search for the citation and cannot find it, so you treat it as possibly invented. You then check the progression criteria against a clinical practice guideline and your own examination findings, and you change the plan where they disagree.",
@@ -236,9 +236,9 @@
       "check": {
         "question": "Which source is most reliable for practice change?",
         "options": [
-          "A random social post",
+          "A viral post on social media",
           "Clinical practice guidelines",
-          "An AI chat with no sources"
+          "A single online user testimonial"
         ],
         "answer": 1
       },
@@ -353,11 +353,11 @@
       "check": {
         "question": "Which belongs in a prompt to a non-approved public AI tool?",
         "options": [
-          "The patient's full name and date of birth",
-          "A general question about progressing a rotator cuff program",
-          "A photo of the chart"
+          "The patient's contact details and a question",
+          "The patient's date of birth and full record number",
+          "A general question about rotator cuff progression"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "A privacy breach harms the patient and your organization, and casual use of public AI tools is an easy way to cause one.",
       "example": "Safe prompt: 'How can I progress a rotator cuff strengthening program for a general adult patient?' Unsafe prompt: one that includes the patient's full name, date of birth and record number from the chart. Even if you remove the name, details like dates and a rare condition might still identify someone, so you follow your organization's policy on approved tools.",
@@ -406,8 +406,8 @@
         "question": "Which is commonly used to assess balance?",
         "options": [
           "Berg Balance Scale",
-          "Body mass index",
-          "Visual analog pain scale only"
+          "Numeric pain scale",
+          "Body mass index"
         ],
         "answer": 0
       },
@@ -470,9 +470,9 @@
       "check": {
         "question": "Which follow-up is most likely to improve a weak answer?",
         "options": [
-          "Make it better",
-          "Rewrite it as 5 bullets for a beginner, with one example",
-          "Try again"
+          "Make it better and a lot more detailed",
+          "Shorten to 5 bullets with one example",
+          "Try again and be more helpful"
         ],
         "answer": 1
       },
@@ -523,11 +523,11 @@
       "check": {
         "question": "What makes an AI routine safe and repeatable?",
         "options": [
-          "A written checklist you follow every time",
-          "Using it only when rushed",
-          "Skipping verification when output looks polished"
+          "Trusting the tool once it seems accurate",
+          "Reusing prompts that contain patient names",
+          "A written checklist you follow every time"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Under time pressure it is easy to skip safeguards, and a short written checklist makes safe AI use a habit in a busy clinic.",
       "example": "A therapist keeps a card by their computer: 1) Role, task, context, format. 2) No names or identifiers. 3) Is this tool approved? 4) Check facts against a trusted source. 5) Review as the clinician before use. Before drafting a handout, they run through the card in under a minute.",
@@ -585,9 +585,9 @@
       "check": {
         "question": "Why add constraints such as equipment and movements to avoid to a program drafting prompt?",
         "options": [
-          "So the draft fits the situation you describe and is quicker for you to review",
-          "So the AI can decide what suits the patient",
-          "So you no longer need to review the draft"
+          "So the draft fits your situation and is quicker to review",
+          "So the AI can safely choose the exercises for the patient",
+          "So you can skip clinical review of the final draft"
         ],
         "answer": 0
       },
@@ -658,9 +658,9 @@
       "check": {
         "question": "After AI simplifies an explanation, what is the most important check?",
         "options": [
-          "That the text is as short as possible",
-          "That the meaning and safety cautions are unchanged",
-          "That the wording sounds impressive"
+          "That the sentences are as short as possible",
+          "That meaning and safety cautions are unchanged",
+          "That the reading level number looks low enough"
         ],
         "answer": 1
       },
@@ -726,9 +726,9 @@
       "check": {
         "question": "What is the safest way to use AI when looking for evidence?",
         "options": [
-          "Ask it for the best study and cite what it names",
-          "Ask it to summarize the field and skip the papers",
-          "Use it to build search terms and appraisal questions, then read the real papers"
+          "Ask it to name the best studies, then cite the references it gives",
+          "Ask it to summarize the field and then skip reading the papers",
+          "Build search terms and appraisal questions, then read real papers"
         ],
         "answer": 2
       },
@@ -802,9 +802,9 @@
       "check": {
         "question": "An AI drafted handout uses examples that suit only one kind of patient. What is the best response?",
         "options": [
-          "Adapt the content for your actual patients and follow your organization's disclosure policy",
-          "Give it out because the AI produced it",
-          "Stop using any written materials"
+          "Adapt it to your patients and follow disclosure policy",
+          "Hand it out unchanged since the AI wrote it so fluently",
+          "Use it as written and say nothing about using AI"
         ],
         "answer": 0
       },
@@ -872,9 +872,9 @@
       "check": {
         "question": "What belongs in a reusable prompt template?",
         "options": [
-          "A specific patient's name and diagnosis so it is ready to send",
-          "Role, task and format with blanks for audience and length, and no identifiers",
-          "The pasted text of a past patient note"
+          "A specific patient's name and diagnosis so it is ready to send fast",
+          "Role, task and format with blanks for audience, and no identifiers",
+          "The pasted text of a past patient note for realistic context"
         ],
         "answer": 1
       },
@@ -937,9 +937,9 @@
       "check": {
         "question": "In typical walking, which statement about the gait cycle is correct?",
         "options": [
-          "Stance and swing are exactly equal",
-          "Swing is the larger share of the cycle, about 60 percent",
-          "Stance is the larger share of the cycle, about 60 percent"
+          "Swing is the larger part, about 60 percent",
+          "Stance and swing each last about 50 percent",
+          "Stance is the larger part, about 60 percent"
         ],
         "answer": 2
       },
@@ -1094,11 +1094,11 @@
       "check": {
         "question": "Why use the same landmarks and position at every measurement?",
         "options": [
-          "To make the numbers look larger",
-          "So a change in the number reflects a change in the patient and not in your method",
-          "Because the goniometer will not work otherwise"
+          "So a change in the number reflects a change in the patient",
+          "So active and passive range come out exactly the same",
+          "So the reading matches the patient's true angle exactly every time"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Reliable range of motion numbers let you show real change over time, and sloppy technique can make a patient seem better or worse when nothing has changed.",
       "example": "At the first visit you measure active knee flexion in supine at 105 degrees, using the greater trochanter, the lateral knee joint line and the lateral malleolus as landmarks. Two weeks later you use the same landmarks and position and record 118 degrees, a gain of 13 degrees. Because repeat goniometric measures commonly vary by several degrees, a gain of this size is more convincing than a gain of 2 or 3.",
@@ -1161,11 +1161,11 @@
       "check": {
         "question": "A patient cannot attend a weekly community class because the venue has no step free entrance. Which ICF idea does this best illustrate?",
         "options": [
-          "A personal factor only",
-          "A body structure impairment only",
-          "A participation restriction influenced by an environmental factor"
+          "A body structure impairment shaped by a personal factor",
+          "A participation restriction from an environmental factor",
+          "An activity limitation with no environmental influence"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Using a framework that spans body, activity, participation and context helps you set goals that matter to the person and not only to the diagnosis.",
       "example": "A patient with knee weakness has reduced quadriceps strength (body function) and difficulty climbing stairs (activity). They no longer attend a family event on the second floor of a building (participation), and the building has no lift (environment). Their goal becomes reaching the second floor with a rail, and your plan targets both strength and a practical strategy.",
@@ -1235,11 +1235,11 @@
       "check": {
         "question": "A patient with back pain reports new saddle numbness and difficulty controlling the bladder. What is the appropriate response?",
         "options": [
-          "Treat it as an urgent concern and arrange immediate medical referral",
-          "Ask the patient to monitor it for a few days",
-          "Continue the usual exercise plan and recheck next week"
+          "Ask the patient to monitor it and report back in a week",
+          "Continue the usual exercise plan and recheck next week",
+          "Treat it as urgent and arrange medical referral at once"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Most musculoskeletal complaints are not serious, but missing the few that are can cause lasting harm, so screening and timely referral are core safety skills.",
       "example": "A patient with several weeks of low back pain mentions that the pain wakes them nightly and does not change with position, and that they have lost weight without trying. Neither finding proves anything alone, but together they raise concern. You document what you found, explain it to the patient and send a referral to their physician under your clinic's pathway, instead of progressing the exercises.",
@@ -1302,11 +1302,11 @@
       "check": {
         "question": "Why change one training variable at a time when progressing a program?",
         "options": [
-          "It makes the program look simpler on paper",
-          "It lets you attribute a poor response to a specific change and adjust",
-          "It guarantees that the patient will improve"
+          "It lets you link a poor response to one specific change",
+          "It makes the program quicker to write on the handout",
+          "It guarantees that the patient will not have a flare up"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Careful progression gives tissue enough challenge to adapt without overshooting, and changing one variable at a time keeps the patient's response interpretable.",
       "example": "A patient performs a sit to stand from a standard chair comfortably and with good control. Rather than changing everything, you raise only the demand, for example by lowering the seat height, and keep repetitions the same. At the next visit the patient reports tolerating it, so you consider the next change. If symptoms had flared, you would know the seat height was the likely cause.",
@@ -1374,11 +1374,11 @@
       "check": {
         "question": "Which statement best reflects current pain science?",
         "options": [
-          "Pain is only a psychological experience",
-          "Pain level always equals the amount of tissue damage",
-          "Pain is influenced by many factors, so it does not always match tissue damage"
+          "Pain mainly reflects the degree of tissue damage present",
+          "Pain has many influences, so it need not match tissue damage",
+          "Pain is mostly a psychological experience, not a physical one"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "How you explain pain affects how patients feel about moving, and an accurate, reassuring message supports recovery while an alarming one can add fear.",
       "example": "A patient with long standing back pain believes that every twinge means the spine is being damaged, so they avoid bending. You explain in plain words that the nervous system can turn up the volume on pain signals, and that gentle graded movement is safe and helps it turn down. You then agree a small first goal, such as bending to reach a low shelf, and review how it felt.",
@@ -1442,10 +1442,10 @@
         "question": "What must happen before an AI scribe draft becomes part of the record?",
         "options": [
           "It is filed automatically if it looks complete",
-          "The treating clinician reviews, corrects and signs it",
-          "The patient signs it in place of the clinician"
+          "The patient signs it in place of the clinician",
+          "The clinician reviews, corrects and signs it"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "A scribe can save documentation time, but patients must know about it and agree, and only the clinician's review keeps errors out of the record.",
       "example": "Sample prompt: 'Role: clinic communication assistant. Task: write a 3 sentence script asking permission to use an approved AI scribe. Context: outpatient clinic, the patient may decline with no effect on care. Format: spoken script at a 6th grade reading level.' You edit it to match clinic policy and ask each patient before recording. After the visit you check the draft note, fix a wrong side and only then sign.",
@@ -1507,11 +1507,11 @@
       "check": {
         "question": "An AI summary says a guideline 'recommends' an intervention. What should you confirm in the source?",
         "options": [
-          "Nothing, because the word recommends is clear",
-          "That the summary is short enough to share",
-          "The strength of the recommendation, the evidence quality and the population it covers"
+          "Recommendation strength, evidence quality and population",
+          "Nothing, because the word recommends is already clear enough",
+          "That the summary is short enough to share with a colleague"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "A recommendation's grade and population decide whether it applies to your patient, and a quick summary can lose both without warning.",
       "example": "Sample prompt: 'Role: clinical librarian. Task: list each recommendation in the guideline text below with its grade. Context: adults with chronic neck pain, guideline text pasted below. Format: table with recommendation, grade, population and exclusions.' In this made up example the reply calls exercise 'recommended', but the table shows a weak grade and a limited population. You confirm both details in the guideline before using them.",
@@ -1568,11 +1568,11 @@
       "check": {
         "question": "Which instruction best improves an AI script for a patient discouraged by slow progress?",
         "options": [
-          "Ask for a warm, plain language tone with no outcome promises and one open question inviting concerns",
-          "Ask it to guarantee full recovery so the patient feels motivated",
-          "Ask for technical terms so the message sounds authoritative"
+          "A confident tone that guarantees full recovery to motivate",
+          "Warm plain tone, no outcome promises, one open question",
+          "Technical terms and statistics so it sounds authoritative"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "How you speak about slow progress affects trust and adherence, and AI can draft a starting point while you supply honesty and warmth.",
       "example": "Sample prompt: 'Role: physical therapist. Task: write a 4 sentence script for a patient who feels discouraged because progress has slowed. Context: adult, several weeks into a general strengthening program, no outcome promises. Format: spoken words, 6th grade reading level, end with one open question.' The draft says 'you will be fully recovered soon', so you remove that line and replace it with an honest statement that progress varies.",
@@ -1625,11 +1625,11 @@
       "check": {
         "question": "Which check belongs in validating an AI exercise draft?",
         "options": [
-          "Whether the draft is long enough to look thorough",
-          "Whether each exercise matches the examination findings, precautions and setting",
-          "Whether the AI states that the exercises are safe"
+          "Whether the draft is long and detailed enough to look thorough",
+          "Whether the AI states confidently that the exercises are safe",
+          "Whether each exercise fits findings, precautions and setting"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "AI does not know your patient, so a confident exercise list can include moves that are unsafe or impractical until you check each one.",
       "example": "Sample prompt: 'Role: physical therapist reviewer. Task: list possible errors or risks in the exercise draft below. Context: adult with general hip weakness, home setting, chair only, draft pasted below. Format: table with exercise, concern and what to verify.' The table flags a cue that says to arch the back, and you rewrite it. You then check every exercise against your examination before it reaches the patient.",
@@ -1692,11 +1692,11 @@
       "check": {
         "question": "A patient sways far more with eyes closed than with eyes open in a narrow stance. What does this suggest?",
         "options": [
+          "Heavy reliance on vision, so other inputs need examining",
           "Balance is normal and no further screening is needed",
-          "The visual system alone is the cause of the problem",
-          "Heavy reliance on vision, so the other balance inputs need further examination"
+          "The vision input is damaged while the other inputs are normal"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Dizziness and imbalance have many causes, and a structured screen helps you choose the right testing and spot the few cases that need urgent medical care.",
       "example": "A patient reports brief spinning when rolling over in bed, with no weakness or speech change. In tandem stance they hold steady with eyes open but step out within seconds with eyes closed. You note the reliance on vision, record the head position trigger, and plan positional testing within your scope. Had they reported sudden severe dizziness with double vision, you would refer urgently.",
@@ -1750,11 +1750,11 @@
       "check": {
         "question": "Why combine a Berg or TUG score with history and examination?",
         "options": [
-          "Because one score is a guide and does not alone predict whether an individual will fall",
-          "Because these tests are never valid",
-          "Because the scores cannot be repeated"
+          "Because the cutoffs apply the same way to every population",
+          "Because one score guides but cannot alone predict who will fall",
+          "Because these tests only work when repeated within the same day"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Standard balance and mobility tests give comparable numbers, but their cutoffs are population guides, so the score informs your judgment and does not replace it.",
       "example": "At intake an older adult completes the TUG in 15 seconds and scores 41 of 56 on the Berg, below the commonly cited Berg cutoff of 45. You record the chair height, the walking aid and the instructions used so the same conditions apply at reassessment. Four weeks later the TUG is 11 seconds, and you combine this with the patient's report of fewer near falls.",
@@ -1806,11 +1806,11 @@
       "check": {
         "question": "During passive movement the patient asks you to stop because of severe pain before you feel any tissue resistance. How is this best described?",
         "options": [
-          "A normal bony end feel",
-          "An empty end feel that calls for careful further examination",
-          "A normal capsular end feel"
+          "A normal bony end feel that stops the movement abruptly",
+          "A normal capsular end feel with a firm slight give",
+          "An empty end feel that calls for further examination"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "The quality of the stop tells you what is limiting movement, so end feel guides your clinical reasoning beyond the angle alone.",
       "example": "You passively extend a patient's elbow and it stops abruptly and hard, which is a normal bony end feel. Passive knee flexion in the same patient ends in a soft stop as the calf meets the thigh, a normal soft tissue approximation. Shoulder lateral rotation ends with a firm stretch with slight give, a capsular feel, and you record the angle and the end feel for each.",
@@ -1861,11 +1861,11 @@
       "check": {
         "question": "A test has high specificity. What does a positive result most usefully tell you?",
         "options": [
-          "Nothing, because specificity only matters for negative results",
-          "It rules the condition out",
-          "It helps rule the condition in, because few people without it test positive"
+          "It helps rule the condition in, since few without it test positive",
+          "Nothing, because specificity only matters when the result is negative",
+          "It helps rule the condition out, since few with it test negative"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Knowing what a test can and cannot rule in or out stops you from over trusting one positive or negative result.",
       "example": "In a made up group, a test is positive in 90 of 100 people who have the condition and negative in 60 of 100 who do not, so sensitivity is 90 percent and specificity is 60 percent. A negative result is quite helpful for ruling the condition out, but a positive result is weak evidence because 40 of the 100 people without the condition also test positive. You therefore combine it with the history and other findings.",
@@ -1930,11 +1930,11 @@
       "check": {
         "question": "Which statement about the remodeling phase is correct?",
         "options": [
-          "Collagen reorganizes and strengthens over months in response to appropriate load",
-          "Collagen is fully mature within a few days",
-          "All loading should be avoided until it ends"
+          "Collagen is fully mature within about a week after the injury",
+          "Collagen matures and aligns over months with appropriate load",
+          "All loading is avoided until the whole phase has fully ended"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Knowing which phase a tissue is in tells you how much demand it can tolerate, so you avoid both overloading early and under loading later.",
       "example": "Three weeks after a tendon injury, a patient is in the proliferative phase, with new collagen that is disorganized and weaker than mature tendon. You keep to controlled, protocol guided loading and avoid heavy resistance. As remodeling progresses over the coming months, you plan to raise the demand step by step.",
@@ -2007,11 +2007,11 @@
       "check": {
         "question": "A wound shows spreading redness, warmth, new drainage and a fever. What is the best response?",
         "options": [
-          "Continue as planned and recheck next week",
-          "Document the findings and report promptly through your referral pathway",
-          "Apply a thicker dressing and wait"
+          "Continue the plan as written and recheck again next week",
+          "Apply a thicker dressing and wait to see if it settles",
+          "Document it and report promptly via your referral pathway"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Wounds heal in a predictable order, so measuring change and spotting infection early lets you act before a small problem becomes a serious one.",
       "example": "An older adult on bed rest has a heel pressure injury measuring 3.0 cm by 2.0 cm. You float the heel by placing a pillow under the calf so no pressure sits on it, and you teach repositioning. Two weeks later it measures 2.0 cm by 1.5 cm with no new redness, warmth or drainage, so you document the improvement and continue the plan.",
@@ -2077,11 +2077,11 @@
       "check": {
         "question": "A patient has a painful left hip. Which hand should hold a single point cane?",
         "options": [
-          "Either hand, because it makes no difference",
-          "The left hand, on the painful side",
-          "The right hand, opposite the painful side"
+          "The right hand, opposite the painful side",
+          "The left hand, on the same side as the hip",
+          "Either hand, whichever the patient prefers"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "A badly fitted aid can add strain, reduce stability or injure nerves, and a quick fit check makes the device help and not harm.",
       "example": "A patient stands in their usual shoes with arms relaxed, and the floor to wrist crease height is about 85 cm, so you set the cane handle to about 85 cm. When they grip it the elbow bends about 25 degrees, which is in the usual range. Because their left hip is painful, you teach them to hold the cane in the right hand and move it with the left leg.",
@@ -2143,11 +2143,11 @@
       "check": {
         "question": "A patient taking a beta blocker shows only a small heart rate rise with effort. Why also use perceived exertion?",
         "options": [
-          "Medicine can blunt the heart rate response, so heart rate alone may understate effort",
-          "Heart rate is never useful in rehabilitation",
-          "Rating scales measure blood pressure directly"
+          "Heart rate rises too much on a beta blocker so it overstates effort",
+          "Medicine can blunt heart rate, so heart rate may understate effort",
+          "Rating scales replace the need to monitor symptoms or vital signs"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Exercise stresses the heart and lungs, and checking limits and warning signs lets you keep activity within what the medical team has judged safe.",
       "example": "Before a hallway walk, you record resting blood pressure, heart rate and oxygen saturation and confirm the limits set by the medical team. Partway through, the patient cannot speak a full sentence and rates breathlessness 8 out of 10. You stop, seat them, recheck vital signs and report the event according to policy.",
@@ -2202,10 +2202,10 @@
         "question": "Which observation best shows motor learning and not just good performance in one session?",
         "options": [
           "The skill looks best while the therapist gives constant cues",
-          "The skill is retained and transfers after a break, without constant cueing",
-          "The patient completed the most repetitions"
+          "The patient completed the most repetitions in a single session",
+          "The skill is retained and transfers after a break without cues"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Skills that only work with your constant cueing will not hold at home, so designing practice for retention gives more lasting gains.",
       "example": "A patient practicing sit to stand does well in clinic with constant verbal cues, but the next day without cues the knees collapse inward. You switch to giving feedback after only some attempts, vary the chair height between sets, and cue an external goal such as 'push the floor away'. At the next visit you test the skill with no cues to check retention.",
@@ -2261,11 +2261,11 @@
       "check": {
         "question": "Which practice best fits neuroplasticity principles after a stroke?",
         "options": [
-          "A few very easy movements to avoid any fatigue",
-          "Passive movement by the therapist only",
-          "Repeated, challenging, task specific practice that matters to the patient"
+          "Repeated, challenging, task specific, meaningful practice",
+          "A few very easy movements per session to avoid fatigue",
+          "Passive movement done by the therapist with no patient effort"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Understanding that the nervous system adapts to what is practiced helps you design therapy that drives recovery and not just maintains comfort.",
       "example": "A patient three weeks after stroke has started eating with only the stronger hand. You set a goal of drinking from a cup with the weaker hand, practice the real task many times each session at a level that is hard but achievable, and raise the difficulty gradually. Because drinking their morning tea matters to them, they stay engaged.",

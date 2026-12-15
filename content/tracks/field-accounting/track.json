@@ -13,11 +13,11 @@
       "check": {
         "question": "Which is NOT one of the four parts?",
         "options": [
-          "Role",
-          "Context",
-          "Password"
+          "Format",
+          "Tone",
+          "Context"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Accountants explain technical rules to clients and colleagues all day, and a structured prompt turns a generic AI answer into a usable first draft.",
       "example": "Weak: 'Explain depreciation.' Strong: 'Role: staff accountant. Task: explain straight-line depreciation. Context: the client is a landscaper who bought a $12,000 mower with a 5-year life and no salvage value. Format: 4 sentences, then one line showing the yearly expense.' The strong version should give $12,000 / 5 = $2,400 a year, which you still check yourself.",
@@ -118,9 +118,9 @@
       "check": {
         "question": "For a tax rule summary from AI you should...",
         "options": [
-          "Apply it directly",
+          "Use it if it sounds confident",
           "Check the primary source",
-          "Skip checking"
+          "Ask the AI to double check it"
         ],
         "answer": 1
       },
@@ -167,11 +167,11 @@
       "check": {
         "question": "AI gives a total. You should...",
         "options": [
-          "Trust it",
           "Recompute and reconcile it",
-          "Round it"
+          "Accept it if the digits look right",
+          "Ask AI to confirm its own total"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "A wrong number or a rule that does not exist in a client deliverable is a professional liability, however confident the AI sounded.",
       "example": "You ask AI for 7.5% of $48,200 and it says $3,651. You recompute: 48,200 x 0.075 = $3,615, so the digits were transposed. Later it cites a code section for a deduction rule, so you search the current code or standard to confirm that the section exists and says what the AI claimed.",
@@ -218,11 +218,11 @@
       "check": {
         "question": "Where should a rule be confirmed?",
         "options": [
+          "What the AI tool recalls from training",
           "The current official standard or code",
-          "AI memory",
-          "Old class notes"
+          "Your notes from an earlier class"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Standards and tax rules change every year, and falling behind affects both your clients and your continuing education requirements.",
       "example": "Ask: 'Role: study coach. Task: build a 4-week plan of 30 minutes a week for staying current on accounting standard updates. Format: a table of week, topic and the official source type to read.' The plan is only a schedule. Each week you read the actual update from the standard setter, tax authority or professional body, not the AI's version.",
@@ -326,11 +326,11 @@
       "check": {
         "question": "After AI flags a possible duplicate entry you should...",
         "options": [
-          "Delete it immediately",
-          "Verify it against the source documents",
-          "Ignore it"
+          "Delete it from the ledger right away",
+          "Report it as suspected fraud now",
+          "Check it against source documents"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Reconciliations catch errors, fraud and timing gaps before they reach financial statements, and every unexplained difference is a question a reviewer will ask.",
       "example": "The bank statement shows $10,450 and the ledger shows $10,730. Subtract an outstanding check of $250 and add a deposit in transit of $500 to the bank side: $10,700. Subtract an unrecorded $30 bank fee from the ledger: $10,700. Both sides now agree. AI can flag a duplicate or a round-number outlier to look at, but you confirm each item against the source documents.",
@@ -385,11 +385,11 @@
       "check": {
         "question": "Work papers should let a reviewer...",
         "options": [
-          "Guess your reasoning",
           "Follow what you did and why",
-          "Skip the source documents"
+          "See only the final conclusion",
+          "Redo the work from scratch"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Reviewers, auditors and your future self need to follow what you did, and work that cannot be traced is hard to defend.",
       "example": "A weak note says 'Cash looks fine.' A strong work paper line says: 'Bank reconciliation, prepared by initials, source: bank statement and ledger, reconciling items agreed to the statement, conclusion: no unexplained difference. AI was used to draft the explanation of reconciling items; I verified each against source documents.' A reviewer can now retrace every step.",
@@ -441,11 +441,11 @@
       "check": {
         "question": "Which follow-up is most likely to improve a weak answer?",
         "options": [
-          "Make it better",
-          "Rewrite it as 5 bullets for a beginner, with one example",
-          "Try again"
+          "Make it more thorough and professional",
+          "Try again and give a much better answer",
+          "Cut it to 5 bullets with one example"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Accountants rarely get the right explanation on the first try, and specific follow-ups are faster than rewriting from scratch.",
       "example": "AI gives a long explanation of accruals. Weak follow-up: 'Make it better.' Strong follow-up: 'Cut it to 4 sentences and add one example of a $1,200 December utility bill that is paid in January.' The second version targets length and content, so the next draft is much closer to usable.",
@@ -490,11 +490,11 @@
       "check": {
         "question": "What makes an AI routine safe and repeatable?",
         "options": [
-          "A written checklist you follow every time",
-          "Using it only when rushed",
-          "Skipping verification when output looks polished"
+          "Reusing the same prompt without review",
+          "Checking only the numbers that look odd",
+          "A written checklist you follow every time"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "A written routine keeps busy-season shortcuts from becoming confidentiality or accuracy mistakes.",
       "example": "A sample checklist: 1) Write role, task, context and format. 2) Remove names, tax IDs and ledger data. 3) Use only firm-approved tools. 4) Recompute every number the AI gives. 5) Confirm each rule in the current standard or code. 6) Note in the work paper how AI was used. Keep it on one page next to your desk.",
@@ -551,11 +551,11 @@
       "check": {
         "question": "AI flags one payment as unusual. What is the right next step?",
         "options": [
-          "Trace it to the invoice and source record, then decide",
           "Record it as an error and adjust the ledger",
-          "Ignore it because AI flags are usually wrong"
+          "Trace it to the source record, then decide",
+          "Escalate it as fraud before looking further"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Anomaly screening saves hours of manual scanning, but only source documents can show whether a flagged item is actually an error.",
       "example": "Sample prompt: 'Role: staff accountant. Task: flag unusual items. Context: anonymized vendor payments in dollars: 1200, 1200, 980, 14500, 1150, with vendor codes only. Format: a table of flagged items with one-line reasons, no conclusions.' The median is 1,200, so 14,500 is about 12 times typical, and the two 1,200 payments may be a duplicate. You then pull the invoices to check.",
@@ -623,11 +623,11 @@
       "check": {
         "question": "Which input gives the safest, most useful draft of a client letter?",
         "options": [
+          "Your notes plus audience, tone and checked figures",
           "A request to write a letter about the client's year end",
-          "The full client file pasted in for the AI to sort out",
-          "Your notes, with the audience, tone and checked figures stated"
+          "The full client file pasted in for the AI to sort out"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Drafting is the most common AI use in practice, and good inputs save editing time while keeping errors and confidentiality problems out of the letter.",
       "example": "Sample prompt: 'Role: senior accountant writing to a small business owner. Task: draft a 150 word letter explaining that the quarterly bookkeeping review found $2,400 of expenses missing receipts. Context: the figure is verified; use a friendly, plain tone; no client name. Format: greeting, two short paragraphs, a request to send receipts by the 15th.' You then confirm the $2,400 against your workpaper before sending.",
@@ -688,11 +688,11 @@
       "check": {
         "question": "An AI summary says a standard requires a specific disclosure. What should you do before relying on it?",
         "options": [
-          "Rely on it, because summaries are built from the standard",
-          "Ask the AI again and trust it if the answer matches",
-          "Find that requirement in the official text and confirm the wording"
+          "Rely on it, since it was built from the standard",
+          "Confirm the requirement in the official text",
+          "Ask the AI again and trust matching answers"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Standards drive what you advise, and a confident but wrong summary can slip into work papers unless you verify it against the official text.",
       "example": "Sample prompt: 'Role: technical accounting reviewer. Task: outline the main requirements of the lease guidance I paste below. Context: I will check your work against the text. Format: 6 bullets, each with the paragraph number it came from.' If the AI returns 6 bullets, you open the source and confirm all 6 paragraph numbers; one that cannot be found gets rejected.",
@@ -815,11 +815,11 @@
       "check": {
         "question": "Which AI output deserves the most careful review?",
         "options": [
-          "Ideas for a meeting agenda",
-          "A calculated figure that will appear in a client report",
-          "A rewritten email with a friendlier tone"
+          "A brainstormed list of client questions",
+          "A friendlier rewrite of a client email",
+          "A figure going into a client report"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Spending the same effort on every output wastes time on trivial items and may leave too little for the figures and rules that can actually cause harm.",
       "example": "Suppose your team sets three tiers: Tier 1 (brainstorming) needs a quick read, Tier 2 (client emails) needs a full read by the author, and Tier 3 (figures, rules, anything filed) needs source checks plus a second reviewer. An AI computed a $48,000 accrual for a report, so it is Tier 3 and a reviewer recomputes it from the contract before it goes out.",
@@ -1286,11 +1286,11 @@
       "check": {
         "question": "Which setup best reflects segregation of duties in paying vendors?",
         "options": [
-          "The same clerk adds vendors, enters invoices, and prints checks",
-          "One manager does every step so responsibility is clear",
-          "Different people set up vendors, enter invoices, and approve payments"
+          "Different people add vendors, enter bills, and approve payments",
+          "The same clerk adds vendors, enters invoices, and signs the checks",
+          "One trusted manager does every step so responsibility is clear"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Weak separation of duties is a common reason small errors and improper payments go unnoticed, and spotting it is part of reviewing any process.",
       "example": "A clerk can add a vendor, enter a $4,800 invoice for that vendor and print the check, so a fake invoice could pass unseen. The fix is to have one person manage vendor setup, a second enter invoices, and a manager approve payments over a set limit, such as $1,000. Now a $4,800 payment needs at least three separate people.",
@@ -1360,7 +1360,7 @@
         "options": [
           "It is immaterial because it is below the threshold",
           "It may still be material because of its nature",
-          "It is only material if the client agrees"
+          "It can stay uncorrected if the client prefers that"
         ],
         "answer": 1
       },
@@ -1427,11 +1427,11 @@
       "check": {
         "question": "A trial balance is in balance. What does that show?",
         "options": [
-          "Every entry is correct",
-          "The financial statements are free of fraud",
-          "Total debits equal total credits, but some errors could remain"
+          "Debits equal credits, but errors could remain",
+          "Every entry was posted to the correct account",
+          "The financial statements are free of fraud"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Knowing what a balanced trial balance does and does not prove helps you hunt errors efficiently and avoid false comfort.",
       "example": "Debits total $125,400 and credits total $124,500, a difference of $900. Since 900 / 9 = 100, a transposition is likely. Scanning for 5,400 versus 4,500, which differ by 900, finds the slip: a $5,400 credit was posted as $4,500.",
@@ -1492,11 +1492,11 @@
       "check": {
         "question": "A customer pays upfront for a device plus a year of support. When is revenue recognized?",
         "options": [
-          "Device when delivered, support gradually over the year",
-          "All at once when the contract is signed",
-          "All at once when cash is received"
+          "Both parts together at delivery of the device",
+          "Both parts when the cash is received upfront",
+          "Device at delivery, support over the year"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Revenue recognition ties income to delivery, which prevents overstating results when cash arrives before the work is done.",
       "example": "A bundle costs $1,000 paid upfront: a laptop with a standalone price of $900 and 12 months of support with a standalone price of $300. Standalone prices total $1,200, so the laptop gets 1,000 x 900/1,200 = $750 and support gets 1,000 x 300/1,200 = $250. Revenue of $750 is recognized at delivery, and the $250 of support is recognized at about $20.83 per month.",
@@ -1557,9 +1557,9 @@
       "check": {
         "question": "Which item needs a journal entry in your books after reconciliation?",
         "options": [
-          "A deposit in transit",
-          "A bank fee shown on the statement",
-          "An outstanding check"
+          "A deposit still in transit to the bank",
+          "A bank fee found on the statement",
+          "An outstanding check not yet cashed"
         ],
         "answer": 1
       },
@@ -1621,11 +1621,11 @@
       "check": {
         "question": "At month end, employees have earned wages that will be paid next month. What is recorded?",
         "options": [
-          "Nothing until payday",
-          "A reduction to prepaid expenses",
-          "Wage expense and a wages payable liability"
+          "Wage expense and wages payable",
+          "Wage expense and a credit to cash",
+          "A prepaid wages asset until payday"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Matching costs to the period they belong to keeps profit from being distorted by payment dates.",
       "example": "On January 1 a business pays $2,400 for 12 months of insurance, recorded as a prepaid asset. At January 31, 2,400 / 12 = $200 moves to expense, leaving a $2,200 prepaid balance. Separately, employees earn $200 per day and have worked 3 unpaid days at month end, so wages expense of $600 and wages payable of $600 are accrued.",
@@ -1681,11 +1681,11 @@
       "check": {
         "question": "Accounts receivable increased during the year. In the indirect method, how does this affect operating cash flow?",
         "options": [
-          "It is subtracted, because those sales were not yet collected in cash",
-          "It is added, because sales rose",
-          "It is ignored, because it is not cash"
+          "It is added, since higher sales bring in more cash",
+          "It is subtracted, since the cash is not yet collected",
+          "It is ignored, since receivables are not cash flows"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Profit and cash differ, and this statement shows why a profitable business can still run short of cash.",
       "example": "Net income is $50,000. Add back depreciation of $8,000. Receivables rose by $5,000, so subtract $5,000, and payables rose by $2,000, so add $2,000. Operating cash flow is 50,000 + 8,000 - 5,000 + 2,000 = $55,000.",
@@ -1746,11 +1746,11 @@
       "check": {
         "question": "Gross margin is steady but operating margin fell. Where should you look first?",
         "options": [
-          "The selling price of products",
-          "Operating expenses such as rent and wages",
-          "The cost of materials"
+          "The selling price of each product line",
+          "The cost of materials in each product",
+          "Operating costs such as rent and wages"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Comparing the two margins helps you tell whether a profit problem sits in pricing and direct costs or in overhead.",
       "example": "Revenue is $500,000 and cost of goods sold is $300,000, so gross profit is $200,000 and gross margin is 200,000 / 500,000 = 40%. Operating expenses are $150,000, so operating income is $50,000 and operating margin is 50,000 / 500,000 = 10%.",
@@ -1823,11 +1823,11 @@
       "check": {
         "question": "Why does the quick ratio exclude inventory?",
         "options": [
-          "Inventory is a long-term item",
-          "Inventory is not an asset",
-          "Inventory may be slow to convert to cash"
+          "Inventory may be slow to turn into cash",
+          "Inventory is recorded as a long-term asset",
+          "Inventory is not counted as an asset at all"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "The quick ratio shows whether a business can pay bills from cash and receivables without relying on selling stock.",
       "example": "Current assets are $300,000: cash $60,000, receivables $90,000, and inventory $150,000. Current liabilities are $200,000. Working capital is 300,000 - 200,000 = $100,000. The quick ratio is (60,000 + 90,000) / 200,000 = 0.75, so liquid assets cover 75% of current liabilities.",
@@ -1896,11 +1896,11 @@
       "check": {
         "question": "How does double declining balance expense change from year to year?",
         "options": [
-          "It falls because the rate applies to a shrinking book value",
-          "It stays the same each year",
-          "It rises as the asset ages"
+          "It stays the same since the rate never changes",
+          "It falls as the rate hits a shrinking book value",
+          "It rises each year because the rate grows with age"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "The method changes how profit is spread over time even though total depreciation over the asset life stays the same.",
       "example": "A machine costs $20,000 with $2,000 salvage and a 5-year life, so the double rate is 40%. Year 1 depreciation is 20,000 x 40% = $8,000, leaving a book value of $12,000. Year 2 is 12,000 x 40% = $4,800, leaving $7,200. Year 3 is 7,200 x 40% = $2,880, leaving $4,320.",
@@ -1973,11 +1973,11 @@
       "check": {
         "question": "Which evidence is generally the most reliable?",
         "options": [
-          "A manager's verbal explanation",
-          "A confirmation received directly from the bank",
-          "A spreadsheet prepared by the client"
+          "A spreadsheet prepared by the client",
+          "A written explanation from the manager",
+          "A confirmation sent directly by the bank"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Weighing the reliability of evidence stops you from accepting a confident explanation as proof.",
       "example": "A client says accounts receivable is $90,000. A manager's explanation alone is weak, so you send confirmations to customers, which come back directly from outside parties, and recalculate the list total. One customer replies that it owes $8,200, while the ledger shows $9,200, so you investigate the $1,000 gap rather than accept the explanation.",
@@ -2039,10 +2039,10 @@
         "question": "AI drafts 'sales fell because of a competitor launch', but you never gave it that. What do you do?",
         "options": [
           "Keep it, since it sounds plausible",
-          "Add more detail to it",
-          "Remove it unless you can support it"
+          "Remove it unless you can support it",
+          "Ask the AI to cite a source for it"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "A confident but invented cause in client communication damages trust and may be wrong, so you supply the facts and the AI supplies the wording.",
       "example": "Sample prompt: 'Role: accountant writing to a small business owner. Task: explain this variance in 3 sentences. Context: revenue was $82,000 versus a $90,000 budget, a shortfall of $8,000 or 8.9%; the only confirmed driver is one delayed delivery worth $6,000. Use only that driver. Format: plain language, no jargon.' You check: 90,000 - 82,000 = 8,000, and 8,000 / 90,000 = 8.9%. The remaining $2,000 is unexplained, so the draft must say so.",
@@ -2103,11 +2103,11 @@
       "check": {
         "question": "An AI formula sums B2:B11, but your data runs to row 12. Which problem is this?",
         "options": [
-          "A range that omits the last row",
-          "A correct formula with a wrong label",
-          "A formatting choice"
+          "A reference that moves when copied down",
+          "Text in a cell that breaks the total",
+          "A range that stops short of the last row"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Spreadsheet errors flow silently into reports, so checking AI formulas against an independent total protects the numbers you deliver.",
       "example": "Sample prompt: 'Role: spreadsheet expert. Task: total column B. Context: made up sample amounts of 100 in each of B2 to B12, which is 11 rows. Format: the formula only.' The AI returns =SUM(B2:B11), which gives 1,000, but your check total is 11 x 100 = 1,100. The range stops one row short, so you correct it to =SUM(B2:B12).",
@@ -2163,11 +2163,11 @@
       "check": {
         "question": "Which sample is safest to paste into an unapproved AI tool?",
         "options": [
+          "Five made-up rows with the same columns",
           "Five real rows with the client name removed",
-          "Five invented rows with the same column layout",
           "Five real rows with only the tax ID removed"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "A realistic but invented sample lets you get useful help without exposing confidential client information.",
       "example": "Real issue: a client ledger has duplicate invoices. Sample prompt: 'Role: senior accountant. Task: suggest a formula to flag duplicate invoice numbers. Context: column A holds Vendor 1 to Vendor 3, column B the invoice number, column C the amount; 6 invented rows where invoice INV-102 appears twice. Format: formula plus a 2 line explanation.' The real vendor names, amounts, and file stay out of the prompt, and you run the suggested formula on the real file inside approved systems.",
@@ -2228,11 +2228,11 @@
       "check": {
         "question": "AI's review lists five concerns about your analysis. How should you treat them?",
         "options": [
-          "Fix all five without checking",
-          "Ignore them since you wrote the work",
-          "Judge each one and act only on those that hold up"
+          "Fix all five, since the AI reviewed it",
+          "Judge each one and act on those that hold up",
+          "Ignore them, since you know the work best"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "A reviewer prompt can reveal blind spots before a human reviewer does, but only your judgment decides what is valid.",
       "example": "Sample prompt: 'Role: skeptical reviewer. Task: challenge this conclusion. Context: a generic memo says an allowance for doubtful accounts of 4% on $250,000 of receivables, or $10,000, is adequate because last year's write-offs were 3.5%. Format: 4 questions.' The AI asks whether the aging has worsened and whether write-offs were unusually low last year. You check: 250,000 x 4% = 10,000 and 250,000 x 3.5% = 8,750, then pull the aging report to answer the first question.",
