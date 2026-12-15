@@ -83,3 +83,16 @@ George's input on anything in Phase 11.
 The standing no-push order from Dec 13 2026 23:01 is still in effect and is
 not lifted by this order: commit locally only, no GitHub push, no pull
 request, no Actions trigger. Stop before any push and wait for George.
+
+## Current order, Dec 14 2026 23:36, from George directly
+George wants a 72 hour run: polish, animation, games, theme, and fact
+checking, not another content volume push. Work Phase 12 in ops/QUEUE.md
+top to bottom. Most of this is a build-look-refine loop in the browser, not
+parallel file writing; do not rush it to look fast the way Phase 10 and 11
+did. Judge the animation and theme work by eye, screenshot before and
+after, and only move to the next screen once it genuinely looks
+professional. Do not stop for George's input on anything in Phase 12.
+
+The standing no-push order from Dec 13 2026 23:01 is still in effect and is
+not lifted by this order: commit locally only, no GitHub push, no pull
+request, no Actions trigger. Stop before any push and wait for George.
