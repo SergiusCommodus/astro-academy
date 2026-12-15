@@ -113,3 +113,16 @@ for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) 
 for (const f of files) if (dash.test(readFileSync(new URL(f, dir), 'utf8'))) { console.error(`${f}: has an em or en dash`); rbad++; }
 if (rbad) process.exit(1);
 console.log('rubrics valid, no dashes');
+
+// Phase 14: length-bias guard. The right option must not be meaningfully longer than every wrong option, and across
+// a track it may be the single longest option in at most half of the questions.
+import { trackLengthReport, MAX_LONGEST_SHARE } from '../src/lengthbias.mjs';
+let lbad = 0;
+for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) {
+  const t = JSON.parse(rf(new URL(`${d.name}/track.json`, tdir), 'utf8'));
+  const r = trackLengthReport(t.lessons);
+  if (r.biased.length) { console.error(`${d.name}: right answer is much longer than every distractor in ${r.biased.length} question(s): ${r.biased.slice(0, 8).join(', ')}${r.biased.length > 8 ? ', ...' : ''}`); lbad++; }
+  if (r.overShare) { console.error(`${d.name}: right answer is the longest option in ${Math.round(r.share * 100)}% of questions (max ${MAX_LONGEST_SHARE * 100}%)`); lbad++; }
+}
+if (lbad) process.exit(1);
+console.log('check questions: no length bias');
