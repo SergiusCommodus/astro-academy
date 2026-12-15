@@ -12,9 +12,9 @@
       "check": {
         "question": "Which nerve supplies biceps brachii?",
         "options": [
-          "Radial",
+          "Suprascapular",
           "Musculocutaneous",
-          "Ulnar"
+          "Axillary"
         ],
         "answer": 1
       },
@@ -303,11 +303,11 @@
       "check": {
         "question": "Where does the pectoralis major insert?",
         "options": [
-          "Coracoid process of the scapula",
           "Lateral lip of the intertubercular groove",
-          "Medial epicondyle of the humerus"
+          "Medial lip of the intertubercular groove",
+          "Floor of the intertubercular groove"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Pectoralis major drives pushing, throwing and hugging movements, and its tendon insertion matters for understanding strength training injuries and surface anatomy of the chest and armpit.",
       "example": "In a flat bench press the sternocostal head pulls the humerus across the chest, adducting and medially rotating the arm. Switching to an incline press brings the clavicular head in more, because it also flexes the arm. Both heads converge on the lateral lip of the intertubercular groove, and the medial and lateral pectoral nerves supply them.",
@@ -887,11 +887,11 @@
       "check": {
         "question": "Which structure joins the right and left rectus abdominis at the midline?",
         "options": [
+          "Midline linea alba",
           "Inguinal ligament",
-          "Linea alba",
-          "Rectus sheath"
+          "Linea semilunaris"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Rectus abdominis flexes the trunk and sits in the rectus sheath, and the linea alba and tendinous intersections are common anatomy exam landmarks.",
       "example": "During a sit-up, the chest rises toward the pelvis as the trunk flexes. Rectus abdominis does this by pulling the xiphoid process and lower costal cartilages toward the pubic symphysis, driven by the lower thoracic nerves (T7 to T12). The tendinous intersections divide the muscle into the visible segments seen in a lean person.",
@@ -1101,9 +1101,9 @@
       "check": {
         "question": "Which movement is the main action of tibialis anterior?",
         "options": [
-          "Plantar flexion",
-          "Dorsiflexion with inversion",
-          "Eversion with plantar flexion"
+          "Plantar flexion and inversion",
+          "Dorsiflexion and inversion",
+          "Dorsiflexion and eversion"
         ],
         "answer": 1
       },
@@ -1660,11 +1660,11 @@
       "check": {
         "question": "Where does brachialis insert?",
         "options": [
-          "Radial tuberosity",
-          "Ulnar tuberosity and coronoid process",
-          "Lateral surface of the radius"
+          "Radial tuberosity and radial neck",
+          "Olecranon and posterior ulnar shaft",
+          "Ulnar tuberosity and coronoid process"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Brachialis is the strongest pure elbow flexor and lies under biceps, so it explains why elbow flexion survives when biceps is weak.",
       "example": "A person carries a bag by bending the elbow with the forearm pronated, a position in which biceps is weaker. Brachialis still flexes the elbow because it pulls on the ulna through the ulnar tuberosity and coronoid process, and the ulna does not rotate. The musculocutaneous nerve (C5 and C6) drives it, so a musculocutaneous injury weakens elbow flexion even though the small lateral part stays active through the radial nerve.",
@@ -2316,11 +2316,11 @@
       "check": {
         "question": "Which nerve supplies platysma?",
         "options": [
-          "Spinal accessory nerve",
-          "Mandibular nerve",
-          "Cervical branch of the facial nerve"
+          "Spinal accessory nerve (CN XI)",
+          "Facial nerve (cervical branch)",
+          "Transverse cervical nerve (C2, C3)"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Platysma is a facial expression muscle in the neck, and its facial nerve supply separates it from the muscles of mastication and the neck muscles.",
       "example": "A patient is asked to open the jaw against resistance and pull the corners of the mouth downward. Platysma contracts, tightening the skin of the neck and drawing the lower lip down because it runs from the fascia over pectoralis major and deltoid up to the mandible. Because its cervical branch of the facial nerve is cranial nerve VII, weakness there points to the facial nerve rather than the trigeminal or accessory nerves.",

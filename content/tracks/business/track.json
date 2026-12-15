@@ -62,11 +62,11 @@
       "check": {
         "question": "Why can a profitable business still fail?",
         "options": [
-          "It runs out of cash",
-          "Profit is illegal",
-          "It has too many customers"
+          "Its customers pay too early",
+          "It runs out of cash to pay bills",
+          "Its profit margin is too high"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Many real companies and freelancers get into trouble not because they lose money on paper, but because cash arrives later than bills are due.",
       "example": "A freelancer finishes a 10,000 dollar job and invoices the client, who pays in 60 days. Meanwhile 7,000 dollars of costs are due in 30 days. On paper there is 3,000 dollars of profit, but for those 30 days the freelancer is short 7,000 dollars of cash and may miss payments.",
@@ -164,7 +164,7 @@
         "options": [
           "Fall",
           "Rise",
-          "Stay at zero"
+          "Stay the same"
         ],
         "answer": 1
       },
@@ -261,7 +261,7 @@
         "options": [
           "A skilled team",
           "Weak cash reserves",
-          "A new competitor entering the market"
+          "A new competitor"
         ],
         "answer": 2
       },
@@ -409,11 +409,11 @@
       "check": {
         "question": "Value-based pricing starts from...",
         "options": [
-          "Your cost",
-          "Competitors only",
-          "What the product is worth to the customer"
+          "The cost plus a fixed markup",
+          "What the product is worth to buyers",
+          "What competitors currently charge"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Price is one of the few levers that directly changes profit, and choosing how to set it can matter as much as the product itself.",
       "example": "Cost-plus: a product costs 20 dollars to make and you add a 50 percent markup, so the price is 20 + 10 = 30 dollars. Value-based: if the same product saves a customer 500 dollars a month, a price of 100 dollars is still a bargain to them and earns far more than 30. The catch is that you must really know what customers value.",
@@ -457,11 +457,11 @@
       "check": {
         "question": "A network effect means a product...",
         "options": [
-          "Gets cheaper to make",
-          "Becomes more valuable as more people use it",
-          "Needs no marketing"
+          "Gains value as more people use it",
+          "Costs less as more units are made",
+          "Sells itself without any marketing"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "A moat explains why some companies stay profitable for decades while others get copied away, which helps when judging a business, a career or a startup idea.",
       "example": "Take a network effect. A messaging app with 10 users allows 45 possible pairs of people to chat (10 x 9 / 2). With 100 users it allows 4,950 pairs (100 x 99 / 2). Ten times more users gives about 110 times more connections, so each new user makes the app more valuable and harder for a rival to beat.",
@@ -1254,9 +1254,9 @@
       "check": {
         "question": "A cafe sees students buying cheap drinks in the morning and office workers buying premium drinks at lunch. What is this an example of?",
         "options": [
-          "One customer with random habits",
-          "Two customer segments with different needs",
-          "A pricing mistake"
+          "One segment with mixed habits",
+          "Two segments with different needs",
+          "A mistake in how drinks are priced"
         ],
         "answer": 1
       },
@@ -1326,11 +1326,11 @@
       "check": {
         "question": "Which is the clearest positioning statement?",
         "options": [
-          "Great products for everyone at every price",
-          "We care about quality and service",
-          "Fast, affordable laptop repair for small offices, done in one day"
+          "Fast laptop repair for small offices, in one day",
+          "Quality products and friendly service for all",
+          "Great products for everyone at every price"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Clear positioning helps customers understand quickly why to choose you, which supports a higher price, stronger loyalty and cheaper marketing.",
       "example": "Two shops sell helmets. Shop A says it is cheap and good, sells 30 a week at 60 dollars, and earns 30 x 60 = 1,800. Shop B positions itself as the safest helmet for kids, charges 75 dollars and sells 28 a week, earning 28 x 75 = 2,100. The clear position supports a higher price.",
@@ -1542,11 +1542,11 @@
       "check": {
         "question": "Which result most suggests a product has found fit?",
         "options": [
-          "Many sign-ups from ads, but most people stop within a week",
-          "The team is very proud of the product",
-          "Users keep returning month after month and recommend it to friends"
+          "Many ad sign-ups, but most stop within a week",
+          "Users keep returning and recommend it to friends",
+          "The team is very proud and sure of the product"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Scaling a product nobody strongly needs wastes money, so checking for real demand first protects a young company from growing in the wrong direction.",
       "example": "A team surveys 150 users and 66 say they would be very disappointed without the product. 66 / 150 = 44%, which is above the 40% benchmark, so the signal is positive. The benchmark would need 0.40 x 150 = 60 such answers.",
@@ -1615,11 +1615,11 @@
       "check": {
         "question": "Why are visitors assigned to versions A and B at random?",
         "options": [
-          "It makes the groups comparable, so a difference points to the change",
           "It lets you test many changes at once",
-          "It guarantees that version B wins"
+          "It guarantees that version B wins",
+          "It makes the two groups comparable"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "A/B tests replace opinions with evidence, so a team can learn what actually changes customer behaviour before rolling a change out to everyone.",
       "example": "Version A is shown to 2,000 visitors and 100 buy, a 5% rate. Version B is shown to 2,000 visitors and 130 buy, a 6.5% rate. The lift is 1.5 points, or 1.5 / 5 = 30% relative, which is 30 extra sales per 2,000 visitors.",
@@ -2037,11 +2037,11 @@
       "check": {
         "question": "Which choice most reduces the risk of a later dispute?",
         "options": [
-          "Writing clear terms for duties, price and dates",
-          "Leaving payment timing to be discussed later",
+          "Leaving payment timing for later talks",
+          "Writing clear duties, price and dates",
           "Agreeing by handshake with no details"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Clear written agreements protect both sides, because everyone knows what was promised, when payment is due and what happens if something goes wrong.",
       "example": "A freelancer agrees to design a logo for 900 dollars with a 30% deposit and the balance on delivery by 1 March. The deposit is 0.30 x 900 = 270 dollars and the balance is 900 - 270 = 630. A late fee of 2% a month on the balance would add 0.02 x 630 = 12.60 dollars.",
@@ -2104,11 +2104,11 @@
       "check": {
         "question": "Which is the better piece of feedback?",
         "options": [
-          "You are rude in meetings",
-          "In Tuesday's meeting you interrupted three times, and others stopped sharing ideas",
-          "Try to be better"
+          "You come across as rude in most team meetings",
+          "You need to be a much better team player soon",
+          "In Tuesday's meeting you interrupted three times"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Specific, respectful feedback helps people fix problems and repeat strengths, while vague or personal comments create defensiveness and teach them nothing.",
       "example": "A manager says: in Monday's review, your demo ran 12 minutes over its 15-minute slot, so it took 27 minutes. As a result, the next team started 12 minutes late. Can we agree on a 15-minute limit with a timer next week?",
@@ -2171,11 +2171,11 @@
       "check": {
         "question": "Which is the healthiest sign of scaling?",
         "options": [
-          "Losses grow faster than revenue with no gain per customer",
-          "Spending rises to match whatever funding is available",
-          "Each new customer returns more than it costs to win, and margins improve with volume"
+          "Each customer earns more than they cost to win",
+          "Losses grow faster than revenue every month",
+          "Spending rises to match the funding available"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Growth that burns cash can build a great company or end one, so knowing which path you are on shapes how you spend and when you raise money.",
       "example": "Company A earns 1,000,000 dollars on costs of 1,200,000, a loss of 200,000, and holds 400,000 in cash, so it can fund 400,000 / 200,000 = 2 years. Company B earns 600,000 on costs of 500,000, a profit of 100,000, and can fund its own growth.",

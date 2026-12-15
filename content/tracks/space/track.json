@@ -64,9 +64,9 @@
       "check": {
         "question": "What powers the Sun?",
         "options": [
-          "Burning coal",
-          "Nuclear fusion",
-          "Static electricity"
+          "Nuclear fission of heavy atoms",
+          "Nuclear fusion of hydrogen",
+          "Burning hydrogen like a fire"
         ],
         "answer": 1
       },
@@ -168,11 +168,11 @@
       "check": {
         "question": "What is the event horizon?",
         "options": [
-          "The black hole's surface made of rock",
-          "The boundary beyond which nothing can escape",
-          "A star near a black hole"
+          "The tiny center where all the mass is packed",
+          "The hot disk of gas swirling around it",
+          "The boundary past which nothing can escape"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Black holes show how extreme gravity can get, and they are a key part of how astronomers understand the life and death of massive stars.",
       "example": "Picture a probe sending a light signal home as it falls toward a black hole. While the probe is still outside the event horizon, the signal can escape and reach us. Once the probe crosses the event horizon, even light cannot get out, so nothing it sends can ever reach us again.",
@@ -270,11 +270,11 @@
       "check": {
         "question": "What causes the Moon's phases?",
         "options": [
-          "Earth's shadow falling on it",
           "Our changing view of its sunlit half",
-          "Clouds in our atmosphere"
+          "Earth's shadow falling across its face",
+          "The Moon's changing distance from Earth"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "The Moon's phases are one of the most common things people see in the sky, and understanding them corrects a very widespread myth about Earth's shadow.",
       "example": "Half of the Moon is always lit by the Sun. When the Moon sits roughly between Earth and the Sun, the lit half faces away from us, so we see almost none of it. About halfway around its orbit, the Moon is on the far side of Earth from the Sun, so we look straight at the lit half and see a full Moon.",
@@ -600,9 +600,9 @@
       "check": {
         "question": "Why is it winter in Canada while it is summer in Australia?",
         "options": [
-          "Australia is closer to the Sun at that time",
-          "The two hemispheres are tilted toward and away from the Sun",
-          "The Moon blocks some sunlight from Canada"
+          "Australia is nearer to the Sun at that time of year",
+          "The hemispheres tilt toward and away from the Sun",
+          "Canada is in Earth's shadow during that season"
         ],
         "answer": 1
       },
@@ -716,11 +716,11 @@
       "check": {
         "question": "Which way does a comet's tail point?",
         "options": [
-          "Away from the Sun",
-          "Always behind the comet's path",
-          "Toward the Sun"
+          "Behind it, along the path it travels",
+          "Toward the Sun, pulled in by gravity",
+          "Away from the Sun, wherever it moves"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Asteroids and comets are preserved building material from the birth of the planets, and some could one day threaten Earth, so tracking them matters.",
       "example": "A comet falling toward the Sun trails its tail behind it, because the tail points away from the Sun and the comet is heading toward it. After the comet swings around and heads back out, the tail still points away from the Sun, so now it leads the comet. Halley's comet came back in 1986 and is expected again in 2061.",
@@ -771,11 +771,11 @@
       "check": {
         "question": "A star looks blue-white. Compared with the Sun, its surface is...",
         "options": [
-          "Cooler",
           "Hotter",
-          "Exactly the same temperature"
+          "Cooler",
+          "About equal"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Color is one of the easiest things to measure from far away, so it lets astronomers sort stars by temperature without ever visiting them.",
       "example": "Betelgeuse looks red-orange and has a surface near 3,500 kelvin. Rigel looks blue-white and has a surface near 12,000 kelvin, roughly 12,000 divided by 3,500 = 3.4 times hotter. The Sun, at 5,800 kelvin, sits between them, which is why its light looks yellow-white.",
@@ -1022,11 +1022,11 @@
       "check": {
         "question": "Why does a satellite in orbit not fall to the ground?",
         "options": [
-          "Gravity does not reach that high",
-          "It is pushed up by the air",
-          "It falls constantly but moves sideways fast enough to keep missing Earth"
+          "Gravity is too weak at that height to pull it back down",
+          "It keeps falling, but sideways so fast it misses Earth",
+          "Rising air pushes it upward and holds it in place"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Every satellite for navigation, weather and communication stays up because of this balance, so understanding it explains how we use space every day.",
       "example": "The space station travels about 7.7 km/s and completes an orbit in about 90 minutes, or 5,400 seconds. In one lap it covers 7.7 x 5,400 = about 41,600 km, which is close to the roughly 42,700 km circumference of a circle around Earth with a radius of about 6,800 km (Earth's radius plus 400 km altitude). That works out to about 16 sunrises a day for the crew.",
@@ -1497,10 +1497,10 @@
         "question": "When do the biggest tides, called spring tides, happen?",
         "options": [
           "At quarter moon, when the Sun and Moon pull at right angles",
-          "At new and full moon, when the Sun and Moon line up",
-          "Only during the spring season"
+          "In spring, when Earth is at its closest to the Sun",
+          "At new and full moon, when the Sun and Moon line up"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Tides shape coastlines, harbors and shoreline ecosystems, and they show that the Moon's gravity acts across the whole distance to Earth.",
       "example": "High tides come about every 12 hours 25 minutes. If high tide is at 6:00 a.m., adding 12 hours 25 minutes gives the next high tide at 6:25 p.m. Doubling 12 hours 25 minutes gives 24 hours 50 minutes, so the same tide arrives about 50 minutes later each day, at 6:50 a.m. tomorrow.",
@@ -1560,9 +1560,9 @@
       "check": {
         "question": "Why do astronauts on the ISS float?",
         "options": [
-          "They and the station are falling together around Earth",
-          "There is no gravity 400 km above the ground",
-          "The station's engines push them upward"
+          "They and the station fall together around Earth",
+          "There is no gravity at all 400 km above the ground",
+          "The station's engines keep pushing them upward"
         ],
         "answer": 0
       },
@@ -1627,11 +1627,11 @@
       "check": {
         "question": "Why does a GPS receiver need signals from at least four satellites?",
         "options": [
-          "Three fix position and the fourth corrects the receiver's clock",
           "Each satellite can only see one compass direction",
-          "Four satellites are needed to relay the signal to Earth"
+          "Four satellites are needed to relay the signal to Earth",
+          "Three fix position and the fourth corrects the clock"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "GPS timing and satellite links support maps, flights, banking and power grids, so how they work affects daily life more than most people realize.",
       "example": "Radio travels about 300,000 km each second. A satellite directly overhead at 20,200 km sends a signal that takes 20,200 divided by 300,000, about 0.067 seconds. A receiver clock error of only 0.000001 seconds would shift the distance by 0.3 km, or 300 meters, which is why accurate timing and the extra satellite matter.",
@@ -1865,11 +1865,11 @@
       "check": {
         "question": "Why are auroras seen mostly near the poles?",
         "options": [
-          "Earth's magnetic field guides charged particles toward the polar regions",
-          "Ice at the poles glows in the dark",
-          "The poles are the closest places to the Sun"
+          "Sunlight reflects off the polar ice and lights up the sky",
+          "Earth's magnetic field steers particles toward the poles",
+          "The poles are the closest places on Earth to the Sun"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Strong solar storms can damage satellites and electrical grids, so predicting them protects technology that modern life depends on.",
       "example": "The Sun is about 150 million km away. A flare's light travels 300,000 km per second, so it takes 150,000,000 divided by 300,000, or 500 seconds, about 8 minutes. A coronal mass ejection moving at 1,000 km per second needs 150,000 seconds, which is about 42 hours, giving less than two days of warning.",
@@ -1937,11 +1937,11 @@
       "check": {
         "question": "Why do X-ray telescopes have to orbit above Earth?",
         "options": [
-          "X-rays are too weak to travel far",
-          "The atmosphere absorbs X-rays before they reach the ground",
-          "Gravity bends X-rays away from Earth"
+          "The atmosphere absorbs X-rays before they arrive",
+          "X-rays are too weak to cross space to reach Earth",
+          "Earth's magnetic field deflects X-rays away"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Using many wavelengths shows parts of the universe that our eyes cannot see, and each band gives a different piece of the story.",
       "example": "For any wave, speed equals wavelength times frequency. FM radio at 100 million Hz has a wavelength of 300,000,000 m/s divided by 100,000,000 Hz, which is 3 meters. Green light at 550 nanometers (0.00000055 m) has a frequency of 300,000,000 divided by 0.00000055, about 545 trillion Hz.",
@@ -2011,8 +2011,8 @@
         "question": "Why does the core of a very massive star collapse?",
         "options": [
           "The outer layers float away and leave the core alone",
-          "Iron makes the core hotter until it melts",
-          "Fusing iron gives no net energy, so nothing holds the core up"
+          "Iron heats the core so much that it melts away",
+          "Fusing iron releases no energy to hold up the core"
         ],
         "answer": 2
       },

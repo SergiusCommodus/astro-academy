@@ -254,8 +254,8 @@
         "question": "A key weakness of the Articles was that Congress could not...",
         "options": [
           "Levy taxes",
-          "Declare independence",
-          "Meet in person"
+          "Borrow money",
+          "Make treaties"
         ],
         "answer": 0
       },
@@ -302,11 +302,11 @@
       "check": {
         "question": "The Federalist Papers were written to...",
         "options": [
-          "Declare war on Britain",
-          "Abolish the Senate",
-          "Persuade states to ratify the Constitution"
+          "Rally support for independence from Britain",
+          "Win support for ratifying the Constitution",
+          "Defend keeping the Articles of Confederation"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "These essays show how a big public argument was won with reasoning, and they are still used to understand what the Constitution was meant to do.",
       "example": "Picture a New York voter in 1787 or 1788 who is unsure about the new Constitution. They read an essay signed Publius, written by Hamilton, Madison or Jay, that answers their worries one at a time. Across 85 essays, the three authors made the case for ratification under one shared pen name.",
@@ -498,11 +498,11 @@
       "check": {
         "question": "What did the Indian Removal Act of 1830 authorize?",
         "options": [
-          "Relocating Native nations from east of the Mississippi to western lands",
-          "Giving Native nations full voting rights",
-          "Ending all treaties with other countries"
+          "Granting Native nations full control of lands east of the Mississippi",
+          "Protecting Native nations from settlers east of the Mississippi",
+          "Moving Native nations from the East to lands west of the Mississippi"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Debates about who counts as a full participant in democracy began long before today, and this era shows how expanding rights for some can come at others' expense.",
       "example": "Compare two results of the same years. In 1828 more white men voted than ever before because states had loosened property rules. In 1838 and 1839 the Cherokee were forced to march west, and thousands died along the way. Both happened under the same removal policy and political system.",
@@ -570,11 +570,11 @@
       "check": {
         "question": "Why did the new western land deepen conflict inside the United States?",
         "options": [
-          "It had no settlers and nobody wanted it",
-          "Americans argued over whether slavery could expand into it",
-          "It made the country smaller than before"
+          "Americans argued over whether slavery could spread there",
+          "Americans argued over whether to return the land to Mexico",
+          "Western states argued over which would pay for the war"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "The borders and cultures of the American West came out of this war, and the fight over slavery in new lands helped push the country toward civil war.",
       "example": "Follow the chain from 1845 to 1848. Texas was annexed in 1845, war with Mexico began in 1846, and the Treaty of Guadalupe Hidalgo in 1848 gave the United States California and much of the Southwest for 15 million dollars. The question of slavery in those lands then became a leading political fight.",
@@ -631,10 +631,10 @@
         "question": "Why did Congress pass the Sherman Antitrust Act in 1890?",
         "options": [
           "To help companies merge into larger monopolies",
-          "To end all private business",
-          "To limit the power of monopolies that reduced competition"
+          "To break up monopolies that reduced competition",
+          "To set wages and hours for factory workers"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Modern debates about big companies, worker protections and competition all trace back to how the country first reacted to industrial giants.",
       "example": "The Sherman Antitrust Act was passed in 1890, but its real test came later. In 1911 the Supreme Court ruled that Standard Oil, Rockefeller's company, was an illegal monopoly and ordered it broken into 34 separate companies. The law gave the government a tool to act when competition was being squeezed out.",
@@ -691,11 +691,11 @@
       "check": {
         "question": "What was a direct result of public outrage over The Jungle?",
         "options": [
-          "Federal meat inspection and food safety laws in 1906",
-          "A ban on all novels about industry",
-          "The end of the meatpacking industry"
+          "A national minimum wage law in 1906",
+          "Higher tariffs on imported meat in 1906",
+          "Federal meat inspection laws in 1906"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Food labels, workplace safety rules and direct elections all come from this period, and it is a model for how reporting can drive reform.",
       "example": "Before 1913, state legislatures chose U.S. senators. After the 17th Amendment was ratified that year, voters in each state picked their own senators directly. Reformers argued this would make senators answer to the public and make bribery of legislators less effective.",
@@ -764,11 +764,11 @@
       "check": {
         "question": "What did the 19th Amendment do?",
         "options": [
-          "Abolished slavery",
           "Barred denying the vote because of sex",
-          "Allowed voting at age 18"
+          "Protected the right of Black men to vote",
+          "Lowered the national voting age to 18"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Voting rights were won through long organized effort, and the story shows how persistent campaigns can change the Constitution.",
       "example": "Count the timeline. The Seneca Falls Convention met in 1848, Wyoming Territory gave women the vote in 1869, and the 19th Amendment was ratified in 1920. From 1848 to 1920 is 72 years of campaigning before women could vote nationwide.",
@@ -831,11 +831,11 @@
       "check": {
         "question": "Which German action in early 1917 helped push the United States toward war?",
         "options": [
-          "Closing its borders to trade",
-          "Declaring war on Mexico",
-          "Resuming unrestricted submarine warfare"
+          "Invading Belgium at the start of the war",
+          "Resuming unrestricted submarine warfare",
+          "Sinking the Lusitania passenger liner"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "The war marked the arrival of the United States as a world power, and the debate about joining international groups continues today.",
       "example": "Look at the final stretch. The United States declared war on April 6, 1917, and the armistice came on November 11, 1918, about 19 months later. During that time American forces joined the fighting in France, and Germany faced fresh troops and supplies from across the Atlantic.",
@@ -901,11 +901,11 @@
       "check": {
         "question": "Why did the government create federal deposit insurance in 1933?",
         "options": [
-          "To protect savers and stop people from rushing to pull money out of failing banks",
-          "To lower the price of food",
-          "To raise taxes on all workers"
+          "To give the government control of all banks",
+          "To pay unemployed workers when jobs ended",
+          "To protect savers and stop runs on banks"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Bank deposit insurance, Social Security and unemployment benefits all come from this era and still shape the financial safety net in people's lives.",
       "example": "Imagine a worker in 1935 who loses their job at age 64. Before Social Security, they might have had no pension at all. After the Social Security Act of 1935, workers could look forward to retirement benefits funded through payroll contributions, and the law also set up unemployment insurance.",
@@ -974,11 +974,11 @@
       "check": {
         "question": "What event brought the United States directly into World War II?",
         "options": [
-          "The D-Day landings in Normandy",
           "The Japanese attack on Pearl Harbor",
-          "The end of the Great Depression"
+          "The D-Day landings in Normandy",
+          "The German invasion of Poland"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "The war reshaped the world order, led to American leadership in global institutions, and still influences how nations think about alliances and security.",
       "example": "Take D-Day on June 6, 1944. About 156,000 Allied troops landed on the beaches of Normandy in France that day, opening a major front against Germany from the west. Less than a year later, in May 1945, Germany surrendered.",
@@ -1045,11 +1045,11 @@
       "check": {
         "question": "What was the main goal of the policy of containment?",
         "options": [
-          "To merge the United States and the Soviet Union",
-          "To end all trade with Europe",
-          "To stop communism from spreading to new countries"
+          "To rebuild European economies with U.S. money",
+          "To stop communism spreading to new countries",
+          "To win a quick war against the Soviet Union"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Many modern alliances, nuclear treaties and international tensions come from this long rivalry, so it helps explain today's world politics.",
       "example": "The Marshall Plan shows containment through aid rather than weapons. Starting in 1948, the United States sent about 13 billion dollars to help rebuild Western European economies. The idea was that countries with strong economies and stable lives would be less likely to turn to communism.",
@@ -1194,11 +1194,11 @@
       "check": {
         "question": "Why did Richard Nixon resign in 1974?",
         "options": [
-          "He lost an election to a rival",
-          "Tapes and evidence linked him to the cover-up and impeachment looked likely",
-          "He had finished his second term"
+          "Congress voted to remove him because of the Vietnam War",
+          "He was defeated for re-election after the Vietnam War ended",
+          "Tapes linked him to the cover-up and impeachment looked likely"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Questions about presidential power, honesty in government and when to go to war began shaping politics in this period and still come up in news today.",
       "example": "Watch the Vietnam numbers. U.S. troop levels in Vietnam peaked at about 543,000 in 1969, and the Paris Peace Accords in January 1973 ended direct American combat involvement. Then Saigon fell on April 30, 1975, which showed that the war's outcome had not matched the hopes of earlier years.",
@@ -1271,11 +1271,11 @@
       "check": {
         "question": "Why was the Department of Homeland Security created in 2002?",
         "options": [
-          "To manage the national school system",
-          "To collect federal income taxes",
-          "To bring security agencies together after the attacks"
+          "To bring security agencies together after the attacks",
+          "To replace the FBI with a new national police force",
+          "To run the war in Afghanistan for the president"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Airport screening, surveillance laws and debates over liberty and security in everyday life all trace back to the response to these attacks.",
       "example": "Think of air travel. In November 2001, Congress created the Transportation Security Administration, so airport screening became a federal responsibility rather than something handled by private companies hired by airlines. The change shows how one event can alter an everyday routine for millions of travelers.",
@@ -1334,7 +1334,7 @@
         "options": [
           "To end trade between the colonies and the Caribbean",
           "To direct colonial trade so that it enriched Britain",
-          "To free enslaved Africans in the colonies"
+          "To let the colonies trade freely with all nations"
         ],
         "answer": 1
       },
@@ -1402,9 +1402,9 @@
       "check": {
         "question": "How did these movements help prepare colonists for the Revolution?",
         "options": [
-          "They ended all religious differences",
-          "They made colonists loyal to Parliament",
-          "They taught people to question authority and think about rights"
+          "They taught colonists to accept royal decisions without question",
+          "They convinced colonists that only Britain could protect them",
+          "They taught colonists to question authority and value rights"
         ],
         "answer": 2
       },
@@ -1479,9 +1479,9 @@
       "check": {
         "question": "What does the Supremacy Clause say happens when a state law conflicts with valid federal law?",
         "options": [
-          "Federal law prevails",
-          "The two laws are averaged together",
-          "The state law wins"
+          "The federal law takes priority",
+          "The state law takes priority",
+          "The newer law takes priority"
         ],
         "answer": 0
       },
@@ -1543,9 +1543,9 @@
       "check": {
         "question": "Why did the Erie Canal help trade grow?",
         "options": [
-          "It closed the Hudson River to boats",
-          "It made moving goods between the Great Lakes region and the Atlantic cheaper and faster",
-          "It replaced farming with fishing"
+          "It let farmers ship crops across the Rocky Mountains cheaply",
+          "It made shipping goods from the Great Lakes to New York cheaper",
+          "It linked the Mississippi River to the Gulf of Mexico by canal"
         ],
         "answer": 1
       },
@@ -1621,9 +1621,9 @@
       "check": {
         "question": "What was the Underground Railroad?",
         "options": [
-          "A train line that ran beneath cities",
-          "A law that ended slavery in 1850",
-          "A secret network of routes and safe houses that helped enslaved people escape"
+          "A railroad line that carried freed people to the North",
+          "A law that protected escaped people in free states",
+          "A secret network of routes and safe houses to freedom"
         ],
         "answer": 2
       },
@@ -1705,9 +1705,9 @@
       "check": {
         "question": "Why did the Kansas-Nebraska Act of 1854 increase tension?",
         "options": [
-          "It reopened the question of slavery in lands where the 1820 line had banned it",
-          "It abolished the Senate",
-          "It gave Kansas to Mexico"
+          "It reopened slavery in lands the 1820 line had closed to it",
+          "It banned slavery in all lands west of the Mississippi",
+          "It gave Congress the power to end slavery in the South"
         ],
         "answer": 0
       },
@@ -1791,9 +1791,9 @@
       "check": {
         "question": "What did the Immigration Act of 1924 do?",
         "options": [
-          "It opened Ellis Island",
+          "It opened Ellis Island as the main entry station",
           "It set national quotas that sharply limited arrivals",
-          "It banned all European immigration forever"
+          "It lifted limits on workers from southern Europe"
         ],
         "answer": 1
       },
@@ -1877,11 +1877,11 @@
       "check": {
         "question": "What did the Wagner Act of 1935 do?",
         "options": [
-          "It banned all strikes",
-          "It protected the right of workers to organize and bargain collectively",
-          "It set the first federal minimum wage"
+          "It set the first federal minimum wage for workers",
+          "It let employers fire workers who joined unions",
+          "It protected workers' right to organize and bargain"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Overtime pay and the minimum wage came from organized pressure and new laws, so this history explains rules that shape most paychecks.",
       "example": "Compare a worker's position before and after. In the 1880s an individual factory worker who complained about pay could simply be fired. After the Wagner Act of 1935, employees could form a union and bargain together, and the 1938 Fair Labor Standards Act added a minimum wage of 25 cents an hour. Bargaining as a group gave workers leverage that one person lacked.",
@@ -1959,9 +1959,9 @@
       "check": {
         "question": "What was a major result of the Treaty of Paris of 1898?",
         "options": [
-          "The United States gained overseas territories such as Puerto Rico, Guam and the Philippines",
-          "Spain gained control of Texas",
-          "Cuba became a U.S. state"
+          "The U.S. gained Puerto Rico, Guam and the Philippines",
+          "The U.S. gained Alaska, Hawaii and the Panama Canal Zone",
+          "Spain kept Puerto Rico, Guam and the Philippines"
         ],
         "answer": 0
       },
@@ -2040,9 +2040,9 @@
       "check": {
         "question": "How did mass production affect car ownership in the 1920s?",
         "options": [
-          "It made cars more expensive",
+          "It raised prices because factories cost more to run",
           "It lowered prices so more families could buy cars",
-          "It ended the use of cars"
+          "It limited cars to rich buyers who could pay cash"
         ],
         "answer": 1
       },
@@ -2116,11 +2116,11 @@
       "check": {
         "question": "Why did the United States fight in Korea?",
         "options": [
-          "To end the Cold War immediately",
-          "To defend South Korea and stop communism from spreading by force",
-          "To gain Korea as a colony"
+          "To restore Korea to Japanese control after the war",
+          "To defend Japan against a communist invasion",
+          "To defend South Korea against a communist invasion"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Korea shows how Cold War rivalry turned into real war and why the peninsula is still divided and tense today.",
       "example": "Follow the lines on the map. The war began at the 38th parallel in 1950, saw armies move far north and then far south, and ended in 1953 at nearly the same place. More than 36,000 Americans died, yet the border barely moved, and because only an armistice was signed, the two Koreas remain technically at war.",
@@ -2197,8 +2197,8 @@
         "question": "What problem was Medicare created to address?",
         "options": [
           "Many older Americans lacked affordable health insurance",
-          "A shortage of public schools",
-          "High taxes on small farms"
+          "Many poor families lacked affordable health insurance",
+          "Many older Americans lacked steady retirement income"
         ],
         "answer": 0
       },
@@ -2271,9 +2271,9 @@
       "check": {
         "question": "What did the 1987 INF Treaty do?",
         "options": [
-          "It created the Berlin Wall",
+          "It limited missile defense systems in both countries",
           "It eliminated a class of medium-range nuclear missiles",
-          "It ended the Korean War"
+          "It ended the Cold War and broke up the Soviet Union"
         ],
         "answer": 1
       },
@@ -2356,11 +2356,11 @@
       "check": {
         "question": "What made the internet far easier for ordinary people to use after 1991?",
         "options": [
-          "The Defense Department's funding",
-          "The World Wide Web",
-          "The invention of the telegraph"
+          "The creation of ARPANET",
+          "The first email message",
+          "The World Wide Web"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Phones and the internet shape how people learn, work and vote, and understanding where they came from helps in judging both their benefits and risks.",
       "example": "Trace the timeline. A 1969 message between two computers grew into a public web by 1991, 22 years later, and into pocket-sized phones by 2007, another 16 years on. Each step made the technology cheaper and easier, so access moved from a few research labs to most American homes.",

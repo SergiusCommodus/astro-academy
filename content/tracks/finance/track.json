@@ -62,11 +62,11 @@
       "check": {
         "question": "In the 50/30/20 guideline, what is the 20 percent for?",
         "options": [
-          "Wants",
           "Saving and debt repayment",
-          "Taxes"
+          "Needs like rent and food",
+          "Wants like fun and travel"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "A simple split gives you a quick way to see where your money is going and whether saving is getting enough room.",
       "example": "Take monthly after-tax income of 3000. The guideline suggests 1500 for needs such as rent, food and transport, 900 for wants such as dining out and hobbies, and 600 for saving and debt repayment. If your rent and bills already cost 1800, you would adjust, perhaps trimming wants to 700 so you still keep 500 or more for saving.",
@@ -122,9 +122,9 @@
       "check": {
         "question": "A common emergency fund target is...",
         "options": [
-          "One week of spending",
+          "1 to 2 weeks of essentials",
           "3 to 6 months of essentials",
-          "One year of luxuries"
+          "A full year of all spending"
         ],
         "answer": 1
       },
@@ -182,11 +182,11 @@
       "check": {
         "question": "Diversification mainly reduces...",
         "options": [
-          "Risk from any single holding",
-          "All risk",
-          "Taxes to zero"
+          "Risk of the whole market falling",
+          "Taxes on investment gains",
+          "Risk from any single holding"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Index funds are a common low cost way to own many companies at once, so understanding them helps you read about investing with confidence.",
       "example": "Imagine a fund that tracks an index of 500 companies, and one company makes up 1 percent of the fund. If that company's stock drops 50 percent, the fund falls about 0.5 percent from that holding, which on 10000 invested is about 50. Owning only that single stock would have lost 5000, which shows how holding many companies spreads risk. This is education, not investment advice.",
@@ -231,11 +231,11 @@
       "check": {
         "question": "Which costs more over time?",
         "options": [
-          "5% APR",
           "25% APR",
-          "They are equal"
+          "5% APR",
+          "15% APR"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Knowing APR helps you compare loans and understand why carrying a credit card balance quietly costs so much.",
       "example": "Carry a 2000 balance for one year with no payments made. At 25 percent APR the yearly cost is roughly 2000 x 0.25 = 500 in interest, while at 5 percent it is about 2000 x 0.05 = 100. Monthly, the card charges around 25 / 12 = 2.08 percent, or about 41.67 on 2000, and paying the full statement balance each month avoids that interest.",
@@ -291,9 +291,9 @@
       "check": {
         "question": "Which factor weighs most in a FICO score?",
         "options": [
-          "Your income",
+          "Your annual income",
           "Payment history",
-          "Your age"
+          "Your bank balance"
         ],
         "answer": 1
       },
@@ -343,11 +343,11 @@
       "check": {
         "question": "Inflation reduces...",
         "options": [
-          "Purchasing power",
-          "Prices",
-          "Interest owed"
+          "The price of goods",
+          "Your cash balance",
+          "Purchasing power"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Inflation quietly shrinks what your money can buy, which is why savings and investment returns are judged against it.",
       "example": "With 3 percent inflation, something that costs 100 today costs about 100 x 1.03^10 = 134 after 10 years. If your 1000 sits in an account paying 1 percent, after one year you have 1010, but what cost 1000 now costs 1030. Your balance grew, but 1010 / 1030 is only about 98 percent of your old buying power.",
@@ -396,11 +396,11 @@
       "check": {
         "question": "Diversification cannot remove...",
         "options": [
-          "Company-specific risk",
-          "Sector risk",
-          "The risk of the whole market falling"
+          "Risk of the whole market falling",
+          "Risk from one company failing",
+          "Risk tied to a single sector"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Spreading money across many holdings limits the damage from any one failure, which is a basic principle behind sensible long term investing.",
       "example": "Put 10000 into one company that then falls 40 percent, and you lose 4000. Spread the same 10000 evenly over 20 companies, which is 500 each, and the same 40 percent fall costs only 200. If the whole market falls 20 percent, both portfolios lose about 2000, which shows what diversification cannot remove.",
@@ -448,9 +448,9 @@
       "check": {
         "question": "If a raise pushes you into a higher bracket, the higher rate applies to...",
         "options": [
-          "All of your income",
+          "All of your income once you cross it",
           "Only the income above the threshold",
-          "Only your savings"
+          "Only your income below the threshold"
         ],
         "answer": 1
       },
@@ -498,9 +498,9 @@
       "check": {
         "question": "Which method minimizes total interest?",
         "options": [
-          "Snowball",
-          "Random order",
-          "Avalanche"
+          "Snowball method",
+          "Lowest-rate-first",
+          "Avalanche method"
         ],
         "answer": 2
       },
@@ -678,11 +678,11 @@
       "check": {
         "question": "Stocks rise and now make up more of a portfolio than the target. What does rebalancing involve?",
         "options": [
-          "Buying even more stocks",
-          "Moving everything into cash",
-          "Selling some stocks and adding to other assets"
+          "Selling some stocks and buying other assets",
+          "Buying more stocks to ride the winners",
+          "Selling bonds and cash to buy more stocks"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Your mix of assets largely sets how much risk you carry, so knowing how it drifts helps you keep it on purpose.",
       "example": "Take 10000 split 60 percent stocks, 30 percent bonds and 10 percent cash, which is 6000, 3000 and 1000. Stocks rise 20 percent to 7200, so the total is 7200 + 3000 + 1000 = 11200 and stocks are now about 64 percent. To get back to 60 percent you want 0.60 x 11200 = 6720 in stocks, so you shift 7200 - 6720 = 480 out of stocks.",
@@ -757,11 +757,11 @@
       "check": {
         "question": "Market interest rates rise. What generally happens to the price of an existing bond that pays a lower fixed rate?",
         "options": [
-          "It falls",
-          "It rises",
-          "It stays exactly the same"
+          "It rises in value",
+          "It falls in value",
+          "It holds at face value"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Bonds are a core building block of many portfolios, and knowing how rates affect them avoids surprises when prices move.",
       "example": "Buy a bond with a face value of 1000 and a 5 percent coupon that matures in 8 years. It pays 1000 x 0.05 = 50 each year, so over 8 years you collect 8 x 50 = 400 in interest. At maturity you also get the 1000 back, for a total of 1400 received.",
@@ -1034,11 +1034,11 @@
       "check": {
         "question": "Someone expects a higher tax rate in retirement than today. Which statement fits that situation?",
         "options": [
-          "A traditional account is better because the deduction now is always worth more",
-          "Paying tax now at the lower rate, as with a Roth, may be better",
-          "Tax rates never affect which type is better"
+          "A traditional account may be better, since you deduct today",
+          "Future tax rates do not matter when choosing the account type",
+          "Paying tax now at the lower rate, as with a Roth, may be better"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Knowing when you pay tax, now or later, helps you understand why two similar accounts can fit different people.",
       "example": "Say you set aside 5000 of pre-tax money and your tax rate is 25 percent both now and in retirement, and the money quadruples. In a traditional account 5000 grows to 20000, and tax of 0.25 x 20000 = 5000 leaves 15000. In a Roth you pay tax first, investing 5000 x 0.75 = 3750, which grows to 15000 tax free. The result is the same when the rates are equal.",
@@ -1299,11 +1299,11 @@
       "check": {
         "question": "A caller says your bank account is locked and asks you to read out a code just texted to your phone. What is the safest response?",
         "options": [
-          "Read the code so they can verify you",
-          "Call back the number the caller gives you",
-          "Hang up and contact the bank using its official number"
+          "Hang up and call the bank on its official number",
+          "Read the code so they can verify who you are",
+          "Call back using the number the caller gave you"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Scams cost people real money every year, and a few habits like pausing and verifying independently stop most of them.",
       "example": "Someone promises a guaranteed 5 percent return every month on 2000. After one month you would have 2000 x 1.05 = 2100, and after 12 months 2000 x 1.05^12, which is about 3592. That is nearly 80 percent in a year, far beyond what any honest, safe investment can promise, so the guarantee itself is a red flag.",
@@ -1725,11 +1725,11 @@
       "check": {
         "question": "Why might someone who claims later receive a larger monthly benefit?",
         "options": [
-          "The program trades fewer payment years for a bigger monthly amount",
-          "Payments are always the same at any age",
-          "They paid fewer taxes while working"
+          "The benefit is the same amount whatever age you start claiming",
+          "Fewer years of payments are traded for a larger monthly amount",
+          "The benefit is calculated on age alone, not on your earnings"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Seeing benefits as a trade between size and timing helps you plan retirement income without assuming the program covers everything.",
       "example": "Suppose a hypothetical benefit is 1000 a month at an earlier age or 1300 a month four years later. Claiming later forgoes 4 x 12 x 1000 = 48000, and each year then pays 12 x 300 = 3600 more. The break-even point is 48000 / 3600 = about 13.3 years after the later start.",
@@ -1790,11 +1790,11 @@
       "check": {
         "question": "Which is generally true of the tax advantage of these accounts?",
         "options": [
-          "The money is always free to spend on anything",
-          "Money set aside pre-tax avoids income tax on that amount",
-          "The government matches every dollar"
+          "The money can be spent on any purchase without penalty",
+          "The government adds a match to every dollar you deposit",
+          "Money set aside pre-tax avoids income tax on that amount"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Knowing how pre-tax medical savings work helps you see the real cost of a health expense and why some funds can be lost at a deadline.",
       "example": "Say you set aside 2000 for medical costs and your marginal tax rate is 22 percent, used here only as an illustration. The tax you avoid is 2000 x 0.22 = 440, so the 2000 effectively costs you 1560 in take-home pay. If you used a use-it-or-lose-it FSA and left 300 unspent, that 300 could be forfeited.",
@@ -1933,9 +1933,9 @@
       "check": {
         "question": "Your income is 2500 and you have assigned 2300 to categories. In a zero-based budget, what is next?",
         "options": [
-          "Assign the remaining 200 a job",
-          "Spend the extra 200 freely",
-          "The budget is finished"
+          "Give the remaining 200 a specific job",
+          "Leave the 200 unassigned as a cushion",
+          "Spend the 200 on whatever comes up"
         ],
         "answer": 0
       },
@@ -2166,11 +2166,11 @@
       "check": {
         "question": "An account earns 5 percent in a year when inflation is 2 percent. About what is the real return?",
         "options": [
+          "About 2.5 percent",
           "About 3 percent",
-          "2.5 percent",
-          "7 percent"
+          "About 7 percent"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Comparing returns to inflation shows whether your purchasing power truly grew, which matters more than the number on the statement.",
       "example": "You invest 10000 at a 7 percent nominal return, so you have 10700 after a year. Prices rose 3 percent, so that is worth 10700 / 1.03 = about 10388 in last year's money. The real gain is about 388, a real return of about 3.9 percent, not 7.",
@@ -2325,8 +2325,8 @@
         "question": "Which habit most reduces damage when one website suffers a data breach?",
         "options": [
           "Reusing one strong password everywhere",
-          "Sharing codes with support callers",
-          "Using a unique password for each account"
+          "Reviewing statements only once a year",
+          "Using a unique password per account"
         ],
         "answer": 2
       },
