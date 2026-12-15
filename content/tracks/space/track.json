@@ -266,7 +266,7 @@
     {
       "id": "moon",
       "title": "The Moon and its phases",
-      "body": "The Moon orbits Earth about every 27.3 days. We see phases because we view different amounts of its sunlit half as it orbits, not because of Earth's shadow. A full Moon happens when the Moon is on the far side of Earth from the Sun.",
+      "body": "The Moon orbits Earth about every 27.3 days, though the phases take about 29.5 days to repeat. We see phases because we view different amounts of its sunlit half as it orbits, not because of Earth's shadow. A full Moon happens when the Moon is on the far side of Earth from the Sun.",
       "check": {
         "question": "What causes the Moon's phases?",
         "options": [
@@ -1029,7 +1029,7 @@
         "answer": 2
       },
       "why": "Every satellite for navigation, weather and communication stays up because of this balance, so understanding it explains how we use space every day.",
-      "example": "The space station travels about 7.7 km/s and completes an orbit in about 90 minutes, or 5,400 seconds. In one lap it covers 7.7 x 5,400 = about 41,600 km, which matches a circle around Earth with a radius of about 6,800 km (Earth's radius plus 400 km altitude). That works out to about 16 sunrises a day for the crew.",
+      "example": "The space station travels about 7.7 km/s and completes an orbit in about 90 minutes, or 5,400 seconds. In one lap it covers 7.7 x 5,400 = about 41,600 km, which is close to the roughly 42,700 km circumference of a circle around Earth with a radius of about 6,800 km (Earth's radius plus 400 km altitude). That works out to about 16 sunrises a day for the crew.",
       "explain": "In one or two sentences, explain why a satellite stays in orbit instead of falling to the ground.",
       "diagram": {
         "type": "flow",
@@ -1349,7 +1349,7 @@
     {
       "id": "celestial-sphere",
       "title": "The celestial sphere and constellations",
-      "body": "Ancient observers pictured the stars fixed on a giant sphere around Earth, and astronomers still use this celestial sphere as a map of directions in the sky. Its poles sit directly above Earth's poles, and its equator lies above Earth's equator. Earth's rotation makes the whole sky appear to turn once about every 24 hours, so stars rise and set, except near the north celestial pole, where Polaris stays almost still. A constellation is a pattern of stars, but its stars are usually at very different distances, so they only look close together from our viewpoint.",
+      "body": "Ancient observers pictured the stars fixed on a giant sphere around Earth, and astronomers still use this celestial sphere as a map of directions in the sky. Its poles sit directly above Earth's poles, and its equator lies above Earth's equator. Earth's rotation makes the whole sky appear to turn once about every 24 hours, so stars rise and set, except near the celestial poles, where stars circle without setting (Polaris stays almost still near the north pole). A constellation is a pattern of stars, but its stars are usually at very different distances, so they only look close together from our viewpoint.",
       "check": {
         "question": "The stars in one constellation are usually...",
         "options": [
@@ -1774,7 +1774,7 @@
             "what": "Perseverance and Ingenuity land"
           }
         ],
-        "caption": "Landmark Mars rover arrivals."
+        "caption": "Landmark Mars arrivals."
       }
     },
     {

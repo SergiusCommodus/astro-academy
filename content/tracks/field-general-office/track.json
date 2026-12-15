@@ -1531,7 +1531,7 @@
         "answer": 1
       },
       "why": "Lookups replace slow, error prone copy and paste between lists, so prices and names stay correct when the source list changes.",
-      "example": "SKUs sit in A2:A5 and prices in C2:C5. To get the price of SKU B-204 typed in F2, enter =XLOOKUP(F2, A2:A5, C2:C5, \"Not found\"). If B-204 is in row 4 and costs 12.50, the cell returns 12.50, and a mistyped SKU shows Not found. The older equivalent is =INDEX(C2:C5, MATCH(F2, A2:A5, 0)).",
+      "example": "Prices sit in A2:A5 and SKUs in C2:C5. To get the price of SKU B-204 typed in F2, enter =XLOOKUP(F2, C2:C5, A2:A5, \"Not found\"). If B-204 is in row 4 and costs 12.50, the cell returns 12.50, and a mistyped SKU shows Not found. The older equivalent is =INDEX(A2:A5, MATCH(F2, C2:C5, 0)).",
       "explain": "Explain in your own words how a lookup formula finds and returns a value, and why exact match matters.",
       "rubric": [
         {
@@ -2327,7 +2327,7 @@
         "answer": 1
       },
       "why": "Pasting dummy rows keeps real data private, and testing a known case catches formulas that look right but quietly return wrong numbers.",
-      "example": "Prompt: \"You are an Excel expert. Column B holds text dates like 03/14/2026 and my formulas cannot sort them, so the goal is to convert them to real dates. Sample rows (made up): 03/14/2026 and 11/02/2025. Format: one formula for B2 and a one line explanation.\" You test the formula on three rows where you know the date, and it works.",
+      "example": "Prompt: \"You are an Excel expert. Column B holds text dates like 03/14/2026 and my formulas cannot sort them, so the goal is to convert them to real dates. Sample rows (made up): 03/14/2026 and 11/25/2025. Format: one formula for B2 and a one line explanation.\" You test the formula on three rows where you know the date, and it works.",
       "explain": "Explain how you would ask AI to fix a broken formula without sharing real data, and how you would test the answer.",
       "rubric": [
         {

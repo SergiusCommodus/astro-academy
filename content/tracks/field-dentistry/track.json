@@ -1581,7 +1581,7 @@
       "title": "Tooth eruption patterns",
       "body": "Children have 20 primary teeth, and the first, usually a lower central incisor, commonly appears around 6 months of age. Most primary teeth are in place by about age 3. The first permanent molars and lower central incisors usually arrive around age 6, and the mixed dentition stage follows as primary teeth are shed. Adults have 32 permanent teeth including four third molars, which often emerge between about 17 and 21 years if at all. Timing varies widely between children, so large delays call for assessment rather than a fixed deadline.",
       "check": {
-        "question": "A 7 year old has a first permanent molar but no obvious baby tooth was lost behind it. What is the best explanation?",
+        "question": "A 7 year old has a new first permanent molar but did not lose a baby tooth in that spot. What is the best explanation?",
         "options": [
           "The child has an extra tooth",
           "Something is wrong with the permanent teeth",
@@ -1990,7 +1990,7 @@
     {
       "id": "dent-anxiety-communication",
       "title": "Communicating with dental anxious patients",
-      "body": "Dental anxiety is common and can lead people to delay care until problems are larger. Useful strategies start with listening, asking what worries the patient and what has gone wrong before. Giving a clear stop signal, such as raising a hand, restores a sense of control. Explaining steps in plain language before they happen, offering short breaks and avoiding phrases such as 'this won't hurt' keep trust. Tell show do is a classic technique for children, and persistent severe anxiety may call for referral or further options discussed by the dentist.",
+      "body": "Dental anxiety is common and can lead people to delay care until problems are larger. Useful strategies start with listening, asking what worries the patient and what has gone wrong before. Giving a clear stop signal, such as raising a hand, restores a sense of control. Explaining steps in plain language before they happen, offering short breaks and avoiding phrases such as 'this won't hurt' keep trust. Tell-show-do is a classic technique for children. Persistent severe anxiety may call for referral or other options, which the dentist can discuss with the patient.",
       "check": {
         "question": "What is the main purpose of agreeing on a stop signal before treatment?",
         "options": [
@@ -2001,7 +2001,7 @@
         "answer": 2
       },
       "why": "Patients who feel heard and in control cooperate more, avoid care less and have better experiences, which supports both health and trust.",
-      "example": "A patient says that a past visit left them feeling trapped. Before starting a cleaning, the hygienist asks what they find hardest, agrees that raising a left hand means stop, and promises a pause every 10 minutes. She narrates each step, such as 'now you will hear the polisher,' and checks in with a question after each 5 minutes. The patient uses the signal twice and finishes the visit.",
+      "example": "A patient says that a past visit left them feeling trapped. Before starting a cleaning, the hygienist asks what they find hardest, agrees that raising a left hand means stop, and promises a pause every 10 minutes. She narrates each step, such as 'now you will hear the polisher,' and checks in with a question every 5 minutes. The patient uses the signal twice and finishes the visit.",
       "explain": "Explain three communication techniques that help an anxious patient and why they work.",
       "rubric": [
         {

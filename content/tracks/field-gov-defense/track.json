@@ -2308,7 +2308,7 @@
         "answer": 2
       },
       "why": "Fast, honest communication builds trust when stakes are high, while silence or guesses leave room for rumors and harm.",
-      "example": "A water main break closes a public building. The first update says: 'A pipe broke at 8 a.m. The building is closed today. No injuries have been reported. We do not yet know the cause. Use the annex entrance for services. Next update at noon.' The message states facts, unknowns, an action and the time of the next update.",
+      "example": "A water main break closes a public building. The first update says: 'A pipe broke at 8 a.m. The building is closed today. No injuries have been reported. We do not yet know the cause. Services have moved to the annex entrance. Next update at noon.' The message states facts, unknowns, an action and the time of the next update.",
       "explain": "Draft the opening of a short public update for a minor incident and explain which crisis communication principles it follows.",
       "rubric": [
         {

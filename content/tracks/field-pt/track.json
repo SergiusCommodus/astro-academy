@@ -944,7 +944,7 @@
         "answer": 2
       },
       "why": "Knowing the normal timing of stance and swing lets you recognize and describe where a patient's walking departs from typical, which guides your examination and treatment.",
-      "example": "An observation checklist lists phases in order: initial contact, loading response, midstance, terminal stance, preswing, initial swing, midswing, terminal swing. If a patient with pain or weakness favors one leg (pain is the classic cause), you may see them spend less time in stance on that side, so that stance falls from about 60 percent toward a smaller share while the other leg takes more. You record this as an observation and look for the cause with your examination.",
+      "example": "An observation checklist lists phases in order: initial contact, loading response, midstance, terminal stance, preswing, initial swing, midswing, terminal swing. If a patient favors a painful leg (an antalgic pattern), you may see less time in stance on that side, so stance on that leg falls from about 60 percent of the cycle toward a smaller share while the other leg spends longer in stance. You record this as an observation and look for the cause with your examination.",
       "explain": "Explain the two main parts of the gait cycle, their approximate share of the cycle, and what double support is.",
       "diagram": {
         "type": "bars",
@@ -1857,7 +1857,7 @@
     {
       "id": "pt-special-tests-reasoning",
       "title": "Special tests: sensitivity and specificity",
-      "body": "Sensitivity is the proportion of people who have a condition that a test correctly calls positive, and specificity is the proportion of people without it that the test correctly calls negative. A highly sensitive test with a negative result helps rule a condition out, often remembered as SnNout, and a highly specific test with a positive result helps rule it in, remembered as SpPin. No test is certain, so the result shifts the probability that depends on how likely the condition was before testing. Clusters of findings from history and examination usually work better than one special test.",
+      "body": "Sensitivity is the proportion of people who have a condition that a test correctly calls positive, and specificity is the proportion of people without it that the test correctly calls negative. A highly sensitive test with a negative result helps rule a condition out, often remembered as SnNout, and a highly specific test with a positive result helps rule it in, remembered as SpPin. No test is certain, so a result shifts the probability by an amount that depends on how likely the condition was before testing. Clusters of findings from history and examination usually work better than one special test.",
       "check": {
         "question": "A test has high specificity. What does a positive result most usefully tell you?",
         "options": [

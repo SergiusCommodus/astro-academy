@@ -371,7 +371,7 @@
         "answer": 2
       },
       "why": "Latissimus dorsi powers pull-ups, rowing and swimming, and its broad attachments link arm, spine and pelvis, making it a common exam topic.",
-      "example": "During a pull-up from a dead hang, the arms start overhead and are pulled down toward the sides. Latissimus dorsi does this by extending and adducting the humerus through its insertion on the floor of the intertubercular groove, assisted by medial rotation. The thoracodorsal nerve (C6 to C8) supplies it, so damage to that nerve would weaken the pull-down movement but leave the long thoracic nerve territory, serratus anterior, unaffected.",
+      "example": "During a pull-up from a dead hang, the arms start overhead and are pulled down toward the sides. Latissimus dorsi does this by extending and adducting the humerus through its insertion on the floor of the intertubercular groove, assisted by medial rotation. The thoracodorsal nerve (C6 to C8) supplies it, so damage to that nerve would weaken the pull-down movement but would leave serratus anterior, which is supplied by the long thoracic nerve, unaffected.",
       "explain": "Explain which arm movements latissimus dorsi produces and how you would tell its nerve apart from the long thoracic and axillary nerves.",
       "rubric": [
         {
@@ -541,7 +541,7 @@
     {
       "id": "iliopsoas",
       "title": "Iliopsoas",
-      "body": "Psoas major arises from the lumbar vertebrae (T12 to L5) and iliacus from the iliac fossa. They join and insert on the lesser trochanter of the femur. The main action is hip flexion. Iliacus is supplied by the femoral nerve and psoas major by ventral rami of L1 to L3.",
+      "body": "Psoas major arises from the vertebrae T12 to L5 (bodies and transverse processes) and iliacus from the iliac fossa. They join and insert on the lesser trochanter of the femur. The main action is hip flexion. Iliacus is supplied by the femoral nerve and psoas major by ventral rami of L1 to L3.",
       "check": {
         "question": "Where does the iliopsoas insert?",
         "options": [
@@ -1108,7 +1108,7 @@
         "answer": 1
       },
       "why": "Tibialis anterior lifts the foot during the swing phase of walking, so its action and nerve explain foot drop and a high stepping gait.",
-      "example": "A patient catches the toes on the ground while walking and lifts the knee high to clear the foot. The foot cannot be pulled up because tibialis anterior, the main dorsiflexor, is weak. An injury to the common fibular nerve at the neck of the fibula spares the thigh muscles but affects the deep fibular nerve (L4 and L5) that supplies it.",
+      "example": "A patient catches the toes on the ground while walking and lifts the knee high to clear the foot. The foot cannot be pulled up because tibialis anterior, the main dorsiflexor, is weak. An injury to the common fibular nerve at the neck of the fibula damages its deep branch, the deep fibular nerve (L4 and L5), which supplies tibialis anterior.",
       "explain": "Explain how tibialis anterior lifts the foot, and why damage to the fibular nerve produces foot drop.",
       "diagram": {
         "type": "flow",
@@ -1310,7 +1310,7 @@
     {
       "id": "knee-ligaments",
       "title": "Knee ligaments: ACL, PCL, MCL, LCL",
-      "body": "ACL: from the anterior intercondylar area of the tibia to the medial surface of the lateral femoral condyle; it stops the tibia sliding forward and is torn by sudden pivoting or deceleration; tested by the Lachman or anterior drawer test. PCL: from the posterior intercondylar area of the tibia to the lateral surface of the medial femoral condyle; it stops the tibia sliding backward and is torn by a blow to the front of a bent knee. MCL: from the medial epicondyle of the femur to the medial tibia; it resists valgus force and is injured by a blow to the outer knee. LCL: from the lateral epicondyle of the femur to the head of the fibula; it resists varus force.",
+      "body": "ACL: from the anterior intercondylar area of the tibia to the medial surface of the lateral femoral condyle; it stops the tibia sliding forward and is torn by sudden pivoting or deceleration; tested by the Lachman or anterior drawer test. PCL: from the posterior intercondylar area of the tibia to the lateral surface of the medial femoral condyle; it stops the tibia sliding backward and is torn by a blow to the front of a bent knee. MCL: from the medial epicondyle of the femur to the medial tibia; it resists valgus force and is injured by a blow to the outer knee. LCL: from the lateral epicondyle of the femur to the head of the fibula; it resists varus force and is injured by a blow to the inner side of the knee.",
       "check": {
         "question": "Which ligament prevents the tibia from sliding forward on the femur?",
         "options": [
@@ -1920,7 +1920,7 @@
     {
       "id": "sartorius",
       "title": "Sartorius",
-      "body": "Origin: anterior superior iliac spine (ASIS). Insertion: upper medial surface of the tibia, where its tendon joins gracilis and semitendinosus as the pes anserinus. Actions: flexes, abducts and laterally rotates the hip; flexes the knee and medially rotates the flexed leg. Nerve: femoral nerve (L2 and L3). Clinical note: it is the longest muscle in the body, forms the lateral border of the femoral triangle and produces the cross legged (tailor's) sitting position.",
+      "body": "Origin: anterior superior iliac spine (ASIS). Insertion: upper medial surface of the tibia, where its tendon joins gracilis and semitendinosus as the pes anserinus. Actions: flexes, abducts and laterally rotates the hip; flexes the knee and medially rotates the flexed leg. Nerve: femoral nerve (L2 and L3). Clinical note: it is the longest muscle in the body, forms the lateral border of the femoral triangle and produces the cross-legged (tailor's) sitting position.",
       "check": {
         "question": "Which nerve supplies sartorius?",
         "options": [
@@ -1932,7 +1932,7 @@
       },
       "why": "Sartorius is the longest muscle and a femoral triangle landmark, and its pes anserinus insertion is a common exam and knee pain topic.",
       "example": "A person sits with one ankle resting on the opposite knee. Sartorius arises from the ASIS and crosses the thigh to the medial tibia, so it flexes, abducts and laterally rotates the hip while flexing the knee. Its femoral nerve supply (L2 and L3) is shared with the quadriceps, and its tendon joins gracilis and semitendinosus at the pes anserinus.",
-      "explain": "Explain how sartorius produces the cross legged sitting position, where it attaches, and which nerve supplies it.",
+      "explain": "Explain how sartorius produces the cross-legged sitting position, where it attaches, and which nerve supplies it.",
       "rubric": [
         {
           "point": "Starts at the ASIS",
@@ -2258,7 +2258,7 @@
         "answer": 1
       },
       "why": "Levator scapulae links the cervical spine to the scapula, and its dorsal scapular nerve supply is a common exam question on back and neck muscles.",
-      "example": "A person shrugs the shoulders toward the ears while carrying a heavy bag. Levator scapulae, from the transverse processes of C1 to C4 to the superior angle of the scapula, helps lift the scapula, and it also rotates it downward. Its supply from C3 and C4 and the dorsal scapular nerve (C5) means a neck injury can weaken this muscle and cause a stiff, sore neck.",
+      "example": "A person shrugs the shoulders toward the ears while carrying a heavy bag. Levator scapulae, from the transverse processes of C1 to C4 to the superior angle of the scapula, helps lift the scapula, and it also rotates it downward. Its supply from C3 and C4 and the dorsal scapular nerve (C5) is why neck problems often involve this muscle, and tightness in it is a common cause of a stiff, sore neck.",
       "explain": "Explain how levator scapulae moves the scapula, where it starts and ends, and which nerves supply it.",
       "rubric": [
         {

@@ -762,7 +762,7 @@
         "answer": 0
       },
       "why": "A formula that runs without an error can still be wrong, and a quick test on known numbers catches mistakes before they spread through a workbook.",
-      "example": "Sample prompt: 'Role: spreadsheet expert. Task: write a formula that totals column B where column A says Travel. Context: A2:A4 are Travel, Meals, Travel; B2:B4 are 100, 250, 150. Format: the formula and a one line explanation.' A correct answer is =SUMIFS(B2:B4,A2:A4,\"Travel\"), and testing it on the sample should return 100 + 150 = 250.",
+      "example": "Sample prompt: 'Role: spreadsheet expert. Task: write a formula that totals column B where column A says Travel. Context: A2:A4 are Travel, Meals, Travel; B2:B4 are 100, 300, 150. Format: the formula and a one line explanation.' A correct answer is =SUMIFS(B2:B4,A2:A4,\"Travel\"), and testing it on the sample should return 100 + 150 = 250.",
       "explain": "Explain how you would test an AI written formula before using it on real work, and why made up sample data helps.",
       "rubric": [
         {

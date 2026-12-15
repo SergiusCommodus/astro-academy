@@ -338,7 +338,7 @@
         "answer": 2
       },
       "why": "Counting weekly sets turns vague effort into a plan you can track and adjust gradually, so progress is steady and measurable.",
-      "example": "You train pushing movements on Monday and Thursday, with 2 exercises per day and 3 sets each. That is 2 days x 2 exercises x 3 sets = 12 push sets per week. Next month you might add one set to one exercise, making 14.",
+      "example": "You train pushing movements on Monday and Thursday, with 2 exercises per day and 3 sets each. That is 2 days x 2 exercises x 3 sets = 12 push sets per week. Next month you might add one set to one exercise on both days, making 14.",
       "explain": "Explain what a set and weekly volume mean and show how you would count your own weekly sets for one movement.",
       "diagram": {
         "type": "bars",
@@ -766,7 +766,7 @@
         "answer": 2
       },
       "why": "A steady trunk lets your arms and legs work safely and powerfully, and short quality holds teach it better than long sloppy ones.",
-      "example": "You hold a plank for 20 seconds with a straight line from head to heels while breathing steadily. At 25 seconds your hips start to sag, so you stop and rest for 40 seconds. Over three sets you build toward 30 seconds each before trying a harder version.",
+      "example": "You aim to hold a plank for 25 seconds with a straight line from head to heels while breathing steadily. At 20 seconds your hips start to sag, so you stop and rest for 40 seconds. Over three sets you build toward 30 seconds each before trying a harder version.",
       "explain": "Explain what the core does and how you would train it safely with good form.",
       "rubric": [
         {
@@ -865,7 +865,7 @@
     {
       "id": "bodyweight-progressions",
       "title": "Bodyweight progressions",
-      "body": "Bodyweight exercises can be made easier or harder by changing leverage, range of motion or how many limbs you use. For a push-up you can start against a wall, move to an incline on a table, then the floor, and later add a pause at the bottom. Move to the next step when you can do about 3 sets of 12 clean reps. This builds strength without equipment, almost anywhere. Choose a version where the last reps are challenging but your form stays solid.",
+      "body": "Bodyweight exercises can be made easier or harder by changing leverage, range of motion or how many limbs you use. For a push-up you can start against a wall, move to an incline on a table, then to knee push-ups on the floor, then full push-ups, and later add a pause at the bottom. Move to the next step when you can do about 3 sets of 12 clean reps. This builds strength without equipment, almost anywhere. Choose a version where the last reps are challenging but your form stays solid.",
       "check": {
         "question": "When should you move to a harder push-up version?",
         "options": [

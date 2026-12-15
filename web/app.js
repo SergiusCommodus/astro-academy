@@ -81,7 +81,7 @@ function animateBars() {
     el.style.width = `${el.dataset.to}%`;
   });
 }
-const stagger = () => app.querySelectorAll('.view .card, .view .opt, .view .learn-block, .view .row > button').forEach((el, i) => el.style.setProperty('--n', Math.min(i, 9)));
+const stagger = () => app.querySelectorAll('.view .card, .view .opt, .view .learn-block, .view .row > button').forEach((el, i) => el.style.setProperty('--n', Math.min(i, 7)));
 const show = html => { app.innerHTML = `<div class="view">${html}</div>`; stagger(); animateBars(); wire(); window.scrollTo(0, 0); };
 const loading = () => { app.innerHTML = '<div class="card skeleton" role="status" aria-label="Loading"><i></i><i></i><i></i><i></i></div>'; };
 const errorState = (retry, what = 'this screen') => {

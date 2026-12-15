@@ -572,7 +572,7 @@
     {
       "id": "balance-sheet",
       "title": "The balance sheet",
-      "body": "A balance sheet is a snapshot of what a business owns and owes on one day. Assets are things of value the business owns, liabilities are what it owes to others, and equity is what is left for the owners. The three always connect through one rule: assets equal liabilities plus equity. Unlike an income statement, it does not cover a period, it freezes a single moment.",
+      "body": "A balance sheet is a snapshot of what a business owns and owes on one day. Assets are things of value the business owns, liabilities are what it owes to others, and equity is what is left for the owners. The three always connect through one rule: assets equal liabilities plus equity. Unlike an income statement, it does not cover a period; it freezes a single moment.",
       "check": {
         "question": "A business has assets of 90,000 and liabilities of 35,000. What is its equity?",
         "options": [
@@ -1010,7 +1010,7 @@
       "title": "Project planning and the critical path",
       "body": "A project is a set of tasks, and some tasks cannot start until others finish. Tasks that depend on each other form chains, and the longest chain is called the critical path. It sets the minimum time for the whole project, so a delay on the critical path delays everything. Tasks off that path have slack, which means they can slip a little without moving the finish date.",
       "check": {
-        "question": "Task A takes 4 days then B takes 6 days. Task C takes 7 days alongside them. Then D takes 2 days once B and C are done. What is the shortest total time?",
+        "question": "Task A takes 4 days then B takes 6 days. Task C takes 7 days and runs at the same time as A and B. Then D takes 2 days once B and C are done. What is the shortest total time?",
         "options": [
           "9 days",
           "19 days",
@@ -2111,7 +2111,7 @@
         "answer": 1
       },
       "why": "Specific, respectful feedback helps people fix problems and repeat strengths, while vague or personal comments create defensiveness and teach them nothing.",
-      "example": "A manager says: in Monday's review, your demo ran 12 minutes over its 15-minute slot, so it took 27 minutes. As a result, two teams lost 20 minutes of their time together. Can we agree on a 15-minute limit with a timer next week?",
+      "example": "A manager says: in Monday's review, your demo ran 12 minutes over its 15-minute slot, so it took 27 minutes. As a result, the next team started 12 minutes late. Can we agree on a 15-minute limit with a timer next week?",
       "explain": "Explain the situation, behaviour and impact structure and why it works better than judging a person.",
       "rubric": [
         {

@@ -886,7 +886,7 @@
         ],
         "answer": 2
       },
-      "why": "Reading a positive result as if sensitivity alone gave the answer causes overestimating the chance of disease.",
+      "why": "Reading a positive result as if sensitivity alone gave the answer leads people to overestimate the chance of disease.",
       "example": "Test 1000 people when 10% have the disease: 100 have it and 900 do not. With 90% sensitivity, 90 test positive and 10 are missed. With 90% specificity, 810 of the 900 test negative and 90 are false positives. PPV is 90 out of 180, which is 50%, and NPV is 810 out of 820, about 99%.",
       "explain": "Explain what a 2x2 table shows and why PPV changes when the disease becomes more or less common.",
       "diagram": {
@@ -1031,7 +1031,7 @@
         "answer": 1
       },
       "why": "Misreading these statistics leads to dismissing real effects or overrating trivial ones, both of which change decisions.",
-      "example": "A huge trial of 20,000 people finds a 0.5 mmHg difference with p = 0.001. It is statistically significant but clinically trivial. A small trial of 40 people finds a 6 mmHg drop with p = 0.08 and a wide interval of roughly minus 1 to 13, which is not significant yet leaves a meaningful benefit possible.",
+      "example": "A huge trial of 20,000 people finds a 0.5 mmHg difference with p = 0.001. It is statistically significant but clinically trivial. A small trial of 40 people finds a 6 mmHg drop with p = 0.08 and a wide interval running from a 1 mmHg rise to a 13 mmHg drop, which is not significant yet leaves a meaningful benefit possible.",
       "explain": "Explain in your own words what a p-value does not tell you and how a confidence interval adds information.",
       "rubric": [
         {

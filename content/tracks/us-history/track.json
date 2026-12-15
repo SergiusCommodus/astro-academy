@@ -505,7 +505,7 @@
         "answer": 0
       },
       "why": "Debates about who counts as a full participant in democracy began long before today, and this era shows how expanding rights for some can come at others' expense.",
-      "example": "Compare two results of the same years. In 1828 more white men voted than ever before because states had loosened property rules. In 1838 and 1839 the Cherokee were forced to march west, and thousands died along the way. Both happened under the same political order.",
+      "example": "Compare two results of the same years. In 1828 more white men voted than ever before because states had loosened property rules. In 1838 and 1839 the Cherokee were forced to march west, and thousands died along the way. Both happened under the same removal policy and political system.",
       "explain": "In one or two sentences, explain how the Jackson era widened democracy for some people while harming others.",
       "diagram": {
         "type": "timeline",
@@ -848,7 +848,7 @@
             "what": "War begins in Europe"
           },
           {
-            "when": "Jan 1917",
+            "when": "Mar 1917",
             "what": "Zimmermann Telegram revealed"
           },
           {
@@ -1881,7 +1881,7 @@
           "It protected the right of workers to organize and bargain collectively",
           "It set the first federal minimum wage"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Overtime pay and the minimum wage came from organized pressure and new laws, so this history explains rules that shape most paychecks.",
       "example": "Compare a worker's position before and after. In the 1880s an individual factory worker who complained about pay could simply be fired. After the Wagner Act of 1935, employees could form a union and bargain together, and the 1938 Fair Labor Standards Act added a minimum wage of 25 cents an hour. Bargaining as a group gave workers leverage that one person lacked.",
@@ -2112,7 +2112,7 @@
     {
       "id": "korean-war",
       "title": "The Korean War",
-      "body": "After World War II, Korea was divided at the 38th parallel, with a communist government in the North and a U.S. backed government in the South. On June 25, 1950, North Korean forces invaded the South, and the United Nations, with the United States providing most of the troops, sent forces to defend it. President Harry Truman saw the invasion as a test of containment, and the fight became the first major armed conflict of the Cold War. After U.N. forces pushed deep into North Korea, China entered the war in late 1950 and drove them back. The fighting settled near the original border, and an armistice was signed on July 27, 1953, but no peace treaty followed.",
+      "body": "After World War II, Korea was divided at the 38th parallel, with a communist government in the North and a U.S.-backed government in the South. On June 25, 1950, North Korean forces invaded the South, and the United Nations, with the United States providing most of the troops, sent forces to defend it. President Harry Truman saw the invasion as a test of containment, and the fight became the first major armed conflict of the Cold War. After U.N. forces pushed deep into North Korea, China entered the war in late 1950 and drove them back. The fighting settled near the original border, and an armistice was signed on July 27, 1953, but no peace treaty followed.",
       "check": {
         "question": "Why did the United States fight in Korea?",
         "options": [
@@ -2120,7 +2120,7 @@
           "To defend South Korea and stop communism from spreading by force",
           "To gain Korea as a colony"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Korea shows how Cold War rivalry turned into real war and why the peninsula is still divided and tense today.",
       "example": "Follow the lines on the map. The war began at the 38th parallel in 1950, saw armies move far north and then far south, and ended in 1953 at nearly the same place. More than 36,000 Americans died, yet the border barely moved, and because only an armistice was signed, the two Koreas remain technically at war.",
@@ -2192,7 +2192,7 @@
     {
       "id": "great-society",
       "title": "The Great Society",
-      "body": "In 1964 President Lyndon B. Johnson announced a set of domestic goals he called the Great Society, which aimed to reduce poverty and expand opportunity. The Economic Opportunity Act of 1964 launched a War on Poverty, including job training and the preschool program Head Start. In 1965 Congress created Medicare, health insurance for people 65 and older, and Medicaid, health coverage for some low income people. The Elementary and Secondary Education Act of 1965 sent federal money to schools serving poor students. The official poverty rate fell from about 19 percent in 1964 to about 11 percent in 1973, although people still debate how much credit the programs deserve.",
+      "body": "In 1964 President Lyndon B. Johnson announced a set of domestic goals he called the Great Society, which aimed to reduce poverty and expand opportunity. The Economic Opportunity Act of 1964 launched a War on Poverty, including job training and the preschool program Head Start. In 1965 Congress created Medicare, health insurance for people 65 and older, and Medicaid, health coverage for some low-income people. The Elementary and Secondary Education Act of 1965 sent federal money to schools serving poor students. The official poverty rate fell from about 19 percent in 1964 to about 11 percent in 1973, although people still debate how much credit the programs deserve.",
       "check": {
         "question": "What problem was Medicare created to address?",
         "options": [
@@ -2267,12 +2267,12 @@
     {
       "id": "reagan-end-cold-war",
       "title": "The Reagan era and the end of the Cold War",
-      "body": "Ronald Reagan won the presidency in 1980 and took office in 1981, promising lower taxes, smaller government and a stronger military. He signed large tax cuts in 1981 and oversaw a big defense buildup, and in 1983 he proposed the Strategic Defense Initiative, a missile defense research program. The Soviet Union's economy was struggling, and when Mikhail Gorbachev became its leader in 1985 he pursued reforms and talks. Reagan and Gorbachev signed the INF Treaty in 1987, which eliminated a whole class of medium range nuclear missiles. The Berlin Wall fell on November 9, 1989, and the Soviet Union dissolved in December 1991, and historians still debate how much credit belongs to U.S. pressure versus Soviet internal problems.",
+      "body": "Ronald Reagan won the presidency in 1980 and took office in 1981, promising lower taxes, smaller government and a stronger military. He signed large tax cuts in 1981 and oversaw a big defense buildup, and in 1983 he proposed the Strategic Defense Initiative, a missile defense research program. The Soviet Union's economy was struggling, and when Mikhail Gorbachev became its leader in 1985 he pursued reforms and talks. Reagan and Gorbachev signed the INF Treaty in 1987, which eliminated a whole class of medium-range nuclear missiles. The Berlin Wall fell on November 9, 1989, and the Soviet Union dissolved in December 1991, and historians still debate how much credit belongs to U.S. pressure versus Soviet internal problems.",
       "check": {
         "question": "What did the 1987 INF Treaty do?",
         "options": [
           "It created the Berlin Wall",
-          "It eliminated a class of medium range nuclear missiles",
+          "It eliminated a class of medium-range nuclear missiles",
           "It ended the Korean War"
         ],
         "answer": 1
@@ -2360,10 +2360,10 @@
           "The World Wide Web",
           "The invention of the telegraph"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Phones and the internet shape how people learn, work and vote, and understanding where they came from helps in judging both their benefits and risks.",
-      "example": "Trace the timeline. A 1969 message between two computers grew into a public web by 1991, 22 years later, and into pocket sized phones by 2007, another 16 years on. Each step made the technology cheaper and easier, so access moved from a few research labs to most American homes.",
+      "example": "Trace the timeline. A 1969 message between two computers grew into a public web by 1991, 22 years later, and into pocket-sized phones by 2007, another 16 years on. Each step made the technology cheaper and easier, so access moved from a few research labs to most American homes.",
       "explain": "In one or two sentences, explain how the internet grew from research projects into a part of daily life.",
       "rubric": [
         {

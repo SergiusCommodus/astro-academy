@@ -166,7 +166,7 @@ canvas { display: block; max-width: 100%; height: auto; border-radius: var(--rad
   @keyframes slot-in { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
   .view { animation: view-in var(--t-base) var(--ease) both; }
   .view .card { animation: view-in .5s var(--ease) backwards; animation-delay: calc(var(--n, 0) * 55ms); }
-  .view .opt, .view .row > button, .view .learn-block { animation: rise .55s var(--ease) backwards; animation-delay: calc(var(--n, 0) * 45ms + 90ms); }
+  .view .opt, .view .row > button, .view .learn-block { animation: rise .45s var(--ease) backwards; animation-delay: calc(var(--n, 0) * 32ms + 60ms); }
   .skeleton i { animation: shimmer 1.4s linear infinite; }
   button.opt.good { animation: pop .42s var(--ease-spring); }
   button.opt.bad { animation: shake .42s var(--ease-io); }

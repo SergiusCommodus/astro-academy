@@ -1169,7 +1169,7 @@
         "answer": 2
       },
       "why": "Finding the true cause lets you fix a problem once instead of firefighting it every week.",
-      "example": "A shipment left late because labels were not ready, because the label printer was offline, because a paper jam went unnoticed, because no one checks the printer at shift start. That last link is a process gap you can fix. The fix is a 2 minute start-of-shift printer check added to the opening routine.",
+      "example": "A shipment left late because labels were not ready, because the label printer was offline, because a paper jam went unnoticed, because no one checks the printer at shift start. That last link is a process gap you can fix. The fix is a 2-minute start-of-shift printer check added to the opening routine.",
       "explain": "Take a recurring problem from your work and write a 5 whys chain that ends in a fixable process cause.",
       "diagram": {
         "type": "flow",
@@ -1177,6 +1177,7 @@
           "Late shipment",
           "Labels not ready",
           "Printer offline",
+          "Jam unnoticed",
           "No shift-start check"
         ],
         "caption": "Stop at a cause you can fix."
@@ -1965,7 +1966,7 @@
         "answer": 2
       },
       "why": "A simple forecast you can explain and check beats a complicated one nobody trusts, and knowing its lag tells you when to doubt it.",
-      "example": "Sales for the last four months were 100, 120, 110 and 130. The 3-month moving average forecast for month 5 is (120 + 110 + 130) / 3 = 120. If actual sales turn out to be 140, the error is 20, which shows how the average lagged behind the rising trend.",
+      "example": "Sales for the last four months were 100, 110, 120 and 130. The 3-month moving average forecast for month 5 is (110 + 120 + 130) / 3 = 120. If actual sales turn out to be 140, the error is 20, which shows how the average lagged behind the rising trend.",
       "explain": "Explain how a moving average works, why it lags a rising trend and how you would measure whether it is good enough.",
       "rubric": [
         {
@@ -2181,7 +2182,7 @@
         "answer": 2
       },
       "why": "Forecasts drive staffing and stock, and a quick structured challenge catches wild jumps before they become expensive decisions.",
-      "example": "Prompt: 'Role: operations analyst. Task: sanity check this forecast and list anything unrealistic. Context: fictional monthly units 1,000, 1,050, 1,100 and 1,150, forecast next month 1,600. Format: 3 bullets plus questions for the planner.' The AI should flag that growth is about 50 units a month, so the trend is 1,200 and 1,600 is a 450 unit jump of 39%. You recalculate it yourself and ask the planner what justifies the difference.",
+      "example": "Prompt: 'Role: operations analyst. Task: sanity check this forecast and list anything unrealistic. Context: fictional monthly units 1,000, 1,050, 1,100 and 1,150, forecast next month 1,600. Format: 3 bullets plus questions for the planner.' The AI should flag that growth is about 50 units a month, so the trend points to 1,200, and 1,600 is 400 units (33%) above trend. You recalculate it yourself and ask the planner what justifies the difference.",
       "explain": "Explain how you would use AI to challenge a forecast without letting it replace your own checking.",
       "rubric": [
         {
@@ -2312,7 +2313,7 @@
         "answer": 1
       },
       "why": "AI errors are cheap to catch before they act and costly after, so review effort should follow the cost of being wrong.",
-      "example": "Prompt: 'Role: operations manager. Task: propose which AI outputs need review. Context: supplier replies, no real data. Format: table of output type, risk and review level.' An AI drafts 200 supplier replies a week; delivery date replies are low stakes, so you review a 10% sample of 20, and the 15 or so that change prices or terms are all reviewed. If reviewers fix 6 of the 20 sampled drafts, a 30% change rate, you tighten the check instead of trusting it.",
+      "example": "Prompt: 'Role: operations manager. Task: propose which AI outputs need review. Context: supplier replies, no real data. Format: table of output type, risk and review level.' An AI drafts 200 supplier replies a week; delivery date replies are low stakes, so you review a sample of 20 of them, and the 15 or so that change prices or terms are all reviewed. If reviewers fix 6 of the 20 sampled drafts, a 30% change rate, you tighten the check instead of trusting it.",
       "explain": "Explain how you would decide which AI outputs in your work need full review and which only need sampling.",
       "rubric": [
         {

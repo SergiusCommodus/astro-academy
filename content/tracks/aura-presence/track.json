@@ -268,15 +268,15 @@
         "answer": 1
       },
       "why": "A warm start sets the tone for the whole interaction, and it costs nothing but a little attention and intention.",
-      "example": "You arrive at a networking event and approach a small group. You smile, say your name, and then ask someone, What brought you here today? You use their name once in your reply, which makes the exchange feel personal and relaxed.",
+      "example": "You arrive at a networking event and approach a small group. You smile, say your name, and then ask someone, 'What brought you here today?' They answer and mention their name is Sam. You use their name once in your reply, which makes the exchange feel personal and relaxed.",
       "explain": "Describe how you would greet someone new and which small details make the greeting feel warm.",
       "diagram": {
         "type": "flow",
         "steps": [
           "Smile and greet",
           "Share your name",
-          "Use their name",
-          "Ask a question"
+          "Ask a question",
+          "Use their name"
         ],
         "caption": "A warm introduction in four steps."
       },
@@ -1178,7 +1178,7 @@
         "answer": 0
       },
       "why": "Admitting errors early limits damage and builds a reputation for honesty, which matters more over time than never slipping.",
-      "example": "You sent a client the wrong price list. You message your manager at once: I sent the old prices this morning. I have emailed the right ones and I will double check files before sending from now on. Your manager thanks you for raising it early.",
+      "example": "You sent a client the wrong price list. You message your manager at once: 'I am sorry, I sent the old prices this morning. I have emailed the right ones and I will double check files before sending from now on.' Your manager thanks you for raising it early.",
       "explain": "Describe a past mistake and how you would own it using the four steps.",
       "rubric": [
         {

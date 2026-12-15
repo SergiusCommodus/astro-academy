@@ -14,7 +14,7 @@
     "seconds": 60
   },
   "concept": {
-    "subject": "science",
+    "subject": "math",
     "title": "Percent change",
     "explanation": "Percent change = (new - old) / old x 100. A price that goes from 80 to 100 rises (100 - 80) / 80 = 25%. Going back from 100 to 80 is a fall of 20 / 100 = 20%, so the same gap of 20 gives different percentages.",
     "check": {
