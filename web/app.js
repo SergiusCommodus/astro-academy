@@ -210,7 +210,7 @@ async function playGame(name, onDone, inDaily) {
     if (kind === 'words') { const w = await wordsUpTo(next()); if (my === token) playWordMatch(app, w, finish, api); return; }
     if (kind === 'sprint') { const w = await wordsUpTo(Math.max(next(), 12), 30); if (my === token) playSprint(app, w, finish, api); return; }
     if (kind === 'timeline') { const { sets } = await getJson('../content/timelines.json'); if (my === token) playTimeline(app, sets, finish, api); return; }
-    if (kind === 'diagram') { const ids = arg && arg !== 'any' ? [arg] : TRACK_IDS; const ts = await Promise.all(ids.map(getTrack)); if (my === token) playDiagramLabel(app, ts.flatMap(t => t.lessons), finish, api); return; }
+    if (kind === 'diagram') { const ids = arg && arg !== 'any' ? [arg] : TRACK_IDS; const ts = await Promise.all(ids.map(getTrack)); if (my === token) playDiagramLabel(app, ts.flatMap(t => t.lessons.map(l => ({ ...l, _track: t.id }))), finish, api); return; }
     if (kind === 'label') return playLabel(app, finish, api);
     if (kind === 'scenario') { const t = await getTrack(arg || 'space'); if (my === token) playScenario(app, t.lessons, finish, api); return; }
     (GAMES[kind] || GAMES.memory)(app, finish, api);

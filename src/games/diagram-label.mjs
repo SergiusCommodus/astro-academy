@@ -9,12 +9,24 @@ export function diagramParts(spec) {
   return [];
 }
 export const labelableLessons = lessons => lessons.filter(l => LABEL_TYPES.includes(l.diagram?.type) && new Set(diagramParts(l.diagram)).size >= 3 && new Set(diagramParts(l.diagram)).size === diagramParts(l.diagram).length);
+// Distractors come from OTHER diagrams (same track first), never from this one: parts of this diagram are visible
+// on screen, so using them would let a player answer by elimination.
+const norm = x => String(x).trim().toLowerCase();
+function distractorPool(lesson, lessons, mine) {
+  const others = lessons.filter(l => l.id !== lesson.id && LABEL_TYPES.includes(l.diagram?.type));
+  const labels = ls => [...new Set(ls.flatMap(l => diagramParts(l.diagram)))].filter(x => !mine.has(norm(x)));
+  const same = labels(others.filter(l => l._track && l._track === lesson._track));
+  return same.length >= 2 ? same : labels(others);
+}
 export function diagramLabelRound(lessons, rng = Math.random) {
   const pool = labelableLessons(lessons);
-  if (!pool.length) return null;
-  const lesson = pool[Math.floor(rng() * pool.length)], parts = diagramParts(lesson.diagram);
-  const index = Math.floor(rng() * parts.length), target = parts[index];
-  const others = shuffle(parts.filter((_, i) => i !== index), rng).slice(0, 2);
-  const options = shuffle([target, ...others], rng);
-  return { lessonId: lesson.id, lessonTitle: lesson.title, spec: lesson.diagram, index, options, answer: options.indexOf(target) };
+  for (let tries = 0; tries < 12 && pool.length; tries++) {
+    const lesson = pool[Math.floor(rng() * pool.length)], parts = diagramParts(lesson.diagram);
+    const index = Math.floor(rng() * parts.length), target = parts[index];
+    const mine = new Set(parts.map(norm)), fake = shuffle(distractorPool(lesson, lessons, mine), rng).slice(0, 2);
+    if (fake.length < 2) continue;
+    const options = shuffle([target, ...fake], rng);
+    return { lessonId: lesson.id, lessonTitle: lesson.title, spec: lesson.diagram, index, options, answer: options.indexOf(target) };
+  }
+  return null;
 }

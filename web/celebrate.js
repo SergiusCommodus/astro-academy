@@ -35,9 +35,9 @@ function confetto(x, y, vx, vy, delay = 0) {
   const p = { delay, age: 0, x, y, vx, vy, rot: rnd(0, 6.28), vr: rnd(-7, 7), flip: rnd(0, 6.28), vf: rnd(5, 11), dead: false };
   p.update = dt => {
     p.age += dt; if (p.age > life) { p.dead = true; return; }
-    const drag = Math.pow(0.12, dt); // air drag: a cannon shot decelerates hard, then floats
+    const drag = Math.pow(0.2, dt); // air drag: a cannon shot decelerates hard, then floats
     p.vx *= drag; p.vy = p.vy * drag + 620 * dt * (1 - drag * 0.3);
-    p.vy = Math.min(p.vy, 320); p.x += p.vx * dt + Math.sin(p.age * 3 + p.flip) * 18 * dt; p.y += p.vy * dt; p.rot += p.vr * dt; p.flip += p.vf * dt;
+    p.vy = Math.min(p.vy, 210); p.x += p.vx * dt + Math.sin(p.age * 3 + p.flip) * 18 * dt; p.y += p.vy * dt; p.rot += p.vr * dt; p.flip += p.vf * dt;
   };
   p.draw = g => {
     const fade = p.age > life - 0.7 ? (life - p.age) / 0.7 : 1;
@@ -91,17 +91,15 @@ function orbiter(cx, cy, r0, angle, color, delay) {
 }
 
 // ---- public celebrations
-function cannons(n = 70) {
+function cannons(n = 80) {
   const out = [];
   for (let i = 0; i < n; i++) {
-    const left = i % 2 === 0, ang = (left ? -1 : 1) * rnd(0.25, 0.75) - Math.PI / 2 + (left ? 0.6 : -0.6) * 0, speed = rnd(620, 1150);
-    const a = -Math.PI / 2 + (left ? 1 : -1) * rnd(0.18, 0.72);
-    out.push(confetto(left ? -8 : W + 8, H + 8, Math.cos(a) * speed * (left ? 1 : 1), Math.sin(a) * speed, i < n / 2 ? 0 : 0.22 + Math.random() * 0.1));
-    void ang;
+    const left = i % 2 === 0, speed = H * rnd(1.15, 1.85), spread = 0.25 + 0.7 * Math.min(1, (W / H) * 1.2), a = -Math.PI / 2 + (left ? 1 : -1) * rnd(0.25, spread); // aimed up and in; speed scales with screen height so the apex stays on screen
+    out.push(confetto(left ? -8 : W + 8, H + 8, Math.cos(a) * speed, Math.sin(a) * speed, i < n / 2 ? 0 : 0.2 + Math.random() * 0.12));
   }
   return out;
 }
-function track() { add(...cannons(80), ring(W / 2, H * 0.42, Math.min(W, 460) * 0.5, 1.3, 0.05)); }
+function track() { add(...cannons(80), ring(W / 2, H * 0.42, Math.min(W, 460) * 0.38, 1.2, 0.05, RING, 4)); }
 function streak({ from } = {}) {
   const r = from || { x: W - 70, y: 30 };
   const ps = [ring(r.x, r.y, 120, 1.0, 0, ['#F2C15A', '#B9A8FF', '#F2C15A'], 3), ring(r.x, r.y, 70, 0.8, 0.12, ['#F2C15A', '#F2F4FF'], 2)];

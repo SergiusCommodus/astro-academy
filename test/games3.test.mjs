@@ -60,14 +60,16 @@ test('sprint combo multiplier grows then caps', () => {
 test('diagram label rounds hide one real label of a real lesson diagram across the content', () => {
   const lessons = [];
   for (const id of ['space', 'finance', 'business', 'us-history', 'field-accounting', 'field-business-ops', 'field-pt', 'field-medicine', 'field-dentistry', 'field-gov-defense', 'field-general-office', 'anatomy'])
-    lessons.push(...JSON.parse(readFileSync(new URL(`../content/tracks/${id}/track.json`, import.meta.url), 'utf8')).lessons);
+    lessons.push(...JSON.parse(readFileSync(new URL(`../content/tracks/${id}/track.json`, import.meta.url), 'utf8')).lessons.map(l => ({ ...l, _track: id })));
   const pool = labelableLessons(lessons);
   assert.ok(pool.length >= 40, `labelable lessons: ${pool.length}`);
   for (let i = 1; i < 300; i++) {
     const r = diagramLabelRound(lessons, seeded(i)), parts = diagramParts(r.spec);
     assert.equal(r.options.length, 3); assert.equal(new Set(r.options).size, 3);
     assert.equal(r.options[r.answer], parts[r.index]);
-    for (const o of r.options) assert.ok(parts.includes(o));
+    const shown = new Set(parts.filter((_, i) => i !== r.index).map(x => x.toLowerCase()));
+    r.options.forEach((o, k) => { if (k !== r.answer) assert.ok(!shown.has(o.toLowerCase()), `distractor "${o}" is visible in the diagram`); });
+    assert.ok(parts.includes(r.options[r.answer]));
   }
   assert.equal(diagramLabelRound([{ id: 'a', title: 'a' }]), null);
 });
