@@ -8,6 +8,9 @@ import { GAMES } from './game.js';
 import { icon } from './icons.js';
 import { diagramFor } from './diagrams.js';
 import { playWordMatch, playScenario, playLabel } from './games2.js';
+import { playTimeline, playSprint, playDiagramLabel } from './games3.js';
+import { celebrate } from './celebrate.js';
+import { BADGES, badgeProgress, evaluate, isStreakMilestone, lessonCount } from '../src/achievements.mjs';
 
 const app = document.getElementById('app');
 const STEPS = ['word', 'drill', 'concept', 'business', 'game', 'combined'];
@@ -16,7 +19,7 @@ const NUM_DAYS = 90;
 const TRACK_IDS = ['space', 'us-history', 'business', 'anatomy', 'finance', 'field-pt', 'field-dentistry', 'field-medicine', 'field-accounting', 'field-business-ops', 'field-gov-defense', 'field-general-office'];
 const AURA_IDS = ['aura-styling', 'aura-fitness', 'aura-presence'];
 const NAV = [['home', 'Home', 'home'], ['daily', 'Daily', 'daily'], ['tracks', 'Tracks', 'tracks'], ['games', 'Games', 'game'], ['aura', 'Aura', 'aura']];
-const NAV_OF = { track: 'tracks', game: 'games' };
+const NAV_OF = { track: 'tracks', game: 'games', badges: 'home' };
 
 let state = load(localStorage);
 let token = 0; // bumps on every navigation so a slow fetch can never paint over a newer screen
@@ -49,15 +52,37 @@ function animateCount(el, from, to) {
   requestAnimationFrame(tick);
 }
 function drawNav(view) {
-  const cur = NAV_OF[view] || view;
-  document.getElementById('tabs').innerHTML = NAV.map(([id, label, ic]) =>
-    `<button data-go="${id}" ${id === cur ? 'aria-current="page"' : ''}>${icon(ic)}<span>${label}</span></button>`).join('');
-  document.querySelectorAll('#tabs [data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+  const nav = document.getElementById('tabs'), cur = NAV_OF[view] || view;
+  if (!nav.firstChild) { // built once so the pill can slide between tabs instead of jumping
+    nav.innerHTML = `<div class="tabs-in"><span class="pill" aria-hidden="true"></span>${NAV.map(([id, label, ic]) => `<button data-go="${id}">${icon(ic)}<span>${label}</span></button>`).join('')}</div>`;
+    nav.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+    addEventListener('resize', movePill);
+  }
+  nav.querySelectorAll('[data-go]').forEach(b => b.dataset.go === cur ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
+  movePill();
+}
+function movePill() {
+  const nav = document.getElementById('tabs'), pill = nav.querySelector('.pill'), b = nav.querySelector('[aria-current]');
+  if (!pill) return;
+  if (!b) { pill.classList.remove('ready'); return; }
+  pill.style.setProperty('--x', `${b.offsetLeft}px`); pill.style.setProperty('--w', `${b.offsetWidth}px`);
+  if (!pill.classList.contains('ready')) requestAnimationFrame(() => requestAnimationFrame(() => pill.classList.add('ready')));
 }
 const wire = () => app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go, b.dataset.arg));
 
 // ---- render helpers: loading, empty, error states
-const show = html => { app.innerHTML = `<div class="view">${html}</div>`; wire(); window.scrollTo(0, 0); };
+const barMemo = {};
+const barFrom = (key, to) => { const f = barMemo[key] ?? 0; barMemo[key] = to; return f; };
+const barHtml = (to, from, cls = '') => `<div class="bar ${cls}" aria-hidden="true"><i data-to="${to}" data-from="${from}" style="width:${to}%"></i></div>`;
+function animateBars() {
+  app.querySelectorAll('.bar i[data-to]').forEach(el => {
+    if (reduced()) return;
+    el.style.width = `${el.dataset.from}%`; void el.offsetWidth;
+    requestAnimationFrame(() => { el.style.width = `${el.dataset.to}%`; });
+  });
+}
+const stagger = () => app.querySelectorAll('.view .card, .view .opt, .view .learn-block, .view .row > button').forEach((el, i) => el.style.setProperty('--n', Math.min(i, 9)));
+const show = html => { app.innerHTML = `<div class="view">${html}</div>`; stagger(); animateBars(); wire(); window.scrollTo(0, 0); };
 const loading = () => { app.innerHTML = '<div class="card skeleton" role="status" aria-label="Loading"><i></i><i></i><i></i><i></i></div>'; };
 const errorState = (retry, what = 'this screen') => {
   show(`<div class="card state err" role="alert">${icon('alert')}<h2>Something went wrong</h2><p class="muted">We could not load ${esc(what)}. Check your connection and try again. Your progress is safe on this device.</p><button id="retry">${icon('refresh', 'sm')} Try again</button></div>`);
@@ -71,7 +96,8 @@ async function go(view, arg) {
   const retry = () => go(view, arg);
   try {
     if (view === 'home') return home();
-    if (view === 'game') return playGame(arg || 'memory', () => go('games'));
+    if (view === 'badges') return badgesScreen();
+    if (view === 'game') return playGame(arg || 'memory', () => go('games'), false);
     loading();
     let html;
     if (view === 'daily') return await daily(my);
@@ -84,17 +110,50 @@ async function go(view, arg) {
 }
 const afterShow = view => {
   if (view === 'tracks') app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => go('track', b.dataset.t));
-  if (view === 'games') { app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => go('game', b.dataset.g)); const sg = document.getElementById('scen-go'); if (sg) sg.onclick = () => go('game', 'scenario:' + document.getElementById('scen-track').value); }
+  if (view === 'games') { app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => go('game', b.dataset.g)); const sg = document.getElementById('scen-go'); if (sg) sg.onclick = () => go('game', 'scenario:' + document.getElementById('scen-track').value); const dg = document.getElementById('dl-go'); if (dg) dg.onclick = () => go('game', 'diagram:' + document.getElementById('dl-track').value); }
 };
 
 // ---- screens
+function weekStrip() {
+  const done = new Set(state.completed || []), days = [];
+  for (let k = 6; k >= 0; k--) { const d = new Date(Date.now() - k * 86400000); days.push({ on: done.has(d.toISOString().slice(0, 10)), today: k === 0, label: 'SMTWTFS'[d.getUTCDay()] }); }
+  return `<div class="week" role="img" aria-label="Sessions in the last 7 days: ${days.filter(d => d.on).length}">${days.map(d => `<div class="${d.on ? 'on' : ''} ${d.today ? 'today' : ''}"><i></i>${d.label}</div>`).join('')}</div>`;
+}
+const badgeIcon = (b, cls = '') => `<span class="badge-ico ${cls}">${icon(b.icon)}</span>`;
 function home() {
-  const mode = state.mode, n = currentStreak(state), done = (state.completed || []).length;
-  show(`<div class="card hero"><div class="step">Welcome back</div><h2>How do you want to learn?</h2><p class="muted">Your call, you can switch any time.</p>
+  const mode = state.mode, n = currentStreak(state), done = (state.completed || []).length, got = state.achievements || {};
+  const earned = BADGES.filter(b => got[b.id]), next = BADGES.filter(b => !got[b.id]).map(b => ({ b, p: badgeProgress(b, state) })).sort((x, y) => y.p.have / y.p.need - x.p.have / x.p.need)[0];
+  show(`<div class="card hero"><div class="eyebrow">${n ? `${n} day streak` : 'Welcome back'}</div><h2>How do you want to learn?</h2><p class="lead">Your call, you can switch any time.</p>
     <button class="opt ${mode === 'habit' ? 'good' : ''}" data-mode="habit">${icon('daily', 'sm')} Daily habit<span class="meta">One short session a day, with a streak.</span></button>
     <button class="opt ${mode === 'deep' ? 'good' : ''}" data-mode="deep">${icon('tracks', 'sm')} Dive in<span class="meta">Browse tracks and go deep.</span></button></div>
-    <div class="card"><div class="step">Your progress</div><div class="stats"><span>Streak <b>${n}</b></span><span>Sessions <b>${done}</b></span><span>Best game <b>${state.gameBest || 0}</b></span></div></div>`);
+    <div class="card"><div class="step">Your progress</div><div class="tiles"><div class="tile"><b>${n}</b><span>Streak</span></div><div class="tile"><b>${done}</b><span>Sessions</span></div><div class="tile"><b>${lessonCount(state)}</b><span>Lessons</span></div></div>${weekStrip()}</div>
+    <div class="card"><div class="step">Badges · ${earned.length} of ${BADGES.length}</div>${earned.length ? `<div class="shelf">${earned.slice(0, 8).map(b => `<span title="${esc(b.title)}">${badgeIcon(b)}</span>`).join('')}</div>` : '<p class="muted">Finish a session or a lesson to earn your first badge.</p>'}
+    ${next ? `<p class="muted">Next: <strong style="color:var(--ink)">${esc(next.b.title)}</strong> · ${next.p.have} of ${next.p.need}</p>${barHtml((next.p.have / next.p.need) * 100, 0, 'mini')}` : '<p class="muted">Every badge earned. Legend.</p>'}
+    <button class="ghost" data-go="badges">See all badges</button></div>`);
   app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { setState({ mode: b.dataset.mode }); go(b.dataset.mode === 'habit' ? 'daily' : 'tracks'); });
+}
+function badgesScreen() {
+  const got = state.achievements || {};
+  show(`<button class="ghost back" data-go="home">${icon('arrow', 'sm')} Home</button><div class="card hero"><div class="eyebrow">Achievements</div><h2>${Object.keys(got).length} of ${BADGES.length} badges</h2><p class="lead">Earned by real milestones, not by tapping around.</p></div>
+    <div class="badges">${BADGES.map(b => { const p = badgeProgress(b, state), on = !!got[b.id]; return `<div class="badge-tile ${on ? '' : 'off'}">${badgeIcon(b, on ? '' : 'locked')}<div><strong>${esc(b.title)}</strong><small>${esc(b.desc)}</small>${on ? `<small style="display:block;color:var(--free)">Earned ${esc(got[b.id])}</small>` : `<small style="display:block">${p.have} of ${p.need}</small>${barHtml((p.have / p.need) * 100, 0)}`}</div></div>`; }).join('')}</div>`);
+}
+
+// ---- badges: evaluate after any real milestone, show a toast per new badge (queued so they never overlap)
+let toastChain = Promise.resolve();
+function award() {
+  const r = evaluate(state);
+  if (!r.fresh.length) return;
+  state = r.state; save(localStorage, state);
+  r.fresh.forEach(b => { toastChain = toastChain.then(() => toast(b)); });
+}
+function toast(b) {
+  return new Promise(res => {
+    let box = document.querySelector('.toasts'); if (!box) { box = document.createElement('div'); box.className = 'toasts'; box.setAttribute('role', 'status'); document.body.appendChild(box); }
+    const el = document.createElement('div'); el.className = 'toast'; el.innerHTML = `${badgeIcon(b)}<div><small>Badge earned</small><strong>${esc(b.title)}</strong><small>${esc(b.desc)}</small></div>`;
+    box.appendChild(el); safe(() => celebrate('badge', { rect: el.getBoundingClientRect() }));
+    const close = () => { if (!el.isConnected) return; el.classList.add('out'); setTimeout(() => { el.remove(); res(); }, reduced() ? 0 : 380); };
+    el.onclick = close; setTimeout(close, 4200);
+  });
 }
 
 async function daily(my) {
@@ -104,7 +163,7 @@ async function daily(my) {
   run(day, 0, []);
 }
 
-const trackCard = (t, p, extra = '') => `<button class="opt ${extra}" data-t="${t.id}"><strong>${esc(t.title)}</strong> <span class="muted">${p.done}/${p.total}${p.complete ? ' · complete' : ''}</span><span class="meta">${esc(t.description)}</span><div class="bar mini" aria-hidden="true"><i style="width:${p.total ? (p.done / p.total) * 100 : 0}%"></i></div></button>`;
+const trackCard = (t, p, extra = '') => `<button class="opt ${extra}" data-t="${t.id}"><strong>${esc(t.title)}</strong> <span class="muted">${p.done}/${p.total}${p.complete ? ' · complete' : ''}</span><span class="meta">${esc(t.description)}</span>${barHtml(p.total ? (p.done / p.total) * 100 : 0, 0, 'mini')}</button>`;
 
 async function tracks() {
   const ts = await Promise.all(TRACK_IDS.map(getTrack));
@@ -114,34 +173,47 @@ async function tracks() {
 }
 
 const SCEN_TRACKS = TRACK_IDS;
+const trackLabel = id => id.replace(/^field-/, 'field: ').replace(/-/g, ' ');
 function gamesHub() {
   const best = k => state[k] || 0;
   return `<div class="card hero"><div class="step">Brain training</div><h2>Memory and focus</h2><p class="muted">Quick rounds you can play any time.</p>
     <button class="opt" data-g="memory"><strong>Sequence memory</strong><span class="meta">Watch the tiles light up, then repeat the order. Best: ${best('gameBest')}</span></button>
-    <button class="opt" data-g="focus"><strong>Focus tap</strong><span class="meta">Tap cyan, ignore amber. Trains attention and self control. Best: ${best('focusBest')}</span></button></div>
+    <button class="opt" data-g="focus"><strong>Focus tap</strong><span class="meta">Tap cyan, ignore amber. Trains attention and self control. Best: ${best('focusBest')}</span></button>
+    <button class="opt" data-g="sprint"><strong>Vocab sprint</strong><span class="meta">45 seconds, as many right as you can. Meanings and fill-in-the-blank from your Daily words. Best: ${best('sprintBest')}</span></button></div>
     <div class="card"><div class="step">Practice what you learn</div>
+    <button class="opt" data-g="timeline"><strong>Timeline</strong><span class="meta">Put real events and process steps in order: US history, space, business. Best: ${best('timelineBest')}</span></button>
+    <div class="opt" style="cursor:default"><strong>Name the part</strong><span class="meta">A diagram from a lesson with one label hidden. Pick what belongs there. Best: ${best('diagramBest')}</span>
+    <div class="row" style="margin-top:8px"><select id="dl-track" aria-label="Track for name the part"><option value="any">any track</option>${SCEN_TRACKS.map(id => `<option value="${id}">${esc(trackLabel(id))}</option>`).join('')}</select><button id="dl-go">Play</button></div></div>
     <button class="opt" data-g="words"><strong>Word match</strong><span class="meta">Match the vocabulary words from your daily sessions to their meanings. Best: ${best('wordBest')}</span></button>
     <button class="opt" data-g="label"><strong>Label the body</strong><span class="meta">Identify the highlighted muscle on a body diagram (anatomy track). Best: ${best('labelBest')}</span></button>
     <div class="opt" style="cursor:default"><strong>Scenario pick</strong><span class="meta">Read a real situation and pick the idea it shows. Best: ${best('scenarioBest')}</span>
-    <div class="row" style="margin-top:8px"><select id="scen-track" aria-label="Track for scenario pick">${SCEN_TRACKS.map(id => `<option value="${id}">${esc(id.replace(/^field-/, 'field: ').replace(/-/g, ' '))}</option>`).join('')}</select><button id="scen-go">Play</button></div></div></div>`;
+    <div class="row" style="margin-top:8px"><select id="scen-track" aria-label="Track for scenario pick">${SCEN_TRACKS.map(id => `<option value="${id}">${esc(trackLabel(id))}</option>`).join('')}</select><button id="scen-go">Play</button></div></div></div>`;
 }
-const BEST_KEY = { memory: 'gameBest', focus: 'focusBest', words: 'wordBest', label: 'labelBest', scenario: 'scenarioBest' };
+const BEST_KEY = { memory: 'gameBest', focus: 'focusBest', words: 'wordBest', label: 'labelBest', scenario: 'scenarioBest', timeline: 'timelineBest', sprint: 'sprintBest', diagram: 'diagramBest' };
 let wordCache = null;
-async function wordsUpTo(n) {
+async function wordsUpTo(n, count = 12) { // the most recent words keep rounds relevant; fetched in parallel and cached
   wordCache = wordCache || {};
-  const out = [];
-  for (let d = Math.max(1, n - 11); d <= n; d++) { // the most recent 12 words keep rounds relevant and fetches few
-    wordCache[d] = wordCache[d] || (await getJson(`../content/days/day${String(d).padStart(2, '0')}.json`)).word; out.push(wordCache[d]); }
-  return out;
+  const days = []; for (let d = Math.max(1, n - count + 1); d <= n; d++) days.push(d);
+  await Promise.all(days.map(async d => { wordCache[d] = wordCache[d] || (await getJson(`../content/days/day${String(d).padStart(2, '0')}.json`)).word; }));
+  return days.map(d => wordCache[d]);
 }
-async function playGame(name, onDone) {
-  const my = token, [kind, arg] = name.split(':'), finish = sc => { const k = BEST_KEY[kind] || 'gameBest'; setState({ [k]: Math.max(state[k] || 0, sc) }); onDone(); };
+async function playGame(name, onDone, inDaily) {
+  const my = token, [kind, arg] = name.split(':'), key = BEST_KEY[kind] || 'gameBest';
+  // api: games call record() when a round ends (so a best is saved even if the player leaves), and offer "play again" outside the Daily flow.
+  const api = {
+    record: sc => { const prev = state[key] || 0; setState({ [key]: Math.max(prev, sc), played: { ...(state.played || {}), [kind]: true } }); award(); return { best: Math.max(prev, sc), prev, isNew: sc > prev }; },
+    again: inDaily ? null : () => go('game', name),
+  };
+  const finish = sc => { api.record(sc); onDone(); };
   app.innerHTML = '';
   try {
-    if (kind === 'words') { const w = await wordsUpTo(next()); if (my === token) playWordMatch(app, w, finish); return; }
-    if (kind === 'label') return playLabel(app, finish);
-    if (kind === 'scenario') { const t = await getTrack(arg || 'space'); if (my === token) playScenario(app, t.lessons, finish); return; }
-    (GAMES[kind] || GAMES.memory)(app, finish);
+    if (kind === 'words') { const w = await wordsUpTo(next()); if (my === token) playWordMatch(app, w, finish, api); return; }
+    if (kind === 'sprint') { const w = await wordsUpTo(Math.max(next(), 12), 30); if (my === token) playSprint(app, w, finish, api); return; }
+    if (kind === 'timeline') { const { sets } = await getJson('../content/timelines.json'); if (my === token) playTimeline(app, sets, finish, api); return; }
+    if (kind === 'diagram') { const ids = arg && arg !== 'any' ? [arg] : TRACK_IDS; const ts = await Promise.all(ids.map(getTrack)); if (my === token) playDiagramLabel(app, ts.flatMap(t => t.lessons), finish, api); return; }
+    if (kind === 'label') return playLabel(app, finish, api);
+    if (kind === 'scenario') { const t = await getTrack(arg || 'space'); if (my === token) playScenario(app, t.lessons, finish, api); return; }
+    (GAMES[kind] || GAMES.memory)(app, finish, api);
   } catch { if (my === token) errorState(() => go('game', name), 'this game'); }
 }
 
@@ -165,15 +237,19 @@ async function trackView(id, my, celebrate) {
   if (due) return offerReview(t, due);
   if (!l) {
     const cert = canIssueCertificate(t, p);
+    if (!(state.finished || {})[t.id]) { setState({ finished: { ...(state.finished || {}), [t.id]: new Date().toISOString().slice(0, 10) } }); award(); }
     show(`<div class="card hero"><div class="badge">${icon('check', 'sm')} Complete</div><h2>${esc(t.title)}</h2>${cert ? '<p>Enter your name for your completion certificate (not an accredited credential).</p><div class="row"><input id="nm" placeholder="Your name" aria-label="Your name" autocomplete="name"><button id="mk">Make certificate</button></div><div id="cert"></div>' : '<p class="muted">All lessons done. Nice work.</p>'}${reviewList(t)}<button class="ghost" data-go="tracks">Back to tracks</button></div>`);
-    if (celebrate) safe(() => confetti());
+    if (celebrate) safe(() => celebrateNow('track'));
     wireReviews(t);
     if (cert) document.getElementById('mk').onclick = () => {
       const name = document.getElementById('nm').value.trim();
       if (!name) { document.getElementById('nm').focus(); return; }
-      document.getElementById('cert').innerHTML = `<div class="cert-wrap reveal">${certificateSvg({ name, trackTitle: t.title, date: new Date().toISOString().slice(0, 10) })}</div><button id="pr">${icon('print', 'sm')} Print</button>`;
+      const date = new Date().toISOString().slice(0, 10);
+      document.getElementById('cert').innerHTML = `<div class="cert-wrap reveal">${certificateSvg({ name, trackTitle: t.title, date })}</div><button id="pr">${icon('print', 'sm')} Print</button>`;
       document.getElementById('pr').onclick = () => print();
-      safe(() => confetti());
+      document.getElementById('cert').scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'center' });
+      setState({ certs: { ...(state.certs || {}), [t.id]: date } }); award();
+      setTimeout(() => safe(() => celebrate('certificate', { rect: document.querySelector('.cert-wrap').getBoundingClientRect() })), 450);
     };
     return;
   }
@@ -185,7 +261,7 @@ const noteKey = (t, l) => `${t.id}/${l.id}`;
 function stepper(n) { return `<div class="stepper" aria-hidden="true"><span class="on"></span><span class="${n > 1 ? 'on' : ''}"></span></div>`; }
 function learnScreen(t, l, p) {
   const notes = state.notes || {}, dg = safeStr(() => diagramFor(t.id, l.id, l));
-  show(`<div class="bar" aria-hidden="true"><i style="width:${(p.done / p.total) * 100}%"></i></div>
+  show(`${barHtml((p.done / p.total) * 100, barFrom(t.id, (p.done / p.total) * 100))}
     <div class="card">${stepper(1)}<div class="step">Step 1 of 2 · Learn · ${esc(t.title)} · lesson ${p.done + 1} of ${p.total}</div><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${dg}
     ${l.example ? `<div class="learn-block ex"><div class="step">Worked example</div>${esc(l.example)}</div>` : ''}
     ${l.why ? `<div class="learn-block why"><div class="step">Why it matters</div>${esc(l.why)}</div>` : ''}
@@ -199,7 +275,7 @@ function learnScreen(t, l, p) {
   const gb = document.getElementById('grade');
   if (gb) gb.onclick = () => {
     const r = gradeExplanation(ta.value, l.rubric, { source: `${l.body} ${l.example || ''}` });
-    saveNote(); if (r.graded) setState({ explain: { ...(state.explain || {}), [noteKey(t, l)]: { passed: r.passed, score: r.score, total: r.total } } });
+    saveNote(); if (r.graded) { setState({ explain: { ...(state.explain || {}), [noteKey(t, l)]: { passed: r.passed, score: r.score, total: r.total } } }); award(); }
     document.getElementById('graded').innerHTML = gradedHtml(r.graded ? { passed: r.passed, score: r.score, total: r.total } : null, r);
   };
   document.getElementById('tocheck').onclick = () => { saveNote(); checkScreen(t, l, p); };
@@ -232,7 +308,7 @@ function reviewScreen(t, span) {
   const ask = i => {
     if (i >= qs.length) return reviewResult(t, span, qs, picks);
     const q = qs[i];
-    show(`<div class="bar" aria-hidden="true"><i style="width:${(i / qs.length) * 100}%"></i></div><div class="card"><div class="step">Review · ${esc(t.title)} · question ${i + 1} of ${qs.length}</div><p><strong>${esc(q.question)}</strong></p><div id="opts">${q.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div></div>`);
+    show(`${barHtml((i / qs.length) * 100, barFrom('review', (i / qs.length) * 100))}<div class="card"><div class="step">Review · ${esc(t.title)} · question ${i + 1} of ${qs.length}</div><p><strong>${esc(q.question)}</strong></p><div id="opts">${q.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div></div>`);
     const box = app.querySelector('.card');
     box.querySelectorAll('.opt').forEach(b => b.onclick = () => { picks[i] = +b.dataset.k; answer(box, q, picks[i], () => ask(i + 1), i + 1 === qs.length ? 'See my score' : 'Next question'); });
   };
@@ -240,7 +316,7 @@ function reviewScreen(t, span) {
 }
 function reviewResult(t, span, qs, picks) {
   const score = scoreReview(qs, picks), total = qs.length, ok = passedReview(score, total);
-  setState(recordReview(state, t.id, span.index, score, total));
+  setState(recordReview(state, t.id, span.index, score, total)); award();
   const missed = qs.filter((q, i) => picks[i] !== q.answer).map(q => q.lessonTitle);
   show(`<div class="card hero"><div class="badge">${icon('check', 'sm')} ${ok ? 'Review passed' : 'Review done'}</div><h2>${score} of ${total}</h2><p>${ok ? 'Strong recall. Keep going.' : 'A few ideas are still shaky. Worth a second look.'}</p>${missed.length ? `<p class="muted">Revisit: ${missed.map(esc).join(', ')}</p>` : ''}<button id="rvc">Continue</button><button class="ghost" id="rvr">Retake</button></div>`);
   document.getElementById('rvc').onclick = () => { skippedReviews.add(`${t.id}:${span.index}`); const my = ++token; trackView(t.id, my).catch(() => errorState(() => go('track', t.id))); };
@@ -248,14 +324,14 @@ function reviewResult(t, span, qs, picks) {
 }
 const safeStr = fn => { try { return fn() || ''; } catch { return ''; } };
 function checkScreen(t, l, p) {
-  show(`<div class="bar" aria-hidden="true"><i style="width:${(p.done / p.total) * 100}%"></i></div>
+  show(`${barHtml((p.done / p.total) * 100, barFrom(t.id, (p.done / p.total) * 100))}
     <div class="card">${stepper(2)}<div class="step">Step 2 of 2 · Check · ${esc(l.title)}</div>
     <p><strong>${esc(l.check.question)}</strong></p><div id="opts">${l.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>
     <button class="ghost" id="review">Back to the lesson</button></div>`);
   document.getElementById('review').onclick = () => learnScreen(t, l, p);
   const box = app.querySelector('.card');
   box.querySelectorAll('.opt').forEach(b => b.onclick = () => { const r = document.getElementById('review'); if (r) r.remove(); answer(box, l.check, +b.dataset.k, () => {
-    setState(completeLesson(state, t.id, l.id));
+    setState(completeLesson(state, t.id, l.id)); award();
     const done = trackProgress(state, t).complete, my2 = ++token;
     trackView(t.id, my2, done).catch(() => errorState(() => go('track', t.id)));
   }, 'Next lesson'); });
@@ -267,7 +343,7 @@ async function aura(my, justUnlocked) {
     if (my !== token) return;
     show(`${justUnlocked ? `<div class="card hero aura-hero"><div class="aura-glow reveal"><span>${icon('aura')}</span></div><h2>Welcome to Aura</h2><p class="muted">Styling, fitness and presence, unlocked.</p></div>` : '<div class="step">Aura</div>'}${ts.map(t => trackCard(t, trackProgress(state, t), justUnlocked ? 'unlocked' : '')).join('')}`);
     app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => go('track', b.dataset.t));
-    if (justUnlocked) safe(() => confetti(18));
+    if (justUnlocked) setTimeout(() => safe(() => celebrate('aura', { rect: document.querySelector('.aura-glow').getBoundingClientRect() })), 350);
     return;
   }
   show(`<div class="card hero aura-hero"><div class="aura-glow"><span>${icon('lock')}</span></div><h2>Aura (invite only)</h2><p class="muted">Enter your invite code to unlock styling, fitness and presence.</p>
@@ -284,25 +360,14 @@ async function aura(my, justUnlocked) {
   document.getElementById('code').onkeydown = e => { if (e.key === 'Enter') submit(); };
 }
 
-// ---- celebration (pure DOM, removed after it finishes; does nothing under reduced motion)
-function confetti(n = 36) {
-  if (reduced()) return;
-  const layer = document.createElement('div'); layer.className = 'confetti'; layer.setAttribute('aria-hidden', 'true');
-  const cols = ['#B9A8FF', '#7C5CFF', '#3FD0F0', '#3FD99A', '#F2C15A', '#9DB4FF'];
-  for (let i = 0; i < n; i++) {
-    const p = document.createElement('i');
-    p.style.cssText = `left:${Math.random() * 100}%;background:${cols[i % cols.length]};--dx:${(Math.random() - .5) * 160}px;--rot:${Math.random() * 720}deg;--dur:${1.6 + Math.random() * 1.4}s;animation-delay:${Math.random() * .4}s`;
-    layer.appendChild(p);
-  }
-  document.body.appendChild(layer); setTimeout(() => layer.remove(), 3600);
-}
+const celebrateNow = (kind, o) => celebrate(kind, o);
 
 // ---- daily session
 function run(day, i, answers) {
   const step = STEPS[i];
   drawNav('daily');
   if (!step) return done(day, answers);
-  if (step === 'game') return playGame(day.day >= 3 && day.day % 3 === 0 ? 'words' : day.day % 3 === 1 ? 'focus' : 'memory', () => run(day, i + 1, answers));
+  if (step === 'game') return playGame(day.day >= 3 && day.day % 3 === 0 ? 'words' : day.day % 3 === 1 ? 'focus' : 'memory', () => run(day, i + 1, answers), true);
   const pct = (i / STEPS.length) * 100;
   let body = '';
   if (step === 'word') body = `<h2>${esc(day.word.term)} <small class="muted">${esc(day.word.pos)}</small></h2><p>${esc(day.word.definition)}</p><p class="muted">"${esc(day.word.example)}"</p>`;
@@ -311,7 +376,7 @@ function run(day, i, answers) {
   const quiz = step === 'concept' || step === 'business';
   if (quiz) { const c = day[step]; body = `<h2>${esc(c.title)}</h2><p>${esc(c.explanation)}</p><p><strong>${esc(c.check.question)}</strong></p><div>${c.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`; }
   if (step === 'combined') body = `<h2>${esc(day.combined.title)}</h2><p>${esc(day.combined.instructions)}</p>`;
-  show(`<div class="bar" aria-hidden="true"><i class="live" style="width:${pct}%"></i></div><div class="card"><div class="step">Day ${day.day}: ${esc(day.theme)} · ${STEP_LABEL[step]}</div>${body}${quiz ? '' : `<button id="step-next">Done, next ${icon('arrow', 'sm')}</button>`}</div>`);
+  show(`${barHtml(pct, barFrom('daily', pct))}<div class="card"><div class="step">Day ${day.day}: ${esc(day.theme)} · ${STEP_LABEL[step]}</div>${body}${quiz ? '' : `<button id="step-next">Done, next ${icon('arrow', 'sm')}</button>`}</div>`);
   const nx = document.getElementById('step-next');
   if (nx) nx.onclick = () => {
     if (step === 'drill') {
@@ -325,10 +390,15 @@ function run(day, i, answers) {
 }
 
 function done(day, answers) {
-  state = recordCompletion(state); save(localStorage, state); refreshStreak();
-  const score = scoreQuiz([day.concept.check, day.business.check], answers);
-  show(`<div class="card hero"><div class="badge">${icon('check', 'sm')} Day ${day.day} complete</div><h2>Nice work</h2><p>Quiz: <strong>${score}/2</strong> · Streak: <strong>${state.streak}</strong> day${state.streak === 1 ? '' : 's'}.</p><button data-go="tracks">Dive into a track</button><button class="ghost" data-go="games">Play a game</button></div>`);
-  safe(() => confetti(score === 2 ? 30 : 12));
+  const before = state.streak || 0;
+  state = recordCompletion(state); save(localStorage, state); refreshStreak(); award();
+  const score = scoreQuiz([day.concept.check, day.business.check], answers), n = state.streak, milestone = isStreakMilestone(n);
+  show(`<div class="card hero"><div class="badge">${icon('check', 'sm')} Day ${day.day} complete</div><h2>${milestone ? `${n} day streak!` : 'Nice work'}</h2>
+    <div class="done-streak"><div class="done-flame">${icon('flame')}</div><div><b id="sk">${n}</b><div class="muted">day${n === 1 ? '' : 's'} in a row${milestone ? ', a real milestone' : ''}</div></div></div>
+    <p>Quiz: <strong>${score}/2</strong></p><button data-go="tracks">Dive into a track</button><button class="ghost" data-go="games">Play a game</button></div>`);
+  const flame = app.querySelector('.done-flame'), num = document.getElementById('sk');
+  if (n > before) safe(() => animateCount(num, Math.max(0, n - 1), n));
+  setTimeout(() => safe(() => { const r = flame.getBoundingClientRect(); if (milestone) celebrate('streak', { from: { x: r.left + r.width / 2, y: r.top + r.height / 2 } }); else if (score === 2) celebrate('badge', { at: { x: r.left + r.width / 2, y: r.top + r.height / 2 } }); }), 500);
 }
 
 go(state.mode ? (state.mode === 'habit' ? 'daily' : 'tracks') : 'home');

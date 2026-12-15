@@ -2,7 +2,9 @@
 // animation is added by CSS classes (.dg-*) only when the user has not asked for reduced motion.
 import { REGIONS, SILHOUETTE, regionByLesson, shapeAttr } from '../src/anatomy-map.mjs';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const wrap = (inner, label, vb = '0 0 300 180') => `<figure class="diagram"><svg class="wide" viewBox="${vb}" role="img" aria-label="${esc(label)}">${inner}</svg><figcaption class="muted">${esc(label)}</figcaption></figure>`;
+const wrap = (inner, label, vb = '0 0 300 180', masked = false) => masked
+  ? `<figure class="diagram"><svg class="wide" viewBox="${vb}" role="img" aria-label="Diagram with one label hidden">${inner}</svg></figure>`
+  : `<figure class="diagram"><svg class="wide" viewBox="${vb}" role="img" aria-label="${esc(label)}">${inner}</svg><figcaption class="muted">${esc(label)}</figcaption></figure>`;
 const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" fill="var(--muted)" font-size="11" text-anchor="middle" ${o}>${esc(s)}</text>`;
 
 export const orbit = () => wrap(`<circle cx="150" cy="90" r="16" fill="var(--amber)"/>
@@ -18,14 +20,14 @@ export const transit = () => wrap(`<circle cx="70" cy="62" r="26" fill="var(--am
   <path class="dg-draw" pathLength="1" d="M20 130H110L125 148H175L190 130H280" fill="none" stroke="var(--cyan)" stroke-width="2.5"/>
   ${T(235, 122, 'brightness', 'font-size="10"')}`, 'Transit method: the star dims while a planet crosses in front of it');
 
-export const flow = (steps, label) => {
+export const flow = (steps, label, mask) => {
   const n = steps.length, w = Math.min(96, (280 - (n - 1) * 14) / n), x0 = (300 - (n * w + (n - 1) * 14)) / 2, fs = w < 60 ? 9.5 : 11;
   return wrap(steps.map((s, i) => {
-    const x = x0 + i * (w + 14), words = String(s).split(' '), lines = [], maxc = Math.max(6, Math.floor((w - 8) / (fs * 0.56)));
+    const x = x0 + i * (w + 14), words = String(i === mask ? '?' : s).split(' '), lines = [], maxc = Math.max(6, Math.floor((w - 8) / (fs * 0.56)));
     let cur = ''; for (const wd of words) { if ((cur + ' ' + wd).trim().length > maxc && cur) { lines.push(cur); cur = wd; } else cur = (cur + ' ' + wd).trim(); } lines.push(cur);
     const L = lines.slice(0, 4), y0 = 94 - (L.length - 1) * 6.5;
-    return `<g class="dg-step" style="--i:${i}"><rect x="${x}" y="52" width="${w}" height="76" rx="10" fill="var(--surface2)" stroke="var(--accent)"/>${L.map((ln, k) => `<text x="${x + w / 2}" y="${y0 + k * 13}" fill="var(--ink)" font-size="${fs}" text-anchor="middle"${ln.length * fs * 0.55 > w - 8 ? ` textLength="${Math.floor(w - 8)}" lengthAdjust="spacingAndGlyphs"` : ''}>${esc(ln)}</text>`).join('')}${i < n - 1 ? `<path d="M${x + w + 2} 90h10m-4-4l4 4-4 4" stroke="var(--cyan)" fill="none" stroke-width="2"/>` : ''}</g>`;
-  }).join(''), label || steps.join(', '));
+    return `<g class="dg-step${i === mask ? ' dg-mask' : ''}" style="--i:${i}"><rect x="${x}" y="52" width="${w}" height="76" rx="10" fill="var(--surface2)" stroke="var(--accent)"/>${L.map((ln, k) => `<text x="${x + w / 2}" y="${y0 + k * 13}" fill="var(--ink)" font-size="${fs}" text-anchor="middle"${ln.length * fs * 0.55 > w - 8 ? ` textLength="${Math.floor(w - 8)}" lengthAdjust="spacingAndGlyphs"` : ''}>${esc(ln)}</text>`).join('')}${i < n - 1 ? `<path d="M${x + w + 2} 90h10m-4-4l4 4-4 4" stroke="var(--cyan)" fill="none" stroke-width="2"/>` : ''}</g>`;
+  }).join(''), label || steps.join(', '), '0 0 300 180', mask !== undefined);
 };
 
 export const beforeAfter = (before, after, label) => wrap(`
@@ -83,39 +85,39 @@ const lines = (str, n) => { const out = []; let cur = ''; for (const w of String
 // Squeeze text that would cross the diagram edge (keeps every label readable and unclipped).
 const fitAttr = (x, str, anchor, fs = 10) => { const est = String(str).length * fs * 0.55, room = anchor === 'start' ? 296 - x : anchor === 'end' ? x - 4 : 2 * Math.min(x - 4, 296 - x); return est > room && room > 20 ? ` textLength="${Math.floor(room)}" lengthAdjust="spacingAndGlyphs"` : ''; };
 const label = (x, y, str, n, o = '', anchor = 'middle') => lines(str, n).map((l, i) => `<text x="${x}" y="${y + i * 12}" fill="var(--ink)" font-size="10" text-anchor="${anchor}" ${o}${fitAttr(x, l, anchor)}>${esc(l)}</text>`).join('');
-export const timeline = (events, caption) => {
+export const timeline = (events, caption, mask) => {
   const n = events.length, x0 = 50, step = 200 / Math.max(1, n - 1);
   return wrap(`<path d="M20 90H280" stroke="var(--line2)" stroke-width="2"/>` + events.map((e, i) => {
     const x = n === 1 ? 150 : x0 + i * step, up = i % 2 === 0;
-    return `<g class="dg-step" style="--i:${i}"><circle cx="${x}" cy="90" r="6" fill="var(--cyan)"/><text x="${x}" y="${up ? 72 : 112}" fill="var(--amber)" font-size="11" font-weight="700" text-anchor="middle"${fitAttr(x, e.when, 'middle', 11)}>${esc(e.when)}</text>${label(x, up ? 56 - (lines(e.what, 15).length - 1) * 12 : 126, e.what, 15)}</g>`;
-  }).join(''), caption || events.map(e => `${e.when}: ${e.what}`).join('; '));
+    return `<g class="dg-step${i === mask ? ' dg-mask' : ''}" style="--i:${i}"><circle cx="${x}" cy="90" r="${i === mask ? 8 : 6}" fill="var(--cyan)"/><text x="${x}" y="${up ? 72 : 112}" fill="var(--amber)" font-size="11" font-weight="700" text-anchor="middle"${fitAttr(x, e.when, 'middle', 11)}>${esc(e.when)}</text>${label(x, up ? 56 - (lines(i === mask ? '?' : e.what, 15).length - 1) * 12 : 126, i === mask ? '?' : e.what, 15)}</g>`;
+  }).join(''), caption || events.map(e => `${e.when}: ${e.what}`).join('; '), '0 0 300 180', mask !== undefined);
 };
-export const bars = (items, unit, caption) => {
+export const bars = (items, unit, caption, mask) => {
   const mx = Math.max(...items.map(b => b.value)) || 1, n = items.length, w = Math.min(56, 240 / n - 10), gap = (280 - n * w) / (n + 1), slot = Math.floor(280 / n / 5.5);
   const short = String(unit || '').length <= 3, note = !short && unit ? `<text x="20" y="14" fill="var(--muted)" font-size="10">${esc(unit)}</text>` : '';
   return wrap(`<path d="M20 140H290" stroke="var(--line2)"/>${note}` + items.map((b, i) => {
     const h = Math.max(4, (b.value / mx) * 96), x = gap + 10 + i * (w + gap);
-    return `<g class="dg-grow" style="--i:${i}"><rect x="${x}" y="${140 - h}" width="${w}" height="${h}" rx="4" fill="${['var(--accent)', 'var(--cyan)', 'var(--free)', 'var(--amber)', 'var(--logo-ring-mid)'][i % 5]}"/><text x="${x + w / 2}" y="${134 - h}" fill="var(--ink)" font-size="10" font-weight="700" text-anchor="middle">${esc(b.value)}${short ? esc(unit || '') : ''}</text>${label(x + w / 2, 154, b.label, Math.max(6, slot))}</g>`;
-  }).join(''), caption || items.map(b => `${b.label} ${b.value}${unit ? (short ? unit : ' ' + unit) : ''}`).join(', '));
+    return `<g class="dg-grow${i === mask ? ' dg-mask' : ''}" style="--i:${i}"><rect x="${x}" y="${140 - h}" width="${w}" height="${h}" rx="4" fill="${['var(--accent)', 'var(--cyan)', 'var(--free)', 'var(--amber)', 'var(--logo-ring-mid)'][i % 5]}"/><text x="${x + w / 2}" y="${134 - h}" fill="var(--ink)" font-size="10" font-weight="700" text-anchor="middle">${esc(b.value)}${short ? esc(unit || '') : ''}</text>${label(x + w / 2, 154, i === mask ? '?' : b.label, Math.max(6, slot))}</g>`;
+  }).join(''), caption || items.map(b => `${b.label} ${b.value}${unit ? (short ? unit : ' ' + unit) : ''}`).join(', '), '0 0 300 180', mask !== undefined);
 };
-export const cycle = (steps, caption) => {
+export const cycle = (steps, caption, mask) => {
   const n = steps.length, cx = 150, cy = 100, r = 46;
   return wrap(`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(--line2)" stroke-dasharray="3 5"/>` + steps.map((s, i) => {
     const a = -Math.PI / 2 + (i / n) * 2 * Math.PI, x = cx + r * Math.cos(a), y = cy + r * Math.sin(a);
-    return `<g class="dg-step" style="--i:${i}"><circle cx="${x}" cy="${y}" r="13" fill="var(--surface2)" stroke="var(--accent)"/><text x="${x}" y="${y + 4}" fill="var(--cyan)" font-size="11" font-weight="700" text-anchor="middle">${i + 1}</text></g>`;
+    return `<g class="dg-step${i === mask ? ' dg-mask' : ''}" style="--i:${i}"><circle cx="${x}" cy="${y}" r="13" fill="var(--surface2)" stroke="var(--accent)"/><text x="${x}" y="${y + 4}" fill="var(--cyan)" font-size="11" font-weight="700" text-anchor="middle">${i + 1}</text></g>`;
   }).join('') + steps.map((s, i) => {
     const a = -Math.PI / 2 + (i / n) * 2 * Math.PI, c = Math.cos(a), sn = Math.sin(a), right = c > 0.3, left = c < -0.3, anchor = right ? 'start' : left ? 'end' : 'middle';
-    const x = cx + (r + 20) * c, ls = lines(s, anchor === 'middle' ? 18 : 13), y0 = cy + (r + 20) * sn + 4 - (anchor === 'middle' ? (sn < 0 ? (ls.length - 1) * 12 + 6 : -6) : (ls.length - 1) * 6);
+    const x = cx + (r + 20) * c, ls = lines(i === mask ? '?' : s, anchor === 'middle' ? 18 : 13), y0 = cy + (r + 20) * sn + 4 - (anchor === 'middle' ? (sn < 0 ? (ls.length - 1) * 12 + 6 : -6) : (ls.length - 1) * 6);
     return ls.map((l, k) => `<text x="${x}" y="${y0 + k * 12}" fill="var(--ink)" font-size="10" text-anchor="${anchor}"${fitAttr(x, l, anchor)}>${esc(l)}</text>`).join('');
-  }).join(''), caption || steps.join(' then '), '0 0 300 200');
+  }).join(''), caption || steps.join(' then '), '0 0 300 200', mask !== undefined);
 };
-export function fromSpec(d) {
+export function fromSpec(d, mask) {
   if (!d || typeof d !== 'object') return '';
-  if (d.type === 'flow') return flow(d.steps, d.caption);
-  if (d.type === 'timeline') return timeline(d.events, d.caption);
+  if (d.type === 'flow') return flow(d.steps, d.caption, mask);
+  if (d.type === 'timeline') return timeline(d.events, d.caption, mask);
   if (d.type === 'beforeAfter') return beforeAfter(d.before, d.after, d.caption);
-  if (d.type === 'bars') return bars(d.bars, d.unit, d.caption);
-  if (d.type === 'cycle') return cycle(d.steps, d.caption);
+  if (d.type === 'bars') return bars(d.bars, d.unit, d.caption, mask);
+  if (d.type === 'cycle') return cycle(d.steps, d.caption, mask);
   return '';
 }
 

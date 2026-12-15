@@ -1,124 +1,145 @@
 // Canvas mini games (vanilla JS, no dependencies). Motion only, no sound.
-// Juice (hover/press states, level-up bursts, win/lose banner) is skipped when prefers-reduced-motion is set,
-// and every animation is optional: the games work with plain redraws if requestAnimationFrame never fires.
+// One rAF loop per game eases every visual value (glow, scale, flash) toward its target, so nothing snaps.
+// Under prefers-reduced-motion the eased values jump straight to their targets and particles are skipped.
 import { newGame, press, score } from '../src/games/memory.mjs';
 import { newFocus, makeRound, judge, focusScore, focusMax, CELLS } from '../src/games/focus.mjs';
+import { gameShell } from './game-ui.js';
 const REDUCED = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const COLORS = ['#7C5CFF', '#3FD0F0', '#3FD99A', '#F2C15A'];
+const INK = '#F2F4FF', SURFACE2 = '#181B26', LINE2 = '#2F3550', FREE = '#3FD99A', DANGER = '#FF8A73', CYAN = '#6FD8FF', AMBER = '#F2C15A';
 const wait = ms => new Promise(r => setTimeout(r, ms));
-const shell = (title, hint) => `<div class="card"><div class="step">Brain game · ${title}</div>
-  <p id="gmsg" class="muted" role="status">${hint}</p>
-  <div class="stats" id="gstats"></div>
-  <div class="game-stage"><canvas id="gc" width="320" height="320" aria-label="${title} game board"></canvas><div class="game-banner" id="gbanner" aria-hidden="true"></div></div>
-  <div><button id="gquit">Done</button></div></div>`;
-// Tiny particle system used for win bursts. Runs on rAF; cleans itself up.
-function makeFx(ctx, draw) {
-  let ps = [], raf = 0;
-  const step = () => {
-    draw(); ps = ps.filter(p => p.life > 0);
-    for (const p of ps) { p.x += p.vx; p.y += p.vy; p.vy += 0.15; p.life--; ctx.globalAlpha = Math.max(0, p.life / 40); ctx.fillStyle = p.c; ctx.fillRect(p.x, p.y, 5, 5); }
-    ctx.globalAlpha = 1;
-    raf = ps.length ? requestAnimationFrame(step) : 0;
+const shell = (title, hint) => gameShell(title, hint, '<div class="game-stage"><canvas id="gc" aria-label="game board"></canvas><div class="game-banner" id="gbanner" aria-hidden="true"></div></div>', 'Done');
+const approach = (cur, target, dt, rate = 16) => (REDUCED() ? target : cur + (target - cur) * (1 - Math.exp(-dt * rate)));
+function setupCanvas(canvas) {
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  canvas.width = canvas.height = 320 * dpr; canvas.style.width = '320px';
+  const ctx = canvas.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); return ctx;
+}
+// Particle bursts drawn inside the game loop.
+function makeParticles() {
+  let ps = [];
+  return {
+    burst(x, y, n = 24, colors = COLORS) { if (REDUCED()) return; for (let i = 0; i < n; i++) { const a = Math.random() * 6.28, s = 60 + Math.random() * 240; ps.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 60, life: 0.5 + Math.random() * 0.5, age: 0, c: colors[i % colors.length], r: 2 + Math.random() * 2.5 }); } },
+    step(dt, ctx) { ps = ps.filter(p => (p.age += dt) < p.life); for (const p of ps) { p.vy += 380 * dt; p.vx *= Math.pow(0.3, dt); p.x += p.vx * dt; p.y += p.vy * dt; const k = 1 - p.age / p.life; ctx.save(); ctx.globalAlpha = k; ctx.fillStyle = p.c; ctx.shadowColor = p.c; ctx.shadowBlur = 8; ctx.beginPath(); ctx.arc(p.x, p.y, p.r * (0.4 + k * 0.6), 0, 6.28); ctx.fill(); ctx.restore(); } },
+    clear() { ps = []; },
   };
-  return { burst(x, y, n = 28) { if (REDUCED()) return; for (let i = 0; i < n; i++) ps.push({ x, y, vx: (Math.random() - .5) * 8, vy: -Math.random() * 6, life: 30 + Math.random() * 20, c: COLORS[i % 4] }); if (!raf) raf = requestAnimationFrame(step); }, stop() { cancelAnimationFrame(raf); ps = []; } };
+}
+function runLoop(frame, el, onGone) {
+  let raf = 0, last = performance.now(), on = true;
+  const tick = t => { if (!on) return; if (!el.isConnected) { on = false; if (onGone) onGone(); return; } const dt = Math.min(0.05, (t - last) / 1000); last = t; frame(dt, t); raf = requestAnimationFrame(tick); };
+  raf = requestAnimationFrame(tick);
+  return () => { on = false; cancelAnimationFrame(raf); };
 }
 function banner(el, text) { el.innerHTML = text ? `<b>${text}</b>` : ''; }
+const rrect = (ctx, x, y, w, h, r) => { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); };
 
-export function playMemoryGame(container, onDone) {
-  container.innerHTML = `<div class="view">${shell('Sequence memory', 'Watch the tiles, then repeat the order.')}</div>`;
-  const canvas = container.querySelector('#gc'), ctx = canvas.getContext('2d'), msg = container.querySelector('#gmsg'), bn = container.querySelector('#gbanner'), stats = container.querySelector('#gstats');
-  let state = newGame(), lit = -1, hover = -1, pressed = -1, locked = true, alive = true;
+export function playMemoryGame(container, onDone, api = {}) {
+  container.innerHTML = shell('Sequence memory', 'Watch the tiles, then repeat the order.');
+  const canvas = container.querySelector('#gc'), ctx = setupCanvas(canvas), msg = container.querySelector('#gmsg'), bn = container.querySelector('#gbanner'), stats = container.querySelector('#gstats');
+  let state = newGame(), lit = -1, hover = -1, pressed = -1, locked = true, alive = true, over = false;
+  const glow = [0, 0, 0, 0], press01 = [0, 0, 0, 0], fx = makeParticles();
   const rects = [0, 1, 2, 3].map(i => ({ x: (i % 2) * 160 + 8, y: Math.floor(i / 2) * 160 + 8, w: 144, h: 144 }));
-  const draw = () => {
+  const stop = runLoop(dt => {
     ctx.clearRect(0, 0, 320, 320);
     rects.forEach((r, i) => {
-      const on = lit === i, lift = !locked && hover === i && !on ? 0.5 : 0.35;
-      ctx.globalAlpha = on ? 1 : lift; ctx.fillStyle = COLORS[i];
-      const inset = pressed === i ? 6 : 0;
-      ctx.beginPath(); ctx.roundRect(r.x + inset, r.y + inset, r.w - inset * 2, r.h - inset * 2, 16); ctx.fill();
-      if (on) { ctx.globalAlpha = 1; ctx.lineWidth = 4; ctx.strokeStyle = '#F2F4FF'; ctx.stroke(); }
+      glow[i] = approach(glow[i], lit === i ? 1 : (!locked && hover === i ? 0.3 : 0), dt, lit === i ? 30 : 12);
+      press01[i] = approach(press01[i], pressed === i ? 1 : 0, dt, 30);
+      const g = glow[i], inset = press01[i] * 7 - g * 2;
+      ctx.save(); ctx.globalAlpha = 0.3 + 0.7 * g; ctx.fillStyle = COLORS[i]; ctx.shadowColor = COLORS[i]; ctx.shadowBlur = 30 * g;
+      rrect(ctx, r.x + inset, r.y + inset, r.w - inset * 2, r.h - inset * 2, 18); ctx.fill(); ctx.restore();
+      if (g > 0.55) { ctx.save(); ctx.globalAlpha = (g - 0.55) * 2.2; ctx.lineWidth = 3; ctx.strokeStyle = INK; rrect(ctx, r.x + inset, r.y + inset, r.w - inset * 2, r.h - inset * 2, 18); ctx.stroke(); ctx.restore(); }
     });
-    ctx.globalAlpha = 1;
-  };
-  const fx = makeFx(ctx, draw);
+    fx.step(dt, ctx);
+  }, canvas, () => { alive = false; });
   const hud = () => stats.innerHTML = `<span>Level <b>${state.level}</b></span><span>Best this round <b>${score(state)}</b></span>`;
   async function show() {
     locked = true; hud(); msg.textContent = `Level ${state.level}: watch...`;
     await wait(500);
-    for (const t of state.seq) { if (!alive) return; lit = t; draw(); await wait(500); lit = -1; draw(); await wait(200); }
+    for (const t of state.seq) { if (!alive) return; lit = t; await wait(480); lit = -1; await wait(200); }
     if (!alive) return; locked = false; msg.textContent = 'Your turn';
   }
-  const at = e => { const b = canvas.getBoundingClientRect(), x = (e.clientX - b.left) * 320 / b.width, y = (e.clientY - b.top) * 320 / b.height; return { x, y, t: rects.findIndex(r => x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h) }; };
-  canvas.addEventListener('pointermove', e => { const h = at(e).t; if (h !== hover) { hover = h; draw(); } });
-  canvas.addEventListener('pointerleave', () => { hover = -1; pressed = -1; draw(); });
-  canvas.addEventListener('pointerup', () => { pressed = -1; draw(); });
+  const at = e => { const b = canvas.getBoundingClientRect(), x = (e.clientX - b.left) * 320 / b.width, y = (e.clientY - b.top) * 320 / b.height; return rects.findIndex(r => x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h); };
+  canvas.addEventListener('pointermove', e => { hover = at(e); });
+  canvas.addEventListener('pointerleave', () => { hover = -1; pressed = -1; });
+  canvas.addEventListener('pointerup', () => { pressed = -1; });
   canvas.addEventListener('pointerdown', e => {
-    const { t } = at(e);
+    const t = at(e);
     if (locked || t < 0) return;
-    lit = t; pressed = t; draw(); setTimeout(() => { lit = -1; draw(); }, 150);
+    lit = t; pressed = t; setTimeout(() => { lit = -1; }, 160);
     const { state: ns, result } = press(state, t); state = ns; hud();
-    if (result === 'wrong') { locked = true; msg.textContent = `Game over. You reached ${score(state)} level(s).`; banner(bn, `Game over · ${score(state)}`); }
-    if (result === 'next') { const r = rects[t]; fx.burst(r.x + r.w / 2, r.y + r.h / 2); banner(bn, `Level ${state.level - 1} cleared`); setTimeout(() => banner(bn, ''), 700); show(); }
+    if (result === 'wrong') { locked = true; over = true; const rec = api.record ? api.record(score(state)) : null; msg.textContent = `Game over. You reached ${score(state)} level(s).${rec && rec.isNew && score(state) > 0 ? ' New best!' : ''}`; banner(bn, `Game over · ${score(state)}`); fx.burst(rects[t].x + 72, rects[t].y + 72, 14, ['#FF8A73']); }
+    if (result === 'next') { const r = rects[t]; fx.burst(r.x + r.w / 2, r.y + r.h / 2); banner(bn, `Level ${state.level - 1} cleared`); setTimeout(() => banner(bn, ''), 750); show(); }
   });
-  container.querySelector('#gquit').onclick = () => { alive = false; fx.stop(); onDone(score(state)); };
-  draw(); show();
+  container.querySelector('#gquit').onclick = () => { alive = false; stop(); fx.clear(); onDone(score(state)); };
+  show();
+  void over;
 }
 
 // Focus Tap: a 3x3 grid. Cyan cell = tap fast, amber cell = leave it. 20 rounds.
-export function playFocusGame(container, onDone) {
-  container.innerHTML = `<div class="view">${shell('Focus tap', 'Tap the cyan cell. Leave the amber cell alone.')}</div>`;
-  const canvas = container.querySelector('#gc'), ctx = canvas.getContext('2d'), msg = container.querySelector('#gmsg'), bn = container.querySelector('#gbanner'), stats = container.querySelector('#gstats');
-  let state = newFocus(), round = null, flash = null, hover = -1, pressed = -1, alive = true, tapped = false, timer = 0, started = false;
+export function playFocusGame(container, onDone, api = {}) {
+  container.innerHTML = shell('Focus tap', 'Tap the cyan cell. Leave the amber cell alone.');
+  const canvas = container.querySelector('#gc'), ctx = setupCanvas(canvas), msg = container.querySelector('#gmsg'), bn = container.querySelector('#gbanner'), stats = container.querySelector('#gstats');
+  let state = newFocus(), round = null, flash = null, hover = -1, pressed = -1, alive = true, tapped = false, timer = 0, started = false, roundAt = 0;
   const S = 93, G = 10; // cell size, gap: 3*93 + 4*10 = 319, fits the 320 canvas
   const cellRect = i => ({ x: G + (i % 3) * (S + G), y: G + Math.floor(i / 3) * (S + G) });
-  const draw = () => {
+  const appear = Array(CELLS).fill(0), hov = Array(CELLS).fill(0), fl = Array(CELLS).fill(0), fx = makeParticles();
+  const ROUND_MS = 1100;
+  const stop = runLoop((dt, t) => {
     ctx.clearRect(0, 0, 320, 320);
     for (let i = 0; i < CELLS; i++) {
-      const { x, y } = cellRect(i), inset = pressed === i ? 5 : 0;
-      let fill = hover === i && round ? '#232840' : '#181B26', stroke = '#2F3550';
-      if (round && round.cell === i) { fill = round.kind === 'go' ? '#6FD8FF' : '#F2C15A'; stroke = '#F2F4FF'; }
-      if (flash && flash.cell === i) { fill = flash.good ? '#3FD99A' : '#FF8A73'; }
-      ctx.fillStyle = fill; ctx.strokeStyle = stroke; ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.roundRect(x + inset, y + inset, S - inset * 2, S - inset * 2, 14); ctx.fill(); ctx.stroke();
+      const { x, y } = cellRect(i), act = round && round.cell === i;
+      appear[i] = approach(appear[i], act ? 1 : 0, dt, act ? 22 : 40); hov[i] = approach(hov[i], hover === i && round ? 1 : 0, dt, 18); fl[i] = approach(fl[i], flash && flash.cell === i ? 1 : 0, dt, flash && flash.cell === i ? 40 : 9);
+      const inset = pressed === i ? 5 : 0, pop = 1 + 0.06 * appear[i] * (act ? 1 : 0), cx = x + S / 2, cy = y + S / 2, sz = (S - inset * 2) * pop;
+      ctx.save(); ctx.translate(cx, cy);
+      ctx.fillStyle = hov[i] > 0.01 ? '#232840' : SURFACE2; rrect(ctx, -sz / 2, -sz / 2, sz, sz, 16); ctx.fill();
+      if (appear[i] > 0.01 && round) { const c = round.kind === 'go' ? CYAN : AMBER; ctx.globalAlpha = appear[i]; ctx.fillStyle = c; ctx.shadowColor = c; ctx.shadowBlur = 22 * appear[i]; rrect(ctx, -sz / 2, -sz / 2, sz, sz, 16); ctx.fill(); ctx.shadowBlur = 0; }
+      if (fl[i] > 0.01 && flash) { ctx.globalAlpha = fl[i]; ctx.fillStyle = flash.good ? FREE : DANGER; rrect(ctx, -sz / 2, -sz / 2, sz, sz, 16); ctx.fill(); }
+      ctx.globalAlpha = 1; ctx.lineWidth = 2; ctx.strokeStyle = act ? INK : LINE2; rrect(ctx, -sz / 2, -sz / 2, sz, sz, 16); ctx.stroke();
+      ctx.restore();
     }
-  };
-  const fx = makeFx(ctx, draw);
+    if (round) { // a thin ring around the live cell drains over the response window
+      const { x, y } = cellRect(round.cell), k = Math.max(0, 1 - (t - roundAt) / ROUND_MS);
+      ctx.save(); ctx.strokeStyle = INK; ctx.globalAlpha = 0.9; ctx.lineWidth = 3; ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.arc(x + S / 2, y + S / 2, S / 2 + 1, -Math.PI / 2, -Math.PI / 2 + k * 6.283); ctx.stroke(); ctx.restore();
+    }
+    fx.step(dt, ctx);
+  }, canvas, () => { alive = false; clearTimeout(timer); });
   const hud = () => stats.innerHTML = `<span>Round <b>${Math.min(state.round + 1, 20)}</b>/20</span><span>Score <b>${focusScore(state)}</b></span>`;
-  const resolve = (didTap) => {
+  const resolve = didTap => {
     clearTimeout(timer); if (!round) return;
     const { state: ns, result } = judge(state, round, didTap);
     const good = result === 'hit' || result === 'skip';
     flash = { cell: round.cell, good: didTap ? good : false };
     if (!didTap && good) flash = null;
-    if (result === 'hit') { const c = cellRect(round.cell); fx.burst(c.x + S / 2, c.y + S / 2, 14); }
-    state = ns; round = null; hud(); draw();
+    if (result === 'hit') { const c = cellRect(round.cell); fx.burst(c.x + S / 2, c.y + S / 2, 16, [CYAN, INK, FREE]); }
+    state = ns; round = null; hud();
     msg.textContent = { hit: 'Nice!', miss: 'Too slow', 'false-alarm': 'That one was amber', skip: 'Good restraint', over: '' }[result];
-    setTimeout(() => { flash = null; draw(); }, 220);
+    setTimeout(() => { flash = null; }, 240);
     if (state.over) return finish();
     setTimeout(nextRound, 450);
   };
   function nextRound() {
     if (!alive) return;
-    round = makeRound(); tapped = false; draw();
-    timer = setTimeout(() => resolve(false), 1100);
+    round = makeRound(); tapped = false; roundAt = performance.now();
+    timer = setTimeout(() => resolve(false), ROUND_MS);
   }
   function finish() {
-    const sc = focusScore(state);
-    msg.textContent = `Finished. Score ${sc} of ${focusMax()}.`;
+    const sc = focusScore(state), rec = api.record ? api.record(sc) : null;
+    msg.textContent = `Finished. Score ${sc} of ${focusMax()}.${rec && rec.isNew && sc > 0 ? ' New best!' : ''}`;
     banner(bn, sc >= focusMax() * 0.6 ? `Sharp focus · ${sc}` : `Score ${sc}`);
-    if (sc >= focusMax() * 0.6) fx.burst(160, 160, 40);
+    if (sc >= focusMax() * 0.6) fx.burst(160, 160, 44);
   }
   const at = e => { const b = canvas.getBoundingClientRect(), x = (e.clientX - b.left) * 320 / b.width, y = (e.clientY - b.top) * 320 / b.height; return [...Array(CELLS).keys()].find(i => { const c = cellRect(i); return x >= c.x && x <= c.x + S && y >= c.y && y <= c.y + S; }) ?? -1; };
-  canvas.addEventListener('pointermove', e => { const h = at(e); if (h !== hover) { hover = h; draw(); } });
-  canvas.addEventListener('pointerleave', () => { hover = -1; pressed = -1; draw(); });
-  canvas.addEventListener('pointerup', () => { pressed = -1; draw(); });
+  canvas.addEventListener('pointermove', e => { hover = at(e); });
+  canvas.addEventListener('pointerleave', () => { hover = -1; pressed = -1; });
+  canvas.addEventListener('pointerup', () => { pressed = -1; });
   canvas.addEventListener('pointerdown', e => {
     const i = at(e);
     if (!started) { started = true; banner(bn, ''); hud(); nextRound(); return; }
-    if (i < 0) return; pressed = i; draw();
+    if (i < 0) return; pressed = i;
     if (round && i === round.cell && !tapped) { tapped = true; resolve(true); }
   });
-  container.querySelector('#gquit').onclick = () => { alive = false; clearTimeout(timer); fx.stop(); onDone(focusScore(state)); };
-  banner(bn, 'Tap to start'); hud(); draw();
+  container.querySelector('#gquit').onclick = () => { alive = false; clearTimeout(timer); stop(); fx.clear(); onDone(focusScore(state)); };
+  banner(bn, 'Tap to start'); hud();
 }
 export const GAMES = { memory: playMemoryGame, focus: playFocusGame };
