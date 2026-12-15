@@ -311,3 +311,22 @@ finished, professional product.
       commit locally in small batches
 - [x] Update ops/STATUS.md with a clear list of what was fixed, and flag
       anything you chose not to change with your reasoning
+
+## Phase 14: Rewrite guessable check questions (George priority, Dec 15 2026, approved)
+George said yes: rewrite the ~500 check questions where the correct answer
+is noticeably the longest option, so people cannot guess from length or
+from silly distractors alone.
+- [ ] Across all 15 tracks, find every check question where the correct
+      option is longer than every distractor (the ~70% pattern already
+      found) or where a distractor is obviously implausible filler
+- [ ] Rewrite distractors to be plausible, similar length to the correct
+      option, and wrong for a real reason tied to the lesson's own
+      content, not just shorter or sillier
+- [ ] Add a validator check that flags any check question where the
+      correct option is meaningfully longer than every distractor, so this
+      cannot silently regress
+- [ ] Re-run npm test and the content validator after every batch, keep it
+      green; spot check a sample of rewritten questions in the browser
+      across at least 3 tracks
+- [ ] Update ops/STATUS.md with how many questions were rewritten and
+      confirm the validator catches the pattern
