@@ -627,7 +627,7 @@
           "The full client file pasted in for the AI to sort out",
           "Your notes, with the audience, tone and checked figures stated"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Drafting is the most common AI use in practice, and good inputs save editing time while keeping errors and confidentiality problems out of the letter.",
       "example": "Sample prompt: 'Role: senior accountant writing to a small business owner. Task: draft a 150 word letter explaining that the quarterly bookkeeping review found $2,400 of expenses missing receipts. Context: the figure is verified; use a friendly, plain tone; no client name. Format: greeting, two short paragraphs, a request to send receipts by the 15th.' You then confirm the $2,400 against your workpaper before sending.",
