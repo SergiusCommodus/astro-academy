@@ -66,7 +66,7 @@ function movePill() {
   if (!pill) return;
   if (!b) { pill.classList.remove('ready'); return; }
   pill.style.setProperty('--x', `${b.offsetLeft}px`); pill.style.setProperty('--w', `${b.offsetWidth}px`);
-  if (!pill.classList.contains('ready')) requestAnimationFrame(() => requestAnimationFrame(() => pill.classList.add('ready')));
+  if (!pill.classList.contains('ready')) setTimeout(() => pill.classList.add('ready'), 40);
 }
 const wire = () => app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go, b.dataset.arg));
 
@@ -77,8 +77,8 @@ const barHtml = (to, from, cls = '') => `<div class="bar ${cls}" aria-hidden="tr
 function animateBars() {
   app.querySelectorAll('.bar i[data-to]').forEach(el => {
     if (reduced()) return;
-    el.style.width = `${el.dataset.from}%`; void el.offsetWidth;
-    requestAnimationFrame(() => { el.style.width = `${el.dataset.to}%`; });
+    el.style.width = `${el.dataset.from}%`; void el.offsetWidth; // commit the start width, then transition to the target
+    el.style.width = `${el.dataset.to}%`;
   });
 }
 const stagger = () => app.querySelectorAll('.view .card, .view .opt, .view .learn-block, .view .row > button').forEach((el, i) => el.style.setProperty('--n', Math.min(i, 9)));
