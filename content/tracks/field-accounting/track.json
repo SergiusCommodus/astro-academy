@@ -1101,7 +1101,7 @@
           "Post to ledger",
           "Check trial balance"
         ],
-        "caption": "Each step keeps the equation in balance."
+        "caption": "Steps 1 to 3 keep the equation in balance; the trial balance checks it."
       },
       "rubric": [
         {

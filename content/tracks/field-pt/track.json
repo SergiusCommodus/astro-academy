@@ -603,7 +603,7 @@
           "Format",
           "Clinician review"
         ],
-        "caption": "Build the prompt in order, then review as the clinician."
+        "caption": "Build the prompt in order (role, task, context, constraints, format), then review as the clinician."
       },
       "rubric": [
         {
@@ -744,7 +744,7 @@
           "Read the papers",
           "Decide in practice"
         ],
-        "caption": "AI supports steps one and two. You own the rest."
+        "caption": "AI helps with search terms and appraisal prompts. You own the question, the search, the reading and the decision."
       },
       "rubric": [
         {

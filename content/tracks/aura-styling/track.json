@@ -474,7 +474,7 @@
     {
       "id": "occasion-dress-codes",
       "title": "Reading dress codes",
-      "body": "Dress codes are shorthand for how formal an event is. Casual means everyday clothes in good condition, business casual means neat separates without a full suit, and formal or black tie means a suit or evening wear. When unsure, ask the host, check the venue, or choose slightly smarter than you expect. Comfort and fit matter at every level.",
+      "body": "Dress codes are shorthand for how formal an event is. Casual means everyday clothes in good condition, business casual means neat separates without a full suit, smart casual sits between casual and business casual, with tidy trousers and a collared top, and formal or black tie means a suit or evening wear. When unsure, ask the host, check the venue, or choose slightly smarter than you expect. Comfort and fit matter at every level.",
       "check": {
         "question": "If a dress code is unclear, what is a good first step?",
         "options": [
@@ -499,7 +499,7 @@
             "what": "Tidy trousers, collared top"
           },
           {
-            "when": "Business",
+            "when": "Business casual",
             "what": "Jacket and structured pieces"
           },
           {

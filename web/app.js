@@ -34,7 +34,12 @@ async function getJson(path) {
   if (!r.ok) throw new Error(`${path}: ${r.status}`);
   return r.json();
 }
-const getTrack = id => getJson(`../content/tracks/${id}/track.json`);
+// Tracks are large (36 lessons each) and never change while the page is open, so keep each one after its first load.
+const trackCache = new Map();
+const getTrack = id => {
+  if (!trackCache.has(id)) trackCache.set(id, getJson(`../content/tracks/${id}/track.json`).catch(e => { trackCache.delete(id); throw e; }));
+  return trackCache.get(id);
+};
 
 // ---- chrome: streak chip and nav
 let lastStreak = null;

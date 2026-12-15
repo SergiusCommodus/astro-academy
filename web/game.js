@@ -54,7 +54,7 @@ export function playMemoryGame(container, onDone, api = {}) {
     });
     fx.step(dt, ctx);
   }, canvas, () => { alive = false; });
-  const hud = () => stats.innerHTML = `<span>Level <b>${state.level}</b></span><span>Best this round <b>${score(state)}</b></span>`;
+  const hud = () => stats.innerHTML = `<span>Level <b>${state.level}</b></span><span>Cleared <b>${score(state)}</b></span>`;
   async function show() {
     locked = true; hud(); msg.textContent = `Level ${state.level}: watch...`;
     await wait(500);
@@ -70,7 +70,7 @@ export function playMemoryGame(container, onDone, api = {}) {
     if (locked || t < 0) return;
     lit = t; pressed = t; setTimeout(() => { lit = -1; }, 160);
     const { state: ns, result } = press(state, t); state = ns; hud();
-    if (result === 'wrong') { locked = true; over = true; const rec = api.record ? api.record(score(state)) : null; msg.textContent = `Game over. You reached ${score(state)} level(s).${rec && rec.isNew && score(state) > 0 ? ' New best!' : ''}`; banner(bn, `Game over · ${score(state)}`); fx.burst(rects[t].x + 72, rects[t].y + 72, 14, [DANGER]); }
+    if (result === 'wrong') { locked = true; over = true; const rec = api.record ? api.record(score(state)) : null; msg.textContent = `Game over. ${score(state) === 0 ? 'You did not clear a level this time.' : `You cleared ${score(state)} ${score(state) === 1 ? 'level' : 'levels'}.`}${rec && rec.isNew && score(state) > 0 ? ' New best!' : ''}`; banner(bn, `Game over · ${score(state)}`); fx.burst(rects[t].x + 72, rects[t].y + 72, 14, [DANGER]); }
     if (result === 'next') { const r = rects[t]; fx.burst(r.x + r.w / 2, r.y + r.h / 2); banner(bn, `Level ${state.level - 1} cleared`); setTimeout(() => banner(bn, ''), 750); show(); }
   });
   container.querySelector('#gquit').onclick = () => { alive = false; stop(); fx.clear(); onDone(score(state)); };

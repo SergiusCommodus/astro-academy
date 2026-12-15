@@ -1255,8 +1255,8 @@
       "diagram": {
         "type": "flow",
         "steps": [
-          "Origin: zygomatic arch",
-          "Insertion: mandible",
+          "Origin: zygomatic arch and temporal fossa",
+          "Insertion: ramus and coronoid process",
           "Action: closes jaw",
           "Nerve: CN V3"
         ],
@@ -1733,7 +1733,7 @@
         "answer": 2
       },
       "why": "Brachioradialis is an elbow flexor supplied by the radial nerve, a classic exception that examiners use to test compartment rules.",
-      "example": "A person holds a hammer with the thumb pointing up and flexes the elbow against resistance. Brachioradialis stands out as a firm bulge on the lateral forearm, because it pulls the distal radius toward the lateral supracondylar ridge in the thumb-up position. A radial nerve injury at the humeral shaft (C5 and C6) weakens it, even though it flexes the elbow like the musculocutaneous muscles.",
+      "example": "A person holds a hammer with the thumb pointing up and flexes the elbow against resistance. Brachioradialis stands out as a firm bulge on the lateral forearm, because it pulls the distal radius toward the lateral supracondylar ridge in the thumb-up position. A radial nerve injury at the humeral shaft weakens it (its fibers come from C5 and C6), even though it flexes the elbow like the musculocutaneous muscles.",
       "explain": "Explain why brachioradialis is unusual among elbow flexors and in which forearm position it works best.",
       "rubric": [
         {
