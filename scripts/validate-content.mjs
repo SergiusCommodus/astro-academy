@@ -87,9 +87,9 @@ if (files.length < 90) { console.error(`only ${files.length} daily days (target 
 const drills = files.map(f => JSON.parse(readFileSync(new URL(f, dir), 'utf8')).drill.instructions.trim().toLowerCase());
 const dd = drills.filter((x, i) => drills.indexOf(x) !== i);
 if (dd.length) { console.error(`repeated drill instructions: ${dd.length}`); process.exit(1); }
-const dt = files.slice(30).map(f => JSON.parse(readFileSync(new URL(f, dir), 'utf8')).drill.title.trim().toLowerCase());
+const dt = files.map(f => JSON.parse(readFileSync(new URL(f, dir), 'utf8')).drill.title.trim().toLowerCase());
 const dtd = dt.filter((x, i) => dt.indexOf(x) !== i);
-if (dtd.length) { console.error(`repeated drill titles (days 31+; days 1-30 reuse generic titles with different instructions): ${[...new Set(dtd)].join(', ')}`); process.exit(1); }
+if (dtd.length) { console.error(`repeated drill titles (all 90 days must be unique): ${[...new Set(dtd)].join(', ')}`); process.exit(1); }
 console.log('90+ days, drills unique');
 
 // Concept and business topics must not repeat across daily days.

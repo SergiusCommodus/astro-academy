@@ -9,7 +9,7 @@
     "example": "Synthesize the week's lessons into one idea."
   },
   "drill": {
-    "title": "Speaking drill",
+    "title": "Three sentence week",
     "instructions": "Summarize your week in three sentences, 45 seconds.",
     "seconds": 45
   },
