@@ -13,11 +13,11 @@
       "check": {
         "question": "Which is NOT one of the four parts?",
         "options": [
-          "Role",
-          "Context",
-          "Password"
+          "Format",
+          "Audience",
+          "Task"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Operations managers write procedures, updates and requests constantly, and a clear prompt saves editing time on every one of them.",
       "example": "Weak: 'Write a vendor checklist.' Strong: 'Role: operations manager. Task: write a checklist for onboarding a new packaging supplier. Context: a 40-person company, no real vendor names or prices. Format: numbered list of 6 steps with an owner for each.' The strong version gives the AI who it is, what to do, what situation it is in and the shape of the answer.",
@@ -75,11 +75,11 @@
       "check": {
         "question": "Which is safest to paste into a public AI tool?",
         "options": [
-          "A customer list",
-          "A generic checklist request",
-          "Contract terms"
+          "A supplier contract with prices",
+          "A customer list with emails",
+          "A generic checklist request"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "SOPs and routine emails take hours to write from nothing, and AI can give you a structured draft to correct against how work is really done.",
       "example": "Prompt: 'Role: operations manager. Task: write a 6-step checklist for onboarding a vendor. Context: small business, general description only. Format: numbered list, one line per step.' The draft might list steps such as collecting tax forms and setting payment terms. You then edit it to match your real approval chain and have the process owner confirm it.",
@@ -140,9 +140,9 @@
       "check": {
         "question": "An AI summary of a meeting should be...",
         "options": [
-          "Sent without review",
+          "Used as the official record",
           "Checked against the notes",
-          "Treated as legal record"
+          "Shared once it reads well"
         ],
         "answer": 1
       },
@@ -196,11 +196,11 @@
       "check": {
         "question": "Best response to an AI forecast number is...",
         "options": [
-          "Accept it",
-          "Ask for assumptions and verify",
-          "Ignore all forecasts"
+          "Accept it if it cites a source",
+          "Trust it if it sounds confident",
+          "Ask for assumptions and verify"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Decisions on staffing, inventory and cost rest on numbers, and an unchecked AI error can quietly steer them the wrong way.",
       "example": "AI says your average order time fell 15% from 20 hours to 17. You check: 15% of 20 is 3, so 17 is correct. But when it says the drop was 'caused by the new scanner,' you ask for its assumptions and find it had no data on that, so you treat the cause as a guess to test.",
@@ -253,11 +253,11 @@
       "check": {
         "question": "A good habit for staying current is...",
         "options": [
-          "Reading once a year",
           "A short weekly reading routine",
-          "Only relying on AI"
+          "A long yearly review session",
+          "Relying on AI without sources"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Supply chains, tools and best practices change quickly, and a steady reading habit keeps your decisions from going stale.",
       "example": "Set a 30 minute weekly slot. Paste public articles you are allowed to use and ask: 'Summarize each in 3 bullets and tag it: supplier, logistics, quality or software.' Keep the links so you can open the original when something affects a decision. Compare what you read against your own metrics before acting.",
@@ -316,11 +316,11 @@
       "check": {
         "question": "Which is the safer way to get help from a non-approved tool?",
         "options": [
-          "Paste the full contract",
-          "Describe the situation generically without confidential details",
-          "Upload the customer list"
+          "Describe it generally with no confidential details",
+          "Paste the contract after deleting the title page",
+          "Upload the customer list after removing the emails"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Pricing, customer lists and contracts give your company its edge, and leaking them to an unapproved tool can harm customers and the business.",
       "example": "Weak: pasting a supplier contract with prices and asking for a risk review. Strong: 'Role: procurement analyst. Task: list common risks in a 12-month supply contract. Context: general question, no company data. Format: 6 bullets.' You then compare the list to the real contract inside a tool your company has approved.",
@@ -368,11 +368,11 @@
       "check": {
         "question": "Speeding up a non-bottleneck step will mostly...",
         "options": [
-          "Not raise total output",
-          "Double output",
-          "Remove the bottleneck"
+          "Raise output a little",
+          "Remove the bottleneck",
+          "Not raise total output"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Money spent speeding up the wrong step does nothing, so finding the real constraint is the fastest way to raise output.",
       "example": "An order process handles 10 orders an hour at intake, 4 an hour at review and 12 an hour at packing. Review is the bottleneck, so the whole line produces 4 an hour. Adding a second packer still gives 4. Adding a second reviewer lifts review to 8, so output becomes 8, and now you check whether intake at 10 is next.",
@@ -484,9 +484,9 @@
       "check": {
         "question": "Which follow-up is most likely to improve a weak answer?",
         "options": [
-          "Make it better",
-          "Rewrite it as 5 bullets for a beginner, with one example",
-          "Try again"
+          "Make it sound a lot more professional",
+          "Rewrite it as 5 bullets for a beginner",
+          "Try again using exactly the same prompt"
         ],
         "answer": 1
       },
@@ -540,11 +540,11 @@
       "check": {
         "question": "What makes an AI routine safe and repeatable?",
         "options": [
-          "A written checklist you follow every time",
-          "Using it only when rushed",
-          "Skipping verification when output looks polished"
+          "Skipping checks when output looks polished",
+          "Improvising a new method for each task",
+          "A written checklist you follow every time"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "A short written routine makes safe, consistent AI use the default for you and your team instead of a matter of memory.",
       "example": "A sample checklist: 1) State role, task, context and format. 2) Leave out customer lists, pricing and contracts. 3) Use only company-approved tools. 4) Check any data the AI summarizes against the source. 5) Verify facts before they go in a plan or report. Post it in your team's shared notes.",
@@ -608,9 +608,9 @@
       "check": {
         "question": "The notes never say who will update the vendor list. What should the AI output show?",
         "options": [
-          "Owner: not stated",
-          "The person who spoke last as owner",
-          "The most senior attendee as owner"
+          "Owner: not stated in the notes",
+          "Owner: the person who spoke last",
+          "Owner: the most senior attendee"
         ],
         "answer": 0
       },
@@ -674,9 +674,9 @@
       "check": {
         "question": "The AI table says Vendor B includes free shipping. What is the best next step?",
         "options": [
-          "Accept it because the table looks neat",
+          "Ask the AI to confirm it a second time",
           "Confirm it in Vendor B's written quote",
-          "Drop shipping from the comparison"
+          "Assume the AI took it from the quote"
         ],
         "answer": 1
       },
@@ -732,11 +732,11 @@
       "check": {
         "question": "What is the best first step before applying an AI-suggested rule to a 5,000-row sheet?",
         "options": [
-          "Run it on the original to save time",
-          "Delete all rows that look odd",
-          "Test it on a copy of about 20 rows and compare results"
+          "Test it on a copy of about 20 rows",
+          "Run it on the full original sheet",
+          "Delete the rows that look odd first"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Reports and decisions are built on this data, and one bad bulk change can quietly corrupt thousands of rows.",
       "example": "Prompt: 'Role: spreadsheet expert. Task: give a formula that makes company names consistent. Context: names like Acme Co., ACME Co and acme co appear; no real data pasted. Format: formula plus a 3-line explanation.' After running the rule on a copy, 5,000 rows become 4,870, so 130 duplicates were merged. You spot check a sample of those 130 to confirm they were true duplicates.",
@@ -809,11 +809,11 @@
       "check": {
         "question": "Which task is the best first automation candidate?",
         "options": [
-          "Copying weekly order totals from a standard email into a tracking sheet",
-          "A one-off response to an annual audit",
-          "Negotiating contract terms with a key supplier"
+          "Preparing a one-off response for an annual audit",
+          "Negotiating prices with a key supplier each year",
+          "Copying weekly order totals from a standard email"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Automating the right task frees hours every week, while automating the wrong one wastes build time or spreads errors faster.",
       "example": "Prompt: 'Role: operations analyst. Task: score these 8 recurring tasks for automation, using frequency, rule clarity and risk if wrong. Context: I list task names and minutes only. Format: table, highest score first.' A task of 20 minutes done 5 times a week is 100 minutes a week, about 87 hours a year. If building it takes 10 hours, it pays back in about 6 weeks.",
@@ -880,11 +880,11 @@
       "check": {
         "question": "Which control best reduces the chance that an AI error reaches a customer?",
         "options": [
-          "A longer prompt",
-          "A named person reviews the output before it is sent",
-          "Using the tool only outside work hours"
+          "A person reviews the output before sending",
+          "Asking the AI to check its own answer twice",
+          "A longer prompt with more detail and examples"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Clear rules let your team use AI confidently, and a named reviewer means mistakes are caught before they cost money or trust.",
       "example": "Prompt: 'Role: operations manager. Task: draft a one-page AI use policy. Context: 40-person company, no real data. Format: sections for approved tools, data rules, review step and owner.' A finished line might read: use case supplier emails, approved tool only, no prices or names, reviewer is the purchasing lead, usage logged monthly. Your legal or compliance lead should approve the final policy.",
@@ -1162,11 +1162,11 @@
       "check": {
         "question": "Which is the best place to stop a 5 whys chain about a wrong shipping label?",
         "options": [
-          "The operator was careless",
-          "Mistakes happen sometimes",
-          "No check exists to catch a wrong label before shipping"
+          "The operator misread the order on screen",
+          "No step checks the label before it ships",
+          "The printer ran out of label stock again"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Finding the true cause lets you fix a problem once instead of firefighting it every week.",
       "example": "A shipment left late because labels were not ready, because the label printer was offline, because a paper jam went unnoticed, because no one checks the printer at shift start. That last link is a process gap you can fix. The fix is a 2-minute start-of-shift printer check added to the opening routine.",
@@ -1313,11 +1313,11 @@
       "check": {
         "question": "Why plan some spare capacity instead of running a team at 100% utilization?",
         "options": [
-          "Idle time is always valuable",
-          "Waiting times grow sharply as utilization nears 100%",
-          "Queues disappear below 100%"
+          "Waiting rises evenly as utilization climbs",
+          "Unused capacity is a sign of waste to remove",
+          "Waiting grows sharply near 100% utilization"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Planning around full utilization causes long delays for customers, so leaving room for variation keeps service predictable.",
       "example": "Under a simple model with random arrivals and one server, average time in system is 1 divided by (service rate minus arrival rate). A desk serves 10 jobs an hour. At 5 arrivals an hour (50% busy) the average is 0.2 hours, or 12 minutes; at 9 arrivals (90%) it is 1 hour; at 9.5 arrivals (95%) it is 2 hours. Going from 50% to 95% busy multiplies the wait by 10.",
@@ -1536,11 +1536,11 @@
       "check": {
         "question": "A request has 3 hours of hands-on work inside a 48 hour lead time. What does this suggest?",
         "options": [
-          "People are working far too slowly",
-          "The process is already efficient",
-          "Most of the time is waiting between steps, so look there first"
+          "Most of the time is spent waiting between steps",
+          "The hands-on steps are the main cause of delay",
+          "The process is efficient since it has few steps"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Mapping real times replaces opinion with evidence, so teams fix the long waits instead of speeding up steps that barely matter.",
       "example": "A purchase request has entry 0.5 hours, approval 1 hour and ordering 1.5 hours, so process time is 3 hours. Waiting between steps adds 45 hours, so lead time is 48 hours, or 6 working days of 8 hours. Process time divided by lead time is 3 / 48 = 6.25%, so about 94% of the time is waiting.",
@@ -1606,11 +1606,11 @@
       "check": {
         "question": "A board column has reached its WIP limit. What should the team do?",
         "options": [
+          "Raise the limit so work can keep flowing",
           "Help finish the cards already in progress",
-          "Raise the limit immediately",
-          "Start new cards in another column"
+          "Start extra cards in a different column"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Limiting work in progress shortens the time items take to finish and exposes the blockages that overloaded teams never see.",
       "example": "A team finishes 5 items a week and has 20 in progress, so the average item takes 20 / 5 = 4 weeks. With a WIP limit of 10 and the same 5 a week, the average falls to 10 / 5 = 2 weeks. Nothing was sped up; the team simply stopped starting work it could not finish.",
@@ -1671,11 +1671,11 @@
       "check": {
         "question": "You have just raised the capacity of the constraint. What is the next step?",
         "options": [
-          "Stop, the system is now fixed",
-          "Look again, because the constraint may have moved",
-          "Cut capacity at the other stations"
+          "Stop, because the system is now optimized",
+          "Raise capacity at all the other stations",
+          "Check again, since the constraint may move"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Improving anywhere but the constraint wastes money, and a repeatable method keeps effort pointed at the one step that limits output.",
       "example": "A line has three stations making 60, 40 and 50 units an hour, so the 40 station is the constraint and output is 40. You exploit it by keeping it running through breaks and feeding it only good parts. Elevating it to 55 with a second shift lifts output to 50, because the 50 station is now the constraint.",
@@ -1889,11 +1889,11 @@
       "check": {
         "question": "If the cost of placing each order rises, what happens to the EOQ?",
         "options": [
-          "It falls",
-          "It rises, because fewer larger orders spread the fixed cost",
-          "It stays the same"
+          "It rises, as larger orders spread the cost",
+          "It falls, since smaller orders cost less",
+          "It stays the same, as demand is unchanged"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Ordering too often wastes effort and ordering too rarely ties up cash in stock, and EOQ finds the balance point.",
       "example": "Annual demand is 4,800 units, each order costs $50 to place and holding costs $6 per unit per year. EOQ = square root of (2 x 4,800 x 50 / 6) = square root of 80,000, about 283 units. That means about 4,800 / 283 = 17 orders a year, with ordering cost near $850 and holding cost near (283 / 2) x 6 = $849, which are almost equal at the best size.",
@@ -2175,11 +2175,11 @@
       "check": {
         "question": "The AI says your forecast is within 5% of trend. What is the best next step?",
         "options": [
-          "Accept it, because the AI checked it",
-          "Ignore AI checks entirely",
-          "Recalculate the gap yourself from your own figures"
+          "Accept it, since the AI has checked it",
+          "Recalculate the gap from your own figures",
+          "Ask the AI to rate its own confidence"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Forecasts drive staffing and stock, and a quick structured challenge catches wild jumps before they become expensive decisions.",
       "example": "Prompt: 'Role: operations analyst. Task: sanity check this forecast and list anything unrealistic. Context: fictional monthly units 1,000, 1,050, 1,100 and 1,150, forecast next month 1,600. Format: 3 bullets plus questions for the planner.' The AI should flag that growth is about 50 units a month, so the trend points to 1,200, and 1,600 is 400 units (33%) above trend. You recalculate it yourself and ask the planner what justifies the difference.",
@@ -2240,11 +2240,11 @@
       "check": {
         "question": "What should you do with an AI-drafted process map?",
         "options": [
-          "Walk the real process with the people who do it and correct the map",
-          "Publish it, because it follows best practice",
-          "Use it only if it has more than five steps"
+          "Publish it, since it follows typical practice",
+          "Ask the AI to confirm that the map is right",
+          "Check it with the people who do the real work"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "A draft map solves the blank page problem, but only people doing the work know the real steps, delays and workarounds.",
       "example": "Prompt: 'Role: process analyst. Task: draft a swimlane table for handling a customer return. Context: small online shop, general description, no customer data. Format: table with step, role and questions, marking any step you assumed.' The draft has 8 steps, and in a walk-through you find 2 do not exist and one real step, a manual refund check, is missing, so the corrected map has 7 steps.",
@@ -2306,9 +2306,9 @@
       "check": {
         "question": "Which output most needs review of every item before it is sent?",
         "options": [
-          "A meeting reminder",
-          "A reply that commits the company to a new price",
-          "An internal lunch poll"
+          "A summary of public news for the team",
+          "A reply that commits us to a new price",
+          "An internal draft agenda for a meeting"
         ],
         "answer": 1
       },
@@ -2371,11 +2371,11 @@
       "check": {
         "question": "A vendor demo shows 95% accuracy. What is the best way to check the claim?",
         "options": [
-          "Ask only other customers for opinions",
-          "Trust it, because the demo was impressive",
-          "Test it on your own examples with known answers"
+          "Test it on examples where you know the answer",
+          "Ask a few other customers if they are happy",
+          "Run the vendor's demo again to confirm the score"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Vendor demos show the best cases, so your own tests and data questions reveal what the tool will really do in your work.",
       "example": "Prompt: 'Role: procurement analyst. Task: list 10 questions to ask an AI vendor about data handling and accuracy. Context: we classify invoices, no company data in this request. Format: numbered list grouped by topic.' A vendor claims 95% accuracy, but on 40 of your own approved test invoices the tool gets 34 right, so accuracy is 34 / 40 = 85%. It fails mostly on handwritten invoices, which are 25% of your volume, so you report this before any purchase.",

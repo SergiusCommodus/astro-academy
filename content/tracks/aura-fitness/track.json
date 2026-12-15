@@ -12,9 +12,9 @@
       "check": {
         "question": "Progressive overload means...",
         "options": [
-          "Gradually increasing demand",
-          "Maxing out every day",
-          "Never changing"
+          "Gradually increasing the demand",
+          "Doing the same workout every week",
+          "Training as hard as possible daily"
         ],
         "answer": 0
       },
@@ -73,9 +73,9 @@
       "check": {
         "question": "Adults generally need about...",
         "options": [
-          "4 hours of sleep",
+          "5 to 6 hours of sleep",
           "7 to 9 hours of sleep",
-          "12 hours of sleep"
+          "10 to 12 hours of sleep"
         ],
         "answer": 1
       },
@@ -126,11 +126,11 @@
       "check": {
         "question": "A tailored nutrition plan comes best from...",
         "options": [
-          "A registered dietitian or doctor",
-          "A random ad",
-          "Guessing"
+          "A trending diet from social media",
+          "A friend who lost weight fast",
+          "A registered dietitian or doctor"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Simple, balanced eating supports energy and recovery, and knowing when to get tailored advice keeps you from relying on generic claims.",
       "example": "A basic plate might be half vegetables, a portion of protein like beans, fish or chicken, a portion of whole grains, and a little healthy fat such as olive oil, with water alongside. Someone with a medical condition, allergy or special goal would ask a registered dietitian or doctor to adjust this. The plate is a general starting idea, not a personal prescription.",
@@ -187,8 +187,8 @@
         "question": "What is the purpose of a warm-up?",
         "options": [
           "Prepare your body for the work ahead",
-          "Use up all your energy first",
-          "Replace the workout entirely"
+          "Burn as many calories as you can",
+          "Hold each stretch as long as you can"
         ],
         "answer": 0
       },
@@ -258,9 +258,9 @@
       "check": {
         "question": "Which pattern is mainly a hip hinge?",
         "options": [
-          "A push-up",
+          "A squat style movement",
           "A deadlift style movement",
-          "A farmer's carry"
+          "A push-up style movement"
         ],
         "answer": 1
       },
@@ -331,9 +331,9 @@
       "check": {
         "question": "What is a set?",
         "options": [
-          "One full workout",
-          "A rest day",
-          "A group of repetitions done together"
+          "One single repetition of a movement",
+          "All the exercises in a full workout",
+          "A group of repetitions in a row"
         ],
         "answer": 2
       },
@@ -409,9 +409,9 @@
       "check": {
         "question": "What does the talk test tell you?",
         "options": [
-          "Whether your effort is easy enough to hold a conversation",
-          "Your exact heart rate",
-          "How many calories you burned"
+          "If your effort allows normal conversation",
+          "Your exact heart rate in beats per minute",
+          "How many calories you have burned so far"
         ],
         "answer": 0
       },
@@ -490,9 +490,9 @@
       "check": {
         "question": "What is a safe approach to a personal food plan?",
         "options": [
-          "Follow an extreme diet from social media",
-          "Ask a registered dietitian or doctor for tailored advice",
-          "Cut out every food group"
+          "Follow a strict crash diet you saw online",
+          "Ask a dietitian or doctor for tailored help",
+          "Cut out whole food groups to lose weight"
         ],
         "answer": 1
       },
@@ -557,8 +557,8 @@
       "check": {
         "question": "What does NEAT include?",
         "options": [
-          "Only sports matches",
-          "Only gym workouts",
+          "Scheduled gym sessions and team sports",
+          "The calories your body burns at rest",
           "Daily movement like walking and chores"
         ],
         "answer": 2
@@ -629,8 +629,8 @@
         "question": "What should you do about sharp or lingering pain?",
         "options": [
           "Stop and see a qualified professional",
-          "Push through to build toughness",
-          "Ignore it and add weight"
+          "Push through it to build toughness",
+          "Ice it and train through it anyway"
         ],
         "answer": 0
       },
@@ -759,11 +759,11 @@
       "check": {
         "question": "What is the main job of your core muscles?",
         "options": [
-          "Replacing all other training",
-          "Only making abs look defined",
-          "Keeping the spine steady as limbs move"
+          "Burning the fat around your belly",
+          "Keeping the spine steady as limbs move",
+          "Bending the spine forward in crunches"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "A steady trunk lets your arms and legs work safely and powerfully, and short quality holds teach it better than long sloppy ones.",
       "example": "You aim to hold a plank for 25 seconds with a straight line from head to heels while breathing steadily. At 20 seconds your hips start to sag, so you stop and rest for 40 seconds. Over three sets you build toward 30 seconds each before trying a harder version.",
@@ -817,11 +817,11 @@
       "check": {
         "question": "What is a safe way to make a balance exercise harder?",
         "options": [
-          "Narrow your stance while staying near support",
-          "Remove all support at once",
-          "Practice in the middle of an empty room"
+          "Close your eyes with no support nearby",
+          "Stand on a pillow far from any support",
+          "Narrow your stance, staying near support"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Balance is a trainable skill that keeps daily movement safe, and slow progress near support lets you build it without risking a fall.",
       "example": "You stand on one leg next to a kitchen counter for 20 seconds per side, lightly touching the counter. After a week you manage 30 seconds with no touch. Next you try 15 seconds with your eyes closed, still staying right beside the counter.",
@@ -869,11 +869,11 @@
       "check": {
         "question": "When should you move to a harder push-up version?",
         "options": [
-          "As soon as you finish one rep",
           "After about 3 sets of 12 clean reps",
-          "Only after a month of rest"
+          "After about 1 set of 5 clean reps",
+          "After about 3 sets of 6 shaky reps"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Adjusting the leverage of a familiar move lets you progress gradually with no equipment, so you always train at a challenging but manageable level.",
       "example": "You can do 3 sets of 12 incline push-ups with your hands on a table and good form. You move your hands to a lower bench and your reps drop to 3 sets of 8. Over a few weeks you build back to 12, then step down again toward the floor.",
@@ -931,11 +931,11 @@
       "check": {
         "question": "What describes interval training?",
         "options": [
-          "One unchanging pace the whole time",
-          "Resting for the entire session",
-          "Alternating harder efforts with easier recovery"
+          "Holding one steady pace the whole session",
+          "Alternating hard efforts and easy recovery",
+          "Easy movement only, with no hard efforts"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Knowing both styles lets you match cardio to your energy and time, with mostly easy work and a small amount of hard work for variety.",
       "example": "Option A is a 30 minute easy bike ride at a conversational pace. Option B is a 5 minute warm-up, then 6 rounds of 1 minute hard and 2 minutes easy, then a 5 minute cool-down, so 5 + 18 + 5 = 28 minutes. Both take about half an hour, but B feels harder and needs more recovery.",
@@ -999,11 +999,11 @@
       "check": {
         "question": "What helps a weekly plan survive a busy week?",
         "options": [
-          "A shorter backup session",
-          "Training every single day",
-          "Skipping rest days"
+          "Packing missed workouts into one day",
+          "Planning only the days you feel good",
+          "Keeping a shorter backup session ready"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "A realistic plan with rest and a backup option is easier to keep, and keeping it week after week is what produces results.",
       "example": "You choose three 40 minute strength sessions on Monday, Wednesday and Friday, plus a 20 minute walk on Tuesday and Saturday. That is 3 x 40 + 2 x 20 = 160 minutes of planned activity, with Thursday and Sunday as rest days. On a hectic day you do a 15 minute backup version instead of skipping.",
@@ -1075,11 +1075,11 @@
       "check": {
         "question": "Why look at trends over weeks instead of single days?",
         "options": [
-          "Because tracking should be avoided",
-          "Because daily numbers fluctuate naturally",
-          "Because only photos count"
+          "Because daily numbers vary naturally",
+          "Because one day gives the full picture",
+          "Because a bad day erases your progress"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "A simple log reveals real progress that daily ups and downs hide, which keeps you motivated and helps you adjust your plan.",
       "example": "Your log shows 3 sets of 8 at 20 kg in week one and 3 sets of 10 at 20 kg in week four. That is 24 total reps rising to 30, a 25 percent increase, even though your scale weight moved up and down by a kilogram. The trend, not one day, tells the story.",
@@ -1138,11 +1138,11 @@
       "check": {
         "question": "What should you do first when progress stalls?",
         "options": [
-          "Quit the program entirely",
-          "Double your training with no rest",
-          "Review sleep, food, stress and recovery"
+          "Switch to a brand new program at once",
+          "Review sleep, food, stress and recovery",
+          "Add more sessions to push through it"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Most stalls come from simple basics like sleep and recovery, so checking those first saves you from drastic changes that you do not need.",
       "example": "Your squat has stayed at 3 sets of 8 at 40 kg for five weeks. You check your log and see you sleep about 6 hours and have not taken a lighter week. You aim for 7.5 hours of sleep, take a lighter week, then return and reach 3 sets of 9 within two weeks.",
@@ -1187,11 +1187,11 @@
       "check": {
         "question": "When might electrolytes matter most?",
         "options": [
-          "During a long, very sweaty session",
-          "During a 5 minute stroll",
-          "While sleeping"
+          "During a short walk in cool weather",
+          "When sitting still in a cool room",
+          "During a long, very sweaty session"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Simple, steady fluid habits cover most needs, and knowing when sweat loss is larger helps you adjust without overdoing it.",
       "example": "You start a 45 minute easy jog after a glass of water and sip about 150 ml every 15 minutes, so 450 ml in total. After a hot 2 hour hike you also eat a salty snack and have a drink. A short 20 minute walk needs no special plan beyond water.",
@@ -1241,11 +1241,11 @@
       "check": {
         "question": "What is a good habit for long periods of sitting?",
         "options": [
-          "Hold one rigid posture all day",
-          "Change position and take short movement breaks",
-          "Never move until work ends"
+          "Change position and take short breaks",
+          "Pick one perfect posture and hold it",
+          "Stretch hard once at the end of the day"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Frequent small movement breaks ease stiffness and cost very little time, and they are easier to keep up than a single big fix.",
       "example": "You work 8 hours at a desk and set a timer for every 45 minutes. At each alert you stand, walk to refill water and do 10 shoulder rolls, which takes about 2 minutes. That gives roughly 10 breaks and 20 minutes of extra movement per day.",

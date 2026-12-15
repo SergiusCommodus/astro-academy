@@ -13,11 +13,11 @@
       "check": {
         "question": "Which is NOT one of the four parts?",
         "options": [
-          "Role",
-          "Context",
-          "Password"
+          "Signature",
+          "Format",
+          "Context"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Office staff write emails, agendas and notes every day, and a clear prompt gets a draft you can use rather than one you must rebuild.",
       "example": "Weak: 'Write a reminder.' Strong: 'Role: office assistant. Task: write a polite reminder about Friday's deadline. Context: the reader is a colleague who has not yet submitted their timesheet; no names. Format: 3 sentences, friendly tone.' The strong version tells the AI who it is, what to write, who it is for and how long.",
@@ -66,11 +66,11 @@
       "check": {
         "question": "Which prompt detail makes the result better?",
         "options": [
-          "Audience and format",
-          "Nothing specific",
-          "Random words"
+          "Capital letters for emphasis",
+          "The audience and the format",
+          "A friendly greeting first"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Routine writing eats up the day, and AI can produce a first draft of an email or agenda in seconds for you to polish.",
       "example": "Prompt: 'Role: office assistant. Task: write an agenda for a 30 minute team meeting. Context: topics are the Friday deadline, a new filing process and open questions; no names. Format: numbered list with minutes for each item.' You then fix timings, add real names and check it fits what your manager wants.",
@@ -123,11 +123,11 @@
       "check": {
         "question": "After an AI summarizes an email thread you should...",
         "options": [
-          "Skip the thread entirely",
-          "Check anything important in the thread",
-          "Forward it as official"
+          "Rely on it for dates and names",
+          "Share it as the final record",
+          "Check key details in the thread"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Long email threads and documents are hard to catch up on, and a summary tells you what decision or action is waiting for you.",
       "example": "Weak: 'Summarize this thread.' Strong: 'Summarize the pasted email thread in 5 bullets for a busy colleague. List decisions made, open questions and who owns each action.' Then skim the thread yourself for the dates and names, since a summary can miss or misstate them.",
@@ -181,11 +181,11 @@
       "check": {
         "question": "AI gives a date and a phone number. You should...",
         "options": [
-          "Use them",
-          "Confirm them in the original source",
-          "Guess"
+          "Confirm them with the source",
+          "Use them if they look specific",
+          "Ask the AI if they are correct"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "A confident but wrong date, figure or policy in a message to a client or boss can embarrass you and cause real errors.",
       "example": "AI drafts a note saying a form is due 'by the 15th' and quotes a policy name. Before sending, you check the real due date on the official form or with the policy owner, and you confirm the policy name exists in your company documents. Anything you cannot confirm comes out of the message.",
@@ -239,11 +239,11 @@
       "check": {
         "question": "What keeps skills current?",
         "options": [
-          "A small regular learning habit",
-          "One big yearly cram",
-          "Avoiding new tools"
+          "A cram session once a year",
+          "A small weekly learning habit",
+          "Waiting until a skill is needed"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Software, processes and expectations keep changing, and a small regular learning habit keeps your skills from falling behind.",
       "example": "Block 20 minutes each Friday. Ask AI: 'Role: learning coach. Task: give me 3 quiz questions on the article I just read about shared calendars. Format: question first, answers listed after.' Write down one thing you will apply next week, and check any facts in the article itself.",
@@ -306,11 +306,11 @@
       "check": {
         "question": "Which is okay for a non-approved AI tool?",
         "options": [
-          "A customer's account details",
-          "A request to improve the tone of a generic reminder email",
-          "Your login password"
+          "A spreadsheet of customer emails",
+          "Private employee salary details",
+          "Tone help on a generic reminder"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Employee records, customer details and passwords belong to other people, and pasting them into an unapproved tool can break trust and company rules.",
       "example": "Weak: pasting a list of customer names, emails and order totals and asking for help formatting it. Strong: 'Role: office assistant. Task: show me how to format a 3-column customer list in a spreadsheet. Context: fake sample rows like Customer A. Format: step-by-step.' You then apply the steps to the real list in an approved tool.",
@@ -371,9 +371,9 @@
       "check": {
         "question": "Where should the main request go in an email?",
         "options": [
-          "Near the top",
-          "At the very end",
-          "Hidden in a long paragraph"
+          "In the first lines",
+          "In the final line",
+          "After the background"
         ],
         "answer": 0
       },
@@ -437,9 +437,9 @@
       "check": {
         "question": "Before using an AI-written formula you should...",
         "options": [
-          "Apply it everywhere at once",
-          "Test it on rows you can verify by hand",
-          "Delete the original data"
+          "Fill it down the whole sheet first",
+          "Test it on a few rows by hand",
+          "Trust it if no error appears"
         ],
         "answer": 1
       },
@@ -494,11 +494,11 @@
       "check": {
         "question": "Which follow-up is most likely to improve a weak answer?",
         "options": [
-          "Make it better",
-          "Rewrite it as 5 bullets for a beginner, with one example",
-          "Try again"
+          "Make it better and more polished",
+          "Say it is wrong and to try again",
+          "Rewrite as 5 bullets for a beginner"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "A first AI draft is only a starting point, and specific follow-ups get you a better version in less time than rewriting it yourself.",
       "example": "AI writes a long announcement about a new filing process. Weak follow-up: 'Make it better.' Strong follow-up: 'Shorten it to 3 sentences, put the start date first and add a bullet list of the 2 steps staff need to take.' The result changes in just the ways you asked.",
@@ -550,9 +550,9 @@
       "check": {
         "question": "What makes an AI routine safe and repeatable?",
         "options": [
-          "A written checklist you follow every time",
-          "Using it only when rushed",
-          "Skipping verification when output looks polished"
+          "A written checklist used each time",
+          "Using it only when you are rushed",
+          "Checking only when output looks off"
         ],
         "answer": 0
       },
@@ -620,11 +620,11 @@
       "check": {
         "question": "AI turns your notes into an action list and one owner is missing. What is the best step?",
         "options": [
-          "Check your notes, fill in the owner yourself or ask the team, then send",
-          "Let the AI pick an owner so the list looks complete",
-          "Delete that action so nobody notices the gap"
+          "Let the AI guess an owner to finish the list",
+          "Check your notes or ask the team for the owner",
+          "Leave the action ownerless and send it anyway"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Follow-ups are where meetings succeed or fail, and AI makes a clear action list quick, but only you know what was truly agreed.",
       "example": "Prompt: 'Role: office assistant. Task: turn these rough notes into a summary and an action table. Context: weekly planning meeting; notes use roles like Team Lead and Finance, no personal names; deadline for the budget form is Friday. Format: 3 bullet summary, then a table with Action, Owner, Due date.' Compare the table with your notes, correct anything wrong, then send it within the hour.",
@@ -701,11 +701,11 @@
       "check": {
         "question": "You ask AI to make a blunt message sound more polite. What should you verify afterward?",
         "options": [
-          "That it uses as many long words as possible",
-          "That the dates, numbers and commitments are unchanged",
-          "That the message is longer than before"
+          "That every sentence was fully reworded",
+          "That the message sounds as gentle as possible",
+          "That dates, numbers and promises are unchanged"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Tone shapes how people react to your message, and AI can adjust it fast, but it must not change what you are actually saying.",
       "example": "Draft: 'Your report is late again. Send it today.' Prompt: 'Rewrite for a senior client, polite and firm, 3 sentences. Keep the deadline of 5 pm today and do not add apologies or new promises.' Result: 'Thank you for your work on this. We still need the report, and the deadline is 5 pm today. Please let me know if anything is blocking you.'",
@@ -764,11 +764,11 @@
       "check": {
         "question": "AI gives you a statistic and a source name for a client report. What do you do?",
         "options": [
-          "Round the number to be safe and cite the AI",
-          "Use it, because AI included a source name",
-          "Find the source yourself and confirm the number before using it"
+          "Confirm the number at the source first",
+          "Use it, since a source name was given",
+          "Round the number and credit the AI"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Reports and decisions built on made-up facts damage your credibility, and checking a source takes minutes compared with fixing a public mistake.",
       "example": "Prompt: 'Role: research assistant. Task: list 5 questions I should answer before recommending a new shared calendar tool for a 40 person office. Format: numbered list.' AI also claims 'most teams save 3 hours a week.' You search for that figure, find no reliable source, and leave the claim out of your recommendation.",
@@ -844,11 +844,11 @@
       "check": {
         "question": "Why is a chain of smaller prompts often better than one giant prompt?",
         "options": [
-          "You can review and correct each step before the next one builds on it",
-          "It makes the AI use more computing power",
-          "It removes the need to check the final result"
+          "Short prompts make the AI more creative",
+          "You can check each step before the next one",
+          "You only need to check the last result"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Big requests produce muddy results, while small steps let you catch a wrong turn early instead of rewriting everything at the end.",
       "example": "Task: a one page proposal for a new filing process. Step 1: 'Give a 5 point outline for a proposal to move paper files to a shared drive, for a manager audience.' Step 2: 'Expand point 2 into 4 sentences with one risk.' Step 3: 'Shorten the whole thing to 250 words.' You fix the outline before any writing happens.",
@@ -912,11 +912,11 @@
       "check": {
         "question": "Which part of a reusable template should be written as a blank to fill in?",
         "options": [
-          "The format you always want, such as 3 bullets",
-          "The details that change each time, such as the audience and deadline",
-          "The role, if it is always the same"
+          "The format you always want, like 3 bullets",
+          "The fixed role, such as office assistant",
+          "The details that change, like the audience"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Repeating a good prompt from memory is slow and inconsistent, while a saved template gives you the same quality in seconds each time.",
       "example": "Template: 'Role: office assistant. Task: write a reminder email about [TASK]. Context: the reader is [AUDIENCE] and the deadline is [DEADLINE]; no names. Format: 3 sentences, friendly, subject line first.' This week you fill in: timesheets, all staff, Friday 5 pm. Next week you fill in different blanks and reuse the rest.",
@@ -987,11 +987,11 @@
       "check": {
         "question": "You need help wording a contract clause. What is the safest approach?",
         "options": [
-          "Paste the full signed contract into any free AI tool",
-          "Upload it only if the AI says it is private",
-          "Describe the situation in general terms without client details, using an approved tool"
+          "Describe it generally in an approved tool",
+          "Paste the full contract into any free AI tool",
+          "Upload it if the tool claims it is private"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "A single careless paste can expose client or company secrets, and the consequences land on you, not the tool.",
       "example": "Weak: pasting a signed client contract and asking 'simplify this.' Strong: 'Role: office assistant. Task: explain in plain words what a payment term of net 30 means. Context: general question, no client details. Format: 3 sentences.' You then apply the idea to your real contract yourself, or ask legal to review it.",
@@ -1057,11 +1057,11 @@
       "check": {
         "question": "A task is important but has no deadline this week. Where does it go?",
         "options": [
-          "Schedule it on your calendar for a specific time",
-          "Do it now, since all important work is urgent",
-          "Delete it because it is not urgent"
+          "Do it now before anything else",
+          "Schedule it for a specific time",
+          "Delegate it to a colleague today"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Without a way to sort tasks, the loudest request wins, and important work keeps slipping until it becomes a crisis.",
       "example": "Your list: finish a client report due today (do now), plan next quarter's filing cleanup (schedule Thursday 2 pm for 1 hour), answer a routine supplier query that a colleague can handle (delegate), and reply to a mass promo email (drop). By sorting 4 tasks in 2 minutes, you protect the hour that matters.",
@@ -1123,11 +1123,11 @@
       "check": {
         "question": "What makes an agenda item more useful than just a topic title?",
         "options": [
-          "Making the title as short as possible",
-          "Adding a time limit, a lead person and whether it needs a decision",
-          "Listing every attendee on each item"
+          "Making the title as short as it can be",
+          "Listing all attendees under each item",
+          "Adding a time, owner and decision flag"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "A clear agenda keeps a meeting on time and on purpose, and saves everyone from sitting through talk that could have been an email.",
       "example": "A 30 minute team meeting: 1) Friday deadline status, 5 min, lead Sam, information. 2) New filing process, 15 min, lead Priya, decision needed. 3) Open questions, 5 min, all. 4) Recap actions, 5 min, lead Sam. Times add up to 30, and the decision item gets the most space.",
@@ -1215,11 +1215,11 @@
       "check": {
         "question": "In =SUMIF(A2:A7,\"North\",B2:B7), what does B2:B7 represent?",
         "options": [
-          "The cell that shows the criteria",
-          "The text that is searched for",
-          "The numbers that get added when column A says North"
+          "The numbers to add when A says North",
+          "The column that is checked for North",
+          "The cell where the answer is shown"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Totals by region, category or person are a daily office task, and SUMIF does them in one formula instead of manual adding.",
       "example": "Column A has regions: North, South, North, East, North, South. Column B has sales: 120, 80, 95, 60, 45, 70. The formula =SUMIF(A2:A7,\"North\",B2:B7) adds 120 + 95 + 45 and returns 260. Check by hand first: the three North rows really do total 260. South would return 150.",
@@ -1302,11 +1302,11 @@
       "check": {
         "question": "Why put the date in year-month-day order at the start of a file name?",
         "options": [
-          "It makes files sort in time order automatically",
-          "It makes the file open faster",
-          "It stops other people from editing the file"
+          "The file opens faster on any device",
+          "Files then sort in date order by name",
+          "Other users cannot rename the file"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "People lose hours hunting for the right file or editing an old copy, and a shared naming habit prevents both.",
       "example": "Messy: Budget final, Budget final2, Budget REAL final. Clean: 2025-03-10_Budget_v1, 2025-03-12_Budget_v2, 2025-03-14_Budget_v3_approved. Sorted by name, they appear in order, and everyone can see v3 is the newest without opening any file.",
@@ -1378,11 +1378,11 @@
       "check": {
         "question": "A task will miss its deadline by a week. What should the update say?",
         "options": [
-          "Nothing, in case it recovers by itself",
-          "That the project is at risk or late, why, the new date and any help needed",
-          "Only the good news, with the delay mentioned next time"
+          "That work continues, with no new date yet",
+          "Nothing, until the deadline has passed",
+          "Late, why, the new date and any help needed"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Managers make decisions from your update, and a clear honest status lets them help in time instead of finding out at the deadline.",
       "example": "Subject: Filing project status, week 3. Status: at risk. Done: 400 of 600 files moved. Next: finish remaining 200 by Friday the 21st. Issue: scanner broke on Tuesday, so the date moved from the 14th. Need: approval to use the other floor's scanner for 2 days.",
@@ -1449,11 +1449,11 @@
       "check": {
         "question": "You want to show how monthly sales changed across 12 months. Which chart fits best?",
         "options": [
-          "A table of colors with no axis",
-          "A pie chart with 12 slices",
-          "A line chart with months on the horizontal axis"
+          "A line chart with months on the x-axis",
+          "A pie chart with one slice per month",
+          "A single bar showing the year total"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "A wrong chart can hide the point or mislead your audience, while the right one lets people see the answer in a few seconds.",
       "example": "You have 3 regions with sales of 260, 150 and 60. To compare them, use a bar chart with bars of those heights, starting at zero. To show one region's sales across 12 months, use a line chart. A pie chart of the 3 regions works only if the audience cares about shares of the total, which is 470.",
@@ -1525,8 +1525,8 @@
         "question": "The price you need sits to the left of the ID column you search. Which approach works?",
         "options": [
           "VLOOKUP, because it searches leftward",
-          "XLOOKUP or INDEX with MATCH",
-          "Typing the prices again by hand"
+          "XLOOKUP, or INDEX combined with MATCH",
+          "HLOOKUP, because it reads the columns"
         ],
         "answer": 1
       },
@@ -1589,9 +1589,9 @@
       "check": {
         "question": "You add 20 new rows under your source data, but the pivot still shows old totals. What should you do?",
         "options": [
-          "Retype the totals by hand",
-          "Add another Filter field",
-          "Refresh the pivot and confirm the source range includes the new rows"
+          "Change the pivot's number format",
+          "Add a filter field for the new rows",
+          "Refresh it and check the source range"
         ],
         "answer": 2
       },
@@ -1715,11 +1715,11 @@
       "check": {
         "question": "Your day has 8 working hours. About how much should you leave as unplanned buffer?",
         "options": [
-          "Nothing, plan every minute",
           "About 2 hours",
-          "6 hours"
+          "About 45 minutes",
+          "About 4 hours"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Blocks protect focus time from meetings and interruptions, and a buffer keeps one surprise from wrecking your whole day.",
       "example": "On an 8 hour day you block 3 hours of deep work for the budget report starting at 9:00, 2 hours of meetings, and 1 hour of email in two slots. That leaves 2 hours as buffer, which is 25 percent of the day. When your manager adds an urgent request, it fits in the buffer and the report stays on schedule.",
@@ -1793,11 +1793,11 @@
       "check": {
         "question": "Which action item is written best?",
         "options": [
-          "Someone should update the vendor",
-          "Update the vendor soon",
-          "Priya sends the vendor update by Friday"
+          "Someone should update the vendor this week",
+          "Priya sends the vendor update by Friday",
+          "The team will update the vendor soon"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Clear minutes turn talk into commitments, so people know what was agreed and nobody has to guess who owns the next step.",
       "example": "A 30 minute meeting ends with three notes. Decision: the launch moves from March 3 to March 10. Actions: Priya sends the vendor update by Friday, and Sam books the demo room by Monday. You send these to all 6 attendees within 24 hours.",
@@ -1858,11 +1858,11 @@
       "check": {
         "question": "Which handoff is strongest?",
         "options": [
-          "Q3 sales report, 2 pages, due Thursday 3 pm, with a check in on Tuesday",
-          "I will redo it myself if it is wrong",
-          "Please do the report when you can"
+          "Q3 sales report, short, due later this week",
+          "Q3 sales report, as soon as you can manage",
+          "Q3 sales report, 2 pages, due Thursday 3 pm"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Clear handoffs free your time, build your team's skills, and prevent the rework that comes from vague instructions.",
       "example": "You ask Dana to prepare the Q3 sales summary. You say it must be 2 pages for the Thursday 3 pm meeting, she may pull data from the shared drive without asking, and you will meet Tuesday for 10 minutes to review a draft. At the Tuesday check you spot a missing region, so she fixes it two days before the deadline.",
@@ -2000,11 +2000,11 @@
       "check": {
         "question": "A Status column has entries like Done, Finished, and Complet. What is the best fix?",
         "options": [
-          "Make the column wider",
-          "Ask staff to be more careful",
-          "Add a dropdown list with fixed choices"
+          "Add a dropdown list of fixed choices",
+          "Sort the column to group like entries",
+          "Remind staff to spell each entry right"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Preventing a bad entry takes seconds, while cleaning hundreds of inconsistent entries later takes hours and still risks wrong totals.",
       "example": "In a returns log, you set the Status column to a list of Open, Pending, and Closed through Data, Data Validation, List. You set Quantity to a whole number between 1 and 500 with a stop alert. When someone types 5000 the sheet refuses it, and a pivot of Status now shows exactly three groups instead of seven spellings.",
@@ -2060,11 +2060,11 @@
       "check": {
         "question": "What is the best use of AI for brainstorming?",
         "options": [
-          "Generate many options, then filter them with your own criteria",
-          "Ask AI to choose the final idea for your team",
-          "Take the first idea it gives, since it is usually best"
+          "Ask AI to pick the final idea for your whole team",
+          "Generate many options, then filter with your criteria",
+          "Use the first idea, since it is usually the best"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Wide generation followed by human filtering gives better options than accepting one answer, and it keeps the decision with the person who knows the context.",
       "example": "Prompt: \"You are an office events planner. Give 20 ideas for a team thank you event for 15 people. Context: budget $300 total, one hour, in the office, no alcohol. Format: a table with idea, cost estimate, and effort.\" You then cut the list to 3 that fit the $300 limit and ask AI for a simple plan for your pick.",
@@ -2125,11 +2125,11 @@
       "check": {
         "question": "AI cites Section 14.3 of the Labor Code to support a point. What do you do?",
         "options": [
-          "Use it, since it sounds specific",
-          "Search for the real section in an official source before using it",
-          "Ask the AI if it is sure and accept a yes"
+          "Use it, since a section number sounds specific",
+          "Ask the AI if it is sure and accept its yes",
+          "Look up the real section in an official source"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "A confident invention in a report or message can mislead decisions and damage your credibility, so catching it before sending protects you.",
       "example": "Prompt: \"You are a careful research assistant. List 3 benefits of a 4 day work week for a 40 person office. Context: no company data. Format: bullets, mark any claim you are unsure of, and do not invent statistics.\" The reply says productivity rose 37 percent in a study, so you ask for the study name, search for it, find nothing, and delete the number.",
@@ -2190,11 +2190,11 @@
       "check": {
         "question": "Which item belongs in a team AI policy?",
         "options": [
-          "A rule that AI output can go out without review",
-          "A promise that AI is always accurate",
-          "A list of data that must never be pasted into AI tools"
+          "A list of data never to paste into AI tools",
+          "A rule that AI drafts can go out unreviewed",
+          "A rule that staff may use any free AI tool"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "A shared policy prevents data leaks and inconsistent habits, and it gives staff clear permission to use AI safely instead of guessing.",
       "example": "Prompt: \"You are an office manager. Draft a one page AI use policy for a 12 person accounting office. Context: the approved tool is our company chat assistant, and no client names or tax IDs may be entered. Format: five short headings with two bullets each.\" You then add an owner name and a review date in six months before sharing.",
@@ -2255,11 +2255,11 @@
       "check": {
         "question": "AI generates a chart image for your slide using made up numbers. What should you do?",
         "options": [
-          "Replace it with a chart built from your real data",
-          "Check the chart type but not the numbers",
-          "Keep it because it looks professional"
+          "Keep it, since the layout looks professional",
+          "Replace it with a chart from your real data",
+          "Fix only the colors and the chart labels"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "AI saves time on structure and wording, but only you can guarantee the numbers and images on screen are true and safe to show.",
       "example": "Prompt: \"You are a presentation coach. Create an outline of 6 slides for a 10 minute update to department heads on the new filing system. Context: the audience is non technical, the goal is approval to start in April, and use no real client names. Format: slide number, a title that states the takeaway, and two bullets.\" You add your own numbers and photos before presenting.",
@@ -2320,11 +2320,11 @@
       "check": {
         "question": "AI gives you a formula that shows no error. What should you do next?",
         "options": [
-          "Fill it down the whole sheet",
-          "Test it on a copy with rows where you know the answer",
-          "Assume it works"
+          "Fill it down the whole sheet now",
+          "Assume it works since no error shows",
+          "Test it on a copy with known answers"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Pasting dummy rows keeps real data private, and testing a known case catches formulas that look right but quietly return wrong numbers.",
       "example": "Prompt: \"You are an Excel expert. Column B holds text dates like 03/14/2026 and my formulas cannot sort them, so the goal is to convert them to real dates. Sample rows (made up): 03/14/2026 and 11/25/2025. Format: one formula for B2 and a one line explanation.\" You test the formula on three rows where you know the date, and it works.",
@@ -2375,11 +2375,11 @@
       "check": {
         "question": "AI drafted a reply promising a full refund within 24 hours. Before sending, you should...",
         "options": [
+          "Check the policy and timing, then edit",
           "Send it, since AI knows the policy",
-          "Only remove the greeting",
-          "Confirm the refund policy and timing, then edit"
+          "Keep the promise but soften the tone"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "A fast reply helps customers, but a wrong promise or leaked detail costs money and trust, so a human check is essential.",
       "example": "Prompt: \"You are a friendly customer service agent. Draft a reply to [Customer] whose parcel is 5 days late. Context: our policy gives a 10 percent credit on deliveries over 3 days late, and the replacement ships in 2 days. Format: under 100 words, apology first, then the next step.\" You confirm the 10 percent credit is still the policy, add the real order number yourself, and send.",

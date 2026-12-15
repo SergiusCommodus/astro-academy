@@ -12,11 +12,11 @@
       "check": {
         "question": "Where should you compare colors?",
         "options": [
+          "Under warm bulbs in a dim room",
           "Near your face in natural light",
-          "In a dark closet",
-          "Only on a screen"
+          "Held at arm's length in a mirror"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Choosing colors that suit your skin makes outfits look more polished and helps you shop with less guesswork.",
       "example": "Stand by a window in daylight and hold a navy shirt, then an olive one, then a soft white one under your chin. Look at whether your skin looks even and healthy or tired and shadowed with each one. Keep notes or photos of the top two or three so you can reuse them as a base when shopping.",
@@ -72,11 +72,11 @@
       "check": {
         "question": "A jacket's shoulder seam should sit...",
         "options": [
-          "Past your shoulder",
           "At the edge of your shoulder",
-          "At your collar"
+          "Halfway down your upper arm",
+          "Near the base of your neck"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Good fit is the fastest way to look sharp on any budget, and small tailoring fixes cost far less than replacing a garment.",
       "example": "You try on a jacket in a store and check three things. The shoulder seams sit at the edge of your shoulders, the sleeves end near your wrist bone, and the front closes without pulling. If the sleeves are slightly long, a tailor can shorten them, but wrong shoulders are very hard to fix, so you pass on that jacket.",
@@ -132,11 +132,11 @@
       "check": {
         "question": "A good daily sun protection level is...",
         "options": [
+          "SPF 15 or higher",
           "SPF 30 or higher",
-          "SPF 2",
-          "None needed"
+          "SPF 30 in summer only"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "A short, steady grooming routine makes you look and feel put together without needing lots of products.",
       "example": "A simple morning might be washing your face, applying moisturizer, then sunscreen of SPF 30 or higher, which takes about three minutes. Once a week you trim your nails, and every four to six weeks you book a haircut. Doing this daily and on schedule beats trying many products now and then.",
@@ -194,11 +194,11 @@
       "check": {
         "question": "What does contrast level describe?",
         "options": [
-          "The lightness difference between your skin, hair and eyes",
-          "How shiny a fabric is",
-          "How many colors an outfit has"
+          "The difference between warm and cool undertones",
+          "How much your outfit colors differ from each other",
+          "The lightness gap between your skin, hair and eyes"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Knowing your natural contrast gives you a quick filter for choosing outfits that look balanced instead of washed out or overpowering.",
       "example": "Someone with light hair and light skin has low contrast, so a charcoal top with a white collar might feel heavy near their face. They try a soft gray top with a cream layer and it feels more balanced. Someone with dark hair and light skin can handle the sharp black and white pairing easily.",
@@ -259,11 +259,11 @@
       "check": {
         "question": "Why does a capsule wardrobe work?",
         "options": [
-          "Every piece only works in one outfit",
-          "Pieces mix and match into many outfits",
-          "It needs a new item each week"
+          "Each piece is bought for a single outfit",
+          "Trendy pieces replace basics every month",
+          "Pieces mix and match into many outfits"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "A small, well planned wardrobe saves money and time because every piece earns its place in many outfits.",
       "example": "Say you own 5 tops, 3 bottoms and 2 layers such as a jacket and a cardigan. That gives 5 x 3 = 15 top and bottom pairs. Each pair can be worn with no layer or either of 2 layers, which is 3 options, so 15 x 3 = 45 outfits from only 10 items.",
@@ -407,9 +407,9 @@
       "check": {
         "question": "Which fix is usually easiest for a tailor?",
         "options": [
-          "Shortening a hem",
-          "Rebuilding the shoulders",
-          "Changing the fabric"
+          "Shortening a hem or sleeve",
+          "Reshaping the shoulders",
+          "Rebuilding the chest area"
         ],
         "answer": 0
       },
@@ -478,11 +478,11 @@
       "check": {
         "question": "If a dress code is unclear, what is a good first step?",
         "options": [
-          "Wear whatever is nearest",
-          "Ask the host or check the venue",
-          "Dress as casually as possible"
+          "Copy the outfit you wore last time",
+          "Choose the dressiest outfit you own",
+          "Ask the host or check the venue"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Reading dress codes correctly helps you feel at ease and show respect for the occasion without overspending on clothes.",
       "example": "An invitation says smart casual for a dinner. You are not sure, so you message the host, who says no suit needed but no sneakers or shorts. You choose clean dark trousers or a skirt, a collared or knit top, and simple leather shoes.",
@@ -560,11 +560,11 @@
       "check": {
         "question": "If you feel unsure about length, what is safest?",
         "options": [
-          "Ask for the shortest cut",
-          "Say nothing and hope",
-          "Ask for a little less and trim again later"
+          "Ask for a little less, then trim more",
+          "Ask for a lot off, then let it grow",
+          "Leave the length up to the stylist"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Clear requests reduce haircuts you regret and help your barber or stylist give you something that fits your daily routine.",
       "example": "You show two photos and say you want about an inch off the sides and a little more on top, and that you only have five minutes to style in the morning. The stylist notes your cowlick and adjusts the layers. Six weeks later you book a trim before it loses shape.",
@@ -629,11 +629,11 @@
       "check": {
         "question": "How do you calculate cost per wear?",
         "options": [
+          "Number of wears divided by price",
           "Price divided by number of wears",
-          "Number of wears minus price",
-          "Price times number of wears"
+          "Price divided by number of outfits"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Cost per wear shows which purchases are actually good value, so you spend on what you use and skip what you will not.",
       "example": "A coat costs 120 and you expect to wear it 60 times this winter, so it costs 2 per wear. A 30 party top worn twice costs 15 per wear. The coat is the cheaper choice per use, even though it costs four times as much upfront.",
@@ -703,9 +703,9 @@
       "check": {
         "question": "What is a useful guideline for choosing frames?",
         "options": [
-          "Choose the thickest frames available",
-          "Choose frames that contrast with your strongest lines",
-          "Choose frames narrower than your face"
+          "Pick the frames that match your face shape",
+          "Pick frames that contrast with strong lines",
+          "Pick frames that extend past your temples"
         ],
         "answer": 1
       },
@@ -814,8 +814,8 @@
         "question": "What helps two patterns work together?",
         "options": [
           "A different scale and a shared color",
-          "Using as many patterns as possible",
-          "Identical scale and no shared color"
+          "The same scale and a shared color",
+          "A different scale and no shared color"
         ],
         "answer": 0
       },
@@ -930,8 +930,8 @@
       "check": {
         "question": "Why is it helpful to rotate your shoes?",
         "options": [
-          "It makes the soles thinner",
-          "It uses up polish faster",
+          "Each pair stretches to fit better",
+          "It lets you skip wiping them clean",
           "Each pair can dry out between wears"
         ],
         "answer": 2
@@ -995,11 +995,11 @@
       "check": {
         "question": "Why should you wash clothes before storing them?",
         "options": [
-          "Stains and odors can set and attract pests",
-          "It makes storage boxes lighter",
-          "It shrinks them to a better size"
+          "Clean clothes take up less room in a box",
+          "Stains and smells can set and draw pests",
+          "Dirty clothes are too heavy to store safely"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "A small, current wardrobe makes dressing faster, and good storage protects your clothes from damage so they last more seasons.",
       "example": "In October you pack away 6 short sleeve tops and 2 pairs of shorts, and bring out 5 sweaters and a coat. You wash them first, fold the sweaters in a breathable box, and keep the 8 year round basics hanging. Your closet now holds only about 14 items that suit the weather, so choosing an outfit takes less time.",
@@ -1060,11 +1060,11 @@
       "check": {
         "question": "How can you pack less for a long trip?",
         "options": [
-          "Pack a fresh outfit for every day",
-          "Choose one palette and plan to do laundry",
-          "Bring several pairs of shoes"
+          "Pick one palette and plan for laundry",
+          "Pack a separate outfit for each day",
+          "Bring shoes to match every outfit"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Packing fewer, matching pieces makes luggage lighter and dressing easier, because each item works in many combinations and laundry fills the gaps.",
       "example": "For a 14 day trip you pack 4 tops, 2 bottoms, 1 sweater and 1 jacket, all in navy, white and gray, and you wear your bulkiest shoes while packing a second pair. That is 4 x 2 = 8 top and bottom pairs, and with or without the sweater it becomes 16 outfits. You wash once at the midpoint, so 8 clothing items cover 14 days.",
@@ -1138,11 +1138,11 @@
       "check": {
         "question": "What is a good test for keeping an item?",
         "options": [
-          "It was expensive",
-          "It was a gift",
-          "It fits and you have worn it recently"
+          "It was expensive when you bought it",
+          "It fits and you wore it this year",
+          "Someone gave it to you as a gift"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "An audit shows what you really wear, which reduces clutter, stops duplicate purchases and makes it easy to see what is truly missing.",
       "example": "You own 60 items. After trying everything on, 30 fit and were worn this year, so you keep them. 8 need a small repair or hem, 14 are in good condition but unworn so you donate them, and 8 are worn out and go to textile recycling. That leaves 38 items, and you note that you lack a warm coat.",
@@ -1216,11 +1216,11 @@
       "check": {
         "question": "Why is it wise to use only one or two sprays?",
         "options": [
-          "Your nose adapts, so it seems weaker to you than to others",
-          "Extra sprays damage the bottle",
-          "More sprays always make it last longer"
+          "Extra sprays stop the base notes from showing",
+          "Extra sprays shorten how long the scent lasts",
+          "Your nose adapts, so it seems weaker to you"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Light, thoughtful use keeps fragrance pleasant for you and the people around you, and a careful test avoids spending on a scent you regret.",
       "example": "You like two scents in a shop. You spray each on a different wrist, wait 30 minutes, and notice that one turns sharp while the other settles into a warm base. You buy the second and use two sprays on your neck instead of five, so it stays pleasant at the office.",
@@ -1271,11 +1271,11 @@
       "check": {
         "question": "What is a sound rule for interview dress?",
         "options": [
-          "Wear the boldest outfit you own",
-          "Dress one step smarter than the workplace norm",
-          "Wear casual weekend clothes"
+          "Dress one step smarter than the workplace",
+          "Match exactly what staff wear every day",
+          "Wear a full formal suit at any workplace"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "A tidy, comfortable outfit removes distractions and lets your skills and answers take center stage, while preparation reduces stress on the day.",
       "example": "The company is a design studio where staff wear jeans and sweaters. You step up with dark trousers, a plain knit top and clean leather shoes, and a blazer you can remove if the room is warm. Three days before, you try it on and sit down, and you find the waistband digs in, so you swap to a looser pair.",

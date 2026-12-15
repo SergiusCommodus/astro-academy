@@ -12,11 +12,11 @@
       "check": {
         "question": "Open posture signals...",
         "options": [
+          "Doubt and tension",
           "Ease and attention",
-          "Boredom only",
-          "Anger only"
+          "Boredom and distance"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Your posture affects how approachable and confident you appear, and a small habit can change first impressions in meetings and conversations.",
       "example": "Before walking into a meeting, plant your feet about shoulder width apart, let your shoulders drop back and down, and balance your weight evenly. Keep your hands visible rather than crossed over your chest. A phone reminder a few times a day prompts you to reset, so open posture slowly becomes your default.",
@@ -71,11 +71,11 @@
       "check": {
         "question": "Reflecting back means...",
         "options": [
-          "Repeating what you heard in your words",
-          "Interrupting",
-          "Changing the topic"
+          "Repeating their exact words back to them",
+          "Sharing a similar story from your own life",
+          "Repeating what you heard in your words"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "People remember how heard they felt, so active listening builds trust at work and in personal relationships.",
       "example": "A colleague says the deadline has moved. You turn toward them, put your phone face down, nod, and say, So the deadline moved to Friday, and that affects the review. They confirm or correct you, and you both leave with the same understanding. This short reflection also catches misunderstandings early.",
@@ -132,9 +132,9 @@
       "check": {
         "question": "A slower exhale helps you...",
         "options": [
-          "Settle",
-          "Panic",
-          "Speed up"
+          "Settle your body",
+          "Raise your energy",
+          "Think more quickly"
         ],
         "answer": 0
       },
@@ -195,11 +195,11 @@
       "check": {
         "question": "What is a good approach to eye contact?",
         "options": [
-          "Comfortable contact for a few seconds, then look away naturally",
-          "A constant, unbroken stare",
-          "Never look at the person"
+          "Steady, unbroken contact for the whole talk",
+          "A few comfortable seconds, then look away",
+          "Mostly looking down to avoid seeming pushy"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Your body language often speaks before you do, so small adjustments help people feel at ease with you.",
       "example": "You meet a new teammate and notice your arms are folded and you are looking at your phone. You unfold your arms, put your phone away, smile and hold eye contact for a few seconds while they introduce themselves. The change makes the conversation feel warmer within moments.",
@@ -261,11 +261,11 @@
       "check": {
         "question": "What helps most in the first moments of meeting someone?",
         "options": [
-          "Talking about your achievements",
-          "A warm greeting and genuine interest",
-          "Staying silent and distant"
+          "A warm hello and real interest",
+          "Mentioning your best achievements",
+          "Trying hard to seem impressive"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "A warm start sets the tone for the whole interaction, and it costs nothing but a little attention and intention.",
       "example": "You arrive at a networking event and approach a small group. You smile, say your name, and then ask someone, 'What brought you here today?' They answer and mention their name is Sam. You use their name once in your reply, which makes the exchange feel personal and relaxed.",
@@ -330,11 +330,11 @@
       "check": {
         "question": "Which question invites a fuller answer?",
         "options": [
-          "Do you like it here?",
-          "Is it busy?",
-          "What do you enjoy most about working here?"
+          "What do you enjoy most about your job?",
+          "Do you like working at this company?",
+          "Is it usually this busy on a Monday?"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Comfortable small talk turns strangers into acquaintances and makes bigger conversations and relationships easier to start.",
       "example": "At a gathering someone mentions they just got back from a trip. Instead of saying nice, you ask, What was the best part? They talk about a food market, so you ask what they ate, then share your own favorite trip in one or two sentences.",
@@ -398,11 +398,11 @@
       "check": {
         "question": "What makes a boundary clear?",
         "options": [
-          "A brief, kind and direct statement",
           "Hinting and hoping they notice",
-          "A long apology with many excuses"
+          "A brief, kind and direct statement",
+          "A long explanation with many reasons"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Clear boundaries prevent overload and resentment, and they show others that your time and limits deserve respect.",
       "example": "A colleague asks you to take on another task when your week is full. You say, I cannot take this on this week, but I can look at it on Monday. You say it in a calm voice, without a long explanation, and let them decide what works.",
@@ -470,11 +470,11 @@
       "check": {
         "question": "What is the aim of grounding?",
         "options": [
-          "To avoid every nerve-wracking situation",
-          "To bring attention to the present moment",
-          "To eliminate all nerves permanently"
+          "To distract yourself until the feeling fades",
+          "To stop your body from reacting to nerves",
+          "To bring attention to the present moment"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Having a quick tool for nerves helps you stay present and act on purpose rather than reacting to a racing mind.",
       "example": "Before a social event you feel your thoughts racing. You pause in the hallway, press your feet into the floor, and name five things you can see. After about a minute you feel steadier and walk in.",
@@ -543,11 +543,11 @@
       "check": {
         "question": "What helps a voice sound warmer?",
         "options": [
-          "A flat, unchanging tone",
-          "A tight jaw",
-          "A slight smile and relaxed shoulders"
+          "A level, even pitch from start to end",
+          "A slight smile and relaxed shoulders",
+          "A clenched jaw and squared shoulders"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "People respond to how you sound as much as what you say, so a warm tone makes conversations feel friendly and safe.",
       "example": "You answer a call from a friend while stressed, and your voice sounds clipped. You drop your shoulders, take a relaxed breath and smile before the next sentence. Your friend says you sound much more like yourself.",
@@ -670,11 +670,11 @@
       "check": {
         "question": "Reading a room helps you to...",
         "options": [
-          "Ignore what others feel",
-          "Choose a tone that fits the mood",
-          "Stay silent in every setting"
+          "Choose a tone that suits the mood",
+          "Use the same tone whatever the mood",
+          "Speak up louder so people notice you"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "People trust those who respond to the moment, so noticing the mood first helps your words land well instead of clashing with the setting.",
       "example": "You walk into a team meeting and notice people speaking quietly and looking at their laptops. You hold back your usual joke, sit down, and ask, Is everything okay with the launch? A coworker explains a client complaint arrived, and you offer to help instead of lightening the mood.",
@@ -726,9 +726,9 @@
       "check": {
         "question": "What is a good way to remember a new name?",
         "options": [
-          "Hope you never need it",
-          "Avoid using names at all",
-          "Repeat it back and use it soon"
+          "Wait for it to come back to you later",
+          "Use it only once, when you say goodbye",
+          "Repeat it back and use it in conversation"
         ],
         "answer": 2
       },
@@ -852,9 +852,9 @@
       "check": {
         "question": "Which sentence is assertive?",
         "options": [
-          "You never listen to me",
-          "I need quiet to finish this, can we talk at three?",
-          "Oh, it is fine, whatever you want"
+          "You are always interrupting me, stop it now",
+          "I need quiet to finish, can we talk at three?",
+          "Oh, it is fine, I will just work around you"
         ],
         "answer": 1
       },
@@ -907,11 +907,11 @@
       "check": {
         "question": "What is the best response to a small slip?",
         "options": [
-          "Leave the conversation",
-          "Apologize over and over",
-          "Acknowledge it lightly and move on"
+          "Acknowledge it lightly and move on",
+          "Explain at length why it happened",
+          "Keep apologizing until it feels settled"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "How you recover shows more about you than the slip itself, and a relaxed reset puts others at ease too.",
       "example": "You call a new colleague by the wrong name. You say, Sorry, I meant Dana, and then continue with your question. Dana smiles and the talk carries on. That evening you jot down a trick for remembering her name and let the moment go.",
@@ -972,11 +972,11 @@
       "check": {
         "question": "What is reframing?",
         "options": [
+          "Repeating a positive phrase until you believe it",
           "Swapping a harsh thought for an accurate, kind one",
-          "Criticizing yourself first",
-          "Pretending nothing went wrong"
+          "Pushing a harsh thought out of your mind until it fades"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "The thoughts you rehearse shape how steady you feel, so a fairer inner voice supports presence when pressure rises.",
       "example": "Before a job interview you think, I am going to fail. You notice the thought, pause, and rewrite it as, I am nervous because this matters, and I have prepared. You say it quietly while walking in. The nerves are still there, but the thought no longer adds to them.",
@@ -1037,11 +1037,11 @@
       "check": {
         "question": "What do larger studies suggest about power poses?",
         "options": [
-          "They reliably boost hormones",
-          "They may change how you feel, but not much else",
-          "They always harm performance"
+          "They may change feelings, but not much else",
+          "They reliably boost both hormones and mood",
+          "They change behavior but not how you feel"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Knowing which claims hold up lets you use helpful habits without relying on tricks that science has not confirmed.",
       "example": "Before a salary conversation you stand with your shoulders back for a minute and feel slightly steadier. You do not expect it to change the outcome, so you also rehearse your main points and breathe slowly. In the room you sit upright and speak clearly.",
@@ -1110,11 +1110,11 @@
       "check": {
         "question": "Where should the main light source be?",
         "options": [
-          "In front of you, facing your face",
+          "Beside you, lighting one side only",
           "Behind you, such as a bright window",
-          "Directly above you only"
+          "In front of you, facing your face"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "On a screen people judge you by a small frame, so simple setup choices make you look engaged and easy to talk to.",
       "example": "Your laptop sits low, so you stack books under it until the camera is at eye level. You move your desk so the window is in front of you, not behind. In the call you glance at the lens when you make your key point, and your manager says you look much more engaged.",
@@ -1171,11 +1171,11 @@
       "check": {
         "question": "Which is the best way to own a mistake?",
         "options": [
-          "I missed the deadline, I am sorry, here is my plan",
-          "I will stay quiet unless asked",
-          "It was not really my fault"
+          "The deadline slipped because the brief was unclear",
+          "I will bring up the missed deadline if asked",
+          "I missed the deadline, sorry, here is my plan"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Admitting errors early limits damage and builds a reputation for honesty, which matters more over time than never slipping.",
       "example": "You sent a client the wrong price list. You message your manager at once: 'I am sorry, I sent the old prices this morning. I have emailed the right ones and I will double check files before sending from now on.' Your manager thanks you for raising it early.",
@@ -1236,11 +1236,11 @@
       "check": {
         "question": "What is the best first move when you receive criticism?",
         "options": [
-          "Defend yourself right away",
-          "Listen fully and ask a clarifying question",
-          "Stop speaking to the person"
+          "Listen fully and ask one question",
+          "Explain your side before they finish",
+          "Agree quickly so the talk ends sooner"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Staying open under criticism turns it into a tool for growth and shows others you are secure enough to learn.",
       "example": "Your lead says your report was hard to follow. You feel defensive, so you breathe and ask, Which section lost you? She points to the third page. You thank her, say you will restructure it, and send a revised version two days later.",

@@ -13,11 +13,11 @@
       "check": {
         "question": "Which is NOT one of the four parts?",
         "options": [
-          "Role",
           "Context",
-          "Password"
+          "Deadline",
+          "Format"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Public servants write memos, briefings and public notices all the time, and a clear prompt gives you a draft that needs less rework.",
       "example": "Weak: 'Write a memo.' Strong: 'Role: program analyst. Task: outline a one-page memo announcing a training session. Context: unclassified, no names, no locations, no program details. Format: heading, 3 bullets and a clear action for the reader.' Notice that the strong prompt also keeps sensitive details out entirely.",
@@ -66,11 +66,11 @@
       "check": {
         "question": "Which information may NOT go into a public AI tool?",
         "options": [
-          "Public information",
-          "Classified or controlled information",
-          "A general writing question"
+          "Classified or controlled data",
+          "Generic, unclassified memo outlines",
+          "Published public information"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Drafting routine unclassified documents is time consuming, but the wrong tool or the wrong content can create a security incident.",
       "example": "Prompt: 'Role: administrative officer. Task: outline a memo about a routine office schedule change. Context: fully unclassified and generic, with no names or locations. Format: heading, 3 bullet points, one action line.' If the real memo touches anything sensitive, you stop and write it only in the system your organization authorizes for that content.",
@@ -188,8 +188,8 @@
         "question": "Every claim you use should have...",
         "options": [
           "A traceable source",
-          "A confident tone",
-          "An AI label"
+          "A polished appearance",
+          "A confident tone"
         ],
         "answer": 0
       },
@@ -245,11 +245,11 @@
       "check": {
         "question": "For AI tool rules you should follow...",
         "options": [
+          "What colleagues remember about it",
           "Your organization's current policy",
-          "Rumors",
-          "Last year's memo"
+          "Last year's version of the policy memo"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Guidance on tools and information handling changes, and relying on an old rule can put you out of compliance.",
       "example": "Each month you check your organization's official policy page and approved training list, and you note the date you last read them. If an AI tool is not on the authorized list, you do not use it for work content. You can ask AI to quiz you on public material, but the policy itself comes from the official source.",
@@ -301,11 +301,11 @@
       "check": {
         "question": "If you are unsure whether information is sensitive you should...",
         "options": [
-          "Paste it and see",
-          "Ask your security officer first",
-          "Remove only the names"
+          "Paste a small part to test it",
+          "Remove just the names first",
+          "Ask your security officer"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Putting classified or controlled unclassified information into a public tool can be a reportable incident with serious consequences.",
       "example": "A colleague wants help polishing a paragraph from a document marked as controlled. The safe answer is no for any public AI tool. Instead, ask your security officer which authorized system is allowed, or write a generic version with no details, such as 'draft a status update for a routine equipment delay.'",
@@ -355,11 +355,11 @@
       "check": {
         "question": "Plain language favors...",
         "options": [
-          "Long sentences and jargon",
-          "Short sentences and active voice",
-          "Passive voice"
+          "Passive voice and long sentences",
+          "Precise jargon and formal terms",
+          "Short sentences and active voice"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Federal agencies are required to write clearly, and readers act faster and make fewer errors when documents are plain.",
       "example": "Before: 'Individuals are required to submit the requisite documentation prior to the commencement of the review process.' After: 'Send us your documents before the review starts.' The rewrite uses a short sentence, active voice, common words and a clear action. If you used AI to simplify, confirm that the meaning and any deadline did not change.",
@@ -412,11 +412,11 @@
       "check": {
         "question": "Where would you confirm the text of a federal rule?",
         "options": [
-          "An AI chat",
-          "A social media post",
-          "The Federal Register"
+          "The Federal Register",
+          "A news website article",
+          "An AI chat answer"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Policy and legal work must rest on the official text, not on a paraphrase that may be wrong.",
       "example": "AI says a bill includes a certain provision. You search Congress.gov for the bill and read the actual text. For a rule, you look in the Federal Register for the notice, and for agency policy you open the official agency site. If the AI's citation cannot be found at the source, you treat it as unreliable.",
@@ -468,9 +468,9 @@
       "check": {
         "question": "Which follow-up is most likely to improve a weak answer?",
         "options": [
-          "Make it better",
-          "Rewrite it as 5 bullets for a beginner, with one example",
-          "Try again"
+          "Ask it to be better, longer and more detailed than before",
+          "Ask for 5 bullets for a beginner, with one example",
+          "Say the answer is wrong and ask again with care"
         ],
         "answer": 1
       },
@@ -535,11 +535,11 @@
       "check": {
         "question": "What makes an AI routine safe and repeatable?",
         "options": [
-          "A written checklist you follow every time",
-          "Using it only when rushed",
-          "Skipping verification when output looks polished"
+          "Relying on memory of what worked last time",
+          "Verifying only when the output looks wrong",
+          "A written checklist you follow every time"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "A written checklist helps you follow information handling rules consistently, even on a busy day.",
       "example": "A sample checklist: 1) Is the content unclassified and not sensitive? 2) Is this tool authorized by my organization? 3) State role, task, context and format. 4) Keep names and details out. 5) Verify every fact and citation at the primary source. 6) Keep the source for each claim. If any answer is no or unsure, stop and ask.",
@@ -598,9 +598,9 @@
       "check": {
         "question": "Why should you write AI prompts for official work as if they could later be reviewed?",
         "options": [
-          "They may be agency records that could be requested or audited",
-          "Prompts are always deleted after use",
-          "Only the final document is ever a record"
+          "They may be records that can be requested or audited",
+          "They are personal notes that no one can request",
+          "Only the final document counts as an official record"
         ],
         "answer": 0
       },
@@ -656,9 +656,9 @@
       "check": {
         "question": "A draft eligibility notice written by AI uses wording that assumes all applicants share one background. What is the best step?",
         "options": [
-          "Send it, since AI is neutral",
-          "Revise it for neutral, inclusive wording and have a person review it",
-          "Remove the wording only if someone complains"
+          "Send it as written, since the AI is neutral and consistent",
+          "Revise it to neutral wording and have a person review it",
+          "Wait to fix the wording until an applicant complains"
         ],
         "answer": 1
       },
@@ -726,9 +726,9 @@
       "check": {
         "question": "Which task is safest to do with a public AI tool?",
         "options": [
-          "Summarize internal source selection evaluation notes",
-          "Compare two vendors' confidential price proposals",
-          "Outline a generic template for a market research summary with no vendor data"
+          "Summarize internal source selection evaluation notes for a draft",
+          "Compare two vendors' confidential price proposals side by side",
+          "Outline a generic market research template with no vendor data"
         ],
         "answer": 2
       },
@@ -781,11 +781,11 @@
       "check": {
         "question": "What does the 'ask questions first' pattern do?",
         "options": [
-          "It has the AI list missing information before drafting, so you can supply it safely",
-          "It makes the answer longer",
-          "It checks facts against official sources"
+          "It asks the AI to make the answer longer and fuller",
+          "It has the AI list missing information before drafting",
+          "It has the AI check its draft against official sources"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Reusable patterns save time and make results more consistent, while keeping safe habits like leaving out sensitive detail.",
       "example": "Pattern: 'Role: policy assistant. Task: draft a one page plain language fact sheet on a public program. Context: audience is the general public, 8th grade reading level, use only the public text I paste below. Before drafting, list any questions you have. Format: heading, 4 bullets, one action line.' You answer the questions, then verify every fact in the draft.",
@@ -857,11 +857,11 @@
       "check": {
         "question": "An AI draft you sent to a supervisor contains a wrong figure. Who is accountable?",
         "options": [
-          "The AI vendor",
           "You, because you reviewed and submitted it",
-          "No one, since a tool produced it"
+          "The AI vendor, since its tool made the error",
+          "The supervisor, who should have caught it"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Public trust depends on named people standing behind official work, so AI assistance never moves responsibility away from the employee.",
       "example": "You ask AI to tighten a 400 word public summary. Before submitting, you compare each number with the source report, fix one date, and write a one line note: 'Checked against the published report, page 12.' You submit it under your name, with your agency's AI note if its policy requires one.",
@@ -993,11 +993,11 @@
       "check": {
         "question": "What does a continuing resolution generally do?",
         "options": [
-          "Temporarily continues funding while full appropriations are unfinished",
-          "Cancels the President's budget request",
-          "Permanently sets next year's budget"
+          "It cancels the President's budget request and starts over",
+          "It permanently sets next year's budget at this year's level",
+          "It continues funding for a time while bills are unfinished"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Funding timelines shape project plans, hiring and purchases, so understanding the cycle helps you plan around deadlines and uncertainty.",
       "example": "Your office plans a training purchase for late September. Because the fiscal year ends September 30, you ask your budget office which funds are available and by when. If a continuing resolution is in effect, you also ask what spending limits apply.",
@@ -1060,9 +1060,9 @@
       "check": {
         "question": "What happens between a proposed rule and a final rule?",
         "options": [
-          "Congress votes on the rule",
-          "The agency considers public comments and responds to significant ones",
-          "The rule is automatically adopted unchanged"
+          "Congress holds a vote on whether to approve the rule",
+          "The agency reviews comments and answers significant ones",
+          "The rule is adopted unchanged once the comment period ends"
         ],
         "answer": 1
       },
@@ -1141,11 +1141,11 @@
       "check": {
         "question": "Which statement best describes civilian control of the military?",
         "options": [
-          "Senior military officers alone set national defense policy",
-          "Congress commands forces in the field",
-          "Elected and appointed civilians hold final authority over the armed forces"
+          "Civilians hold final authority over the armed forces",
+          "Senior military officers set defense policy on their own",
+          "Congress gives orders to forces in the field day to day"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Civilian control keeps military power accountable to elected leaders and the public, and it explains who decides what in defense work.",
       "example": "A reader asks who 'gives orders' to a combatant command. You explain at a general level that operational authority runs from the President through the Secretary of Defense, while Congress funds and oversees and the Joint Chiefs advise. You confirm wording on an official defense website before sharing it.",
@@ -1208,11 +1208,11 @@
       "check": {
         "question": "Where does the main conclusion or request belong in a BLUF memo?",
         "options": [
-          "In the first lines, before the supporting detail",
           "At the end, after all the background",
-          "In a separate attachment"
+          "In the middle, once the context is set",
+          "In the first lines, ahead of detail"
         ],
-        "answer": 0
+        "answer": 2
       },
       "why": "Leaders read quickly and decide fast, so putting the point first gets your message understood and acted on.",
       "example": "Before: three paragraphs of background, then 'so we recommend extending the deadline.' After: 'BLUF: Recommend extending the training deadline two weeks. Reasons: three teams need schedule changes, and the cost is zero. Decision needed by Friday.' You can prompt AI to 'rewrite this memo with a BLUF in the first two sentences,' then confirm the facts.",
@@ -1281,9 +1281,9 @@
       "check": {
         "question": "Why can small, individually harmless details still create an OPSEC concern?",
         "options": [
-          "They are always classified",
-          "Combined with other pieces, they can reveal something sensitive",
-          "Only large documents matter"
+          "Each small detail is classified once it is written",
+          "Put together, they can reveal something sensitive",
+          "Adversaries only look at large, formal documents"
         ],
         "answer": 1
       },
@@ -1350,11 +1350,11 @@
       "check": {
         "question": "A risk has likelihood 3 and impact 4. What is its score, and what does it mean?",
         "options": [
-          "34, which means it will happen",
-          "7, which means it is minor",
-          "12, which helps rank it against other risks"
+          "12, which helps rank it against others",
+          "7, which means it is only a minor risk",
+          "34, which means it is certain to happen"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "A simple scoring method turns vague worries into a ranked list, making it easier to justify decisions and explain priorities to leaders.",
       "example": "A project team rates three risks. Late vendor delivery: likelihood 4, impact 2, score 8. Key staff leaving: likelihood 2, impact 5, score 10. Software update delay: likelihood 3, impact 3, score 9. The team addresses staff coverage first, then the update delay, then delivery, and records why.",
@@ -1497,9 +1497,9 @@
       "check": {
         "question": "Why does explainability matter when AI supports a government decision?",
         "options": [
-          "It removes the need for human review",
-          "It makes the model run faster",
-          "It lets affected people and reviewers understand and challenge the result"
+          "It lets the agency skip human review of routine results",
+          "It makes the model run faster and cost less to operate",
+          "It lets people and reviewers challenge the result"
         ],
         "answer": 2
       },
@@ -1633,11 +1633,11 @@
       "check": {
         "question": "Which use of AI best keeps a person accountable for a decision about an applicant?",
         "options": [
-          "AI issues the final denial to save time",
-          "AI drafts a summary and a trained reviewer decides after checking the file",
+          "AI drafts a summary and a trained reviewer decides",
+          "AI makes the final denial to save staff time and effort",
           "A person signs the AI result without reading it"
         ],
-        "answer": 1
+        "answer": 0
       },
       "why": "Decisions that affect rights and benefits need a responsible person who can explain them, so AI should assist that judgment rather than replace it.",
       "example": "A licensing office uses AI to summarize long application narratives. Sample prompt: 'Role: licensing assistant. Task: summarize this fictional application in 5 bullets and flag any missing required items. Context: sample text, no real names. Format: bullets, then a missing items list.' The reviewer reads the original, decides and records the reason, so the person decides, not the tool.",
@@ -1705,11 +1705,11 @@
       "check": {
         "question": "Which is an example of the judicial branch checking another branch?",
         "options": [
-          "The President vetoes a bill",
-          "The Senate confirms a nominee",
-          "A court rules that an executive action is unconstitutional"
+          "The President vetoes a bill that Congress has passed",
+          "A court rules an executive action unconstitutional",
+          "The Senate refuses to confirm a Cabinet nominee"
         ],
-        "answer": 2
+        "answer": 1
       },
       "why": "Knowing which branch does what helps you read policy news accurately and understand why major decisions pass through several hands.",
       "example": "A news story says a court 'blocked a law.' You note that Congress made the law, the executive branch enforces it, and the court is using its power to review whether it fits the Constitution. You then restate it in one sentence: a court ruled on a law that Congress passed and the executive enforces.",
@@ -1831,10 +1831,10 @@
         "question": "A law authorizes a program up to a certain amount, but no appropriation follows. What is the result?",
         "options": [
           "The agency may spend up to that amount anyway",
-          "The program is authorized but has no legal funding to spend",
-          "The program is automatically cancelled"
+          "The authorization expires automatically at once",
+          "The program is authorized but has no money"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Permission and funding are separate steps, so knowing the difference explains why a popular program can still run short of money.",
       "example": "A news story says Congress 'approved' a new grant program. You check whether the law was an authorization, an appropriation or both. If it was only an authorization, you tell your team that planning may proceed but spending must wait until funds are appropriated.",
@@ -1897,11 +1897,11 @@
       "check": {
         "question": "What is the main idea of the merit system?",
         "options": [
-          "Positions go to supporters of the current administration",
-          "Employees can never be removed from their jobs",
-          "Selection and promotion are based on ability and fair competition"
+          "Selection and promotion rest on ability and fair competition",
+          "Positions go to loyal supporters of the current administration",
+          "Employees are removed whenever a new leader takes over"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Merit rules protect fair treatment and public trust, and they tell employees which personnel actions and political activities are off limits.",
       "example": "A new employee wants to forward a candidate's campaign message from a work email account. You tell them to check the Hatch Act guidance and ask the agency ethics office first, because political activity rules depend on the person's role and setting.",
@@ -1958,11 +1958,11 @@
       "check": {
         "question": "You learn that a company you own stock in is bidding on a contract you help evaluate. What is the best step?",
         "options": [
-          "Tell your ethics official and step back from the matter",
-          "Quietly score it fairly and say nothing",
-          "Sell the stock after the award is made"
+          "Score the bids fairly, since you can be objective",
+          "Tell your ethics official and step back from it",
+          "Sell the stock only after the contract award is made"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Public trust depends on decisions that are free from private interest, and early disclosure protects both the employee and the agency.",
       "example": "A vendor offers you free tickets to an event after a meeting about their product. You do not accept, you note the offer, and you ask your ethics official whether any gift exception applies. Raising it early also shows that the agency acted properly.",
@@ -2027,11 +2027,11 @@
       "check": {
         "question": "What is a main role of an agency Inspector General?",
         "options": [
-          "Setting the agency's budget request",
-          "Independently auditing and investigating programs for fraud, waste and abuse",
-          "Writing the laws the agency follows"
+          "Preparing and defending the agency's budget request to Congress",
+          "Drafting the laws and rules that the agency must carry out",
+          "Independently auditing programs for fraud, waste and abuse"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Oversight is how Congress and the public check that agencies use funds and authority properly, and it shapes how carefully you keep records.",
       "example": "An auditor requests documents about a grant program. You tell your supervisor, gather only the records requested, answer accurately and do not alter anything. You also keep the request in writing so there is a clear record of what was provided.",
@@ -2098,11 +2098,11 @@
       "check": {
         "question": "Under the Privacy Act, which statement is most accurate?",
         "options": [
-          "Individuals have no right to see records about themselves",
-          "Agencies may freely share personal records with anyone",
-          "Agencies generally need consent to disclose a record about a person, with defined exceptions"
+          "Agencies generally need consent to disclose a record, with exceptions",
+          "Individuals can see records about themselves only through a court order",
+          "Agencies may share personal records with any business that asks"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "People trust government with personal details only if it handles them carefully, so correct handling protects individuals and the agency.",
       "example": "A coworker asks you to email a spreadsheet of applicant names and addresses to a friend in another office who is not working on the case. You decline, explain the need to know rule, and offer a version with no personal identifiers if the other office has an official purpose.",
@@ -2158,11 +2158,11 @@
       "check": {
         "question": "Which best describes full and open competition?",
         "options": [
-          "All responsible sources may compete, and exceptions are limited and justified",
-          "Only vendors the agency already knows may bid",
-          "The lowest price always wins regardless of other criteria"
+          "Only vendors that already hold agency contracts may submit bids",
+          "Responsible sources may compete, with limited exceptions",
+          "Awards go to the vendor with the lowest price and nothing else"
         ],
-        "answer": 0
+        "answer": 1
       },
       "why": "Competition rules protect fairness and value for taxpayers, and following them keeps awards from being challenged later.",
       "example": "A team needs office software. Instead of calling one favorite vendor, they publish the need, state evaluation criteria such as capability and price, and evaluate every offer by those same criteria. If only one source could truly meet the need, the contracting officer writes a justification explaining why.",
@@ -2230,11 +2230,11 @@
       "check": {
         "question": "What is the main focus of a good after action review?",
         "options": [
-          "Finding out who to blame",
-          "Learning what to sustain or improve, with owned actions",
-          "Writing a long report for the file"
+          "Finding who is to blame for each mistake made",
+          "Writing a long report that goes into the permanent file",
+          "Learning what to sustain or improve, with owners"
         ],
-        "answer": 1
+        "answer": 2
       },
       "why": "Teams repeat mistakes when lessons are never captured, and a simple review turns experience into better planning next time.",
       "example": "After a public training event, the team meets for 20 minutes. Planned: 100 attendees and a 9 a.m. start. Actual: 70 attendees and a 9:25 start because the room was locked. They agree to confirm the room two days ahead, assign one person to do it and add the item to the checklist.",
@@ -2301,11 +2301,11 @@
       "check": {
         "question": "Early in a fast moving incident, which approach is best practice?",
         "options": [
-          "Say nothing until every fact is confirmed",
-          "Offer your best guess about the cause to calm people",
-          "Share what is known, say what is not yet known and promise updates"
+          "Share what is known, what is not, and promise updates",
+          "Wait to say anything until every fact is confirmed",
+          "Offer your best guess about the cause to calm people down"
         ],
-        "answer": 2
+        "answer": 0
       },
       "why": "Fast, honest communication builds trust when stakes are high, while silence or guesses leave room for rumors and harm.",
       "example": "A water main break closes a public building. The first update says: 'A pipe broke at 8 a.m. The building is closed today. No injuries have been reported. We do not yet know the cause. Services have moved to the annex entrance. Next update at noon.' The message states facts, unknowns, an action and the time of the next update.",
