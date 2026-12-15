@@ -128,14 +128,14 @@ function home() {
     <button class="opt ${mode === 'deep' ? 'picked' : ''}" data-mode="deep">${icon('tracks', 'sm')} Dive in<span class="meta">Browse tracks and go deep.</span></button></div>
     <div class="card"><div class="step">Your progress</div><div class="tiles"><div class="tile"><b>${n}</b><span>Streak</span></div><div class="tile"><b>${done}</b><span>Sessions</span></div><div class="tile"><b>${lessonCount(state)}</b><span>Lessons</span></div></div>${weekStrip()}</div>
     <div class="card"><div class="step">Badges · ${earned.length} of ${BADGES.length}</div>${earned.length ? `<div class="shelf">${earned.slice(0, 8).map(b => `<span title="${esc(b.title)}">${badgeIcon(b)}</span>`).join('')}</div>` : '<p class="muted">Finish a session or a lesson to earn your first badge.</p>'}
-    ${next ? `<p class="muted">Next: <strong style="color:var(--ink)">${esc(next.b.title)}</strong> · ${next.p.have} of ${next.p.need}</p>${barHtml((next.p.have / next.p.need) * 100, 0, 'mini')}` : '<p class="muted">Every badge earned. Legend.</p>'}
+    ${next ? `<p class="muted">Next: <strong class="ink">${esc(next.b.title)}</strong> · ${next.p.have} of ${next.p.need}</p>${barHtml((next.p.have / next.p.need) * 100, 0, 'mini')}` : '<p class="muted">Every badge earned. Legend.</p>'}
     <button class="ghost" data-go="badges">See all badges</button></div>`);
   app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { setState({ mode: b.dataset.mode }); go(b.dataset.mode === 'habit' ? 'daily' : 'tracks'); });
 }
 function badgesScreen() {
   const got = state.achievements || {};
   show(`<button class="ghost back" data-go="home">${icon('arrow', 'sm')} Home</button><div class="card hero"><div class="eyebrow">Achievements</div><h2>${Object.keys(got).length} of ${BADGES.length} badges</h2><p class="lead">Earned by real milestones, not by tapping around.</p></div>
-    <div class="badges">${BADGES.map(b => { const p = badgeProgress(b, state), on = !!got[b.id]; return `<div class="badge-tile ${on ? '' : 'off'}">${badgeIcon(b, on ? '' : 'locked')}<div><strong>${esc(b.title)}</strong><small>${esc(b.desc)}</small>${on ? `<small style="display:block;color:var(--free)">Earned ${esc(got[b.id])}</small>` : `<small style="display:block">${p.have} of ${p.need}</small>${barHtml((p.have / p.need) * 100, 0)}`}</div></div>`; }).join('')}</div>`);
+    <div class="badges">${BADGES.map(b => { const p = badgeProgress(b, state), on = !!got[b.id]; return `<div class="badge-tile ${on ? '' : 'off'}">${badgeIcon(b, on ? '' : 'locked')}<div><strong>${esc(b.title)}</strong><small>${esc(b.desc)}</small>${on ? `<small class="blk ok-text">Earned ${esc(got[b.id])}</small>` : `<small class="blk">${p.have} of ${p.need}</small>${barHtml((p.have / p.need) * 100, 0)}`}</div></div>`; }).join('')}</div>`);
 }
 
 // ---- badges: evaluate after any real milestone, show a toast per new badge (queued so they never overlap)
@@ -182,12 +182,12 @@ function gamesHub() {
     <button class="opt" data-g="sprint"><strong>Vocab sprint</strong><span class="meta">45 seconds, as many right as you can. Meanings and fill-in-the-blank from your Daily words. Best: ${best('sprintBest')}</span></button></div>
     <div class="card"><div class="step">Practice what you learn</div>
     <button class="opt" data-g="timeline"><strong>Timeline</strong><span class="meta">Put real events and process steps in order: US history, space, business. Best: ${best('timelineBest')}</span></button>
-    <div class="opt" style="cursor:default"><strong>Name the part</strong><span class="meta">A diagram from a lesson with one label hidden. Pick what belongs there. Best: ${best('diagramBest')}</span>
-    <div class="row" style="margin-top:8px"><select id="dl-track" aria-label="Track for name the part"><option value="any">any track</option>${SCEN_TRACKS.map(id => `<option value="${id}">${esc(trackLabel(id))}</option>`).join('')}</select><button id="dl-go">Play</button></div></div>
+    <div class="opt static"><strong>Name the part</strong><span class="meta">A diagram from a lesson with one label hidden. Pick what belongs there. Best: ${best('diagramBest')}</span>
+    <div class="row mt"><select id="dl-track" aria-label="Track for name the part"><option value="any">any track</option>${SCEN_TRACKS.map(id => `<option value="${id}">${esc(trackLabel(id))}</option>`).join('')}</select><button id="dl-go">Play</button></div></div>
     <button class="opt" data-g="words"><strong>Word match</strong><span class="meta">Match the vocabulary words from your daily sessions to their meanings. Best: ${best('wordBest')}</span></button>
     <button class="opt" data-g="label"><strong>Label the body</strong><span class="meta">Identify the highlighted muscle on a body diagram (anatomy track). Best: ${best('labelBest')}</span></button>
-    <div class="opt" style="cursor:default"><strong>Scenario pick</strong><span class="meta">Read a real situation and pick the idea it shows. Best: ${best('scenarioBest')}</span>
-    <div class="row" style="margin-top:8px"><select id="scen-track" aria-label="Track for scenario pick">${SCEN_TRACKS.map(id => `<option value="${id}">${esc(trackLabel(id))}</option>`).join('')}</select><button id="scen-go">Play</button></div></div></div>`;
+    <div class="opt static"><strong>Scenario pick</strong><span class="meta">Read a real situation and pick the idea it shows. Best: ${best('scenarioBest')}</span>
+    <div class="row mt"><select id="scen-track" aria-label="Track for scenario pick">${SCEN_TRACKS.map(id => `<option value="${id}">${esc(trackLabel(id))}</option>`).join('')}</select><button id="scen-go">Play</button></div></div></div>`;
 }
 const BEST_KEY = { memory: 'gameBest', focus: 'focusBest', words: 'wordBest', label: 'labelBest', scenario: 'scenarioBest', timeline: 'timelineBest', sprint: 'sprintBest', diagram: 'diagramBest' };
 let wordCache = null;
@@ -266,7 +266,7 @@ function learnScreen(t, l, p) {
     ${l.example ? `<div class="learn-block ex"><div class="step">Worked example</div>${esc(l.example)}</div>` : ''}
     ${l.why ? `<div class="learn-block why"><div class="step">Why it matters</div>${esc(l.why)}</div>` : ''}
     ${t.disclaimer ? `<p class="muted"><em>${esc(t.disclaimer)}</em></p>` : ''}
-    ${l.explain ? `<div class="learn-block"><div class="step">Explain it back</div><label for="ex" class="muted" style="display:block">${esc(l.explain)} (optional, saved on this device)</label><textarea id="ex" rows="3">${esc(notes[noteKey(t, l)] || '')}</textarea>${l.rubric ? `<button class="ghost" id="grade" type="button">Grade my answer</button><div id="graded" role="status" aria-live="polite">${gradedHtml(state.explain?.[noteKey(t, l)])}</div>` : ''}</div>` : ''}
+    ${l.explain ? `<div class="learn-block"><div class="step">Explain it back</div><label for="ex" class="muted blk">${esc(l.explain)} (optional, saved on this device)</label><textarea id="ex" rows="3">${esc(notes[noteKey(t, l)] || '')}</textarea>${l.rubric ? `<button class="ghost" id="grade" type="button">Grade my answer</button><div id="graded" role="status" aria-live="polite">${gradedHtml(state.explain?.[noteKey(t, l)])}</div>` : ''}</div>` : ''}
     <button id="tocheck">Check my understanding ${icon('arrow', 'sm')}</button>
     <button class="ghost" id="practice">${icon('game', 'sm')} Practice with a game</button>${reviewList(t)}</div>`);
   wireReviews(t);
@@ -293,7 +293,7 @@ const skippedReviews = new Set();
 function reviewList(t) {
   const rs = reviewStatus(state, t).filter(r => r.unlocked);
   if (!rs.length) return '';
-  return `<div class="learn-block"><div class="step">Mixed review</div>${rs.map(r => `<div class="row" style="align-items:center;justify-content:space-between"><span>Lessons ${r.from} to ${r.to}${r.best !== null ? ` · best ${r.best}/${r.total}` : ''}</span><button class="ghost" data-review="${r.index}">${r.best === null ? 'Take review' : 'Retake'}</button></div>`).join('')}</div>`;
+  return `<div class="learn-block"><div class="step">Mixed review</div>${rs.map(r => `<div class="row between"><span>Lessons ${r.from} to ${r.to}${r.best !== null ? ` · best ${r.best}/${r.total}` : ''}</span><button class="ghost" data-review="${r.index}">${r.best === null ? 'Take review' : 'Retake'}</button></div>`).join('')}</div>`;
 }
 function wireReviews(t) {
   app.querySelectorAll('[data-review]').forEach(b => b.onclick = () => { const span = reviewStatus(state, t)[+b.dataset.review]; reviewScreen(t, span); });
@@ -347,7 +347,7 @@ async function aura(my, justUnlocked) {
     return;
   }
   show(`<div class="card hero aura-hero"><div class="aura-glow"><span>${icon('lock')}</span></div><h2>Aura (invite only)</h2><p class="muted">Enter your invite code to unlock styling, fitness and presence.</p>
-    <div class="row" style="justify-content:center"><input id="code" placeholder="Invite code" aria-label="Invite code" autocomplete="off" autocapitalize="characters"><button id="enter">Enter</button></div><p id="msg" class="muted" role="status"></p></div>`);
+    <div class="row center"><input id="code" placeholder="Invite code" aria-label="Invite code" autocomplete="off" autocapitalize="characters"><button id="enter">Enter</button></div><p id="msg" class="muted" role="status"></p></div>`);
   const submit = async () => {
     const msg = document.getElementById('msg');
     try {

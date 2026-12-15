@@ -13,7 +13,7 @@ export function showResult(container, o) {
   container.innerHTML = `<div class="view"><div class="card hero result"><div class="step">Brain game · ${esc(title)}</div>${scoreRing(score, max)}<h2>${verdict(max ? score / max : 0)}</h2>
     ${lines.map(l => `<p class="muted">${esc(l)}</p>`).join('')}
     <p class="best">${rec.isNew && score > 0 ? '<span class="new-best">New best!</span> ' : ''}Best: <b>${rec.best ?? score}</b></p>
-    <div class="row" style="justify-content:center">${again ? '<button id="again">Play again</button>' : ''}<button id="gdone" class="${again ? 'ghost' : ''}">${esc(doneLabel)}</button></div></div></div>`;
+    <div class="row center">${again ? '<button id="again">Play again</button>' : ''}<button id="gdone" class="${again ? 'ghost' : ''}">${esc(doneLabel)}</button></div></div></div>`;
   const ring = container.querySelector('.score-ring');
   if (rec.isNew && score > 0 && ring && !REDUCED()) setTimeout(() => { const b = ring.getBoundingClientRect(); celebrate('badge', { at: { x: b.left + b.width / 2, y: b.top + b.height / 2 } }); }, 650);
   const a = container.querySelector('#again'); if (a) a.onclick = again;

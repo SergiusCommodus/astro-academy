@@ -4,9 +4,11 @@
 import { newGame, press, score } from '../src/games/memory.mjs';
 import { newFocus, makeRound, judge, focusScore, focusMax, CELLS } from '../src/games/focus.mjs';
 import { gameShell } from './game-ui.js';
+import { token } from './tokens.js';
 const REDUCED = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-const COLORS = ['#7C5CFF', '#3FD0F0', '#3FD99A', '#F2C15A'];
-const INK = '#F2F4FF', SURFACE2 = '#181B26', LINE2 = '#2F3550', FREE = '#3FD99A', DANGER = '#FF8A73', CYAN = '#6FD8FF', AMBER = '#F2C15A';
+// Brand colors come from the CSS tokens (read once when a game starts, see initColors).
+let COLORS = [], INK, SURFACE2, LINE2, FREE, DANGER, CYAN, AMBER, HOVER;
+const initColors = () => { COLORS = [token('--logo-ring-mid'), token('--cyan'), token('--free'), token('--amber')]; INK = token('--ink'); SURFACE2 = token('--surface2'); LINE2 = token('--line2'); FREE = token('--free'); DANGER = token('--danger'); CYAN = token('--cyan'); AMBER = token('--amber'); HOVER = token('--line'); };
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const shell = (title, hint) => gameShell(title, hint, '<div class="game-stage"><canvas id="gc" aria-label="game board"></canvas><div class="game-banner" id="gbanner" aria-hidden="true"></div></div>', 'Done');
 const approach = (cur, target, dt, rate = 16) => (REDUCED() ? target : cur + (target - cur) * (1 - Math.exp(-dt * rate)));
@@ -34,6 +36,7 @@ function banner(el, text) { el.innerHTML = text ? `<b>${text}</b>` : ''; }
 const rrect = (ctx, x, y, w, h, r) => { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); };
 
 export function playMemoryGame(container, onDone, api = {}) {
+  initColors();
   container.innerHTML = shell('Sequence memory', 'Watch the tiles, then repeat the order.');
   const canvas = container.querySelector('#gc'), ctx = setupCanvas(canvas), msg = container.querySelector('#gmsg'), bn = container.querySelector('#gbanner'), stats = container.querySelector('#gstats');
   let state = newGame(), lit = -1, hover = -1, pressed = -1, locked = true, alive = true, over = false;
@@ -67,7 +70,7 @@ export function playMemoryGame(container, onDone, api = {}) {
     if (locked || t < 0) return;
     lit = t; pressed = t; setTimeout(() => { lit = -1; }, 160);
     const { state: ns, result } = press(state, t); state = ns; hud();
-    if (result === 'wrong') { locked = true; over = true; const rec = api.record ? api.record(score(state)) : null; msg.textContent = `Game over. You reached ${score(state)} level(s).${rec && rec.isNew && score(state) > 0 ? ' New best!' : ''}`; banner(bn, `Game over · ${score(state)}`); fx.burst(rects[t].x + 72, rects[t].y + 72, 14, ['#FF8A73']); }
+    if (result === 'wrong') { locked = true; over = true; const rec = api.record ? api.record(score(state)) : null; msg.textContent = `Game over. You reached ${score(state)} level(s).${rec && rec.isNew && score(state) > 0 ? ' New best!' : ''}`; banner(bn, `Game over · ${score(state)}`); fx.burst(rects[t].x + 72, rects[t].y + 72, 14, [DANGER]); }
     if (result === 'next') { const r = rects[t]; fx.burst(r.x + r.w / 2, r.y + r.h / 2); banner(bn, `Level ${state.level - 1} cleared`); setTimeout(() => banner(bn, ''), 750); show(); }
   });
   container.querySelector('#gquit').onclick = () => { alive = false; stop(); fx.clear(); onDone(score(state)); };
@@ -77,6 +80,7 @@ export function playMemoryGame(container, onDone, api = {}) {
 
 // Focus Tap: a 3x3 grid. Cyan cell = tap fast, amber cell = leave it. 20 rounds.
 export function playFocusGame(container, onDone, api = {}) {
+  initColors();
   container.innerHTML = shell('Focus tap', 'Tap the cyan cell. Leave the amber cell alone.');
   const canvas = container.querySelector('#gc'), ctx = setupCanvas(canvas), msg = container.querySelector('#gmsg'), bn = container.querySelector('#gbanner'), stats = container.querySelector('#gstats');
   let state = newFocus(), round = null, flash = null, hover = -1, pressed = -1, alive = true, tapped = false, timer = 0, started = false, roundAt = 0;
@@ -91,7 +95,7 @@ export function playFocusGame(container, onDone, api = {}) {
       appear[i] = approach(appear[i], act ? 1 : 0, dt, act ? 22 : 40); hov[i] = approach(hov[i], hover === i && round ? 1 : 0, dt, 18); fl[i] = approach(fl[i], flash && flash.cell === i ? 1 : 0, dt, flash && flash.cell === i ? 40 : 9);
       const inset = pressed === i ? 5 : 0, pop = 1 + 0.06 * appear[i] * (act ? 1 : 0), cx = x + S / 2, cy = y + S / 2, sz = (S - inset * 2) * pop;
       ctx.save(); ctx.translate(cx, cy);
-      ctx.fillStyle = hov[i] > 0.01 ? '#232840' : SURFACE2; rrect(ctx, -sz / 2, -sz / 2, sz, sz, 16); ctx.fill();
+      ctx.fillStyle = hov[i] > 0.01 ? HOVER : SURFACE2; rrect(ctx, -sz / 2, -sz / 2, sz, sz, 16); ctx.fill();
       if (appear[i] > 0.01 && round) { const c = round.kind === 'go' ? CYAN : AMBER; ctx.globalAlpha = appear[i]; ctx.fillStyle = c; ctx.shadowColor = c; ctx.shadowBlur = 22 * appear[i]; rrect(ctx, -sz / 2, -sz / 2, sz, sz, 16); ctx.fill(); ctx.shadowBlur = 0; }
       if (fl[i] > 0.01 && flash) { ctx.globalAlpha = fl[i]; ctx.fillStyle = flash.good ? FREE : DANGER; rrect(ctx, -sz / 2, -sz / 2, sz, sz, 16); ctx.fill(); }
       ctx.globalAlpha = 1; ctx.lineWidth = 2; ctx.strokeStyle = act ? INK : LINE2; rrect(ctx, -sz / 2, -sz / 2, sz, sz, 16); ctx.stroke();

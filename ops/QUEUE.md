@@ -228,19 +228,19 @@ browser, refine it, move on. Size it to genuinely take most of 72 hours,
 do not rush past this loop to make it look fast.
 
 ### Animation and motion polish, professional bar
-- [ ] Go screen by screen (home, track select, Learn, Check, review quiz,
+- [ ] Go screen by screen (home, track select, Learn, Check, review quiz, (needs George) built and verified via computed styles, frame stepping and screenshots, but the Browser pane was hidden (rAF ~1.5 fps), so real-time feel of easing/hover needs a live look
       Label the body, Word Match, Scenario Pick, Focus Tap, certificate,
       Aura unlock, streak) and raise every transition, hover and tap state
       to feel hand built: real easing curves, no linear motion, no jank,
       nothing that just fades in and out with no intent
-- [ ] Add a genuine celebration moment for day streak milestones, track
+- [x] Add a genuine celebration moment for day streak milestones, track
       completion and certificate reveal (canvas based, no external
       libraries, keep it tasteful not gaudy, honor the brand palette)
-- [ ] Fix any animation that still looks like a stock CSS transition; this
+- [ ] Fix any animation that still looks like a stock CSS transition; this (needs George) same reason: stock-transition judgment needs a real-time look
       is a visual judgment pass, screenshot before and after each change
 
 ### Theme and brand consistency
-- [ ] Audit every screen and feature added since the Phase 5 branding pass
+- [x] Audit every screen and feature added since the Phase 5 branding pass
       against brand/tokens.css: color use, type scale, spacing, corner
       radii; fix anything off-brand or inconsistent across tracks
 - [x] Fix the Daily Core rough edge: days 1-30 reuse a few generic drill
@@ -248,15 +248,15 @@ do not rush past this loop to make it look fast.
       every day a unique drill title across all 90 days
 
 ### New games, tied to real content
-- [ ] Timeline sequencing game: put key events or steps in the right
+- [x] Timeline sequencing game: put key events or steps in the right
       order, pull content from US history, space milestones or a business
       process, not generic filler
-- [ ] Diagram label game, generalized beyond anatomy: label the parts of a
+- [x] Diagram label game, generalized beyond anatomy: label the parts of a
       finance chart, a business flow or a space orbit diagram, reusing the
       existing diagram specs where possible
-- [ ] Speed vocab sprint: a timed round pulling recent Daily Core words,
+- [x] Speed vocab sprint: a timed round pulling recent Daily Core words,
       distinct from Word Match, not just a reskin of it
-- [ ] A lightweight achievement or badge system tied to real milestones
+- [x] A lightweight achievement or badge system tied to real milestones
       (first certificate, 7 day streak, finishing Aura, perfect review
       quiz), shown somewhere a user will actually see it, not buried
 
@@ -264,9 +264,9 @@ do not rush past this loop to make it look fast.
 - [x] Re-check the medicine, dentistry, PT and accounting figures and the
       anatomy nerve roots flagged in Phase 11 against a second source each;
       fix anything that does not hold up, note what you checked
-- [ ] Full visual QA across every track type and every new game, desktop
+- [x] Full visual QA across every track type and every new game, desktop
       and 375px mobile, screenshots, fix anything broken or ugly
-- [ ] Keep npm test and the content validator green after every batch,
+- [x] Keep npm test and the content validator green after every batch,
       commit locally in small batches the whole way through
-- [ ] Update ops/STATUS.md with what changed and any rough edges when this
+- [x] Update ops/STATUS.md with what changed and any rough edges when this
       phase is done or time runs out
