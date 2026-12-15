@@ -243,7 +243,7 @@ do not rush past this loop to make it look fast.
 - [ ] Audit every screen and feature added since the Phase 5 branding pass
       against brand/tokens.css: color use, type scale, spacing, corner
       radii; fix anything off-brand or inconsistent across tracks
-- [ ] Fix the Daily Core rough edge: days 1-30 reuse a few generic drill
+- [x] Fix the Daily Core rough edge: days 1-30 reuse a few generic drill
       titles ("Speaking drill") even though the instructions differ; give
       every day a unique drill title across all 90 days
 
@@ -261,7 +261,7 @@ do not rush past this loop to make it look fast.
       quiz), shown somewhere a user will actually see it, not buried
 
 ### QA and fact pass
-- [ ] Re-check the medicine, dentistry, PT and accounting figures and the
+- [x] Re-check the medicine, dentistry, PT and accounting figures and the
       anatomy nerve roots flagged in Phase 11 against a second source each;
       fix anything that does not hold up, note what you checked
 - [ ] Full visual QA across every track type and every new game, desktop

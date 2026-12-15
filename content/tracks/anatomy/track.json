@@ -610,7 +610,7 @@
         "answer": 0
       },
       "why": "Triceps is the main elbow extensor, and its radial nerve supply and C7 reflex are standard exam points for nerve injury and root testing.",
-      "example": "A patient has a mid-shaft humeral fracture and then cannot straighten the elbow against resistance, with a weak wrist extension too. Triceps inserts on the olecranon and extends the elbow, and it is supplied by the radial nerve, which lies in the radial groove next to the bone. A damaged radial nerve explains the weakness and a reduced triceps reflex.",
+      "example": "A patient has a mid-shaft humeral fracture and then cannot extend the wrist or fingers (wrist drop), yet can still straighten the elbow against resistance. Triceps inserts on the olecranon and extends the elbow, and it is supplied by the radial nerve, which lies in the radial groove next to the bone. The branches to triceps leave the nerve above the groove, so elbow extension is spared.",
       "explain": "Explain in your own words where the three heads of triceps begin, where they end, and which nerve supplies them.",
       "diagram": {
         "type": "flow",
@@ -810,7 +810,7 @@
     {
       "id": "rhomboids",
       "title": "Rhomboid major and minor",
-      "body": "Origin: rhomboid minor from the spinous processes of C7 and T1; rhomboid major from the spinous processes of T2 to T5. Insertion: medial border of the scapula, with the minor above the spine and the major below it. Actions: retract the scapula, hold it against the chest wall and rotate it downward. Nerve: dorsal scapular (C4 and C5). The dorsal scapular nerve runs deep to levator scapulae, which it also supplies.",
+      "body": "Origin: rhomboid minor from the spinous processes of C7 and T1; rhomboid major from the spinous processes of T2 to T5. Insertion: medial border of the scapula, with the minor at the level of the spine and the major below that, down to the inferior angle. Actions: retract the scapula, hold it against the chest wall and rotate it downward. Nerve: dorsal scapular (C4 and C5). The dorsal scapular nerve runs deep to levator scapulae, which it also supplies.",
       "check": {
         "question": "Which movement of the scapula do the rhomboids produce?",
         "options": [
@@ -1039,7 +1039,7 @@
         "answer": 0
       },
       "why": "These two muscles keep the pelvis level when you stand on one leg, so their nerve and the Trendelenburg sign are classic gait exam points.",
-      "example": "A patient stands on the right leg only, and the left side of the pelvis sags downward. The right gluteus medius and minimus, which insert on the greater trochanter, are not holding the pelvis level, pointing to a problem with the right superior gluteal nerve (L4, L5, S1) or the muscles themselves. The sign is named for the side of the sagging pelvis being opposite the weak muscles.",
+      "example": "A patient stands on the right leg only, and the left side of the pelvis sags downward. The right gluteus medius and minimus, which insert on the greater trochanter, are not holding the pelvis level, pointing to a problem with the right superior gluteal nerve (L4, L5, S1) or the muscles themselves. In a positive sign, the sagging side of the pelvis is opposite the weak muscles.",
       "explain": "Explain in your own words why standing on one leg needs gluteus medius and minimus, and what the Trendelenburg sign shows.",
       "diagram": {
         "type": "flow",
@@ -1320,7 +1320,7 @@
         ],
         "answer": 1
       },
-      "why": "Knee ligament injuries are among the most common sports injuries, and each ligament is named for the direction of movement it controls.",
+      "why": "Knee ligament injuries are among the most common sports injuries, and each ligament resists a particular direction of force or movement.",
       "example": "A footballer plants the foot, twists and feels the knee give way, and the tibia can be drawn forward on the femur in the Lachman test. That pattern fits an anterior cruciate ligament tear. A tackle to the outer side of the knee would instead strain the medial collateral ligament, which resists valgus force.",
       "explain": "Explain in your own words what each of the four knee ligaments stops the knee from doing and one way each is injured.",
       "diagram": {
@@ -1466,7 +1466,7 @@
         "answer": 1
       },
       "why": "External oblique forms the inguinal ligament and superficial inguinal ring, so it is central to groin anatomy and hernia questions in exams.",
-      "example": "A golfer swings the right shoulder forward and across the body. The left external oblique contracts, rotating the trunk to the right, which is the opposite side, while the right and left muscles together brace and compress the abdomen. The muscle arises from the lower ribs and inserts on the linea alba, pubic tubercle and iliac crest, and it is supplied by T7 to T12.",
+      "example": "A golfer swings the left shoulder forward and across the body. The left external oblique contracts, rotating the trunk to the right, which is the opposite side, while the right and left muscles together brace and compress the abdomen. The muscle arises from the lower ribs and inserts on the linea alba, pubic tubercle and iliac crest, and it is supplied by T7 to T12.",
       "explain": "Explain how one external oblique rotates the trunk and which landmarks mark its attachments.",
       "rubric": [
         {
@@ -2323,7 +2323,7 @@
         "answer": 2
       },
       "why": "Platysma is a facial expression muscle in the neck, and its facial nerve supply separates it from the muscles of mastication and the neck muscles.",
-      "example": "A patient is asked to clench the teeth and pull the corners of the mouth downward. Platysma contracts, tightening the skin of the neck and drawing the lower lip down because it runs from the fascia over pectoralis major and deltoid up to the mandible. Because its cervical branch of the facial nerve is cranial nerve VII, weakness there points to the facial nerve rather than the trigeminal or accessory nerves.",
+      "example": "A patient is asked to open the jaw against resistance and pull the corners of the mouth downward. Platysma contracts, tightening the skin of the neck and drawing the lower lip down because it runs from the fascia over pectoralis major and deltoid up to the mandible. Because its cervical branch of the facial nerve is cranial nerve VII, weakness there points to the facial nerve rather than the trigeminal or accessory nerves.",
       "explain": "Explain what platysma does to the neck and lower face, where it attaches, and why its nerve is the facial nerve.",
       "rubric": [
         {
