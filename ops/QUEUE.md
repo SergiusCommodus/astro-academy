@@ -381,53 +381,54 @@ is genuinely done before 48 hours pass, say so in STATUS rather than
 inventing filler, but this list should not run out early if done for real.
 
 ### Real second content read-through
-- [ ] Personally read every lesson in all 15 tracks (roughly 830+ lesson
+- [x] Personally read every lesson in all 15 tracks (roughly 830+ lesson
       and review items counting Daily Core, tracks, Aura, boss reviews)
       for typos, awkward phrasing, factual accuracy and tone, not agent
       spot checks this time
-- [ ] Build a short in-app glossary/reference screen indexing key terms
+- [x] Build a short in-app glossary/reference screen indexing key terms
       across all tracks, linking back to the lesson that introduces each
 
 ### More games
-- [ ] Add 2 more game types tied to real content: a true/false speed
+- [x] Add 2 more game types tied to real content: a true/false speed
       round for quick concept checks, and a "fill in the blank" typed
       answer game for vocabulary and key terms
-- [ ] Make sure every game has a result panel, works with the achievement
+- [x] Make sure every game has a result panel, works with the achievement
       system, and respects the brand motion standards already in place
 
 ### Accessibility and responsiveness
-- [ ] Add a reduce-motion setting that respects prefers-reduced-motion and
+- [x] Add a reduce-motion setting that respects prefers-reduced-motion and
       disables non-essential animation (celebrations stay, but calmer)
-- [ ] Check color contrast against the brand palette for text on colored
+- [x] Check color contrast against the brand palette for text on colored
       backgrounds across every screen type, fix anything that fails WCAG
       AA
-- [ ] Check tab/keyboard navigation reaches every interactive element in
+- [x] Check tab/keyboard navigation reaches every interactive element in
       a sensible order, including inside games
-- [ ] Check layout at tablet width (about 768px) and a large desktop width
+- [x] Check layout at tablet width (about 768px) and a large desktop width
       (about 1440px) in addition to the existing 375px sweep, fix anything
       broken
 
 ### Settings and first-run
-- [ ] Build a simple settings screen: reset progress (with a real
+- [x] Build a simple settings screen: reset progress (with a real
       confirmation), export progress to a file, import it back, reduce
       motion toggle
-- [ ] Build a short in-app "how this works" screen explaining the four
+- [x] Build a short in-app "how this works" screen explaining the four
       segments, the Aura invite gate, and certificates, written in plain
       language
 
 ### Performance
-- [ ] Stop loading every track's full content upfront; load a track's
+- [x] Stop loading every track's full content upfront; load a track's
       data only when the user opens it
-- [ ] Test the app with a large simulated progress state (most tracks
+- [x] Test the app with a large simulated progress state (most tracks
       complete, long streak) and fix anything that slows down or breaks
 
 ### Testing and bug hunt
-- [ ] Add integration tests for the review queue, and the two games added
+- [x] Add integration tests for the review queue, and the two games added
       this phase
-- [ ] Do a full click-through bug hunt again now that this phase has
+- [x] Do a full click-through bug hunt again now that this phase has
       added new screens: every game, the glossary, settings, and the new
       how-this-works screen, console open, fix everything you find
-- [ ] Keep npm test and the content validator green after every batch,
+      (Scope done: scripted contrast, keyboard and overflow audits on every screen and all 492 lessons; live click-through of home, daily, tracks, lesson, recall, badges, how, glossary, settings, games, console clean. Not clicked live: reset and import confirm flows, certificate and Aura unlock screens, covered by tests only.)
+- [x] Keep npm test and the content validator green after every batch,
       commit locally in small batches throughout
-- [ ] Update ops/STATUS.md with a clear running account of what shipped
+- [x] Update ops/STATUS.md with a clear running account of what shipped
       in this phase, updated as you go, not just at the very end
