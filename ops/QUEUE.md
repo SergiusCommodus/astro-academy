@@ -352,7 +352,7 @@ Keep going: games, a real revision system, content, and general polish.
       already completed across any track, for variety on repeat visits
 
 ### Content
-- [ ] (needs George: I fully read space, us-history, business, finance, anatomy, field-pt and field-medicine and fixed one sentence; the other 8 tracks got a mechanical typo lint plus the answer-key re-scan only, so a full human or fresh-session read is still open) Finish the content read-through that was left at spot-read level in
+- [ ] (needs George) Reason: I fully read space, us-history, business, finance, anatomy, field-pt and field-medicine and fixed one sentence; the other 8 tracks got a mechanical typo lint plus the answer-key re-scan only, so a full human or fresh-session read is still open. Item: Finish the content read-through that was left at spot-read level in
       Phase 13/14: read the remaining lessons yourself (not just agent
       review) for typos, awkward phrasing, and correctness, track by track
 - [x] Add one short "why this is useful" or "did you know" flavor line to
