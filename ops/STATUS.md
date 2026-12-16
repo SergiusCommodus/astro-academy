@@ -1,4 +1,4 @@
-DONE: Phase 15 committed locally, NOT pushed. Spaced review (1/3/7 day ladder, header counter, home card, recall flow), Boss review (gates certificates) and Daily mixed bag games, first-run home, 9 Did you know lines on thin Daily days with validator check. npm test 77 pass, validator green; played in browser desktop and 375px, 0 errors.
-NEXT: wait for George to say when to push everything in one batch.
+DONE (Phase 16, local only, not pushed): lazy track loading (index.json manifest), Settings (calm mode, export/import, typed RESET), How this works, Glossary (77 terms, growing), True or false and Typed answers games with badges, keyboard play for the canvas games, contrast fixes (WCAG AA audit over all 492 lessons and every screen), 375/768/1440 overflow checks clean, heavy-state perf under 210 ms per screen, 111 tests green.
+NEXT: personal read of all 15 tracks (growing the glossary as I go; done so far: nothing new this phase beyond Phase 15's 7), then a full click-through bug hunt.
 BLOCKED: none.
-NEEDS GEORGE: push go-ahead; read-through only complete for 7 of 15 tracks (rest linted, all 162 short answer keys re-checked, one wording fix); rough edges: boss gates only tracks with certificates, mixed bag needs 3 completed lessons. Untracked .codex/ and scripts/_*.py are not for commit.
+NEEDS GEORGE: push go-ahead when the phase is done. Untracked .codex/ and scripts/_*.py are scratch.
