@@ -41,6 +41,30 @@ header.top .brand { display: flex; align-items: center; gap: var(--sp-2); letter
   border: 1px solid var(--line2); border-radius: var(--radius-pill); color: var(--amber); font-weight: 600; font-size: var(--fs-sm); background: var(--surface);
 }
 .chip .num { display: inline-block; min-width: 1ch; font-variant-numeric: tabular-nums; }
+.chips { margin-left: auto; display: flex; align-items: center; gap: var(--sp-2); }
+.chips .chip { margin-left: 0; }
+.chip.due { color: var(--cyan); cursor: pointer; font-family: inherit; min-height: 0; box-shadow: none; transition: border-color var(--t-fast), background-color var(--t-fast), transform var(--t-fast) var(--ease); }
+.chip.due:hover { border-color: var(--cyan); background: var(--surface2); transform: translateY(-1px); }
+.chip.due .ico { width: 16px; height: 16px; }
+.chip.due[hidden] { display: none; }
+.chip.due { background: var(--surface); padding: 4px 12px; margin: 0; }
+.chip.due:hover:not(:disabled) { box-shadow: none; }
+
+/* Phase 15: spaced review, first-run, boss review */
+.how { display: grid; gap: var(--sp-3); }
+.how-row { display: flex; gap: var(--sp-3); align-items: center; }
+.how-row .badge-ico { width: 44px; height: 44px; }
+.how-row small { font-size: var(--fs-sm); line-height: 1.4; }
+.due-row { display: flex; align-items: center; gap: var(--sp-4); margin-bottom: var(--sp-2); }
+.due-num { flex: none; min-width: 56px; height: 56px; padding: 0 var(--sp-3); display: grid; place-items: center; border-radius: var(--radius-md); background: var(--surface2); border: 1px solid var(--line2); font-size: var(--fs-xl); font-variant-numeric: tabular-nums; }
+.due-card { border-color: var(--cyan); }
+.due-card .due-num { color: var(--cyan); border-color: var(--cyan); }
+.note { font-size: var(--fs-sm); margin: var(--sp-2) 0 0; }
+.boss-card { border-color: var(--line2); }
+.boss-card button { margin-top: var(--sp-2); }
+.boss-hp { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; margin: var(--sp-2) 0 var(--sp-3); }
+.boss-hp i { display: block; height: 100%; border-radius: 5px; background: linear-gradient(90deg, var(--danger), var(--amber)); transition: width .6s var(--ease); }
+.boss-opt { border-color: var(--line2); }
 
 main { max-width: 680px; margin: 0 auto; padding: var(--sp-5) var(--sp-4) 110px; }
 

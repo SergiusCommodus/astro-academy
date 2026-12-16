@@ -1,6 +1,7 @@
 // Lightweight achievements tied to real milestones. Pure functions over the saved progress state.
 // State it reads: completed[], best (best streak), tracks{id:[lessonIds]}, finished{trackId:date}, certs{trackId:date},
 // reviews{key:{best,total}}, explain{key:{passed}}, played{game:true}. State it writes: achievements{id:date}.
+const bossesDown = s => Object.values(s.boss || {}).filter(b => b && b.passed).length;
 export const AURA_TRACKS = ['aura-styling', 'aura-fitness', 'aura-presence'];
 export const lessonCount = s => Object.values(s.tracks || {}).reduce((n, a) => n + (Array.isArray(a) ? a.length : 0), 0);
 const sessions = s => (s.completed || []).length;
@@ -23,6 +24,8 @@ export const BADGES = [
   { id: 'explainer', title: 'Teach it back', desc: 'Pass a graded explain-it-back.', icon: 'book', have: passedExplains, need: 1 },
   { id: 'perfect-review', title: 'Flawless recall', desc: 'Score 100 percent on a mixed review.', icon: 'check', have: perfectReviews, need: 1 },
   { id: 'aura-finish', title: 'Aura complete', desc: 'Finish an Aura track.', icon: 'aura', have: auraDone, need: 1 },
+  { id: 'boss-down', title: 'Boss down', desc: 'Defeat a track boss review.', icon: 'award', have: bossesDown, need: 1 },
+  { id: 'recall-5', title: 'It stuck', desc: 'Master 5 questions through spaced review.', icon: 'refresh', have: s => s.mastered || 0, need: 5 },
   { id: 'game-trio', title: 'Brain gym', desc: 'Play 3 different games.', icon: 'game', have: s => count(s.played), need: 3 },
 ];
 export const badgeProgress = (b, s) => { const have = Math.min(b.have(s), b.need); return { have, need: b.need, done: have >= b.need }; };

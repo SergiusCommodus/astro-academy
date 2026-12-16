@@ -18,56 +18,48 @@ function flip(list, before) {
 const tops = list => new Map([...list.children].map(li => [li.dataset.id, li.getBoundingClientRect().top]));
 
 // ---- Timeline sequencing
-export function playTimeline(container, sets, onDone, api = {}) {
-  const ROUNDS = 3; let round = 0, score = 0, max = 0, used = null, order = [], r, checked = false;
-  container.innerHTML = gameShell('Timeline', 'Put them in order, earliest or first at the top.', '<div id="stage"></div>');
-  const stage = container.querySelector('#stage'), msg = container.querySelector('#gmsg'), stats = container.querySelector('#gstats');
-  container.querySelector('#gquit').onclick = () => onDone(score);
-  const hud = () => stats.innerHTML = `<span>Round <b>${Math.min(round + 1, ROUNDS)}</b>/${ROUNDS}</span><span>Score <b>${score}</b></span>`;
+// mountOrder draws one ordering round into `stage` (drag, or up/down buttons) and handles checking it. It is shared by the
+// Timeline game and the Boss review. o = { nextLabel, onChecked(score, total), onNext() }.
+export function mountOrder(stage, msg, r, o) {
+  let order = [...r.items], checked = false;
   const slot = (it, i, n) => `<li class="slot" data-id="${esc(it.label)}" style="--n:${i}"><span class="num">${i + 1}</span><span class="txt">${esc(it.label)}<span class="when" hidden>${esc(it.when || '')}</span></span>
     <span class="mv"><button type="button" class="up" aria-label="Move up: ${esc(it.label)}" ${i === 0 ? 'disabled' : ''}>▲</button><button type="button" class="dn" aria-label="Move down: ${esc(it.label)}" ${i === n - 1 ? 'disabled' : ''}>▼</button></span><span class="grip" aria-hidden="true">⠿</span></li>`;
   const renumber = list => [...list.children].forEach((li, i) => { li.querySelector('.num').textContent = i + 1; li.querySelector('.up').disabled = i === 0; li.querySelector('.dn').disabled = i === list.children.length - 1; });
-  function start() {
-    r = timelineRound(sets, Math.random, 5, used); used = r.id; order = [...r.items]; checked = false; hud();
-    stage.innerHTML = `<h3>${esc(r.title)}</h3><ol class="slots" id="slots">${order.map((it, i) => slot(it, i, order.length)).join('')}</ol><button id="check">Check order</button>`;
-    msg.textContent = r.kind === 'dates' ? 'Which came first? Earliest at the top.' : 'What happens first? Step one at the top.';
-    wire(); stage.querySelector('#check').onclick = check;
-  }
-  function wire() {
-    const list = stage.querySelector('#slots');
-    const syncOrder = () => { order = [...list.children].map(li => r.items.find(x => x.label === li.dataset.id)); };
-    const swap = (li, dir) => {
-      const sib = dir < 0 ? li.previousElementSibling : li.nextElementSibling; if (!sib) return;
-      const before = tops(list); dir < 0 ? list.insertBefore(li, sib) : list.insertBefore(sib, li); renumber(list); syncOrder(); flip(list, before);
-    };
-    list.querySelectorAll('li').forEach(li => {
-      li.querySelector('.up').onclick = () => { if (!checked) { swap(li, -1); li.querySelector('.up').focus(); } };
-      li.querySelector('.dn').onclick = () => { if (!checked) { swap(li, 1); li.querySelector('.dn').focus(); } };
-      const grip = li.querySelector('.grip');
-      grip.onpointerdown = e => {
-        if (checked) return; e.preventDefault(); grip.setPointerCapture(e.pointerId);
-        let startY = e.clientY; li.classList.add('drag');
-        const move = ev => {
-          li.style.transform = `translateY(${ev.clientY - startY}px)`;
-          const ctr = el => { const r = el.getBoundingClientRect(); return r.top + r.height / 2; };
-          const hop = (sib, upward) => { const oldTop = li.getBoundingClientRect().top, before = tops(list); upward ? list.insertBefore(li, sib) : list.insertBefore(sib, li); startY += li.getBoundingClientRect().top - oldTop; li.style.transform = `translateY(${ev.clientY - startY}px)`; renumber(list); flip(list, before); };
-          for (let guard = 0; guard < 8; guard++) { // a fast drag can pass several rows in one event
-            const mid = ctr(li), prev = li.previousElementSibling, next = li.nextElementSibling;
-            if (prev && mid < ctr(prev)) hop(prev, true); else if (next && mid > ctr(next)) hop(next, false); else break;
-          }
-        };
-        const up = () => {
-          grip.removeEventListener('pointermove', move); grip.removeEventListener('pointerup', up); grip.removeEventListener('pointercancel', up);
-          const dy = parseFloat(li.style.transform.replace(/[^-\d.]/g, '')) || 0; li.classList.remove('drag'); li.style.transform = '';
-          if (!REDUCED() && Math.abs(dy) > 1) li.animate([{ transform: `translateY(${dy}px)` }, { transform: 'none' }], { duration: 260, easing: EASE });
-          syncOrder();
-        };
-        grip.addEventListener('pointermove', move); grip.addEventListener('pointerup', up); grip.addEventListener('pointercancel', up);
+  stage.innerHTML = `<h3>${esc(r.title)}</h3><ol class="slots" id="slots">${order.map((it, i) => slot(it, i, order.length)).join('')}</ol><button id="check">Check order</button>`;
+  msg.textContent = r.kind === 'dates' ? 'Which came first? Earliest at the top.' : 'What happens first? Step one at the top.';
+  const list = stage.querySelector('#slots');
+  const syncOrder = () => { order = [...list.children].map(li => r.items.find(x => x.label === li.dataset.id)); };
+  const swap = (li, dir) => {
+    const sib = dir < 0 ? li.previousElementSibling : li.nextElementSibling; if (!sib) return;
+    const before = tops(list); dir < 0 ? list.insertBefore(li, sib) : list.insertBefore(sib, li); renumber(list); syncOrder(); flip(list, before);
+  };
+  list.querySelectorAll('li').forEach(li => {
+    li.querySelector('.up').onclick = () => { if (!checked) { swap(li, -1); li.querySelector('.up').focus(); } };
+    li.querySelector('.dn').onclick = () => { if (!checked) { swap(li, 1); li.querySelector('.dn').focus(); } };
+    const grip = li.querySelector('.grip');
+    grip.onpointerdown = e => {
+      if (checked) return; e.preventDefault(); grip.setPointerCapture(e.pointerId);
+      let startY = e.clientY; li.classList.add('drag');
+      const move = ev => {
+        li.style.transform = `translateY(${ev.clientY - startY}px)`;
+        const ctr = el => { const r = el.getBoundingClientRect(); return r.top + r.height / 2; };
+        const hop = (sib, upward) => { const oldTop = li.getBoundingClientRect().top, before = tops(list); upward ? list.insertBefore(li, sib) : list.insertBefore(sib, li); startY += li.getBoundingClientRect().top - oldTop; li.style.transform = `translateY(${ev.clientY - startY}px)`; renumber(list); flip(list, before); };
+        for (let guard = 0; guard < 8; guard++) { // a fast drag can pass several rows in one event
+          const mid = ctr(li), prev = li.previousElementSibling, next = li.nextElementSibling;
+          if (prev && mid < ctr(prev)) hop(prev, true); else if (next && mid > ctr(next)) hop(next, false); else break;
+        }
       };
-    });
-  }
-  function check() {
-    checked = true; const list = stage.querySelector('#slots'), s = scoreTimeline(r, order); score += s; max += r.answer.length; hud();
+      const up = () => {
+        grip.removeEventListener('pointermove', move); grip.removeEventListener('pointerup', up); grip.removeEventListener('pointercancel', up);
+        const dy = parseFloat(li.style.transform.replace(/[^-\d.]/g, '')) || 0; li.classList.remove('drag'); li.style.transform = '';
+        if (!REDUCED() && Math.abs(dy) > 1) li.animate([{ transform: `translateY(${dy}px)` }, { transform: 'none' }], { duration: 260, easing: EASE });
+        syncOrder();
+      };
+      grip.addEventListener('pointermove', move); grip.addEventListener('pointerup', up); grip.addEventListener('pointercancel', up);
+    };
+  });
+  stage.querySelector('#check').onclick = () => {
+    checked = true; const s = scoreTimeline(r, order); o.onChecked(s, r.answer.length);
     [...list.children].forEach((li, i) => { li.classList.add(order[i].label === r.answer[i].label ? 'right' : 'wrong'); li.querySelectorAll('.mv button').forEach(b => b.disabled = true); li.querySelector('.grip').style.visibility = 'hidden'; });
     msg.textContent = s === r.answer.length ? 'Perfect order!' : `${s} of ${r.answer.length} in the right place. Watch them slide into place.`;
     stage.querySelector('#check').remove();
@@ -76,10 +68,21 @@ export function playTimeline(container, sets, onDone, api = {}) {
       r.answer.forEach(it => list.appendChild([...list.children].find(li => li.dataset.id === it.label)));
       [...list.children].forEach((li, i) => { li.querySelector('.num').textContent = i + 1; const w = li.querySelector('.when'); if (w.textContent) w.hidden = false; });
       flip(list, before);
-      const nx = document.createElement('button'); nx.textContent = round + 1 >= ROUNDS ? 'Finish' : 'Next timeline';
-      nx.onclick = () => { round++; if (round >= ROUNDS) end(); else start(); }; stage.appendChild(nx); nx.focus({ preventScroll: true });
+      const nx = document.createElement('button'); nx.textContent = o.nextLabel; nx.onclick = o.onNext; stage.appendChild(nx); nx.focus({ preventScroll: true });
     };
     s === r.answer.length ? settle() : setTimeout(settle, REDUCED() ? 0 : 900);
+  };
+}
+
+export function playTimeline(container, sets, onDone, api = {}) {
+  const ROUNDS = 3; let round = 0, score = 0, max = 0, used = null, r;
+  container.innerHTML = gameShell('Timeline', 'Put them in order, earliest or first at the top.', '<div id="stage"></div>');
+  const stage = container.querySelector('#stage'), msg = container.querySelector('#gmsg'), stats = container.querySelector('#gstats');
+  container.querySelector('#gquit').onclick = () => onDone(score);
+  const hud = () => stats.innerHTML = `<span>Round <b>${Math.min(round + 1, ROUNDS)}</b>/${ROUNDS}</span><span>Score <b>${score}</b></span>`;
+  function start() {
+    r = timelineRound(sets, Math.random, 5, used); used = r.id; hud();
+    mountOrder(stage, msg, r, { nextLabel: round + 1 >= ROUNDS ? 'Finish' : 'Next timeline', onChecked: (s, n) => { score += s; max += n; hud(); }, onNext: () => { round++; if (round >= ROUNDS) end(); else start(); } });
   }
   function end() { const rec = api.record ? api.record(score) : {}; showResult(container, { title: 'Timeline', score, max, rec, again: api.again, onDone, doneLabel: api.again ? 'Back to games' : 'Continue' }); }
   hud(); start();
