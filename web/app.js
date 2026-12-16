@@ -17,6 +17,9 @@ import { playBoss, playMixed } from './finale.js';
 import { reduced, applyMotion } from './motion.js';
 import { howScreen, settingsScreen } from './info.js';
 import { glossaryScreen, lessonReadScreen } from './glossary.js';
+import { playTrueFalse, playTyped } from './truefalse.js';
+import { tfRound, TF_MIN_LESSONS } from '../src/games/truefalse.mjs';
+import { typedRound } from '../src/games/typed.mjs';
 
 const app = document.getElementById('app');
 const STEPS = ['word', 'drill', 'concept', 'business', 'game', 'combined'];
@@ -141,7 +144,7 @@ async function go(view, arg) {
 }
 const afterShow = view => {
   if (view === 'tracks') app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => go('track', b.dataset.t));
-  if (view === 'games') { app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => go('game', b.dataset.g)); const sg = document.getElementById('scen-go'); if (sg) sg.onclick = () => go('game', 'scenario:' + document.getElementById('scen-track').value); const dg = document.getElementById('dl-go'); if (dg) dg.onclick = () => go('game', 'diagram:' + document.getElementById('dl-track').value); const bg = document.getElementById('boss-go'); if (bg) bg.onclick = () => go('game', 'boss:' + document.getElementById('boss-track').value); }
+  if (view === 'games') { app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => go('game', b.dataset.g)); const sg = document.getElementById('scen-go'); if (sg) sg.onclick = () => go('game', 'scenario:' + document.getElementById('scen-track').value); const dg = document.getElementById('dl-go'); if (dg) dg.onclick = () => go('game', 'diagram:' + document.getElementById('dl-track').value); const bg = document.getElementById('boss-go'); if (bg) bg.onclick = () => go('game', 'boss:' + document.getElementById('boss-track').value); const tg = document.getElementById('tf-go'); if (tg) tg.onclick = () => go('game', 'tf:' + document.getElementById('tf-track').value); }
 };
 
 // ---- screens
@@ -225,6 +228,9 @@ function gamesHub() {
     <button class="opt" data-g="sprint"><strong>Vocab sprint</strong><span class="meta">45 seconds, as many right as you can. Meanings and fill-in-the-blank from your Daily words. Best: ${best('sprintBest')}</span></button></div>
     <div class="card"><div class="step">Practice what you learn</div>
     <button class="opt" data-g="mixed"><strong>Daily mixed bag</strong><span class="meta">${lessonCount(state) >= 3 ? 'Eight quick questions from lessons you have already finished, any track.' : 'Finish three lessons in any track to unlock it.'} Best: ${best('mixedBest')}</span></button>
+    <div class="opt static"><strong>True or false</strong><span class="meta">Is the proposed answer right? A 40 second speed round built from real lesson questions. Keys: T and F. Best: ${best('tfBest')}</span>
+    <div class="row mt"><select id="tf-track" aria-label="Lessons for true or false"><option value="mine">my finished lessons${lessonCount(state) >= TF_MIN_LESSONS ? '' : ' (finish 5 first)'}</option>${SCEN_TRACKS.map(id => `<option value="${id}">${esc(trackLabel(id))}</option>`).join('')}</select><button id="tf-go">Play</button></div></div>
+    <button class="opt" data-g="typed"><strong>Typed answers</strong><span class="meta">Type the key term from its definition. Daily words and glossary terms. Best: ${best('typedBest')}</span></button>
     <button class="opt" data-g="timeline"><strong>Timeline</strong><span class="meta">Put real events and process steps in order: US history, space, business. Best: ${best('timelineBest')}</span></button>
     <div class="opt static"><strong>Name the part</strong><span class="meta">A diagram from a lesson with one label hidden. Pick what belongs there. Best: ${best('diagramBest')}</span>
     <div class="row mt"><select id="dl-track" aria-label="Track for name the part"><option value="any">any track</option>${SCEN_TRACKS.map(id => `<option value="${id}">${esc(trackLabel(id))}</option>`).join('')}</select><button id="dl-go">Play</button></div></div>
@@ -235,7 +241,7 @@ function gamesHub() {
     <div class="opt static"><strong>Scenario pick</strong><span class="meta">Read a real situation and pick the idea it shows. Best: ${best('scenarioBest')}</span>
     <div class="row mt"><select id="scen-track" aria-label="Track for scenario pick">${SCEN_TRACKS.map(id => `<option value="${id}">${esc(trackLabel(id))}</option>`).join('')}</select><button id="scen-go">Play</button></div></div></div>`;
 }
-const BEST_KEY = { memory: 'gameBest', focus: 'focusBest', words: 'wordBest', label: 'labelBest', scenario: 'scenarioBest', timeline: 'timelineBest', sprint: 'sprintBest', diagram: 'diagramBest', mixed: 'mixedBest', boss: 'bossBest' };
+const BEST_KEY = { memory: 'gameBest', focus: 'focusBest', words: 'wordBest', label: 'labelBest', scenario: 'scenarioBest', timeline: 'timelineBest', sprint: 'sprintBest', diagram: 'diagramBest', mixed: 'mixedBest', boss: 'bossBest', tf: 'tfBest', typed: 'typedBest' };
 // Every lesson the learner has finished, across tracks, tagged with its track (for the Daily mixed bag and spaced review).
 async function completedLessons() {
   const ids = Object.keys(state.tracks || {}).filter(id => (state.tracks[id] || []).length);
@@ -267,6 +273,8 @@ async function playGame(name, onDone, inDaily, opts = {}) {
     if (kind === 'diagram') { const ids = arg && arg !== 'any' ? [arg] : TRACK_IDS; const ts = await Promise.all(ids.map(getTrack)); if (my === token) playDiagramLabel(app, ts.flatMap(t => t.lessons.map(l => ({ ...l, _track: t.id }))), finish, api); return; }
     if (kind === 'mixed') { const ls = await completedLessons(); if (my === token) playMixed(app, mixedPlan(ls, 8), finish, api); return; }
     if (kind === 'boss') { const [t, { sets }] = await Promise.all([getTrack(arg || 'space'), getJson('../content/timelines.json')]); if (my === token) playBoss(app, t, bossPlan(t, sets), finish, api); return; }
+    if (kind === 'tf') { const ls = !arg || arg === 'mine' ? await completedLessons() : (await getTrack(arg)).lessons.map(l => ({ ...l, _track: arg })); if (my === token) playTrueFalse(app, tfRound(ls, 40), finish, api); return; }
+    if (kind === 'typed') { const [g, w] = await Promise.all([getJson('../content/glossary.json'), next() >= 2 ? wordsUpTo(next(), 15) : []]); if (my === token) playTyped(app, typedRound([...g.map(e => ({ term: e.term, def: e.def, source: `Key term · ${trackLabel(e.track)}` })), ...w.map(x => ({ term: x.term, def: x.definition, source: 'Daily word' }))]), finish, api); return; }
     if (kind === 'label') return playLabel(app, finish, api);
     if (kind === 'scenario') { const t = await getTrack(arg || 'space'); if (my === token) playScenario(app, t.lessons, finish, api); return; }
     (GAMES[kind] || GAMES.memory)(app, finish, api);

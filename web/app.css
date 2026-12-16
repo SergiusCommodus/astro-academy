@@ -410,3 +410,7 @@ button.danger:disabled { opacity: .5; }
 .gloss .gloss-row p { margin: var(--sp-1) 0 var(--sp-2); }
 button.sm { min-height: 0; padding: 6px 12px; font-size: var(--fs-sm); text-align: left; height: auto; }
 input[type="search"] { width: 100%; }
+.tf-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3); }
+.tf-row .opt { text-align: center; margin: 0; }
+.tf-answer { font-size: var(--fs-lg); margin: var(--sp-2) 0 var(--sp-3); }
+.feedback.ok { border-color: var(--free); }

@@ -26,6 +26,8 @@ export const BADGES = [
   { id: 'aura-finish', title: 'Aura complete', desc: 'Finish an Aura track.', icon: 'aura', have: auraDone, need: 1 },
   { id: 'boss-down', title: 'Boss down', desc: 'Defeat a track boss review.', icon: 'award', have: bossesDown, need: 1 },
   { id: 'recall-5', title: 'It stuck', desc: 'Master 5 questions through spaced review.', icon: 'refresh', have: s => s.mastered || 0, need: 5 },
+  { id: 'quick-judge', title: 'Quick judgment', desc: 'Score 150 in a True or false round.', icon: 'check', have: s => s.tfBest || 0, need: 150 },
+  { id: 'typist', title: 'Spelled out', desc: 'Score 12 in a Typed answers round.', icon: 'book', have: s => s.typedBest || 0, need: 12 },
   { id: 'game-trio', title: 'Brain gym', desc: 'Play 3 different games.', icon: 'game', have: s => count(s.played), need: 3 },
 ];
 export const badgeProgress = (b, s) => { const have = Math.min(b.have(s), b.need); return { have, need: b.need, done: have >= b.need }; };
