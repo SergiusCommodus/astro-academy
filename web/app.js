@@ -485,7 +485,7 @@ function run(day, i, answers) {
   if (step === 'drill') body = `<h2>${esc(day.drill.title)}</h2><p>${esc(day.drill.instructions)}</p><p class="muted">${day.drill.seconds} seconds</p><p><strong>Rate yourself (1 low, 3 high)</strong></p>` +
     ['clarity', 'pace', 'no fillers'].map(k => `<label>${k} <select data-r="${k}" aria-label="${k}"><option>1</option><option>2</option><option selected>3</option></select></label>`).join('');
   const quiz = step === 'concept' || step === 'business';
-  if (quiz) { const c = day[step]; body = `<h2>${esc(c.title)}</h2><p>${esc(c.explanation)}</p><p><strong>${esc(c.check.question)}</strong></p><div>${c.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`; }
+  if (quiz) { const c = day[step]; body = `<h2>${esc(c.title)}</h2><p>${esc(c.explanation)}</p>${c.fact ? `<div class="learn-block why"><div class="step">Did you know</div><p>${esc(c.fact)}</p></div>` : ''}<p><strong>${esc(c.check.question)}</strong></p><div>${c.check.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`; }
   if (step === 'combined') body = `<h2>${esc(day.combined.title)}</h2><p>${esc(day.combined.instructions)}</p>`;
   show(`${barHtml(pct, barFrom('daily', pct))}<div class="card"><div class="step">Day ${day.day}: ${esc(day.theme)} · ${STEP_LABEL[step]}</div>${body}${quiz ? '' : `<button id="step-next">Done, next ${icon('arrow', 'sm')}</button>`}</div>`);
   const nx = document.getElementById('step-next');

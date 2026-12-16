@@ -17,6 +17,7 @@
     "subject": "math",
     "title": "Negative numbers",
     "explanation": "Negative numbers sit below zero. -3 + 5 = 2: start at -3 and move 5 up.",
+    "fact": "Winter weather shows negative numbers: going from -3 degrees to 5 degrees is a rise of 8 degrees.",
     "check": {
       "question": "-4 + 6 = ?",
       "options": [
@@ -31,6 +32,7 @@
     "kind": "business",
     "title": "Pricing",
     "explanation": "Price = cost plus the value customers see. Too cheap can signal low quality.",
+    "fact": "Shoppers often judge quality by price when they cannot judge it directly, so a very low price can raise doubt.",
     "check": {
       "question": "Price should reflect...",
       "options": [

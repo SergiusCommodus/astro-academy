@@ -17,6 +17,7 @@
     "subject": "science",
     "title": "Energy",
     "explanation": "Energy changes form but is not created or destroyed. A rolling ball turns stored energy into motion.",
+    "fact": "A roller coaster's first hill is the tallest because the energy stored in that height powers the rest of the ride.",
     "check": {
       "question": "Energy can be...",
       "options": [
@@ -31,6 +32,7 @@
     "kind": "business",
     "title": "Competitors",
     "explanation": "Know what else solves your customer's problem, including doing nothing.",
+    "fact": "Many businesses lose customers not to a rival but to people deciding to do nothing, which is why doing nothing counts as a competitor.",
     "check": {
       "question": "Competitor of a taxi app?",
       "options": [

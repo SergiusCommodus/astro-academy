@@ -17,6 +17,7 @@
     "subject": "science",
     "title": "Gravity and orbits",
     "explanation": "An orbit is continuous falling: a satellite moves sideways fast enough that it keeps missing the Earth.",
+    "fact": "Astronauts on the space station feel weightless because they are in free fall, not because gravity is gone. It is still about 90 percent as strong there.",
     "check": {
       "question": "Why does a satellite stay in orbit?",
       "options": [
@@ -31,6 +32,7 @@
     "kind": "ai",
     "title": "What is a prompt",
     "explanation": "A prompt is the instruction you give an AI model. Clear context and a specific goal give better answers.",
+    "fact": "Naming who the answer is for and the format you want, such as three bullets, often helps more than making a prompt longer.",
     "check": {
       "question": "What makes a prompt better?",
       "options": [

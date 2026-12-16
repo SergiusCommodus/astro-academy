@@ -17,6 +17,7 @@
     "subject": "science",
     "title": "Scientific method",
     "explanation": "Ask a question, form a hypothesis, test it, then compare the result to the hypothesis.",
+    "fact": "A good hypothesis can be proven wrong by a test. If no result could disprove it, it is not yet scientific.",
     "check": {
       "question": "What comes after a hypothesis?",
       "options": [
@@ -31,6 +32,7 @@
     "kind": "ai",
     "title": "Checking AI work",
     "explanation": "Ask AI for its sources, then check them yourself. A confident tone is not proof.",
+    "fact": "Checking a claim against a second, independent source catches most invented facts.",
     "check": {
       "question": "How to check an AI claim?",
       "options": [

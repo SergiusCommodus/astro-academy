@@ -17,6 +17,7 @@
     "subject": "science",
     "title": "Why the Moon has phases",
     "explanation": "The Moon is always half lit by the Sun. Phases depend on how much of the lit half we see from Earth.",
+    "fact": "The same side of the Moon always faces Earth, because the Moon takes about as long to spin once as to orbit Earth once.",
     "check": {
       "question": "What causes Moon phases?",
       "options": [
@@ -31,6 +32,7 @@
     "kind": "ai",
     "title": "AI can be wrong",
     "explanation": "AI models can state false things confidently. Always verify important facts from a second source.",
+    "fact": "AI models predict likely words, so they can write a smooth, confident answer that is wrong, which is why a second source matters.",
     "check": {
       "question": "What should you do with an important AI answer?",
       "options": [

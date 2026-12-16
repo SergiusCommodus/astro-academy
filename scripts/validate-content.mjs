@@ -126,3 +126,14 @@ for (const d of rd(tdir, { withFileTypes: true }).filter(e => e.isDirectory())) 
 }
 if (lbad) process.exit(1);
 console.log('check questions: no length bias');
+
+// Phase 15: optional "Did you know" facts on daily concepts/businesses must be short plain sentences with no dashes.
+for (const f of files) {
+  const d = JSON.parse(rf(new URL(f, dir), 'utf8'));
+  for (const k of ['concept', 'business']) {
+    const v = d[k]?.fact;
+    if (v === undefined) continue;
+    if (typeof v !== 'string' || v.length < 40 || v.length > 220 || /[\u2013\u2014]/.test(v)) { console.error(`${f}: ${k}.fact must be 40 to 220 characters, no em or en dashes`); process.exit(1); }
+  }
+}
+console.log('daily facts ok');

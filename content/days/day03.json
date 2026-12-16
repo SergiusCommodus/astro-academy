@@ -17,6 +17,7 @@
     "subject": "math",
     "title": "Averages",
     "explanation": "The mean is the sum divided by the count. The mean of 2, 4, 9 is 15/3 = 5.",
+    "fact": "One extreme value can pull the mean: if four people earn 40 and one earns 400, the mean is 112 even though most earn 40.",
     "check": {
       "question": "Mean of 3, 5, 10?",
       "options": [
@@ -31,6 +32,7 @@
     "kind": "business",
     "title": "Customer feedback",
     "explanation": "Feedback is data. Ask what problem they had, not whether they liked your idea.",
+    "fact": "Asking what someone did the last time they had the problem gets more honest answers than asking if they would buy.",
     "check": {
       "question": "Which question gets better feedback?",
       "options": [

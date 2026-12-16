@@ -17,6 +17,7 @@
     "subject": "math",
     "title": "Percentages",
     "explanation": "A percentage is a part out of 100. 25% of 80 is 0.25 x 80 = 20.",
+    "fact": "The word percent comes from the Latin per centum, meaning by the hundred, so a 20% discount on 50 dollars takes off 10.",
     "check": {
       "question": "What is 10% of 250?",
       "options": [
@@ -31,6 +32,7 @@
     "kind": "business",
     "title": "Value proposition",
     "explanation": "A value proposition says who you help, with what, and why you are better than the alternative.",
+    "fact": "A good test: if a stranger can repeat your value proposition after hearing it once, it is clear enough.",
     "check": {
       "question": "Which is a value proposition?",
       "options": [

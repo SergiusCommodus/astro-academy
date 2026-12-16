@@ -17,6 +17,7 @@
     "subject": "math",
     "title": "Ratios",
     "explanation": "A ratio compares amounts. 2:3 means 2 parts to 3 parts; in 10 items that is 4 and 6.",
+    "fact": "Recipes are ratios: doubling every ingredient keeps the taste because the ratios between them stay the same.",
     "check": {
       "question": "Split 20 in ratio 1:3.",
       "options": [
@@ -31,6 +32,7 @@
     "kind": "business",
     "title": "Budgeting basics",
     "explanation": "Budget = income minus planned spending. Pay yourself first by saving before spending.",
+    "fact": "A common rule of thumb is to save 10 to 20 percent of income, but the right amount depends on your situation.",
     "check": {
       "question": "If income is 100 and you save 20%, how much is left to spend?",
       "options": [

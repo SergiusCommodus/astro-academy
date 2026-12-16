@@ -17,6 +17,7 @@
     "subject": "math",
     "title": "Arithmetic sequences",
     "explanation": "An arithmetic sequence adds the same step each time. In 5, 8, 11, 14 the step is 3, so the 10th term is 5 + 9 x 3 = 32.",
+    "fact": "According to the story, young Carl Gauss summed 1 to 100 by pairing 1 with 100, 2 with 99 and so on, making 50 pairs of 101, which is 5050.",
     "check": {
       "question": "What is the next term in 2, 6, 10, 14?",
       "options": [
@@ -31,6 +32,7 @@
     "kind": "business",
     "title": "Clear expectations",
     "explanation": "A team works better when each person knows what done looks like, by when, and who decides. Vague asks like handle it soon cause rework and quiet frustration.",
+    "fact": "A task with one owner, a deadline and a clear finish line is far more likely to get done than a shared someone-should task.",
     "check": {
       "question": "Which request sets a clear expectation?",
       "options": [
