@@ -3,7 +3,7 @@
     {
       "id": "customer-segmentation",
       "title": "Customer segmentation",
-      "body": "Segmentation splits customers into groups that share needs or behaviour, such as age, location, usage or budget. Treating everyone alike leads to messages and products that fit nobody well. A good segment is measurable, reachable and large enough to serve profitably. Teams then choose which segments to target first.",
+      "body": "Segmentation splits customers into groups that share needs or behavior, such as age, location, usage or budget. Treating everyone alike leads to messages and products that fit nobody well. A good segment is measurable, reachable and large enough to serve profitably. Teams then choose which segments to target first.",
       "check": {
         "question": "A cafe sees students buying cheap drinks in the morning and office workers buying premium drinks at lunch. What is this an example of?",
         "options": [
@@ -27,10 +27,10 @@
           ]
         },
         {
-          "point": "Groups share needs or behaviour",
+          "point": "Groups share needs or behavior",
           "any": [
             "need",
-            "behaviour",
+            "behavior",
             "behavior",
             "similar",
             "share"
@@ -374,7 +374,7 @@
         ],
         "answer": 2
       },
-      "why": "A/B tests replace opinions with evidence, so a team can learn what actually changes customer behaviour before rolling a change out to everyone.",
+      "why": "A/B tests replace opinions with evidence, so a team can learn what actually changes customer behavior before rolling a change out to everyone.",
       "example": "Version A is shown to 2,000 visitors and 100 buy, a 5% rate. Version B is shown to 2,000 visitors and 130 buy, a 6.5% rate. The lift is 1.5 points, or 1.5 / 5 = 30% relative, which is 30 extra sales per 2,000 visitors.",
       "explain": "Explain how an A/B test works and why random groups and enough people matter.",
       "rubric": [
@@ -853,7 +853,7 @@
     {
       "id": "giving-feedback",
       "title": "Giving feedback",
-      "body": "Useful feedback is specific, timely and about behaviour rather than character. A simple structure describes the situation, the behaviour you saw and its impact, then agrees on what to do next. Saying that a report missed the deadline and the client waited two days works better than saying someone is careless. Give praise and correction regularly, give criticism in private, and ask for the other person's view. Feedback is meant to help someone improve, not to win.",
+      "body": "Useful feedback is specific, timely and about behavior rather than character. A simple structure describes the situation, the behavior you saw and its impact, then agrees on what to do next. Saying that a report missed the deadline and the client waited two days works better than saying someone is careless. Give praise and correction regularly, give criticism in private, and ask for the other person's view. Feedback is meant to help someone improve, not to win.",
       "check": {
         "question": "Which is the better piece of feedback?",
         "options": [
@@ -865,7 +865,7 @@
       },
       "why": "Specific, respectful feedback helps people fix problems and repeat strengths, while vague or personal comments create defensiveness and teach them nothing.",
       "example": "A manager says: in Monday's review, your demo ran 12 minutes over its 15-minute slot, so it took 27 minutes. As a result, two teams lost 20 minutes of their time together. Can we agree on a 15-minute limit with a timer next week?",
-      "explain": "Explain the situation, behaviour and impact structure and why it works better than judging a person.",
+      "explain": "Explain the situation, behavior and impact structure and why it works better than judging a person.",
       "rubric": [
         {
           "point": "Be specific, not vague",
@@ -877,9 +877,9 @@
           ]
         },
         {
-          "point": "Describe behaviour, not character",
+          "point": "Describe behavior, not character",
           "any": [
-            "behaviour",
+            "behavior",
             "behavior",
             "action",
             "character",
@@ -887,7 +887,7 @@
           ]
         },
         {
-          "point": "Situation, behaviour, impact structure",
+          "point": "Situation, behavior, impact structure",
           "any": [
             "situation",
             "impact",
@@ -910,7 +910,7 @@
         "type": "flow",
         "steps": [
           "Situation",
-          "Behaviour",
+          "Behavior",
           "Impact",
           "Next step"
         ],

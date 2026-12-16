@@ -141,7 +141,7 @@
         "answer": 2
       },
       "why": "Highlighting overdue items automatically means you spot late work at a glance instead of reading every row each morning.",
-      "example": "A task list has due dates in D2:D20. Select A2:E20, choose New Rule, Use a formula, enter =$D2<TODAY(), and pick a light red fill. A task due last Friday turns red across all five columns, while a task due next week stays plain. A second rule, =$E2=\"Done\" with grey text, fades finished work.",
+      "example": "A task list has due dates in D2:D20. Select A2:E20, choose New Rule, Use a formula, enter =$D2<TODAY(), and pick a light red fill. A task due last Friday turns red across all five columns, while a task due next week stays plain. A second rule, =$E2=\"Done\" with gray text, fades finished work.",
       "explain": "Explain how you would highlight a whole row when its due date has passed, and why the dollar sign matters.",
       "rubric": [
         {
