@@ -129,3 +129,16 @@ bottom. Do not stop for George's input on anything in Phase 15.
 The standing no-push order from Dec 13 2026 23:01 is still in effect and is
 not lifted by this order: commit locally only, no GitHub push, no pull
 request, no Actions trigger. Stop before any push and wait for George.
+
+## Current order, Dec 16 2026 00:34, from George directly
+George wants a large, 48 hour scoped backlog so the lane has real work
+queued and does not stop early. Work Phase 16 in ops/QUEUE.md top to
+bottom. Parallelize independent work, but do not rush the judgment items
+(the real personal read-through, accessibility, performance, responsive
+widths) just to finish fast. If the list is genuinely exhausted before 48
+hours, say so plainly in STATUS.md rather than inventing busywork. Do not
+stop for George's input on anything in Phase 16.
+
+The standing no-push order from Dec 13 2026 23:01 is still in effect and is
+not lifted by this order: commit locally only, no GitHub push, no pull
+request, no Actions trigger. Stop before any push and wait for George.
