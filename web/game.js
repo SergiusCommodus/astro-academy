@@ -37,7 +37,7 @@ const rrect = (ctx, x, y, w, h, r) => { ctx.beginPath(); ctx.roundRect(x, y, w, 
 
 export function playMemoryGame(container, onDone, api = {}) {
   initColors();
-  container.innerHTML = shell('Sequence memory', 'Watch the tiles, then repeat the order.');
+  container.innerHTML = shell('Sequence memory', 'Watch the tiles, then repeat the order. Tap the tiles, or press 1 to 4 (top left, top right, bottom left, bottom right).');
   const canvas = container.querySelector('#gc'), ctx = setupCanvas(canvas), msg = container.querySelector('#gmsg'), bn = container.querySelector('#gbanner'), stats = container.querySelector('#gstats');
   let state = newGame(), lit = -1, hover = -1, pressed = -1, locked = true, alive = true, over = false;
   const glow = [0, 0, 0, 0], press01 = [0, 0, 0, 0], fx = makeParticles();
@@ -65,15 +65,21 @@ export function playMemoryGame(container, onDone, api = {}) {
   canvas.addEventListener('pointermove', e => { hover = at(e); });
   canvas.addEventListener('pointerleave', () => { hover = -1; pressed = -1; });
   canvas.addEventListener('pointerup', () => { pressed = -1; });
-  canvas.addEventListener('pointerdown', e => {
-    const t = at(e);
-    if (locked || t < 0) return;
+  const tapTile = t => {
+    if (locked || t < 0 || !alive) return;
     lit = t; pressed = t; setTimeout(() => { lit = -1; }, 160);
     const { state: ns, result } = press(state, t); state = ns; hud();
     if (result === 'wrong') { locked = true; over = true; const rec = api.record ? api.record(score(state)) : null; msg.textContent = `Game over. ${score(state) === 0 ? 'You did not clear a level this time.' : `You cleared ${score(state)} ${score(state) === 1 ? 'level' : 'levels'}.`}${rec && rec.isNew && score(state) > 0 ? ' New best!' : ''}`; banner(bn, `Game over · ${score(state)}`); fx.burst(rects[t].x + 72, rects[t].y + 72, 14, [DANGER]); }
     if (result === 'next') { const r = rects[t]; fx.burst(r.x + r.w / 2, r.y + r.h / 2); banner(bn, `Level ${state.level - 1} cleared`); setTimeout(() => banner(bn, ''), 750); show(); }
-  });
-  container.querySelector('#gquit').onclick = () => { alive = false; stop(); fx.clear(); onDone(score(state)); };
+    setTimeout(() => { if (pressed === t) pressed = -1; }, 160);
+  };
+  canvas.addEventListener('pointerdown', e => tapTile(at(e)));
+  const keys = e => { if (e.ctrlKey || e.metaKey || e.altKey || !alive) return; if (/^[1-4]$/.test(e.key)) { e.preventDefault(); tapTile(+e.key - 1); } };
+  document.addEventListener('keydown', keys);
+  const unkey = () => document.removeEventListener('keydown', keys);
+  canvas.tabIndex = 0; canvas.setAttribute('role', 'application'); canvas.setAttribute('aria-label', 'Sequence memory board. Press 1 to 4 to tap a tile.');
+  container.querySelector('#gquit').onclick = () => { alive = false; unkey(); stop(); fx.clear(); onDone(score(state)); };
+  new MutationObserver((_, ob) => { if (!canvas.isConnected) { unkey(); ob.disconnect(); } }).observe(container, { childList: true, subtree: true });
   show();
   void over;
 }
@@ -81,7 +87,7 @@ export function playMemoryGame(container, onDone, api = {}) {
 // Focus Tap: a 3x3 grid. Cyan cell = tap fast, amber cell = leave it. 20 rounds.
 export function playFocusGame(container, onDone, api = {}) {
   initColors();
-  container.innerHTML = shell('Focus tap', 'Tap the cyan cell. Leave the amber cell alone.');
+  container.innerHTML = shell('Focus tap', 'Tap the cyan cell. Leave the amber cell alone. Keyboard: Enter starts, keys 1 to 9 tap the grid in reading order.');
   const canvas = container.querySelector('#gc'), ctx = setupCanvas(canvas), msg = container.querySelector('#gmsg'), bn = container.querySelector('#gbanner'), stats = container.querySelector('#gstats');
   let state = newFocus(), round = null, flash = null, hover = -1, pressed = -1, alive = true, tapped = false, timer = 0, started = false, roundAt = 0;
   const S = 93, G = 10; // cell size, gap: 3*93 + 4*10 = 319, fits the 320 canvas
@@ -137,13 +143,19 @@ export function playFocusGame(container, onDone, api = {}) {
   canvas.addEventListener('pointermove', e => { hover = at(e); });
   canvas.addEventListener('pointerleave', () => { hover = -1; pressed = -1; });
   canvas.addEventListener('pointerup', () => { pressed = -1; });
-  canvas.addEventListener('pointerdown', e => {
-    const i = at(e);
+  const tapCell = i => {
+    if (!alive) return;
     if (!started) { started = true; banner(bn, ''); hud(); nextRound(); return; }
-    if (i < 0) return; pressed = i;
+    if (i < 0) return; pressed = i; setTimeout(() => { if (pressed === i) pressed = -1; }, 140);
     if (round && i === round.cell && !tapped) { tapped = true; resolve(true); }
-  });
-  container.querySelector('#gquit').onclick = () => { alive = false; clearTimeout(timer); stop(); fx.clear(); onDone(focusScore(state)); };
+  };
+  canvas.addEventListener('pointerdown', e => tapCell(at(e)));
+  const keys = e => { if (e.ctrlKey || e.metaKey || e.altKey || !alive) return; if (/^[1-9]$/.test(e.key)) { e.preventDefault(); tapCell(+e.key - 1); } else if ((e.key === 'Enter' || e.key === ' ') && !started && document.activeElement?.tagName !== 'BUTTON') { e.preventDefault(); tapCell(-1); } };
+  document.addEventListener('keydown', keys);
+  const unkey = () => document.removeEventListener('keydown', keys);
+  canvas.tabIndex = 0; canvas.setAttribute('role', 'application'); canvas.setAttribute('aria-label', 'Focus tap board. Press Enter to start, then 1 to 9 to tap a cell.');
+  new MutationObserver((_, ob) => { if (!canvas.isConnected) { unkey(); ob.disconnect(); } }).observe(container, { childList: true, subtree: true });
+  container.querySelector('#gquit').onclick = () => { alive = false; unkey(); clearTimeout(timer); stop(); fx.clear(); onDone(focusScore(state)); };
   banner(bn, 'Tap to start'); hud();
 }
 export const GAMES = { memory: playMemoryGame, focus: playFocusGame };

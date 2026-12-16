@@ -10,7 +10,7 @@ const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" fill="var(--muted)" font
 export const orbit = () => wrap(`<circle cx="150" cy="90" r="16" fill="var(--amber)"/>
   ${[[34, 'var(--cyan)', 6, 's1'], [56, 'var(--free)', 8, 's2'], [78, 'var(--logo-ring-mid)', 11, 's3']].map(([r, c, pr, k]) => `<circle cx="150" cy="90" r="${r}" fill="none" stroke="var(--line2)" stroke-dasharray="2 4"/><g class="dg-spin ${k}"><circle cx="${150 + r}" cy="90" r="${pr / 2 + 2}" fill="${c}"/></g>`).join('')}`, 'Planets orbit the Sun; closer planets move faster');
 
-export const moon = () => wrap(`<circle cx="150" cy="90" r="18" fill="var(--violet)"/>${T(150, 94, 'Earth', 'fill="var(--ink)"')}
+export const moon = () => wrap(`<circle cx="150" cy="90" r="18" fill="var(--violet-deep)"/>${T(150, 94, 'Earth', 'fill="var(--ink)"')}
   <circle cx="150" cy="90" r="58" fill="none" stroke="var(--line2)" stroke-dasharray="2 4"/>
   <g class="dg-spin s3"><circle cx="208" cy="90" r="9" fill="var(--ink)"/><path d="M208 81a9 9 0 0 0 0 18z" fill="var(--line2)"/></g>
   <path d="M10 70h40M10 90h40M10 110h40" stroke="var(--amber)" stroke-width="2"/>${T(30, 56, 'Sunlight')}`, 'Half the Moon is always lit; phases come from our viewing angle');
@@ -52,7 +52,7 @@ export const compound = () => {
     <path d="M30 ${150 - (1000 / mx) * 120} L270 ${150 - (1000 / mx) * 120}" stroke="var(--dim)" stroke-dasharray="4 4"/>
     ${T(30, 168, 'Year 0')}${T(270, 168, 'Year 30')}${T(240, 40, '$7,612', 'fill="var(--free)" font-weight="700"')}${T(205, 126, 'dashed line: $1,000 start')}`, '$1,000 growing at 7 percent a year for 30 years becomes about $7,612');
 };
-export const budget = () => wrap(`${[['Needs 50%', 50, 'var(--violet-deep)'], ['Wants 30%', 30, 'var(--cyan)'], ['Savings 20%', 20, 'var(--free)']].map(([l, p, c], i, a) => { const x = 20 + a.slice(0, i).reduce((s, q) => s + q[1], 0) * 2.6; return `<g class="dg-grow" style="--i:${i}"><rect x="${x}" y="60" width="${p * 2.6}" height="50" fill="${c}"/><text x="${x + p * 1.3}" y="90" fill="var(--bg)" font-size="11" font-weight="700" text-anchor="middle">${l}</text></g>`; }).join('')}${T(150, 140, 'Of after-tax income')}`, '50/30/20 budget split of after-tax income');
+export const budget = () => wrap(`${[['Needs 50%', 50, 'var(--violet-deep)'], ['Wants 30%', 30, 'var(--cyan)'], ['Savings 20%', 20, 'var(--free)']].map(([l, p, c], i, a) => { const x = 20 + a.slice(0, i).reduce((s, q) => s + q[1], 0) * 2.6; return `<g class="dg-grow" style="--i:${i}"><rect x="${x}" y="60" width="${p * 2.6}" height="50" fill="${c}"/><text x="${x + p * 1.3}" y="83" fill="${c.includes('violet') ? 'var(--ink)' : 'var(--bg)'}" font-size="11" font-weight="700" text-anchor="middle"><tspan x="${x + p * 1.3}">${l.split(' ')[0]}</tspan><tspan x="${x + p * 1.3}" dy="14">${l.split(' ')[1]}</tspan></text></g>`; }).join('')}${T(150, 140, 'Of after-tax income')}`, '50/30/20 budget split of after-tax income');
 export const inflation = () => wrap(`<g class="dg-grow" style="--i:0"><rect x="60" y="30" width="60" height="100" fill="var(--accent)"/></g><g class="dg-grow" style="--i:1"><rect x="180" y="${130 - 74.4}" width="60" height="74.4" fill="var(--amber)"/></g>
   ${T(90, 146, 'Today: $100')}${T(210, 146, 'In 10 years at 3%: buys about $74')}${T(150, 16, 'Same $100, less buying power')}`, 'Inflation shrinks what $100 can buy: about $74 of today\'s purchasing power after 10 years at 3 percent');
 export const breakEven = () => wrap(`<path d="M30 150H270M30 30V150" stroke="var(--line2)"/>
