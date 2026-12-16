@@ -8,7 +8,7 @@ const loadColors = () => {
   C = { start: token('--logo-ring-start'), mid: token('--logo-ring-mid'), end: token('--logo-ring-end'), free: token('--free'), amber: token('--amber'), accent: token('--accent'), ink: token('--ink') };
   PALETTE = [C.start, C.mid, C.end, C.free, C.amber, C.accent, C.ink]; RING = [C.start, C.mid, C.end];
 };
-const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+import { reduced } from './motion.js';
 const rnd = (a, b) => a + Math.random() * (b - a);
 const easeOut = t => 1 - Math.pow(1 - Math.min(1, Math.max(0, t)), 3);
 const easeOutExpo = t => (t >= 1 ? 1 : 1 - Math.pow(2, -10 * t));

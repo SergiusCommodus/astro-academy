@@ -1,7 +1,8 @@
 // Shared game UI: end-of-game result panel with an animated score ring. DOM based, brand tokens only.
 import { celebrate } from './celebrate.js';
 export const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-export const REDUCED = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+import { reduced } from './motion.js';
+export const REDUCED = reduced;
 export function scoreRing(score, max) {
   const R = 54, C = +(2 * Math.PI * R).toFixed(2), off = +(C * (1 - (max ? Math.min(1, score / max) : 0))).toFixed(2);
   return `<svg class="score-ring" viewBox="0 0 140 140" role="img" aria-label="${score} of ${max}"><defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--logo-ring-start)"/><stop offset=".5" stop-color="var(--logo-ring-mid)"/><stop offset="1" stop-color="var(--logo-ring-end)"/></linearGradient></defs><circle class="track" cx="70" cy="70" r="${R}" fill="none" stroke-width="10"/><circle class="arc" cx="70" cy="70" r="${R}" fill="none" stroke-width="10" style="--full:${C};--off:${off}"/><text x="70" y="77" text-anchor="middle" font-size="30">${score}</text><text x="70" y="97" text-anchor="middle" font-size="12" style="fill:var(--muted);font-weight:400">of ${max}</text></svg>`;

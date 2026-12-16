@@ -14,6 +14,9 @@ import { BADGES, badgeProgress, evaluate, isStreakMilestone, lessonCount } from 
 import { recordMiss, recordExplainPass, recordReviewResult, dueCount, queuedCount, nextDue, sessionKeys, splitKey, whenLabel, itemKey } from '../src/spaced.mjs';
 import { bossPlan, mixedPlan, bossPassed, checkQuestion } from '../src/games/finale.mjs';
 import { playBoss, playMixed } from './finale.js';
+import { reduced, applyMotion } from './motion.js';
+import { howScreen, settingsScreen } from './info.js';
+import { glossaryScreen, lessonReadScreen } from './glossary.js';
 
 const app = document.getElementById('app');
 const STEPS = ['word', 'drill', 'concept', 'business', 'game', 'combined'];
@@ -22,14 +25,13 @@ const NUM_DAYS = 90;
 const TRACK_IDS = ['space', 'us-history', 'business', 'anatomy', 'finance', 'field-pt', 'field-dentistry', 'field-medicine', 'field-accounting', 'field-business-ops', 'field-gov-defense', 'field-general-office'];
 const AURA_IDS = ['aura-styling', 'aura-fitness', 'aura-presence'];
 const NAV = [['home', 'Home', 'home'], ['daily', 'Daily', 'daily'], ['tracks', 'Tracks', 'tracks'], ['games', 'Games', 'game'], ['aura', 'Aura', 'aura']];
-const NAV_OF = { track: 'tracks', game: 'games', badges: 'home', recall: 'home' };
+const NAV_OF = { track: 'tracks', game: 'games', badges: 'home', recall: 'home', how: 'home', settings: 'home', glossary: 'tracks' };
 
 let state = load(localStorage);
 let token = 0; // bumps on every navigation so a slow fetch can never paint over a newer screen
 const next = () => Math.min((state.completed || []).length + 1, NUM_DAYS);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const setState = patch => { state = { ...state, ...patch }; save(localStorage, state); refreshDue(); };
-const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const safe = fn => { try { fn(); } catch { /* animation is optional, never block the app */ } };
 
 async function getJson(path) {
@@ -43,6 +45,11 @@ const getTrack = id => {
   if (!trackCache.has(id)) trackCache.set(id, getJson(`../content/tracks/${id}/track.json`).catch(e => { trackCache.delete(id); throw e; }));
   return trackCache.get(id);
 };
+
+// List screens (tracks, Aura) only need titles and lesson ids, so they read one small manifest instead of every full track.
+let indexPromise = null;
+const getIndex = () => (indexPromise = indexPromise || getJson('../content/index.json').catch(e => { indexPromise = null; throw e; }));
+const indexTracks = async ids => { const all = await getIndex(); return ids.map(id => all.find(t => t.id === id)).filter(Boolean); };
 
 // ---- chrome: streak chip and nav
 let lastStreak = null;
@@ -116,9 +123,13 @@ async function go(view, arg) {
   try {
     if (view === 'home') return home();
     if (view === 'badges') return badgesScreen();
+    if (view === 'how') return howScreen({ show });
+    if (view === 'settings') return settingsScreen({ show, getState: () => state, setState, go });
     if (view === 'game') return playGame(arg || 'memory', () => go('games'), false);
     loading();
     if (view === 'recall') return await recall(my);
+    if (view === 'glossary') return await glossaryScreen({ show, getJson, getIndex, go, my, token: () => token });
+    if (view === 'lesson') { const [tid, lid] = String(arg).split('/'), t = await getTrack(tid); if (my !== token) return; const l = t.lessons.find(x => x.id === lid); if (!l) return errorState(retry, 'that lesson'); return lessonReadScreen({ show, t, l, done: (state.tracks?.[tid] || []).includes(lid), diagram: safeStr(() => diagramFor(t.id, l.id, l)), go }); }
     let html;
     if (view === 'daily') return await daily(my);
     if (view === 'tracks') html = await tracks();
@@ -141,7 +152,7 @@ function weekStrip() {
 }
 const badgeIcon = (b, cls = '') => `<span class="badge-ico ${cls}">${icon(b.icon)}</span>`;
 const HOW = [['book', 'Learn it', 'Each lesson teaches first: a plain explanation, a picture and a worked example.'], ['check', 'Check it', 'A short question locks it in. Miss one and it comes back after 1, 3 and 7 days.'], ['flame', 'Come back', 'A few minutes a day builds a streak, badges and real certificates.']];
-const howCard = () => `<div class="card"><div class="step">How it works</div><div class="how">${HOW.map(([ic, h, p]) => `<div class="how-row"><span class="badge-ico">${icon(ic)}</span><div><strong>${h}</strong><small class="blk muted">${p}</small></div></div>`).join('')}</div></div>`;
+const howCard = () => `<div class="card"><div class="step">How it works</div><div class="how">${HOW.map(([ic, h, p]) => `<div class="how-row"><span class="badge-ico">${icon(ic)}</span><div><strong>${h}</strong><small class="blk muted">${p}</small></div></div>`).join('')}</div><button class="ghost" data-go="how">Learn more</button></div>`;
 function reviewCard() {
   const due = dueCount(state), queued = queuedCount(state), won = state.mastered || 0, nd = nextDue(state);
   if (!queued && !won) return `<div class="card"><div class="step">Spaced review</div><p class="muted">Questions you miss and weak explanations come back here after 1, 3 and 7 days, so they stick. Nothing waiting yet.</p></div>`;
@@ -160,7 +171,8 @@ function home() {
     ${fresh ? '' : `<div class="card"><div class="step">Your progress</div><div class="tiles"><div class="tile"><b>${n}</b><span>Streak</span></div><div class="tile"><b>${done}</b><span>Sessions</span></div><div class="tile"><b>${lessonCount(state)}</b><span>Lessons</span></div></div>${weekStrip()}</div>`}
     <div class="card"><div class="step">Badges · ${earned.length} of ${BADGES.length}</div>${earned.length ? `<div class="shelf">${earned.slice(0, 8).map(b => `<span title="${esc(b.title)}">${badgeIcon(b)}</span>`).join('')}</div>` : '<p class="muted">Finish a session or a lesson to earn your first badge.</p>'}
     ${next ? `<p class="muted">Next: <strong class="ink">${esc(next.b.title)}</strong> · ${next.p.have} of ${next.p.need}</p>${barHtml((next.p.have / next.p.need) * 100, 0, 'mini')}` : '<p class="muted">Every badge earned. Legend.</p>'}
-    <button class="ghost" data-go="badges">See all badges</button></div>`);
+    <button class="ghost" data-go="badges">See all badges</button></div>
+    <div class="card"><div class="step">Help</div><div class="row"><button class="ghost" data-go="how">How this works</button><button class="ghost" data-go="glossary">Glossary</button><button class="ghost" data-go="settings">Settings</button></div></div>`);
   app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { setState({ mode: b.dataset.mode }); go(b.dataset.mode === 'habit' ? 'daily' : 'tracks'); });
 }
 function badgesScreen() {
@@ -197,7 +209,7 @@ async function daily(my) {
 const trackCard = (t, p, extra = '') => `<button class="opt ${extra}" data-t="${t.id}"><strong>${esc(t.title)}</strong> <span class="muted">${p.done}/${p.total}${p.complete ? ' · complete' : ''}</span><span class="meta">${esc(t.description)}</span>${barHtml(p.total ? (p.done / p.total) * 100 : 0, 0, 'mini')}</button>`;
 
 async function tracks() {
-  const ts = await Promise.all(TRACK_IDS.map(getTrack));
+  const ts = await indexTracks(TRACK_IDS);
   if (!ts.length) return empty('No tracks yet', 'New tracks are on the way.');
   const group = seg => ts.filter(t => t.segment === seg).map(t => trackCard(t, trackProgress(state, t))).join('');
   return `<div class="step">Knowledge tracks</div>${group('knowledge')}<div class="step">Field tracks ${icon('award', 'sm')} certificate at the end</div>${group('field')}`;
@@ -450,7 +462,7 @@ function checkScreen(t, l, p) {
 
 async function aura(my, justUnlocked) {
   if (state.aura) {
-    const ts = await Promise.all(AURA_IDS.map(getTrack));
+    const ts = await indexTracks(AURA_IDS);
     if (my !== token) return;
     show(`${justUnlocked ? `<div class="card hero aura-hero"><div class="aura-glow reveal"><span>${icon('aura')}</span></div><h2>Welcome to Aura</h2><p class="muted">Styling, fitness and presence, unlocked.</p></div>` : '<div class="step">Aura</div>'}${ts.map(t => trackCard(t, trackProgress(state, t), justUnlocked ? 'unlocked' : '')).join('')}`);
     app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => go('track', b.dataset.t));
@@ -512,6 +524,8 @@ function done(day, answers) {
   setTimeout(() => safe(() => { const r = flame.getBoundingClientRect(); if (milestone) celebrate('streak', { from: { x: r.left + r.width / 2, y: r.top + r.height / 2 } }); else if (score === 2) celebrate('badge', { at: { x: r.left + r.width / 2, y: r.top + r.height / 2 } }); }), 500);
 }
 
+applyMotion(!!state.calm);
+const gear = document.getElementById('gear'); if (gear) { gear.innerHTML = icon('gear'); gear.onclick = () => go('settings'); }
 document.getElementById('due')?.addEventListener('click', () => go('recall'));
 { const r0 = evaluate(state); if (r0.fresh.length) { state = r0.state; save(localStorage, state); } } // existing progress earns its badges silently
 go(state.mode ? (state.mode === 'habit' ? 'daily' : 'tracks') : 'home');

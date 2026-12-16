@@ -218,6 +218,8 @@ canvas { display: block; max-width: 100%; height: auto; border-radius: var(--rad
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+/* Calm mode (Settings): the same calm as the OS setting, chosen inside the app. */
+:root[data-motion="calm"] *, :root[data-motion="calm"] *::before, :root[data-motion="calm"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 
 /* Phones */
 @media (max-width: 480px) {
@@ -391,3 +393,20 @@ button.opt.bad::after { background-color: var(--danger); background-image: url("
 
 .row.between { justify-content: space-between; } .row.center { justify-content: center; }
 .static { cursor: default; } .mt { margin-top: var(--sp-2); } .blk { display: block; } .ok-text { color: var(--free); } .ink { color: var(--ink); }
+
+/* Phase 16: settings, how it works, glossary */
+.iconbtn { display: inline-grid; place-items: center; width: 36px; height: 36px; min-height: 0; padding: 0; border-radius: var(--radius-pill); background: var(--surface); border: 1px solid var(--line2); color: var(--ink); box-shadow: none; }
+.iconbtn:hover:not(:disabled) { border-color: var(--accent); background: var(--surface2); box-shadow: none; }
+.iconbtn .ico { width: 18px; height: 18px; }
+.switch { display: flex; gap: var(--sp-3); align-items: flex-start; cursor: pointer; }
+.switch input { width: 22px; height: 22px; min-height: 0; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.err-text { color: var(--danger); }
+button.danger { background: transparent; border-color: var(--danger); color: var(--danger); box-shadow: none; }
+button.danger:hover:not(:disabled) { background: rgba(255,138,115,.12); box-shadow: none; }
+button.danger:disabled { opacity: .5; }
+.danger-zone { border-color: rgba(255,138,115,.35); }
+.gloss .gloss-row { padding: var(--sp-3) 0; border-top: 1px solid var(--line); }
+.gloss .gloss-row:first-child { border-top: 0; padding-top: 0; }
+.gloss .gloss-row p { margin: var(--sp-1) 0 var(--sp-2); }
+button.sm { min-height: 0; padding: 6px 12px; font-size: var(--fs-sm); text-align: left; height: auto; }
+input[type="search"] { width: 100%; }

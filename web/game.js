@@ -5,7 +5,7 @@ import { newGame, press, score } from '../src/games/memory.mjs';
 import { newFocus, makeRound, judge, focusScore, focusMax, CELLS } from '../src/games/focus.mjs';
 import { gameShell } from './game-ui.js';
 import { token } from './tokens.js';
-const REDUCED = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+import { reduced as REDUCED } from './motion.js';
 // Brand colors come from the CSS tokens (read once when a game starts, see initColors).
 let COLORS = [], INK, SURFACE2, LINE2, FREE, DANGER, CYAN, AMBER, HOVER;
 const initColors = () => { COLORS = [token('--logo-ring-mid'), token('--cyan'), token('--free'), token('--amber')]; INK = token('--ink'); SURFACE2 = token('--surface2'); LINE2 = token('--line2'); FREE = token('--free'); DANGER = token('--danger'); CYAN = token('--cyan'); AMBER = token('--amber'); HOVER = token('--line'); };
