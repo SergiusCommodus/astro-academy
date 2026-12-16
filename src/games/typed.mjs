@@ -10,6 +10,7 @@ export function answerVariants(term) {
   const add = s => { const v = noArticle(strip(s)); if (v) out.add(v); };
   if (m) { add(m[1]); add(m[2]); add(m[2].replace(/[^A-Za-z0-9]/g, '')); } else add(term);
   add(String(term).replace(/\(([^)]+)\)/g, ' '));
+  if (!/\s/.test(String(term).trim())) add(String(term).replace(/[^A-Za-z0-9]/g, '')); // 401(k) -> 401k
   return [...out];
 }
 export function editDistance(a, b) {
