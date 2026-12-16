@@ -356,7 +356,7 @@ button.opt:disabled:not(.good):not(.bad) { opacity: .55; }
 .slot .num { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--line2); color: var(--cyan); font-size: var(--fs-sm); font-weight: 700; }
 .slot .txt { flex: 1; min-width: 0; }
 .slot .when { display: block; color: var(--amber); font-size: var(--fs-sm); font-weight: 600; }
-.slot .grip { color: var(--dim); cursor: grab; padding: 6px; flex: none; touch-action: none; }
+.slot .grip { color: var(--muted); cursor: grab; padding: 6px; flex: none; touch-action: none; }
 .slot .mv { flex: none; display: flex; flex-direction: column; gap: 2px; }
 .slot .mv button { margin: 0; min-height: 22px; min-width: 36px; padding: 0; background: var(--surface); border: 1px solid var(--line2); box-shadow: none; border-radius: var(--radius-sm); font-size: var(--fs-xs); line-height: 1; }
 .slot .mv button:hover:not(:disabled) { transform: none; box-shadow: none; border-color: var(--accent); }

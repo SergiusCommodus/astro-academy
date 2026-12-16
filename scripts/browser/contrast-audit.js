@@ -21,6 +21,7 @@
     return cands;
   }
   window.contrastAudit = () => {
+    document.getAnimations().forEach(a => { try { a.finish(); } catch { /* infinite animations cannot finish */ } }); // a hidden pane never advances animations
     const bad = [], seen = new Set();
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     for (let n; (n = walker.nextNode());) {
