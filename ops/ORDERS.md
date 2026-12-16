@@ -119,3 +119,13 @@ input on anything in Phase 14.
 The standing no-push order from Dec 13 2026 23:01 is still in effect and is
 not lifted by this order: commit locally only, no GitHub push, no pull
 request, no Actions trigger. Stop before any push and wait for George.
+
+## Current order, Dec 15 2026 22:04, from George directly
+George wants to keep going: a real spaced-review system, two more games
+tied to real content, finishing the content read-through properly, and
+general polish on first-run states. Work Phase 15 in ops/QUEUE.md top to
+bottom. Do not stop for George's input on anything in Phase 15.
+
+The standing no-push order from Dec 13 2026 23:01 is still in effect and is
+not lifted by this order: commit locally only, no GitHub push, no pull
+request, no Actions trigger. Stop before any push and wait for George.

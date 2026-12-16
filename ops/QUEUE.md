@@ -330,3 +330,43 @@ from silly distractors alone.
       across at least 3 tracks
 - [x] Update ops/STATUS.md with how many questions were rewritten and
       confirm the validator catches the pattern
+
+## Phase 15: Spaced review, new games, content polish (George priority, Dec 15 2026 22:04)
+Keep going: games, a real revision system, content, and general polish.
+
+### Spaced review system (new)
+- [ ] Track wrong check-question answers and weak explain-it-back grades
+      per lesson, stored like the rest of progress (localStorage)
+- [ ] Build a review queue that resurfaces missed items with increasing
+      spacing (roughly 1 day, 3 days, 7 days), separate from the existing
+      every-10-lesson review quiz
+- [ ] Add a small, visible review counter/badge so a user actually notices
+      there is something due, same visual language as the rest of the app
+- [ ] Cover the spacing logic with unit tests
+
+### New games
+- [ ] Boss review: an end-of-track finale that mixes mechanics from the
+      existing games (timeline order, diagram label, scenario pick) using
+      that track's own content, as the last step before the certificate
+- [ ] Daily mixed bag: a short game pulling from whatever the user has
+      already completed across any track, for variety on repeat visits
+
+### Content
+- [ ] Finish the content read-through that was left at spot-read level in
+      Phase 13/14: read the remaining lessons yourself (not just agent
+      review) for typos, awkward phrasing, and correctness, track by track
+- [ ] Add one short "why this is useful" or "did you know" flavor line to
+      Daily Core days that still feel thin, tied to that day's theme, small
+      and tasteful, not filler
+- [ ] Re-scan the short numeric/one-word check questions that Phase 14
+      skipped (length bias does not apply, but correctness still might)
+
+### Polish
+- [ ] Pass over first-run/empty states (brand new user, no progress yet)
+      and make sure they look as finished as the rest of the app
+- [ ] Apply the same brand/token and motion standards to anything new this
+      phase
+- [ ] Keep npm test and the content validator green after every batch,
+      commit locally in small batches
+- [ ] Update ops/STATUS.md with what changed and any rough edges when this
+      phase is done or time runs out
